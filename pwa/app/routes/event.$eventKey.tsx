@@ -835,6 +835,7 @@ function EventPage() {
             sortedMatches={sortedMatches}
             alliances={alliances}
             nexusStatusByKey={nexusStatusByKey}
+            isActive={tabs.value === 'results'}
           />
         </TabsContent>
 
@@ -1006,11 +1007,13 @@ function ResultsTab({
   sortedMatches,
   alliances,
   nexusStatusByKey,
+  isActive,
 }: {
   event: Event;
   sortedMatches: Match[];
   alliances: EliminationAlliance[];
   nexusStatusByKey?: Record<string, NexusMatchStatus>;
+  isActive: boolean;
 }) {
   const [inView, setInView] = useState<Set<string>>(new Set());
 
@@ -1136,7 +1139,12 @@ function ResultsTab({
 
   return (
     <>
-      <TableOfContents tocItems={tocItems} inView={inView} mobileOnly />
+      <TableOfContents
+        tocItems={tocItems}
+        inView={inView}
+        mobileOnly
+        disabled={!isActive}
+      />
 
       <div className="flex flex-wrap gap-4 lg:flex-nowrap">
         {hasQuals && (

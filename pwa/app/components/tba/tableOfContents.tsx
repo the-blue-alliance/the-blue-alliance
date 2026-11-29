@@ -137,11 +137,13 @@ export function TableOfContents({
   tocItems,
   inView,
   mobileOnly = false,
+  disabled = false,
 }: {
   children?: React.ReactNode;
   tocItems: TocNode[];
   inView: Set<string>;
   mobileOnly?: boolean;
+  disabled?: boolean;
 }) {
   const [mobilePopoverOpen, setMobilePopoverOpen] = useState<boolean>(false);
   const router = useRouter();
@@ -198,10 +200,11 @@ export function TableOfContents({
         >
           <div className="flex items-center gap-1">
             <Popover
-              open={mobilePopoverOpen}
+              open={mobilePopoverOpen && !disabled}
               onOpenChange={setMobilePopoverOpen}
             >
               <PopoverTrigger
+                disabled={disabled}
                 render={
                   <Button
                     variant="ghost"
