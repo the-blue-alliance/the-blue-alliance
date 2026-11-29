@@ -145,6 +145,27 @@ test.describe('/event/2024mil', () => {
     ).toBeVisible();
   });
 
+  test('disables the results table of contents on the Rankings tab mobile', async ({
+    page,
+  }) => {
+    await page.getByRole('tab', { name: 'Rankings' }).click();
+
+    await expect(
+      page.getByRole('button', { name: 'Qualification Matches', exact: true }),
+    ).toBeDisabled();
+  });
+
+  test('enables the results table of contents again after returning to Results mobile', async ({
+    page,
+  }) => {
+    await page.getByRole('tab', { name: 'Rankings' }).click();
+    await page.getByRole('tab', { name: 'Results' }).click();
+
+    await expect(
+      page.getByRole('button', { name: 'Qualification Matches', exact: true }),
+    ).toBeEnabled();
+  });
+
   test('labels the rank column as a sorting control', async ({ page }) => {
     await page.getByRole('tab', { name: 'Rankings' }).click();
 
