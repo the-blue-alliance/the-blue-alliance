@@ -1,5 +1,5 @@
 import { Link, useLocation, useRouter } from '@tanstack/react-router';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 import GlobalLoadingProgress from '~/components/tba/globalLoadingProgress';
 import { MobileMenu } from '~/components/tba/navigation/mobileMenu';
@@ -20,6 +20,7 @@ export function Navbar() {
   // closed state must be null — an empty string counts as "open" and keeps
   // the popup permanently mounted (Radix used '' as its closed sentinel).
   const [selected, setSelected] = useState<string | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
   const router = useRouter();
   const { pathname } = useLocation();
 
@@ -47,6 +48,7 @@ export function Navbar() {
         }}
         render={
           <header
+            ref={headerRef}
             className="sticky top-0 z-50 h-(--header-height) w-full bg-brand
               shadow-md"
           />
@@ -116,7 +118,7 @@ export function Navbar() {
             </ul>
           </NavigationMenuList>
         </div>
-        <NavigationMenuViewport />
+        <NavigationMenuViewport anchor={headerRef} />
       </NavigationMenu>
     </>
   );
