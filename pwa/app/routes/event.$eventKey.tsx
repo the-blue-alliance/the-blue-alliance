@@ -705,8 +705,10 @@ function EventPage() {
         className="mt-4"
       >
         <TabsList
-          className="flex h-auto flex-wrap items-center justify-evenly
-            *:basis-1/2 lg:*:basis-1"
+          className="grid h-auto grid-cols-2 items-center max-lg:*:min-w-0
+            max-lg:*:px-2 max-lg:*:whitespace-normal lg:flex lg:flex-wrap
+            lg:justify-evenly lg:*:basis-1
+            [&>:last-child:nth-child(odd)]:col-span-2"
         >
           {(matches.length > 0 || alliances.length > 0) && (
             <AnimatedTabsTrigger value="results">
