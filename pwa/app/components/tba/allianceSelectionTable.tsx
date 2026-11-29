@@ -102,37 +102,49 @@ export default function AllianceSelectionTable(props: {
           </TableRow>
         </TableHeader>
         <TableBody>
-          {alliances.map((a, idx) => (
-            <AllianceTableRow
-              key={`alliance-${idx}`}
-              className="odd:bg-transparent"
-              variant={a.variant}
-            >
-              <TableCell className="">
-                {a.variant === 'winner' ? (
-                  <InlineIcon className="relative right-[1ch] justify-center">
-                    <BiTrophy />
-                    {extractAllianceNumber(a.name ?? `${idx + 1}`)}
-                  </InlineIcon>
-                ) : (
-                  <>{extractAllianceNumber(a.name ?? `${idx + 1}`)}</>
-                )}
-              </TableCell>
+          {alliances.map((a, idx) => {
+            const label = extractAllianceNumber(a.name ?? `${idx + 1}`);
+            return (
+              <AllianceTableRow
+                key={`alliance-${idx}`}
+                className="odd:bg-transparent"
+                variant={a.variant}
+              >
+                <TableCell className="">
+                  {a.variant === 'winner' ? (
+                    <InlineIcon
+                      className={cn(
+                        'justify-center',
+                        /^\d+$/.test(label)
+                          ? 'relative right-[1ch]'
+                          : 'flex-wrap',
+                      )}
+                    >
+                      <BiTrophy />
+                      {label}
+                    </InlineIcon>
+                  ) : (
+                    <>{label}</>
+                  )}
+                </TableCell>
 
-              {[...Array(allianceSize).keys()].map((i) =>
-                a.picks.length > i ? (
-                  <TableCell key={a.picks[i]}>
-                    <TeamLinkWithTooltip
-                      teamKey={a.picks[i]}
-                      year={props.year}
-                    />
-                  </TableCell>
-                ) : (
-                  <TableCell key={`${a.name ?? 'Alliance'}-${i}`}>-</TableCell>
-                ),
-              )}
-            </AllianceTableRow>
-          ))}
+                {[...Array(allianceSize).keys()].map((i) =>
+                  a.picks.length > i ? (
+                    <TableCell key={a.picks[i]}>
+                      <TeamLinkWithTooltip
+                        teamKey={a.picks[i]}
+                        year={props.year}
+                      />
+                    </TableCell>
+                  ) : (
+                    <TableCell key={`${a.name ?? 'Alliance'}-${i}`}>
+                      -
+                    </TableCell>
+                  ),
+                )}
+              </AllianceTableRow>
+            );
+          })}
         </TableBody>
       </Table>
     </>
