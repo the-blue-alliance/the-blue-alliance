@@ -443,6 +443,46 @@ test.describe('/event/2019cmptx', () => {
   });
 });
 
+test.describe('/event/2007cmp table of contents', () => {
+  test.beforeEach(async ({ page }) => {
+    await gotoHydrated(page, '/event/2007cmp');
+    await page
+      .getByRole('button', { name: 'Playoff Matches', exact: true })
+      .click();
+  });
+
+  ['Alliances', 'Playoff Bracket'].forEach((name) => {
+    test(`leaves ${name} out of the table of contents when the event has none mobile`, async ({
+      page,
+    }) => {
+      await expect(page.getByRole('link', { name, exact: true })).toHaveCount(
+        0,
+      );
+    });
+  });
+});
+
+test('shows no table of contents for an event without results mobile', async ({
+  page,
+}) => {
+  await gotoHydrated(page, '/event/2020casj');
+
+  await expect(page.locator('[data-toc-bar]')).toHaveCount(0);
+});
+
+test('lists the playoff bracket in the table of contents mobile', async ({
+  page,
+}) => {
+  await gotoHydrated(page, '/event/2024mil');
+  await page
+    .getByRole('button', { name: 'Qualification Matches', exact: true })
+    .click();
+
+  await expect(
+    page.getByRole('link', { name: 'Playoff Bracket', exact: true }),
+  ).toBeVisible();
+});
+
 test('hides round robin standings for a non-round-robin event', async ({
   page,
 }) => {

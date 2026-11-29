@@ -1082,13 +1082,20 @@ function ResultsTab({
     (level) => level.type === 'round_robin',
   );
 
+  const hasBracket =
+    showDoubleElim8Bracket || showDoubleElim4Bracket || showTraditionalBracket;
+
   const tocItems = [
     ...(hasQuals
       ? [{ slug: 'qual-matches', label: 'Qualification Matches' }]
       : []),
-    { slug: 'alliances', label: 'Alliances' },
+    ...(alliances.length > 0
+      ? [{ slug: 'alliances', label: 'Alliances' }]
+      : []),
     { slug: 'playoff-matches', label: 'Playoff Matches' },
-    { slug: 'playoff-bracket', label: 'Playoff Bracket' },
+    ...(hasBracket
+      ? [{ slug: 'playoff-bracket', label: 'Playoff Bracket' }]
+      : []),
   ];
 
   const isEinstein = !hasQuals && event.event_type === EventType.CMP_FINALS;
@@ -1139,12 +1146,14 @@ function ResultsTab({
 
   return (
     <>
-      <TableOfContents
-        tocItems={tocItems}
-        inView={inView}
-        mobileOnly
-        disabled={!isActive}
-      />
+      {(sortedMatches.length > 0 || alliances.length > 0) && (
+        <TableOfContents
+          tocItems={tocItems}
+          inView={inView}
+          mobileOnly
+          disabled={!isActive}
+        />
+      )}
 
       <div className="flex flex-wrap gap-4 lg:flex-nowrap">
         {hasQuals && (
