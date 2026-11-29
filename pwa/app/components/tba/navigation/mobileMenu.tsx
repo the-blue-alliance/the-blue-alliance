@@ -23,10 +23,11 @@ export function MobileMenu() {
           text-white"
       >
         <ul className="grid divide-y divide-white/10">
-          {NAV_ITEMS_LIST.map(({ title, to, icon: Icon }, index) => (
+          {NAV_ITEMS_LIST.map(({ title, to, params, icon: Icon }, index) => (
             <Link
               key={title}
               to={to}
+              params={params}
               className="flex w-full animate-navigation-item-fade-in
                 items-center gap-3 py-4 opacity-0 hover:no-underline
                 motion-safe:[--nav-item-shift:-8px]"

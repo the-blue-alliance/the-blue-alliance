@@ -119,3 +119,13 @@ test('/events/pnw/2024 redirects to that year of the district page', async ({
 
   await expect(page).toHaveURL('/district/pnw/2024');
 });
+
+test('opens the current season from the mobile menu on a past year mobile', async ({
+  page,
+}) => {
+  await gotoHydrated(page, '/events/2024');
+  await page.getByRole('button', { name: 'Toggle Menu' }).click();
+  await page.getByRole('link', { name: 'Events', exact: true }).click();
+
+  await expect(page).toHaveURL(/\/events$/);
+});
