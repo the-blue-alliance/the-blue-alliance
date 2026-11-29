@@ -175,7 +175,7 @@ function DropdownMenuRadioItem({
         className="absolute left-2 flex size-3.5 items-center justify-center"
       >
         <DropdownMenuPrimitive.RadioItemIndicator>
-          <CircleIcon className="size-2 fill-current" />
+          <CircleIcon className="size-2 *:fill-current" />
         </DropdownMenuPrimitive.RadioItemIndicator>
       </span>
       {children}
