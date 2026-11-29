@@ -1143,7 +1143,7 @@ function ResultsTab({
           <TableOfContentsSection
             id="qual-matches"
             setInView={setInView}
-            className="basis-full lg:basis-1/2"
+            className="min-w-0 basis-full lg:basis-1/2"
           >
             <h2 className="mb-2 text-xl font-medium">Qualification Matches</h2>
             <QualMatchesCollapse matches={quals} hasElims={elims.length > 0}>
@@ -1154,13 +1154,17 @@ function ResultsTab({
 
         {isEinstein ? (
           <>
-            <div className="basis-full lg:basis-1/2">
+            <div className="min-w-0 basis-full lg:basis-1/2">
               {playoffMatchesSection}
             </div>
-            <div className="basis-full lg:basis-1/2">{alliancesSection}</div>
+            <div className="min-w-0 basis-full lg:basis-1/2">
+              {alliancesSection}
+            </div>
           </>
         ) : (
-          <div className={`basis-full ${hasQuals ? 'lg:basis-1/2' : ''}`}>
+          <div
+            className={`min-w-0 basis-full ${hasQuals ? 'lg:basis-1/2' : ''}`}
+          >
             {alliancesSection}
             {playoffMatchesSection}
           </div>
