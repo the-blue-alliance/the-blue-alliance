@@ -351,6 +351,7 @@ export const zHubScore2026 = z.object({
   totalPoints: z.int(),
   transitionCount: z.int(),
   transitionPoints: z.int(),
+  uncounted: z.int().optional(),
 });
 
 export const zEndgameRobot2018 = z.enum([
@@ -415,8 +416,8 @@ export const zEventDistrictPoints = z.object({
  * A year-specific event insight object expressed as a JSON string, separated in to `qual` and `playoff` fields. See also Event_Insights_2016, Event_Insights_2017, etc.
  */
 export const zEventInsights = z.object({
-  qual: z.record(z.string(), z.unknown()).optional(),
-  playoff: z.record(z.string(), z.unknown()).optional(),
+  qual: z.record(z.string(), z.unknown()).nullish(),
+  playoff: z.record(z.string(), z.unknown()).nullish(),
 });
 
 /**
@@ -616,7 +617,7 @@ export const zMatchScoreBreakdown2015Alliance = z.object({
 export const zMatchScoreBreakdown2015 = z.object({
   blue: zMatchScoreBreakdown2015Alliance,
   red: zMatchScoreBreakdown2015Alliance,
-  coopertition: z.enum(['None', 'Unknown', 'Stack']),
+  coopertition: z.enum(['None', 'Unknown', 'Set', 'Stack']),
   coopertition_points: z.int(),
 });
 
@@ -744,6 +745,7 @@ export const zMatchScoreBreakdown2026Alliance = z.object({
   energizedAchieved: z.boolean(),
   foulPoints: z.int(),
   g206Penalty: z.boolean(),
+  penalties: z.string().optional(),
   hubScore: zHubScore2026,
   majorFoulCount: z.int(),
   minorFoulCount: z.int(),
@@ -926,6 +928,31 @@ export const zMediaGrabCad = zMediaBase.and(
   }),
 );
 
+export const zMediaInstagramImage = zMediaBase.and(
+  z.object({
+    type: z.literal('instagram-image').optional(),
+    details: z
+      .object({
+        version: z.string().optional(),
+        type: z.string().optional(),
+        title: z.string().optional(),
+        author_name: z.string().optional(),
+        author_url: z.string().optional(),
+        author_id: z.int().optional(),
+        media_id: z.string().optional(),
+        provider_name: z.string().optional(),
+        provider_url: z.string().optional(),
+        html: z.string().optional(),
+        width: z.int().optional(),
+        height: z.int().nullish(),
+        thumbnail_url: z.string().optional(),
+        thumbnail_width: z.int().optional(),
+        thumbnail_height: z.int().optional(),
+      })
+      .optional(),
+  }),
+);
+
 export const zMediaNoDetails = zMediaBase.and(
   z.object({
     type: z
@@ -939,7 +966,6 @@ export const zMediaNoDetails = zMediaBase.and(
         'instagram-profile',
         'periscope-profile',
         'gitlab-profile',
-        'instagram-image',
         'external-link',
       ])
       .optional(),
@@ -1019,6 +1045,11 @@ export const zMedia = z.union([
     .and(zMediaGrabCad),
   z
     .object({
+      type: z.literal('instagram-image'),
+    })
+    .and(zMediaInstagramImage),
+  z
+    .object({
       type: z.literal('youtube'),
     })
     .and(zMediaNoDetails),
@@ -1060,11 +1091,6 @@ export const zMedia = z.union([
   z
     .object({
       type: z.literal('gitlab-profile'),
-    })
-    .and(zMediaNoDetails),
-  z
-    .object({
-      type: z.literal('instagram-image'),
     })
     .and(zMediaNoDetails),
   z
@@ -1126,11 +1152,13 @@ export const zMatchScoreBreakdown2023Alliance = z.object({
   foulCount: z.int(),
   foulPoints: z.int(),
   techFoulCount: z.int(),
+  g405Penalty: z.boolean().optional(),
+  h111Penalty: z.boolean().optional(),
   linkPoints: z.int().optional(),
   links: z
     .array(
       z.object({
-        nodes: z.array(z.enum(['None', 'Cone', 'Cube'])),
+        nodes: z.array(z.int().gte(0).lte(8)),
         row: z.enum(['Bottom', 'Mid', 'Top']),
       }),
     )
