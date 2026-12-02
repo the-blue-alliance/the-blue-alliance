@@ -177,7 +177,7 @@ def _get_storage_files(
                 try:
                     dt = datetime.datetime.fromisoformat(name_without_ext)
                     timestamp = dt.strftime("%Y-%m-%d %I:%M:%S %p UTC")
-                except (ValueError, AttributeError):
+                except ValueError, AttributeError:
                     # Not ISO format, assume FMS format: name.timestamp
                     # FMS format: take everything after the first "." (there
                     # is always one, per the check above)
@@ -186,7 +186,7 @@ def _get_storage_files(
                     try:
                         dt = datetime.datetime.fromisoformat(raw_timestamp)
                         timestamp = dt.strftime("%Y-%m-%d %I:%M:%S %p UTC")
-                    except (ValueError, AttributeError):
+                    except ValueError, AttributeError:
                         timestamp = raw_timestamp
             else:
                 # FRC API format: timestamp without extension
@@ -196,7 +196,7 @@ def _get_storage_files(
                         name_without_ext, "%Y-%m-%d %H:%M:%S"
                     )
                     timestamp = dt.strftime("%Y-%m-%d %I:%M:%S %p UTC")
-                except (ValueError, AttributeError):
+                except ValueError, AttributeError:
                     timestamp = name_without_ext
 
             # Generate URL based on environment
