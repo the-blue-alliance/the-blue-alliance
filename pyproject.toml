@@ -55,7 +55,7 @@ lint = [
 ]
 typecheck = [
     { include-group = "webpack" },
-    "pyrefly==1.4.1",
+    "pyrefly==1.5.0",
 ]
 webpack = [
     "watchdog==7.1.1",
