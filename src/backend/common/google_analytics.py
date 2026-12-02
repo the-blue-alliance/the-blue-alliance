@@ -40,7 +40,7 @@ class GoogleAnalytics:
             return
 
         payload = {
-            "client_id": str(uuid.uuid3(uuid.NAMESPACE_X500, str(client_id))),
+            "client_id": str(uuid.uuid3(uuid.NAMESPACE_X500, client_id)),
             "events": [
                 {
                     "name": event_name,

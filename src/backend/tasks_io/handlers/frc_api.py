@@ -83,11 +83,11 @@ def enqueue_rolling_team_details() -> Response:
     """
     PERIOD = 14  # a particular team will be updated every PERIOD days
     days_since_epoch = (datetime.datetime.now() - datetime.datetime(1970, 1, 1)).days
-    bucket_num = int(days_since_epoch % PERIOD)
+    bucket_num = days_since_epoch % PERIOD
 
     highest_team_key = Team.query().order(-Team.team_number).fetch(1, keys_only=True)[0]
     highest_team_num = int(highest_team_key.id()[3:])
-    bucket_size = int(highest_team_num // PERIOD) + 1
+    bucket_size = highest_team_num // PERIOD + 1
 
     min_team = bucket_num * bucket_size
     max_team = min_team + bucket_size
@@ -293,7 +293,7 @@ def event_list(year: Year) -> Response:
     (
         matched_offseason_events,
         new_offseason_events,
-    ) = OffseasonEventHelper.categorize_offseasons(int(year), fmsapi_events_offseason)
+    ) = OffseasonEventHelper.categorize_offseasons(year, fmsapi_events_offseason)
 
     # For all matched offseason events, make sure the FIRST code matches the TBA FIRST code
     for tba_event, first_event in matched_offseason_events:
@@ -967,7 +967,7 @@ def enqueue_district_advancement(year: Optional[Year]) -> Response:
     if year is None:
         year = SeasonHelper.get_current_season()
 
-    districts = District.query(District.year == int(year)).fetch()
+    districts = District.query(District.year == year).fetch()
     district_keys = [district.key.id() for district in districts]
     for district_key in district_keys:
         taskqueue.add(

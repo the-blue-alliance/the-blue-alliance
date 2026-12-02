@@ -1,6 +1,6 @@
 import datetime
 from collections import defaultdict
-from typing import Any, cast, Dict, Generator, List, Optional, Tuple
+from typing import Any, Dict, Generator, List, Optional, Tuple
 
 from google.appengine.ext import ndb
 
@@ -253,10 +253,7 @@ class TeamRenderer:
             year_elim_avg = None
 
             season_wlt = {"wins": 0, "losses": 0, "ties": 0}
-            season_wlt = cast(WLTRecord, season_wlt)
-
             offseason_wlt = {"wins": 0, "losses": 0, "ties": 0}
-            offseason_wlt = cast(WLTRecord, offseason_wlt)
 
             for wlt in season_wlt_list:
                 season_wlt["wins"] += wlt["wins"]

@@ -1,7 +1,7 @@
 import datetime
 import logging
 from pathlib import Path
-from typing import cast, Optional, Union
+from typing import Optional, Union
 
 from backend.common.consts.fms_report_type import FMSReportType
 from backend.common.environment import Environment
@@ -56,9 +56,7 @@ class FMSReportHelper:
         report_type_enum = (
             FMSReportType(report_type) if isinstance(report_type, str) else report_type
         )
-        storage_dir = FMSReportHelper.get_storage_dir(
-            event_key, cast(FMSReportType, report_type_enum)
-        )
+        storage_dir = FMSReportHelper.get_storage_dir(event_key, report_type_enum)
 
         try:
             files = storage_get_files(
@@ -106,9 +104,7 @@ class FMSReportHelper:
         report_type_enum = (
             FMSReportType(report_type) if isinstance(report_type, str) else report_type
         )
-        storage_dir = FMSReportHelper.get_storage_dir(
-            event_key, cast(FMSReportType, report_type_enum)
-        )
+        storage_dir = FMSReportHelper.get_storage_dir(event_key, report_type_enum)
         storage_file = f"{file_name}.{mtime}{extension}"
         storage_path = f"{storage_dir}/{storage_file}"
 

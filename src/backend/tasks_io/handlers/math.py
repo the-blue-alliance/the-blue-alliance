@@ -241,7 +241,7 @@ def enqueue_district_rankings_calc(year: Optional[Year]) -> Response:
     if year is None:
         year = SeasonHelper.get_current_season()
 
-    districts = DistrictsInYearQuery(int(year)).fetch()
+    districts = DistrictsInYearQuery(year).fetch()
     district_keys = [district.key.id() for district in districts]
     for district_key in district_keys:
         # This will hit the FRC API for adjustment points, and then

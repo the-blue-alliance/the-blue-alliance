@@ -55,7 +55,7 @@ def utc_timezone_datetime(dt: datetime) -> datetime:
 def limit_prob(prob: float) -> int:
     prob *= 100
     prob = min(95, max(prob, 5))
-    return int(round(prob))
+    return round(prob)
 
 
 def from_ms_timestamp(timestamp: Optional[int]) -> Optional[datetime]:

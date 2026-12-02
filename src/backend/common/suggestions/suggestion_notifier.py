@@ -341,7 +341,7 @@ class SuggestionNotifier:
         """Write permission names in AuthType order, e.g. 'match video, event teams'."""
         names = [
             WRITE_TYPE_NAMES[AuthType(t)]
-            for t in sorted(set(int(t) for t in auth_types))
+            for t in sorted(set(auth_types))
             if t in WRITE_TYPE_NAMES
         ]
         return ", ".join(names) or "none"

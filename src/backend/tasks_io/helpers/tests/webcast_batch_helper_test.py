@@ -32,7 +32,7 @@ class TestYoutubeStreamStatusBatchParser:
                         "liveBroadcastContent": _BroadcastType.LIVE,
                         "title": "Stream 1",
                     },
-                    "liveStreamingDetails": {"concurrentViewers": 1000},
+                    "liveStreamingDetails": {"concurrentViewers": "1000"},
                 },
                 {
                     "id": "video2",
