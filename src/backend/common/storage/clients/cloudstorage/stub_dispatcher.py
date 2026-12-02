@@ -11,7 +11,6 @@ import threading
 import urllib.parse
 import xml.etree.ElementTree as ET
 
-import six
 from google.appengine.api import apiproxy_stub_map
 
 from backend.common.storage.clients.cloudstorage import cloudstorage_stub
@@ -122,7 +121,7 @@ def _preprocess(method, headers, url):
             param_dict[k][0]
         )  # pylint: disable=too-many-function-args
 
-    headers = dict((k.lower(), v) for k, v in six.iteritems(headers))
+    headers = dict((k.lower(), v) for k, v in headers.items())
     return (
         method,
         headers,
@@ -252,7 +251,7 @@ def _copy(gcs_stub, filename, headers):
 
 def _handle_get(gcs_stub, filename, param_dict, headers):
     """Handle GET object and GET bucket."""
-    mo = re.match(BUCKET_ONLY_PATH, six.ensure_str(filename))
+    mo = re.match(BUCKET_ONLY_PATH, filename)
     if mo is not None:
         # Special case location and storageClass queries. Just hardcode US/STANDARD.
         if "location" in param_dict:
@@ -450,7 +449,7 @@ class _ContentRange(_Header):
     def __init__(self, headers):
         super(_ContentRange, self).__init__(headers)
         if self.value:
-            result = self.RE_PATTERN.match(six.ensure_str(self.value))
+            result = self.RE_PATTERN.match(self.value)
             if not result:
                 raise ValueError(
                     "Invalid content-range header %s" % self.value,

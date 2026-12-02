@@ -23,12 +23,12 @@
 
 from __future__ import with_statement
 
+import io
 import itertools
 import logging
 import urllib.parse
 import xml.etree.cElementTree as ET
 
-import six
 from google.appengine.api import full_app_id
 from google.appengine.ext import ndb
 
@@ -615,7 +615,7 @@ def _validate_compose_list(
     common.validate_file_path(destination_file)
     bucket = destination_file[0 : (destination_file.index("/", 1) + 1)]
     try:
-        if isinstance(file_list, six.string_types):
+        if isinstance(file_list, str):
             raise TypeError
         list_len = len(file_list)
     except TypeError:
@@ -741,8 +741,8 @@ class _Bucket(object):
             root = ET.fromstring(content)
             dirs = self._next_dir_gen(root)
             files = self._next_file_gen(root)
-            next_file = six.next(files)
-            next_dir = six.next(dirs)
+            next_file = next(files)
+            next_dir = next(dirs)
 
             while (max_keys is None or total < max_keys) and not (
                 next_file is None and next_dir is None
@@ -750,16 +750,16 @@ class _Bucket(object):
                 total += 1
                 if next_file is None:
                     self._last_yield = next_dir
-                    next_dir = six.next(dirs)
+                    next_dir = next(dirs)
                 elif next_dir is None:
                     self._last_yield = next_file
-                    next_file = six.next(files)
+                    next_file = next(files)
                 elif next_dir < next_file:
                     self._last_yield = next_dir
-                    next_dir = six.next(dirs)
+                    next_dir = next(dirs)
                 elif next_file < next_dir:
                     self._last_yield = next_file
-                    next_file = six.next(files)
+                    next_file = next(files)
                 else:
                     # Should never reach.
                     logging.error(
@@ -859,7 +859,7 @@ class _Bucket(object):
           A dict from element tag to element value.
         """
         element_mapping = {}
-        result = six.StringIO(six.ensure_str(result))
+        result = io.BytesIO(result)
         for _, e in ET.iterparse(result, events=("end",)):
             if not elements:
                 break
