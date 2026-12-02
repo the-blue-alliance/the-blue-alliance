@@ -26,7 +26,6 @@ dependencies = [
     "pyre-extensions==0.0.32",
     "pytz==2026.6",
     "requests==2.34.2",
-    "six==1.17.0",
     "typing-extensions==4.16.0",
     "tzlocal==5.4.5",
     "werkzeug==3.1.6",

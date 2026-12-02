@@ -6,7 +6,6 @@ from unittest.mock import patch
 import pytest
 import requests
 import requests_mock
-import six
 from firebase_admin import exceptions as firebase_exceptions
 from freezegun import freeze_time
 from google.appengine.ext import ndb, testbed
@@ -60,11 +59,11 @@ class InMemoryRealtimeDb:
                 return self._make_response(404, b"not found")
             return self._make_response(200, data)
         elif request.method == "PUT":
-            body = six.ensure_binary(none_throws(request.body))
+            body = none_throws(request.body)
             self.data[request.path] = body
             return self._make_response(200, body)
         elif request.method == "PATCH":
-            body = six.ensure_binary(none_throws(request.body))
+            body = none_throws(request.body)
             return self._patch(request.path, body)
         elif request.method == "DELETE":
             return self._delete(request.path)

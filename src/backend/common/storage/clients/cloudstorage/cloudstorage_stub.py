@@ -8,8 +8,7 @@ import calendar
 import datetime
 import hashlib
 import http.client
-
-import six
+import io
 
 from google.appengine.api import datastore
 from google.appengine.api import namespace_manager
@@ -64,9 +63,7 @@ class _AE_GCSFileInfo_(db.Model):
         return dict(o.split(":", 1) for o in self.raw_options)
 
     def set_options(self, options_dict):
-        self.raw_options = [
-            "%s:%s" % (k.lower(), v) for k, v in six.iteritems(options_dict)
-        ]
+        self.raw_options = ["%s:%s" % (k.lower(), v) for k, v in options_dict.items()]
         if "content-type" in options_dict:
             self.content_type = options_dict["content-type"]
 
@@ -283,7 +280,7 @@ class CloudStorageStub(object):
                     content = content[gcs_file.next_offset - start :]
                     start = gcs_file.next_offset
                     blobkey = "%s-%d-%d" % (token, start, end)
-                    self.blob_storage.StoreBlob(blobkey, six.BytesIO(content))
+                    self.blob_storage.StoreBlob(blobkey, io.BytesIO(content))
                     new_content = _AE_GCSPartialFile_(
                         parent=gcs_file,
                         _app="testbed-test",
@@ -381,7 +378,7 @@ class CloudStorageStub(object):
         if error_msg:
             raise ValueError(error_msg)
 
-        gcs_file.etag = hashlib.md5(six.ensure_binary(content)).hexdigest()
+        gcs_file.etag = hashlib.md5(content).hexdigest()
         gcs_file.creation = datetime.datetime.now(datetime.UTC)
         gcs_file.size = len(content)
 
@@ -397,7 +394,7 @@ class CloudStorageStub(object):
         blob_info["size"] = gcs_file.size
         datastore.Put(blob_info)
 
-        self.blob_storage.StoreBlob(token, six.BytesIO(content))
+        self.blob_storage.StoreBlob(token, io.BytesIO(content))
 
         gcs_file.finalized = True
         # Accepting no more uploads.

@@ -32,7 +32,6 @@ import collections
 import os
 import urllib.parse
 
-import six
 from google.appengine.api import urlfetch
 from google.appengine.ext import ndb
 
@@ -219,7 +218,7 @@ class _StorageApi(rest_api._RestApi):
 
         for meta_data in file_list:
             xml_setting_list.append("<Component>")
-            for key, val in six.iteritems(meta_data):
+            for key, val in meta_data.items():
                 xml_setting_list.append("<%s>%s</%s>" % (key, val, key))
             xml_setting_list.append("</Component>")
         xml_setting_list.append("</ComposeRequest>")
@@ -824,7 +823,7 @@ class StreamingBuffer(object):
           TypeError: if data is not of type str.
         """
         self._check_open()
-        if not isinstance(data, six.binary_type):
+        if not isinstance(data, bytes):
             raise TypeError("Expected bytes but got %s." % type(data))
         if not data:
             return
