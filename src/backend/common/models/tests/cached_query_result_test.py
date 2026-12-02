@@ -1,6 +1,7 @@
 import json
 import logging
 from typing import Any, Generator, List
+from unittest.mock import Mock
 
 import orjson
 import pytest
@@ -365,17 +366,10 @@ def test_get_json_bytes_raw_types() -> None:
 def test_get_json_bytes_uses_orjson(monkeypatch: pytest.MonkeyPatch) -> None:
     data = {"hello": "world"}
     c = CachedQueryResult(result_dict=data)
-    dumps_called = False
-    real_dumps = orjson.dumps
-
-    def mock_dumps(val: Any) -> bytes:
-        nonlocal dumps_called
-        dumps_called = True
-        return real_dumps(val)
-
+    mock_dumps = Mock(wraps=orjson.dumps)
     monkeypatch.setattr(
         "backend.common.models.cached_query_result.orjson.dumps", mock_dumps
     )
     json_bytes = c.get_json_bytes()
-    assert dumps_called is True
+    mock_dumps.assert_called()
     assert json_bytes == b'{"hello":"world"}'
