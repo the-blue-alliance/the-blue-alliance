@@ -7,6 +7,10 @@ updates:
   cooldown:
     default-days: 7
   open-pull-requests-limit: 10
+  groups:
+    type-stubs:
+      patterns:
+        - "types-*"
 - package-ecosystem: npm
   directory: "/"
   schedule:
