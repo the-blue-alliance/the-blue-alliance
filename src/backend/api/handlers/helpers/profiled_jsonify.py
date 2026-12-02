@@ -21,7 +21,7 @@ def profiled_jsonify(obj: Union[T, bytes, bytearray]) -> TypedFlaskResponse[T]:
             return current_app.response_class(
                 bytes(obj),
                 mimetype="application/json",
-            )  # type: ignore[return-value]
+            )
         try:
             span.set_label("input_type", type(obj).__name__)
             payload = orjson.dumps(obj)
@@ -29,7 +29,7 @@ def profiled_jsonify(obj: Union[T, bytes, bytearray]) -> TypedFlaskResponse[T]:
             return current_app.response_class(
                 payload,
                 mimetype="application/json",
-            )  # type: ignore[return-value]
+            )
         except (orjson.JSONEncodeError, TypeError) as e:
             logging.warning(
                 f"orjson.dumps failed in profiled_jsonify, falling back to jsonify: {e}"

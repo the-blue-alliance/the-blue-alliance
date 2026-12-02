@@ -117,8 +117,8 @@ class HighScoreOverTimeV2Calculator(TimeseriesV2Calculator):
 
             record = _RecordMatch(
                 score=high_score,
-                match_key=match.key_name,  # type: ignore[union-attr]
-                alliance_teams=list(match.alliances[high_color]["teams"]),  # type: ignore[union-attr]
+                match_key=match.key_name,
+                alliance_teams=list(match.alliances[high_color]["teams"]),
                 post_result_time=t,
                 year=event.year,
             )
