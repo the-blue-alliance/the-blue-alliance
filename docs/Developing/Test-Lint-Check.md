@@ -51,37 +51,11 @@ Pre-existing errors are recorded in `pyrefly_baseline.json`, so only new errors 
 $ make typecheck ARGS='--update-baseline'
 ```
 
-#### Generating Type Checker Stubs
+#### Type Stubs for Third-Party Libraries
 
-The `stubs/` folder contains [type hint stubs](https://www.python.org/dev/peps/pep-0484/#stub-files) for third-party dependencies that do not natively contain type hints. These type hints are necessary for [pyrefly](https://pyrefly.org/) (our type checker) to run successfully.
+Pyrefly reads types from the project virtualenv, so a library that ships `py.typed` needs nothing extra. For one that doesn't, add its `types-*` package from [typeshed](https://github.com/python/typeshed) to the `typecheck` group in `pyproject.toml`.
 
-Before generating stubs, check to see if the library ships its own type hints in its `site-packages` directory. Pyrefly reads installed packages from the project virtualenv automatically, so this is a preferred solution to generating stubs. If the typecheck run still fails, generating stubs is an appropriate solution.
-
-In order to generate stubs for a third-party library, run [`stubgen`](https://mypy.readthedocs.io/en/stable/stubgen.html) for the third-party package. For For example, to generate stubs for the `google.cloud.ndb` library -
-
-```
-$ stubgen -p google.cloud.ndb -o stubs/
-```
-
-#### Patching Type Checker Stubs
-
-`stubgen` stubs our type checker but doesn’t add proper types. Manual edits to the type checking stubs can be made. Any edits should be checked in to source control as a patch file so they may be re-applied easily if dependencies are updated and stubs need to be re-generated. `mypy` must be installed for `stubgen`
-
-```
-$ pip install mypy
-```
-
-To create a patch file, first make changes to the stubs and then save the differences to a patch file.
-
-```
-$ git diff > stubs/patch/{module}.patch
-```
-
-Changes can then be applied via `git patch`. After generating new stubs for a library, be sure to apply all existing patches.
-
-```
-$ git apply stubs/patch/*.patch
-```
+The `stubs/` folder holds hand-written [stubs](https://www.python.org/dev/peps/pep-0484/#stub-files) for libraries with neither, currently only `google.appengine.ext.ndb` from `appengine-python-standard`. Edit them directly when they are missing something.
 
 # Node
 

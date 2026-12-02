@@ -1,5 +1,7 @@
 from unittest.mock import patch
 
+from freezegun import freeze_time
+
 from backend.common.helpers.fms_companion_helper import FMSCompanionHelper
 
 MODULE = "backend.common.helpers.fms_companion_helper"
@@ -41,6 +43,16 @@ def test_read_newest_companion_db() -> None:
 def test_read_newest_companion_db_no_file() -> None:
     with patch.object(FMSCompanionHelper, "get_newest_file_path", return_value=None):
         assert FMSCompanionHelper.read_newest_companion_db("2024test") is None
+
+
+@freeze_time("2024-03-01 12:34:56.789012")
+def test_write_companion_db_uses_naive_utc_timestamp() -> None:
+    with patch(f"{MODULE}.storage_write") as mock_write:
+        path = FMSCompanionHelper.write_companion_db(
+            "2024test", b"sqlite", filename="fms_companion.db"
+        )
+    assert path == "fms_companion/2024test/fms_companion.2024-03-01T12:34:56.789012.db"
+    assert mock_write.call_args[0][0] == path
 
 
 def test_read_newest_companion_db_storage_error() -> None:

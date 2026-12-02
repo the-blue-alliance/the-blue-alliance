@@ -170,7 +170,7 @@ class CachedDatabaseQuery(
                 serialized = orjson.dumps(result)
                 span.set_label("byte_size", str(len(serialized)))
                 return hashlib.md5(serialized).hexdigest()
-            except TypeError, orjson.JSONEncodeError:
+            except TypeError:
                 span.set_label("result_type", "pickle")
                 pickled = pickle.dumps(result, protocol=4)
                 span.set_label("byte_size", str(len(pickled)))
