@@ -652,13 +652,6 @@
       "severity": "error"
     },
     {
-      "column": 16,
-      "path": "src/backend/common/helpers/matchstats_helper.py",
-      "name": "bad-return",
-      "concise_description": "Returned type `tuple[list[Never], dict[Unknown, Unknown]]` is not assignable to declared return type `tuple[list[str], dict[str, int]]`",
-      "severity": "error"
-    },
-    {
       "column": 28,
       "path": "src/backend/common/helpers/matchstats_helper.py",
       "name": "bad-assignment",
@@ -796,13 +789,6 @@
       "path": "src/backend/common/helpers/prediction_helper.py",
       "name": "bad-index",
       "concise_description": "Cannot index into `MutableMapping[str, list[float]]`",
-      "severity": "error"
-    },
-    {
-      "column": 15,
-      "path": "src/backend/common/helpers/prediction_helper.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `ndarray` has no attribute `transpose`",
       "severity": "error"
     },
     {
@@ -1247,13 +1233,6 @@
       "severity": "error"
     },
     {
-      "column": 6,
-      "path": "src/backend/common/storage/clients/cloudstorage/api_utils.py",
-      "name": "missing-attribute",
-      "concise_description": "No attribute `_positional` in module `google.appengine.datastore.datastore_rpc`",
-      "severity": "error"
-    },
-    {
       "column": 47,
       "path": "src/backend/common/suggestions/tests/suggestion_reviewer_test.py",
       "name": "bad-argument-type",
@@ -1356,13 +1335,6 @@
       "path": "src/backend/common/tests/logging_test.py",
       "name": "missing-attribute",
       "concise_description": "Class `Thread` has no class attribute `_delete`",
-      "severity": "error"
-    },
-    {
-      "column": 22,
-      "path": "src/backend/conftest.py",
-      "name": "missing-attribute",
-      "concise_description": "No attribute `_MAX_CONCURRENT_API_CALLS` in module `google.appengine.api.apiproxy_rpc`",
       "severity": "error"
     },
     {
@@ -1741,13 +1713,6 @@
       "path": "src/backend/web/handlers/tests/ajax_test.py",
       "name": "unsupported-operation",
       "concise_description": "`None` is not subscriptable",
-      "severity": "error"
-    },
-    {
-      "column": 12,
-      "path": "src/backend/web/handlers/tests/event_detail_test.py",
-      "name": "not-iterable",
-      "concise_description": "`in` is not supported between `Literal['tooltip']` and `None`",
       "severity": "error"
     },
     {
