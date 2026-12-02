@@ -60,6 +60,7 @@ services:
     working_dir: /tba
     hostname: tba
     environment:
+      - UV_PROJECT_ENVIRONMENT=/venv
       - DATASTORE_EMULATOR_HOST=datastore:8089
       - FIREBASE_AUTH_EMULATOR_HOST=firebase:9099
       - FIREBASE_DATABASE_EMULATOR_HOST=firebase:9000
@@ -74,6 +75,7 @@ services:
     environment:
       - WATCH=true
       - PUPPETEER_SKIP_DOWNLOAD=true
+      - UV_PROJECT_ENVIRONMENT=/venv
 
   ### Tools
 
