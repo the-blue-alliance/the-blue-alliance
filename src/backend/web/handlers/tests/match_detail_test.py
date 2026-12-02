@@ -3,6 +3,7 @@ import json
 from bs4 import BeautifulSoup
 from freezegun import freeze_time
 from google.appengine.ext import ndb
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.consts.alliance_color import AllianceColor
@@ -192,7 +193,7 @@ def test_render_match(web_client: Client, setup_full_match) -> None:
 
     soup = BeautifulSoup(resp.data, "html.parser")
     assert (
-        " ".join(soup.find(id="match-title").stripped_strings)
+        " ".join(none_throws(soup.find(id="match-title")).stripped_strings)
         == "Quals 1 New York City Regional 2019"
     )
     assert soup.find(id="match-table-2019nyny_qm1") is not None
@@ -220,7 +221,7 @@ def test_render_match_meta_description(web_client: Client, setup_full_match) -> 
     # Check meta description tag
     meta_desc = soup.find("meta", {"name": "description"})
     assert meta_desc is not None
-    content = meta_desc.get("content")
+    content = str(meta_desc["content"])
     # Blue won 49-39, so blue teams should be listed first
     assert content.startswith("Teams 1880, 743, 6590 beat 4640, 354, 5599")
     assert "with a score of 49 to 39" in content
@@ -331,7 +332,7 @@ def test_schema_org_match_sports_event(web_client: Client, setup_full_match) -> 
     # Find the match SportsEvent schema
     match_schema = None
     for script in schema_scripts:
-        data = json.loads(script.string)
+        data = json.loads(none_throws(script.string))
         if data.get("@type") == "SportsEvent" and "superEvent" in data:
             match_schema = data
             break

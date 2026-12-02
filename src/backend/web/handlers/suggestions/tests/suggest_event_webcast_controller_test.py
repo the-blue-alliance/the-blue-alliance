@@ -70,18 +70,18 @@ def test_get_form(login_user, web_client: Client) -> None:
     assert form["action"] == "/suggest/event/webcast"
     assert form["method"] == "post"
 
-    csrf = form.find(attrs={"name": "csrf_token"})
+    csrf = form.select_one("[name=csrf_token]")
     assert csrf is not None
     assert csrf["type"] == "hidden"
     assert csrf["value"] is not None
 
-    event_key = form.find(attrs={"name": "event_key"})
+    event_key = form.select_one("[name=event_key]")
     assert event_key is not None
     assert event_key["type"] == "hidden"
     assert event_key["value"] == "2016necmp"
 
-    assert form.find(attrs={"name": "webcast_url"}) is not None
-    assert form.find(attrs={"name": "webcast_date"}) is not None
+    assert form.select_one("[name=webcast_url]") is not None
+    assert form.select_one("[name=webcast_date]") is not None
     assert form.find("button", type="submit") is not None
 
 

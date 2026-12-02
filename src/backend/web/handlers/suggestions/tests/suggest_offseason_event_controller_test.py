@@ -40,20 +40,20 @@ def test_get_form(login_user, web_client: Client) -> None:
     assert form["action"] == "/suggest/offseason"
     assert form["method"] == "post"
 
-    csrf = form.find(attrs={"name": "csrf_token"})
+    csrf = form.select_one("[name=csrf_token]")
     assert csrf is not None
     assert csrf["type"] == "hidden"
     assert csrf["value"] is not None
 
-    assert form.find(attrs={"name": "name"}) is not None
-    assert form.find(attrs={"name": "start_date"}) is not None
-    assert form.find(attrs={"name": "end_date"}) is not None
-    assert form.find(attrs={"name": "website"}) is not None
-    assert form.find(attrs={"name": "venue_name"}) is not None
-    assert form.find(attrs={"name": "venue_address"}) is not None
-    assert form.find(attrs={"name": "venue_city"}) is not None
-    assert form.find(attrs={"name": "venue_country"}) is not None
-    assert form.find(attrs={"name": "frc_events_link"}) is not None
+    assert form.select_one("[name=name]") is not None
+    assert form.select_one("[name=start_date]") is not None
+    assert form.select_one("[name=end_date]") is not None
+    assert form.select_one("[name=website]") is not None
+    assert form.select_one("[name=venue_name]") is not None
+    assert form.select_one("[name=venue_address]") is not None
+    assert form.select_one("[name=venue_city]") is not None
+    assert form.select_one("[name=venue_country]") is not None
+    assert form.select_one("[name=frc_events_link]") is not None
 
 
 def test_submit_empty_form(

@@ -3,6 +3,7 @@ from unittest.mock import patch
 import bs4
 from freezegun import freeze_time
 from google.appengine.ext import ndb
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.consts.auth_type import AuthType
@@ -25,7 +26,9 @@ def test_district_list_current_year(web_client: Client, login_gae_admin) -> None
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert soup.find("title").contents == ["District List (2021) - TBA Admin"]
+    assert none_throws(soup.find("title")).contents == [
+        "District List (2021) - TBA Admin"
+    ]
 
 
 def test_district_list(web_client: Client, login_gae_admin) -> None:
@@ -34,7 +37,9 @@ def test_district_list(web_client: Client, login_gae_admin) -> None:
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert soup.find("title").contents == ["District List (2020) - TBA Admin"]
+    assert none_throws(soup.find("title")).contents == [
+        "District List (2020) - TBA Admin"
+    ]
 
 
 def test_district_list_none_for_year(web_client: Client, login_gae_admin) -> None:

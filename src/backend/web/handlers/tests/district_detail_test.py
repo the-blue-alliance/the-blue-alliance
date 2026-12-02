@@ -43,7 +43,7 @@ def test_render_district(ndb_stub, web_client: Client) -> None:
     soup = BeautifulSoup(resp.data, "html.parser")
 
     district_name = soup.find(id="district-name")
-    assert "".join(district_name.contents) == "2020 NE District"
+    assert none_throws(district_name).get_text() == "2020 NE District"
 
 
 def test_valid_years_dropdown(ndb_stub, web_client: Client) -> None:
@@ -57,7 +57,7 @@ def test_valid_years_dropdown(ndb_stub, web_client: Client) -> None:
 
     expected_years = list(reversed(range(2014, 2021)))
     assert [
-        int(y.string) for y in year_dropdown.contents if y != "\n"
+        int(y.get_text()) for y in year_dropdown.contents if y != "\n"
     ] == expected_years
 
 
@@ -74,7 +74,7 @@ def test_valid_districts_dropdown(ndb_stub, web_client: Client) -> None:
 
     expected_districts = ["All Events", "Regional Events", "FIM", "MAR"]
     assert [
-        y.string for y in district_dropdown.contents if y != "\n"
+        y.get_text() for y in district_dropdown.contents if y != "\n"
     ] == expected_districts
 
 
@@ -139,7 +139,7 @@ def test_district_details_render_events(web_client: Client, ndb_stub) -> None:
         id=re.compile(r"event_label_container_.*")
     )
     assert len(week_labels) == 4
-    assert ["".join(t.find("h2").strings) for t in week_labels] == [
+    assert ["".join(none_throws(t.find("h2")).strings) for t in week_labels] == [
         "Week 1 2 Events",
         "Week 2 1 Events",
         "Week 3 1 Events",
@@ -422,9 +422,11 @@ def test_render_district_without_display_name_uses_render_name(
     assert resp.status_code == 200
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert "".join(soup.find(id="district-name").contents) == "2020 NE District"
+    assert none_throws(soup.find(id="district-name")).get_text() == "2020 NE District"
     district_dropdown = soup.find(id="valid-districts")
-    assert [y.string for y in district_dropdown.contents if y != "\n"] == [
+    assert [
+        y.get_text() for y in none_throws(district_dropdown).contents if y != "\n"
+    ] == [
         "All Events",
         "Regional Events",
         "FIM",

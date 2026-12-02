@@ -8,6 +8,7 @@ import bs4
 import pytest
 from flask import Flask
 from flask.testing import FlaskClient
+from pyre_extensions import none_throws
 
 from backend.common.consts.auth_type import (
     AuthType,
@@ -158,9 +159,9 @@ def test_overview_status(
     assert context["status"] == status
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    status_row = soup.find(id="status-row", attrs={"class": "row"})
-    status = status_row.find("div", attrs={"class": "alert"})
-    _assert_alert(status, message, success)
+    status_row = soup.find(id="status-row", class_="row")
+    status_alert = none_throws(status_row).find("div", attrs={"class": "alert"})
+    _assert_alert(status_alert, message, success)
 
 
 def test_overview_no_status(
@@ -179,7 +180,7 @@ def test_overview_no_status(
     assert context["status"] is None
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    status_row = soup.find(id="status-row", attrs={"class": "row"})
+    status_row = soup.find(id="status-row", class_="row")
     assert status_row is None
 
 
@@ -203,8 +204,8 @@ def test_overview_webhook_verification_success(
     assert context["webhook_verification_success"] == webhook_verification_success
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    webhook_row = soup.find(id="webhook-row", attrs={"class": "row"})
-    webhook_alert = webhook_row.find("div", attrs={"class": "alert"})
+    webhook_row = soup.find(id="webhook-row", class_="row")
+    webhook_alert = none_throws(webhook_row).find("div", attrs={"class": "alert"})
     _assert_alert(webhook_alert, "Webhook verified.", True)
 
 
@@ -224,7 +225,7 @@ def test_overview_no_webhook_verification_success(
     assert context["webhook_verification_success"] is None
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    webhook_row = soup.find(id="webhook-row", attrs={"class": "row"})
+    webhook_row = soup.find(id="webhook-row", class_="row")
     assert webhook_row is None
 
 
@@ -250,8 +251,8 @@ def test_overview_ping_sent(
     assert context["ping_sent"] == ping_sent
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    ping_row = soup.find(id="ping-row", attrs={"class": "row"})
-    ping_alert = ping_row.find("div", attrs={"class": "alert"})
+    ping_row = soup.find(id="ping-row", class_="row")
+    ping_alert = none_throws(ping_row).find("div", attrs={"class": "alert"})
     _assert_alert(
         ping_alert, ("Ping sent." if success else "Couldn't send the ping."), success
     )
@@ -273,7 +274,7 @@ def test_overview_no_ping_sent(
     assert context["ping_sent"] is None
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    ping_row = soup.find(id="ping-row", attrs={"class": "row"})
+    ping_row = soup.find(id="ping-row", class_="row")
     assert ping_row is None
 
 
@@ -296,7 +297,7 @@ def test_ping_enabled(
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
     ping_button = soup.find("button", attrs={"class": "ping"})
-    assert "disabled" not in list(ping_button.attrs)
+    assert "disabled" not in list(none_throws(ping_button).attrs)
 
 
 def test_ping_disabled(
@@ -319,7 +320,9 @@ def test_ping_disabled(
     soup = bs4.BeautifulSoup(response.data, "html.parser")
     ping_button_disabled = soup.find("button", attrs={"class": "ping", "disabled": ""})
     assert ping_button_disabled
-    assert "turned off" in ping_button_disabled.find_parent("form")["title"]
+    assert (
+        "turned off" in none_throws(ping_button_disabled.find_parent("form"))["title"]
+    )
 
 
 def test_num_favorites(
@@ -472,11 +475,17 @@ def test_has_review_permissions(
         assert review_permissions_row
         # The review UI moved to the PWA; the Jinja page no longer exists
         link = review_permissions_row.find(id="review-pending-suggestions-link")
-        assert link["href"] == "https://beta.thebluealliance.com/suggest/review"
+        assert (
+            none_throws(link)["href"]
+            == "https://beta.thebluealliance.com/suggest/review"
+        )
     else:
         assert review_permissions_row is None
         assert soup.find(id="submissions-reviewed-count-row") is None
-        assert soup.find("a", href="/add-data").text.strip() == "How to add data →"
+        assert (
+            none_throws(soup.find("a", href="/add-data")).text.strip()
+            == "How to add data →"
+        )
 
 
 @pytest.mark.parametrize("setup_keys", [(True), (False)])
@@ -518,7 +527,10 @@ def test_api_read_keys(
             api_key_created.strftime("%Y-%m-%d"),
         ]
         # Read keys aren't masked, only copyable.
-        assert "is-masked" not in tds[1].find(class_="account-secret-field")["class"]
+        assert (
+            "is-masked"
+            not in none_throws(tds[1].find(class_="account-secret-field"))["class"]
+        )
 
         # Last TD should be a form with proper delete information
         delete_form = api_read.find("form")
@@ -536,7 +548,7 @@ def test_api_read_keys(
         ] == [("key_id", "some_api_key"), ("csrf_token", ANY)]
 
         delete_form_button = delete_form.find("button", attrs={"type": "submit"})
-        assert delete_form_button.text == " Delete"
+        assert none_throws(delete_form_button).text == " Delete"
     else:
         assert len(api_read) == 0
 
@@ -615,7 +627,10 @@ def test_api_write_keys(
         # Fifth TD is the key secret
         assert _secret(api_write_tds[4]) == api_key_secret
         assert (
-            "is-masked" in api_write_tds[4].find(class_="account-secret-field")["class"]
+            "is-masked"
+            in none_throws(api_write_tds[4].find(class_="account-secret-field"))[
+                "class"
+            ]
         )
     else:
         assert len(api_write) == 0
@@ -707,7 +722,7 @@ def test_api_write_keys_sorted_by_event_key(
         assert carets == []
     else:
         assert len(carets) == 1
-        assert expected_caret in carets[0].get("class")
+        assert expected_caret in carets[0]["class"]
 
 
 def test_auth_write_type_labels(
@@ -752,7 +767,7 @@ def test_overview_api_read_add_form(
     api_read_key_form_button = api_read_key_form.find(
         "button", attrs={"type": "submit"}
     )
-    assert api_read_key_form_button.text == " Add New Key"
+    assert none_throws(api_read_key_form_button).text == " Add New Key"
 
 
 def test_overview_api_write_add_button(
@@ -768,10 +783,10 @@ def test_overview_api_write_add_button(
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
     api_write_key_row = soup.find("div", id="api-write-keys-row")
-    api_write_key_row_button = api_write_key_row.find(
+    api_write_key_row_button = none_throws(api_write_key_row).find(
         "a", attrs={"href": "/request/apiwrite"}
     )
-    assert api_write_key_row_button.text == " Request a Write Key"
+    assert none_throws(api_write_key_row_button).text == " Request a Write Key"
 
 
 def test_overview_empty_sections(login_user, web_client: FlaskClient) -> None:
@@ -817,16 +832,16 @@ def test_api_write_keys_show_event_names(login_user, web_client: FlaskClient) ->
 
     assert response.status_code == 200
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    events = soup.find("tr", class_="api-write-key").find_all(
+    events = none_throws(soup.find("tr", class_="api-write-key")).find_all(
         "div", class_="account-write-key-event"
     )
     # Known events show year + display name with the key beneath; unknown ones fall back to the key.
-    assert [e.find("a").text for e in events] == ["2026 UNH", "2026zzzz"]
-    assert [e.find("a").get("href") for e in events] == [
+    assert [none_throws(e.find("a")).text for e in events] == ["2026 UNH", "2026zzzz"]
+    assert [none_throws(e.find("a")).get("href") for e in events] == [
         "/event/2026nhdur",
         "/event/2026zzzz",
     ]
-    assert events[0].find(class_="account-event-key").text == "2026nhdur"
+    assert none_throws(events[0].find(class_="account-event-key")).text == "2026nhdur"
     assert events[1].find(class_="account-event-key") is None
 
 
@@ -864,11 +879,11 @@ def test_api_write_keys_event_name_falls_back_from_empty_short_name(
 
     assert response.status_code == 200
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    events = soup.find("tr", class_="api-write-key").find_all(
+    events = none_throws(soup.find("tr", class_="api-write-key")).find_all(
         "div", class_="account-write-key-event"
     )
     # Empty short name uses the full name; no name at all falls back to the key.
-    assert [e.find("a").text for e in events] == [
+    assert [none_throws(e.find("a")).text for e in events] == [
         "2026 Arizona Robotics League Qualifier 4",
         "2023nytv",
     ]
@@ -905,7 +920,9 @@ def test_webhook_verification_status(
 
     assert response.status_code == 200
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    assert soup.find(class_="account-webhook-status").text.strip() == status
+    assert (
+        none_throws(soup.find(class_="account-webhook-status")).text.strip() == status
+    )
     assert (soup.find("a", href="/webhooks/verify/wh1") is not None) == has_verify_link
 
 
@@ -937,4 +954,4 @@ def test_read_key_description_required(login_user, web_client: FlaskClient) -> N
     response = web_client.get("/account")
 
     soup = bs4.BeautifulSoup(response.data, "html.parser")
-    assert soup.find("input", id="form-description").has_attr("required")
+    assert none_throws(soup.find("input", id="form-description")).has_attr("required")

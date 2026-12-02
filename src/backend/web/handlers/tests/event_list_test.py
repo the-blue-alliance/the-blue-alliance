@@ -3,6 +3,7 @@ import re
 
 from bs4 import BeautifulSoup
 from freezegun import freeze_time
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.consts.event_type import EventType
@@ -31,7 +32,7 @@ def test_valid_years_dropdown(ndb_stub, web_client: Client) -> None:
 
     expected_years = list(reversed(range(1992, datetime.datetime.now().year + 1)))
     assert [
-        int(y.string) for y in year_dropdown.contents if y != "\n"
+        int(y.get_text()) for y in year_dropdown.contents if y != "\n"
     ] == expected_years
 
 
@@ -58,12 +59,12 @@ def test_render_event(ndb_stub, web_client: Client) -> None:
     container = event_types[0]
     assert container["id"] == "event_label_container_offseason"
 
-    title = container.find("h2")
+    title = none_throws(container.find("h2"))
     assert title["id"] == "offseason"
     assert "".join(title.strings) == "Offseason 1 Events"
 
-    table = container.find("table")
-    rows = table.find("tbody").find_all("tr")
+    table = none_throws(container.find("table"))
+    rows = none_throws(table.find("tbody")).find_all("tr")
     assert len(rows) == 1
     event_row = rows[0]
 
@@ -101,12 +102,12 @@ def test_render_event_offline_webcast_has_scheduled_start_tooltip(
     )
     assert len(event_types) == 1
 
-    row = event_types[0].find("table").find("tbody").find("tr")
+    row = none_throws(event_types[0].select_one("table tbody tr"))
     webcast_link = row.find_all("td")[1].find("a", class_="tba-webcast-offline-tooltip")
     assert webcast_link is not None
     assert webcast_link.get("data-scheduled-start-utc") == "2020-03-02T18:00:00Z"
     assert webcast_link.get("title") == "scheduled to start at"
-    assert "tooltip" in webcast_link.get("rel", [])
+    assert "tooltip" in webcast_link.get_attribute_list("rel")
 
 
 def test_render_years_events(
@@ -118,7 +119,7 @@ def test_render_years_events(
     event_types = BeautifulSoup(resp.data, "html.parser").find_all(
         id=re.compile(r"event_label_container_.*")
     )
-    event_type_names = ["".join(t.find("h2").strings) for t in event_types]
+    event_type_names = ["".join(none_throws(t.find("h2")).strings) for t in event_types]
     assert event_type_names == [
         "Week 1 17 Events",
         "Week 2 33 Events",

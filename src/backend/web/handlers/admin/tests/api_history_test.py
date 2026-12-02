@@ -1,6 +1,7 @@
 from unittest.mock import Mock, patch
 
 import bs4
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.web.handlers.tests import helpers
@@ -100,7 +101,9 @@ def test_api_history_with_files(
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert soup.find("title").contents == ["API History - 2020nyny - TBA Admin"]
+    assert none_throws(soup.find("title")).contents == [
+        "API History - 2020nyny - TBA Admin"
+    ]
 
     content = resp.data.decode("utf-8")
 
