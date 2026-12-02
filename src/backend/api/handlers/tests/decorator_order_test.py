@@ -1,4 +1,3 @@
-from typing import Any
 from unittest.mock import MagicMock
 
 import orjson
@@ -222,21 +221,8 @@ def test_client_api_method_uses_orjson(
 ) -> None:
     from backend.api.main import app
 
-    loads_called = False
-    dumps_called = False
-    real_loads = orjson.loads
-    real_dumps = orjson.dumps
-
-    def mock_loads(val: Any) -> Any:
-        nonlocal loads_called
-        loads_called = True
-        return real_loads(val)
-
-    def mock_dumps(val: Any) -> bytes:
-        nonlocal dumps_called
-        dumps_called = True
-        return real_dumps(val)
-
+    mock_loads = MagicMock(wraps=orjson.loads)
+    mock_dumps = MagicMock(wraps=orjson.dumps)
     monkeypatch.setattr("backend.api.handlers.decorators.orjson.loads", mock_loads)
     monkeypatch.setattr("backend.api.handlers.decorators.orjson.dumps", mock_dumps)
 
@@ -254,5 +240,5 @@ def test_client_api_method_uses_orjson(
         assert resp.status_code == 200
         assert resp.mimetype == "application/json"
         assert resp.data == b'{"echo":"hello"}'
-        assert loads_called is True
-        assert dumps_called is True
+        mock_loads.assert_called()
+        mock_dumps.assert_called()

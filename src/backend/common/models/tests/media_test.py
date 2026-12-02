@@ -1,5 +1,5 @@
 import json
-from typing import Any
+from unittest.mock import Mock
 
 import orjson
 import pytest
@@ -126,20 +126,13 @@ def test_media_details_uses_orjson(monkeypatch: pytest.MonkeyPatch) -> None:
         foreign_key="123",
         details_json=json.dumps(data),
     )
-    loads_called = False
-    real_loads = orjson.loads
-
-    def mock_loads(val: Any) -> Any:
-        nonlocal loads_called
-        loads_called = True
-        return real_loads(val)
-
+    mock_loads = Mock(wraps=orjson.loads)
     monkeypatch.setattr("backend.common.models.media.orjson.loads", mock_loads)
     assert m.details == data
-    assert loads_called is True
-    loads_called = False
+    mock_loads.assert_called()
+    mock_loads.reset_mock()
     assert m.details == data
-    assert loads_called is False
+    mock_loads.assert_not_called()
 
 
 def test_media_private_details_uses_orjson(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -150,20 +143,13 @@ def test_media_private_details_uses_orjson(monkeypatch: pytest.MonkeyPatch) -> N
         foreign_key="456",
         private_details_json=json.dumps(priv),
     )
-    loads_called = False
-    real_loads = orjson.loads
-
-    def mock_loads(val: Any) -> Any:
-        nonlocal loads_called
-        loads_called = True
-        return real_loads(val)
-
+    mock_loads = Mock(wraps=orjson.loads)
     monkeypatch.setattr("backend.common.models.media.orjson.loads", mock_loads)
     assert m.private_details == priv
-    assert loads_called is True
-    loads_called = False
+    mock_loads.assert_called()
+    mock_loads.reset_mock()
     assert m.private_details == priv
-    assert loads_called is False
+    mock_loads.assert_not_called()
 
 
 def test_cdphotothread_urls() -> None:
