@@ -622,7 +622,5 @@ class SuggestionReviewer:
             target_key=target_key,
             # The target is the team/event; record which suggestion was acted on
             url_args={"suggestion_key": str(none_throws(suggestion.key).id())},
-            form_params={
-                str(k): [str(v)] for k, v in overrides.items() if v is not None
-            },
+            form_params={k: [str(v)] for k, v in overrides.items() if v is not None},
         ).put()

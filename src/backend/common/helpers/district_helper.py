@@ -4,7 +4,6 @@ import math
 from collections import defaultdict
 from datetime import timedelta
 from typing import (
-    cast,
     DefaultDict,
     Dict,
     List,
@@ -462,7 +461,7 @@ class DistrictHelper:
                 # Skip unplayed matches
                 continue
 
-            winning_alliance = cast(AllianceColor, match.winning_alliance)
+            winning_alliance = match.winning_alliance
 
             winning_alliance_number = cls._get_alliance_number_from_teams(
                 alliance_selections,
@@ -503,13 +502,10 @@ class DistrictHelper:
                 if alliance_wins == 0
                 else double_elim_team_wins[team] / alliance_wins
             )
-            district_points["points"][team]["elim_points"] = int(
-                (
-                    math.ceil(double_elim_alliance_pts[alliance] * multiplier)
-                    + finals_team_pts[team]
-                )
-                * POINTS_MULTIPLIER
-            )
+            district_points["points"][team]["elim_points"] = (
+                math.ceil(double_elim_alliance_pts[alliance] * multiplier)
+                + finals_team_pts[team]
+            ) * POINTS_MULTIPLIER
 
     @classmethod
     def _calc_elim_match_points_2023(
@@ -543,7 +539,7 @@ class DistrictHelper:
             match_set_key = "{}_{}{}".format(
                 match.event_key_name, match.comp_level, match.set_number
             )
-            winning_alliance = cast(AllianceColor, match.winning_alliance)
+            winning_alliance = match.winning_alliance
             elim_num_wins[match_set_key][winning_alliance] += 1
 
             # Get alliance numbers
@@ -604,7 +600,7 @@ class DistrictHelper:
             match_set_key = "{}_{}{}".format(
                 match.event_key_name, match.comp_level, match.set_number
             )
-            winning_alliance = cast(AllianceColor, match.winning_alliance)
+            winning_alliance = match.winning_alliance
             elim_num_wins[match_set_key][winning_alliance] += 1
             elim_alliances[match_set_key][winning_alliance] += match.alliances[
                 winning_alliance
@@ -685,9 +681,7 @@ class DistrictHelper:
                                     )
                                 )
                                 district_points["points"][team]["elim_points"] += (
-                                    int(
-                                        math.ceil(points * num_played[last_level][team])
-                                    )
+                                    math.ceil(points * num_played[last_level][team])
                                     * POINTS_MULTIPLIER
                                 )
                             done = True
@@ -703,7 +697,7 @@ class DistrictHelper:
                 continue
 
             num_wins[match.winning_alliance] += 1
-            winning_alliance = cast(AllianceColor, match.winning_alliance)
+            winning_alliance = match.winning_alliance
             for team in match.alliances[winning_alliance]["teams"]:
                 team_matches_played[match.winning_alliance].append(team)
 
@@ -739,7 +733,7 @@ class DistrictHelper:
                             DistrictPointValues.MATCH_TIE * POINTS_MULTIPLIER
                         )
                 else:  # Somebody won the match
-                    winning_alliance = cast(AllianceColor, match.winning_alliance)
+                    winning_alliance = match.winning_alliance
                     for team in match.alliances[winning_alliance]["teams"]:
                         district_points["points"][team]["qual_points"] += (
                             DistrictPointValues.MATCH_WIN * POINTS_MULTIPLIER
@@ -795,14 +789,10 @@ class DistrictHelper:
             for ranking in rankings:
                 rank = ranking["rank"]
                 team = ranking["team_key"]
-                qual_points = int(
-                    math.ceil(
-                        cls.inverf(
-                            float(num_teams - 2 * rank + 2) / (alpha * num_teams)
-                        )
-                        * (10.0 / cls.inverf(1.0 / alpha))
-                        + 12
-                    )
+                qual_points = math.ceil(
+                    cls.inverf(float(num_teams - 2 * rank + 2) / (alpha * num_teams))
+                    * (10.0 / cls.inverf(1.0 / alpha))
+                    + 12
                 )
                 district_points["points"][team]["qual_points"] = (
                     qual_points * POINTS_MULTIPLIER
@@ -901,9 +891,9 @@ class DistrictHelper:
                 # See Section 11.8.1
                 # https://firstfrc.blob.core.windows.net/frc2022/Manual/Sections/2022FRCGameManual-11.pdf
                 for n, alliance in enumerate(alliance_selections):
-                    team_points[alliance["picks"][0]] = int(16 - (2 * n))
-                    team_points[alliance["picks"][1]] = int(16 - (2 * n))
-                    team_points[alliance["picks"][2]] = int(2 + (2 * n))
+                    team_points[alliance["picks"][0]] = 16 - (2 * n)
+                    team_points[alliance["picks"][1]] = 16 - (2 * n)
+                    team_points[alliance["picks"][2]] = 2 + (2 * n)
                     n += 1
             else:
                 for n, alliance in enumerate(alliance_selections):

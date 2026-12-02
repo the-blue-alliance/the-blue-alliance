@@ -1,7 +1,7 @@
 import datetime
 import json
 import logging
-from typing import Any, cast, Dict, Generator, List, Optional, Set, Tuple
+from typing import Any, Dict, Generator, List, Optional, Set, Tuple
 
 from google.appengine.ext import ndb
 from pyre_extensions import none_throws
@@ -150,8 +150,7 @@ class FMSAPIEventListParser(
         """Parse webcast URLs in parallel."""
         if api_webcasts and isinstance(api_webcasts[0], str):
             webcast_futures = tuple(
-                WebcastParser.webcast_dict_from_url(cast(str, url))
-                for url in api_webcasts
+                WebcastParser.webcast_dict_from_url(url) for url in api_webcasts
             )
             webcasts = yield webcast_futures
             return [w for w in webcasts if w is not None]
@@ -159,9 +158,7 @@ class FMSAPIEventListParser(
         webcasts = []
         if api_webcasts and isinstance(api_webcasts[0], dict):
             for api_webcast in api_webcasts:
-                if w := WebcastParser.webcast_dict_from_api_response(
-                    cast(WebcastDetailModelExtV33, api_webcast)
-                ):
+                if w := WebcastParser.webcast_dict_from_api_response(api_webcast):
                     webcasts.append(w)
 
         raise ndb.Return(webcasts)

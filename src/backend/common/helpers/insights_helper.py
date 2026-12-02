@@ -171,7 +171,7 @@ class InsightsHelper(object):
             year=year,
             events=Event.query(
                 Event.event_type_enum.IN(SEASON_EVENT_TYPES),
-                Event.year == (int(year)),
+                Event.year == year,
             ).fetch(),
         )
 
@@ -736,7 +736,7 @@ class InsightsHelper(object):
             score_distribution_normalized = {}
             for score, amount in score_distribution.items():
                 roundedScore = (
-                    score - int(score % binAmount) + binAmount / 2
+                    score - score % binAmount + binAmount / 2
                 )  # Round off and then center in the bin
                 contribution = float(amount) * 100 / totalCount
                 if roundedScore in score_distribution_normalized:
@@ -754,7 +754,7 @@ class InsightsHelper(object):
             totalCount = float(sum(elim_score_distribution.values()))
             elim_score_distribution_normalized = {}
             for score, amount in elim_score_distribution.items():
-                roundedScore = score - int(score % binAmount) + binAmount / 2
+                roundedScore = score - score % binAmount + binAmount / 2
                 contribution = float(amount) * 100 / totalCount
                 if roundedScore in elim_score_distribution_normalized:
                     elim_score_distribution_normalized[roundedScore] += contribution
@@ -808,7 +808,7 @@ class InsightsHelper(object):
             winning_margin_distribution_normalized = {}
             for margin, amount in winning_margin_distribution.items():
                 roundedScore = (
-                    margin - int(margin % binAmount) + binAmount / 2
+                    margin - margin % binAmount + binAmount / 2
                 )  # Round off and then center in the bin
                 contribution = float(amount) * 100 / totalCount
                 if roundedScore in winning_margin_distribution_normalized:
@@ -828,7 +828,7 @@ class InsightsHelper(object):
             totalCount = float(sum(elim_winning_margin_distribution.values()))
             elim_winning_margin_distribution_normalized = {}
             for margin, amount in elim_winning_margin_distribution.items():
-                roundedScore = margin - int(margin % binAmount) + binAmount / 2
+                roundedScore = margin - margin % binAmount + binAmount / 2
                 contribution = float(amount) * 100 / totalCount
                 if roundedScore in elim_winning_margin_distribution_normalized:
                     elim_winning_margin_distribution_normalized[

@@ -33,9 +33,7 @@ class Notification(object):
             + self._additional_logging_values()
             if value[0] is not None
         ]
-        value_strings = [
-            "{}={}".format(str(value[1]), str(value[0])) for value in values
-        ]
+        value_strings = ["{}={}".format(value[1], str(value[0])) for value in values]
         value_string = " ".join(value_strings)
         return f"{self.__class__.__name__}({value_string})"
 

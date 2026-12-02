@@ -1,11 +1,10 @@
 from collections import OrderedDict
 from datetime import datetime, timedelta
-from typing import cast, Dict, List, NamedTuple, Optional
+from typing import Dict, List, NamedTuple, Optional
 
 from google.appengine.ext import ndb
 
 from backend.common.consts import comp_level
-from backend.common.consts.alliance_color import AllianceColor
 from backend.common.consts.event_type import EventType
 from backend.common.decorators import memoize
 from backend.common.models.event import Event
@@ -176,12 +175,7 @@ class EventHelper(object):
             if match.has_been_played and match.winning_alliance is not None:
                 if match.winning_alliance == "":
                     wlt["ties"] += 1
-                elif (
-                    team_key
-                    in match.alliances[cast(AllianceColor, match.winning_alliance)][
-                        "teams"
-                    ]
-                ):
+                elif team_key in match.alliances[match.winning_alliance]["teams"]:
                     wlt["wins"] += 1
                 else:
                     wlt["losses"] += 1

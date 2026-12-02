@@ -24,16 +24,12 @@ class MatchScoreNotification(Notification):
         if self.match.winning_alliance == "":
             alliance_one = self.match.alliances[AllianceColor.RED]
         else:
-            alliance_one = self.match.alliances[
-                cast(AllianceColor, self.match.winning_alliance)
-            ]
+            alliance_one = self.match.alliances[self.match.winning_alliance]
 
         if self.match.losing_alliance == "":
             alliance_two = self.match.alliances[AllianceColor.BLUE]
         else:
-            alliance_two = self.match.alliances[
-                cast(AllianceColor, self.match.losing_alliance)
-            ]
+            alliance_two = self.match.alliances[self.match.losing_alliance]
 
         # [3:] to remove 'frc' prefix
         alliance_one_teams = ", ".join([team[3:] for team in alliance_one["teams"]])
