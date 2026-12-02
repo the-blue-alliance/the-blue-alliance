@@ -58,7 +58,7 @@ def _parse_webcast_index_or_400(webcast_index_raw: Optional[str]) -> int:
 
     try:
         return int(webcast_index_raw) - 1
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         raise ValueError("invalid_webcast_index")
 
     raise AssertionError("unreachable")

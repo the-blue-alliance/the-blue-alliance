@@ -57,7 +57,7 @@ while time.time() - start_time < TIME_LIMIT:
         if r.status_code == 200:
             print("Startup successful!")
             sys.exit(0)
-    except (requests.ConnectionError, requests.Timeout):
+    except requests.ConnectionError, requests.Timeout:
         print("Homepage not ready")
         time.sleep(POLL_INTERVAL)
         continue

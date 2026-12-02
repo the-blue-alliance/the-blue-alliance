@@ -26,7 +26,7 @@ def _normalize_model_created(value: object) -> Optional[str]:
         return None
     try:
         datetime.datetime.fromisoformat(_COLONLESS_OFFSET_RE.sub(r"\1:\2", value))
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         return None
     return _COLONLESS_OFFSET_RE.sub(r"\1:\2", value)
 

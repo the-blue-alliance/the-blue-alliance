@@ -137,7 +137,7 @@ class OrphanClassifier:
         major, subversion = dict_version
         try:
             current = converter.SUBVERSIONS[ApiMajorVersion(major)]
-        except (KeyError, ValueError):
+        except KeyError, ValueError:
             return False
         return subversion >= current - VERSION_BUFFER
 
