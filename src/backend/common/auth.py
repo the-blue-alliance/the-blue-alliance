@@ -67,11 +67,11 @@ def _decoded_claims() -> Optional[Dict[str, Any]]:
     if not session_cookie:
         return None
 
+    from firebase_admin import auth
+
     # Verify the session cookie. In this case an additional check is added to detect
     # if the user's Firebase session was revoked, user deleted/disabled, etc.
     try:
-        from firebase_admin import auth
-
         return auth.verify_session_cookie(session_cookie, check_revoked=True, app=app())
     except (
         auth.InvalidSessionCookieError,
