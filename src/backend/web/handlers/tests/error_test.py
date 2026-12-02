@@ -3,12 +3,15 @@ import importlib
 from typing import Tuple
 
 import bs4
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 
 def get_error_title(resp_data: bytes) -> Tuple[str, str]:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
-    return soup.find("h1").string, soup.find("h2").string
+    h1 = none_throws(soup.find("h1"))
+    h2 = none_throws(soup.find("h2"))
+    return none_throws(h1.string), none_throws(h2.string)
 
 
 def test_handle_404(web_client: Client) -> None:

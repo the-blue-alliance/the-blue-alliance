@@ -177,7 +177,7 @@ def test_schema_org_sports_team(web_client: Client, ndb_stub) -> None:
     # Find the SportsTeam schema
     sports_team_schema = None
     for script in schema_scripts:
-        data = json.loads(script.string)
+        data = json.loads(none_throws(script.string))
         if data.get("@type") == "SportsTeam":
             sports_team_schema = data
             break
@@ -221,7 +221,7 @@ def test_schema_org_sports_team_full_data(web_client: Client, setup_full_team) -
     schema_scripts = soup.find_all("script", {"type": "application/ld+json"})
     sports_team_schema = None
     for script in schema_scripts:
-        data = json.loads(script.string)
+        data = json.loads(none_throws(script.string))
         if data.get("@type") == "SportsTeam":
             sports_team_schema = data
             break
@@ -289,7 +289,10 @@ def test_smugmug_photo_in_gallery(web_client: Client, ndb_stub) -> None:
         "a", class_="gallery", href="https://photos.smugmug.com/L/x-L.jpg"
     )
     assert thumbnail is not None
-    assert "https://photos.smugmug.com/M/x-M.jpg" in thumbnail.find("span")["style"]
+    assert (
+        "https://photos.smugmug.com/M/x-M.jpg"
+        in none_throws(thumbnail.find("span"))["style"]
+    )
 
     caption = soup.find(
         "a",
@@ -337,9 +340,12 @@ def test_smugmug_album_in_photo_galleries(web_client: Client, ndb_stub) -> None:
     assert len(links) == 2
 
     cover, caption = links
-    assert "https://photos.smugmug.com/M/cover-M.png" in cover.find("span")["style"]
+    assert (
+        "https://photos.smugmug.com/M/cover-M.png"
+        in none_throws(cover.find("span"))["style"]
+    )
     assert caption.text == "2026 FIRST Championship - BAE Systems"
-    assert "81 photos" in caption.parent.text
+    assert "81 photos" in none_throws(caption.parent).text
 
     # An album alone must not fall through to the empty-media message
     assert "No photos or videos for team" not in resp.get_data(as_text=True)

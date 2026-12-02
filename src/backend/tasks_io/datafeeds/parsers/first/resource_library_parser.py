@@ -41,7 +41,7 @@ class ResourceLibraryParser(ParserHTML[Tuple[List[ParsedHallOfFameTeam], bool]])
 
             for frame in details.find_all("iframe"):
                 src = frame.get("src") or frame.get("data-src")
-                if not src:
+                if not src or not isinstance(src, str):
                     continue
                 video = YouTubeVideoHelper.parse_id_from_url(src)
                 if video is not None:
@@ -49,7 +49,7 @@ class ResourceLibraryParser(ParserHTML[Tuple[List[ParsedHallOfFameTeam], bool]])
 
             for link in details.find_all("a"):
                 href = link.get("href")
-                if not href:
+                if not href or not isinstance(href, str):
                     continue
                 label = link.get_text(" ", strip=True).lower()
 

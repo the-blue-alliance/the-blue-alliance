@@ -116,17 +116,17 @@ def test_get_form(login_user, web_client: Client) -> None:
     assert form["action"] == "/suggest/match/video"
     assert form["method"] == "post"
 
-    csrf = form.find(attrs={"name": "csrf_token"})
+    csrf = form.select_one("[name=csrf_token]")
     assert csrf is not None
     assert csrf["type"] == "hidden"
     assert csrf["value"] is not None
 
-    match_key = form.find(attrs={"name": "match_key"})
+    match_key = form.select_one("[name=match_key]")
     assert match_key is not None
     assert match_key["type"] == "hidden"
     assert match_key["value"] == "2016necmp_f1m1"
 
-    assert form.find(attrs={"name": "youtube_url"}) is not None
+    assert form.select_one("[name=youtube_url]") is not None
 
 
 def test_submit_no_match(
