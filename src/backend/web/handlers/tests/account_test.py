@@ -8,7 +8,10 @@ from _pytest.monkeypatch import MonkeyPatch
 from flask.testing import FlaskClient
 from google.appengine.ext import ndb
 
-import backend
+import backend.common.helpers.event_helper
+import backend.common.helpers.match_helper
+import backend.common.helpers.season_helper
+import backend.web.handlers.account
 from backend.common import auth
 from backend.common.auth import SESSION_COOKIE_LIFETIME
 from backend.common.consts.client_type import ClientType
