@@ -119,6 +119,8 @@ pytest src/backend/common/models/tests/event_test.py
 
 If the `.venv` doesn't exist yet, run `make sync` first to create it and install all dependencies.
 
+`.venv` belongs to the host. The `tba` and `webpack` containers keep their own venv at `/venv` (set by `UV_PROJECT_ENVIRONMENT` in `docker-compose.yml`), so inside a container use `uv run`/`make`, or `source /venv/bin/activate`.
+
 ### Via `make` targets (preferred for standard workflows)
 The Makefile wraps `uv run` with the correct dependency groups. Use these for all standard dev tasks:
 
