@@ -442,12 +442,12 @@ class DistrictHelper:
         playoff_type: PlayoffType,
         POINTS_MULTIPLIER: int,
     ):
-        double_elim_alliance_pts: DefaultDict[int, int] = defaultdict(int)
-        double_elim_alliance_wins: DefaultDict[int, int] = defaultdict(int)
+        double_elim_alliance_pts: DefaultDict[Optional[int], int] = defaultdict(int)
+        double_elim_alliance_wins: DefaultDict[Optional[int], int] = defaultdict(int)
         double_elim_team_wins: DefaultDict[TeamKey, int] = defaultdict(int)
-        elim_alliances: DefaultDict[TeamKey, int] = defaultdict(int)
+        elim_alliances: DefaultDict[TeamKey, Optional[int]] = defaultdict(int)
 
-        finals_alliance_wins: DefaultDict[int, int] = defaultdict(int)
+        finals_alliance_wins: DefaultDict[Optional[int], int] = defaultdict(int)
         finals_team_wins: DefaultDict[TeamKey, int] = defaultdict(int)
         finals_team_pts: DefaultDict[TeamKey, int] = defaultdict(int)
 
@@ -521,10 +521,10 @@ class DistrictHelper:
             lambda: defaultdict(int)
         )
 
-        elim_alliance_pts: DefaultDict[int, int] = defaultdict(int)
-        elim_alliance_wins: DefaultDict[int, int] = defaultdict(int)
+        elim_alliance_pts: DefaultDict[Optional[int], int] = defaultdict(int)
+        elim_alliance_wins: DefaultDict[Optional[int], int] = defaultdict(int)
         elim_team_wins: DefaultDict[TeamKey, int] = defaultdict(int)
-        elim_alliances: DefaultDict[TeamKey, int] = defaultdict(int)
+        elim_alliances: DefaultDict[TeamKey, Optional[int]] = defaultdict(int)
 
         if playoff_type == PlayoffType.DOUBLE_ELIM_4_TEAM:
             sf_points = DistrictPointValues.DE_4_SF_WIN
@@ -659,8 +659,8 @@ class DistrictHelper:
             (CompLevel.QF, CompLevel.SF),
             (CompLevel.SF, CompLevel.F),
         ]:
-            for teams, _, _, _ in advancement[last_level]:
-                teams = ["frc{}".format(t) for t in teams]
+            for team_numbers, _, _, _ in advancement[last_level]:
+                teams = ["frc{}".format(t) for t in team_numbers]
                 done = False
                 for match in matches[level]:
                     for color in ALLIANCE_COLORS:
