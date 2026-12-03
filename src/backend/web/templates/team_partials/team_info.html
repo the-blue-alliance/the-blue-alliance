@@ -40,7 +40,7 @@
   {% if current_event %}
     <div class="panel panel-default" id="current-event" data-event-key="{{current_event.key_name}}">
       <div class="panel-heading">
-        {% if current_event.webcast%}
+        {% if current_event.current_webcasts %}
           <div class="hidden-xs pull-right">
             {% if current_event.webcast_status == 'offline' %}
               <a class="btn btn-default" id="current-event-webcast" href="{{current_event.gameday_url}}" target="_blank" rel="noopener noreferrer"><span class="glyphicon glyphicon-facetime-video"></span> Offline</a>

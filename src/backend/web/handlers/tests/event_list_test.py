@@ -1,4 +1,5 @@
 import datetime
+import json
 import re
 
 from bs4 import BeautifulSoup
@@ -108,6 +109,32 @@ def test_render_event_offline_webcast_has_scheduled_start_tooltip(
     assert webcast_link.get("data-scheduled-start-utc") == "2020-03-02T18:00:00Z"
     assert webcast_link.get("title") == "scheduled to start at"
     assert "tooltip" in webcast_link.get_attribute_list("rel")
+
+
+@freeze_time("2020-03-02")
+def test_render_event_without_webcast_today(ndb_stub, web_client: Client) -> None:
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event",
+        event_type_enum=EventType.OFFSEASON,
+        start_date=datetime.datetime(2020, 3, 1),
+        end_date=datetime.datetime(2020, 3, 5),
+        webcast_json=json.dumps(
+            [{"type": "twitch", "channel": "firstinspires", "date": "2020-03-01"}]
+        ),
+    ).put()
+
+    resp = web_client.get("/events/2020")
+    assert resp.status_code == 200
+
+    soup = BeautifulSoup(resp.data, "html.parser")
+    row = none_throws(soup.select_one("#event_label_container_offseason tbody tr"))
+    webcast_cell = row.find_all("td")[1]
+    assert "".join(webcast_cell.stripped_strings) == "Add webcast"
+    add_link = none_throws(webcast_cell.select_one("a"))
+    assert add_link["href"] == "/suggest/event/webcast?event_key=2020nyny"
 
 
 def test_render_years_events(
