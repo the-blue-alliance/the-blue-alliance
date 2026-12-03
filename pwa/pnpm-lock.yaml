@@ -18,8 +18,8 @@ importers:
         specifier: 0.9.96
         version: 0.9.96(@oxc-project/types@0.156.0)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.152.0)(react@19.3.1)(rolldown@1.2.19)(rollup@4.62.3)(supports-color@10.2.2)(tailwindcss@4.3.5)(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.0)(tsx@4.23.15)(yaml@2.9.1))(zod@4.6.7)
       '@scalar/react-renderer':
-        specifier: 0.4.8
-        version: 0.4.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vue@3.5.46(typescript@6.0.3))
+        specifier: 0.4.9
+        version: 0.4.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vue@3.5.46(typescript@6.0.3))
       '@sentry/tanstackstart-react':
         specifier: 11.17.0
         version: 11.17.0(react@19.3.1)(rollup@4.62.3)
@@ -2889,13 +2889,13 @@ packages:
     resolution: {integrity: sha512-SIiLyJKYGEShGD5vhsDT5nGr+YbtiYs/eES6jUuHCQlTkzEZf/OE2B1dBhh8991zIWHuvYZWfpnYKClWQhQxKw==}
     engines: {node: '>=22'}
 
-  '@scalar/react-renderer@0.4.8':
-    resolution: {integrity: sha512-SokGPSpRPLlCUi99Nwh8Qv/sTPPm4AUvNP+4ZHxFzTwruZU24fl/U7YJSsNZmpYrw4GDSnDz6Oa1cCfZ/vVePw==}
+  '@scalar/react-renderer@0.4.9':
+    resolution: {integrity: sha512-CdegfUi8wCjpWiPUYUkL/CgyJwIcKQl0j2HqxBE0dhJPnGqpbYFh1e1R/GZvUbvQePsA3hNwTnhzsEBFlKiWNA==}
     engines: {node: '>=22'}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
-      vue: ^3.5.45
+      vue: ^3.5.46
 
   '@scalar/schemas@0.20.0':
     resolution: {integrity: sha512-jINdvWCi6RGFXmBpGIu9ddfGfpTX9MxxzJirHtb3UxX4wEn+nTOJMTjHnTLIsqAC+J3VOHa3BZ9uCETEMF6uiA==}
@@ -11019,7 +11019,7 @@ snapshots:
       '@scalar/helpers': 0.19.0
       '@scalar/openapi-types': 0.9.10
 
-  '@scalar/react-renderer@0.4.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vue@3.5.46(typescript@6.0.3))':
+  '@scalar/react-renderer@0.4.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
