@@ -219,6 +219,52 @@ def test_render_event_offline_webcast_has_scheduled_start_tooltip(
     assert "tooltip" in offline_button.get_attribute_list("rel")
 
 
+@freeze_time("2020-03-02")
+def test_render_event_in_progress_without_webcast_today(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event",
+        event_type_enum=EventType.OFFSEASON,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+        webcast_json=json.dumps(
+            [{"type": "twitch", "channel": "firstinspires", "date": "2020-03-01"}]
+        ),
+    ).put()
+    Match(
+        id="2020nyny_qm1",
+        year=2020,
+        comp_level=CompLevel.QM,
+        set_number=1,
+        match_number=1,
+        event=ndb.Key(Event, "2020nyny"),
+        alliances_json=json.dumps(
+            {
+                AllianceColor.RED: MatchAlliance(
+                    teams=["frc1", "frc2", "frc3"], score=-1
+                ),
+                AllianceColor.BLUE: MatchAlliance(
+                    teams=["frc4", "frc5", "frc6"], score=-1
+                ),
+            }
+        ),
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+
+    soup = BeautifulSoup(resp.data, "html.parser")
+    webcast_button = none_throws(
+        soup.select_one("#results .panel-heading .pull-right a")
+    )
+    assert "".join(webcast_button.stripped_strings) == "Add webcast"
+    assert webcast_button["href"] == "/suggest/event/webcast?event_key=2020nyny"
+
+
 def test_render_full_regional_round_robin(web_client: Client, setup_full_event) -> None:
     setup_full_event("2019cmptx")
 

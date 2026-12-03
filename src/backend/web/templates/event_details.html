@@ -122,7 +122,7 @@
           <div class="panel panel-default">
             <div class="panel-heading">
               <div class="pull-right">
-                {% if event.webcast %}
+                {% if event.current_webcasts %}
                   {% if event.webcast_status == 'offline' %}
                     {% set webcast_ns = namespace(scheduled_start_time_utc=None) %}
                     {% for webcast in event.current_webcasts %}

@@ -37,7 +37,7 @@
       <div class="col-xs-12 col-md-6 col-lg-4">
         <h3>
           <a href="/event/{{event.key.id}}">{{event.name}}</a>
-          {% if event.webcast %}
+          {% if event.webcast and (event.current_webcasts or not event.now) %}
             <div class="pull-right">
             {% if event.now %}
               {% if event.webcast_status == 'offline' %}
