@@ -3,7 +3,7 @@ name = "the-blue-alliance"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "appengine-python-standard==3.1.0",
+    "appengine-python-standard==3.1.1",
     "beautifulsoup4==4.15.0",
     "firebase-admin==7.8.0",
     "flask==3.1.3",
