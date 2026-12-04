@@ -26,7 +26,7 @@ wheels = [
 
 [[package]]
 name = "appengine-python-standard"
-version = "3.1.0"
+version = "3.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -46,9 +46,9 @@ dependencies = [
     { name = "six" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/29/4f/2d58233f4361fb5ec55ef0dd3e24937e7b817f2b703a69a18312db021e88/appengine_python_standard-3.1.0.tar.gz", hash = "sha256:942733114d67c56e0d7a7279010b835b843f40bbbdc4cf47b03bc2926b2ea346", size = 856514, upload-time = "2026-10-16T15:46:48.438Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/c3/d969b51d93044ab1a2e3429af972399dff1a6e04f6f87786b5cbdf21f85d/appengine_python_standard-3.1.1.tar.gz", hash = "sha256:a330fa9681e9ea6454336a10afc719e7aec15735210ed4dfd8746a21759dae43", size = 864533, upload-time = "2026-11-27T11:23:00.418Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/06/e9/13c7a4c404a2176e41dc94b64f607a54b897c1cf75132ea8755d18a0b0e5/appengine_python_standard-3.1.0-py3-none-any.whl", hash = "sha256:ad8fa1d4d159bdf04647a2477cf954ef52a8c3c0795d185435ae1a043ed43e99", size = 1016805, upload-time = "2026-10-16T15:46:46.797Z" },
+    { url = "https://files.pythonhosted.org/packages/12/81/6eca6344fd14c75332c31e7529a98e899e768a917d3a917874ad765a31ca/appengine_python_standard-3.1.1-py3-none-any.whl", hash = "sha256:08543728e257541d7f0e8a6957beb60b1433f95cf89139e6441d078dd0cc7283", size = 1017222, upload-time = "2026-11-27T11:22:58.975Z" },
 ]
 
 [[package]]
@@ -2021,7 +2021,7 @@ webpack = [
 
 [package.metadata]
 requires-dist = [
-    { name = "appengine-python-standard", specifier = "==3.1.0" },
+    { name = "appengine-python-standard", specifier = "==3.1.1" },
     { name = "beautifulsoup4", specifier = "==4.15.0" },
     { name = "firebase-admin", specifier = "==7.8.0" },
     { name = "flask", specifier = "==3.1.3" },
