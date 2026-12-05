@@ -1,8 +1,24 @@
-import { Page, expect, test } from '@playwright/test';
+import type { Page } from '@playwright/test';
 
+import {
+  type Event,
+  type Sponsor,
+  getEventsByYear,
+  getSponsors,
+} from '~/api/tba/read';
+
+import { type MockTba, expect, test } from './fixtures';
 import { gotoHydrated, recordRequests } from './helpers';
+import events2027 from './mocks/data/events/2027.json' with { type: 'json' };
 
-test.beforeEach(async ({ page }) => {
+test.use({ tbaStrict: true });
+
+test.beforeEach(async ({ page, mockTba }) => {
+  await mockTba(
+    getEventsByYear,
+    { path: { year: 2027 } },
+    events2027 as Event[],
+  );
   await gotoHydrated(page, '/');
 });
 
@@ -121,25 +137,23 @@ const ANDYMARK_SPONSOR = {
     'https://www.thebluealliance.com/images/sponsors/andymark-on-light.png',
   logo_url_dark:
     'https://www.thebluealliance.com/images/sponsors/andymark-on-dark.png',
-};
+} satisfies Sponsor;
 
 // Resolves once this navigation has received the mocked sponsors.
-async function gotoWithSponsors(page: Page, sponsors: object[]) {
-  await page.route('**/api/v3/sponsors**', (route) =>
-    route.fulfill({
-      status: 200,
-      contentType: 'application/json',
-      body: JSON.stringify({ sponsors }),
-    }),
-  );
+async function gotoWithSponsors(
+  page: Page,
+  mockTba: MockTba,
+  sponsors: Sponsor[],
+) {
+  await mockTba(getSponsors, {}, { sponsors });
   const sponsorsResponse = page.waitForResponse('**/api/v3/sponsors**');
   await page.goto('/');
   await page.locator('body[data-hydrated]').waitFor();
   await sponsorsResponse;
 }
 
-test('footer links to the platinum sponsor', async ({ page }) => {
-  await gotoWithSponsors(page, [ANDYMARK_SPONSOR]);
+test('footer links to the platinum sponsor', async ({ page, mockTba }) => {
+  await gotoWithSponsors(page, mockTba, [ANDYMARK_SPONSOR]);
 
   await expect(
     page.locator('footer').getByRole('link', { name: 'AndyMark' }),
@@ -152,9 +166,10 @@ for (const [colorScheme, logo] of [
 ] as const) {
   test(`footer shows the ${colorScheme}-mode sponsor logo`, async ({
     page,
+    mockTba,
   }) => {
     await page.emulateMedia({ colorScheme });
-    await gotoWithSponsors(page, [ANDYMARK_SPONSOR]);
+    await gotoWithSponsors(page, mockTba, [ANDYMARK_SPONSOR]);
 
     const visible = page
       .locator('footer')
@@ -167,6 +182,7 @@ for (const [colorScheme, logo] of [
 
 test('footer fits three sponsors on one line above the data credit', async ({
   page,
+  mockTba,
 }) => {
   const nameOnly = {
     logo_style: 'wordmark',
@@ -174,7 +190,7 @@ test('footer fits three sponsors on one line above the data credit', async ({
     logo_url_dark: null,
   };
   await page.setViewportSize({ width: 1200, height: 800 });
-  await gotoWithSponsors(page, [
+  await gotoWithSponsors(page, mockTba, [
     ANDYMARK_SPONSOR,
     {
       ...nameOnly,
@@ -205,8 +221,9 @@ test('footer fits three sponsors on one line above the data credit', async ({
 
 test('footer omits the sponsor credit when there are no sponsors', async ({
   page,
+  mockTba,
 }) => {
-  await gotoWithSponsors(page, []);
+  await gotoWithSponsors(page, mockTba, []);
 
   await expect(page.locator('footer')).not.toContainText('platinum sponsor');
 });
@@ -256,8 +273,9 @@ test.describe('hamburger menu (narrow viewport)', () => {
 
   test('credits the platinum sponsor at the bottom of the menu', async ({
     page,
+    mockTba,
   }) => {
-    await gotoWithSponsors(page, [ANDYMARK_SPONSOR]);
+    await gotoWithSponsors(page, mockTba, [ANDYMARK_SPONSOR]);
 
     await page.getByRole('button', { name: 'Toggle Menu' }).click();
 
@@ -270,8 +288,9 @@ test.describe('hamburger menu (narrow viewport)', () => {
 
   test('omits the sponsor credit when there are no sponsors', async ({
     page,
+    mockTba,
   }) => {
-    await gotoWithSponsors(page, []);
+    await gotoWithSponsors(page, mockTba, []);
 
     await page.getByRole('button', { name: 'Toggle Menu' }).click();
 
@@ -385,14 +404,6 @@ test('requests the search index when the pointer reaches search', async ({
 });
 
 test('(mobile) opening search focuses the input', async ({ page }) => {
-  await page.route('**/api/v3/search_index**', async (route) => {
-    await route.fulfill({
-      status: 200,
-      contentType: 'application/json',
-      body: JSON.stringify(MOCK_SEARCH_INDEX),
-    });
-  });
-
   await gotoHydrated(page, '/');
 
   const searchButton = page.getByRole('button', { name: 'Search' });
