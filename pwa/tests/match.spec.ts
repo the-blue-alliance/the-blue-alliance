@@ -1,9 +1,12 @@
-import { expect, test } from '@playwright/test';
-
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import { mockPage } from './mocks/pages';
+
+test.use({ tbaStrict: true });
 
 test.describe('/match/2026cmptx_f1m1 videos', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockPage(mockTba, '/match/2026cmptx_f1m1');
     await page.addInitScript(() => {
       window.requestIdleCallback = (callback) => {
         window.addEventListener(
@@ -75,14 +78,16 @@ test.describe('/match/2026cmptx_f1m1 videos', () => {
   // ['2015 match', '/match/2015nyny_qm1'],
   ['2024 match', '/match/2024mil_f1m2'],
 ].forEach(([name, path]) => {
-  test(`shows the score breakdown for a ${name}`, async ({ page }) => {
+  test(`shows the score breakdown for a ${name}`, async ({ page, mockTba }) => {
+    await mockPage(mockTba, path);
     await gotoHydrated(page, path);
 
     await expect(page.getByRole('table').first()).toBeVisible();
   });
 });
 
-test('renders a practice match page', async ({ page }) => {
+test('renders a practice match page', async ({ page, mockTba }) => {
+  await mockPage(mockTba, '/match/2026nysu_pm5');
   await page.goto('/match/2026nysu_pm5');
 
   await expect(

@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2910" },
+      { "awardee": null, "team_key": "frc2046" },
+      { "awardee": null, "team_key": "frc868" },
+      { "awardee": null, "team_key": "frc4206" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc10935" }]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2194" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6988" }]
+  },
+  {
+    "name": "Industrial Design Award",
+    "award_type": 16,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4400" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc818" }]
+  },
+  {
+    "name": "Championship Division Finalist",
+    "award_type": 2,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1833" },
+      { "awardee": null, "team_key": "frc930" },
+      { "awardee": null, "team_key": "frc180" },
+      { "awardee": null, "team_key": "frc3966" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2713" }]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Littelfuse",
+    "award_type": 21,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2910" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc386" }]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by nVent",
+    "award_type": 29,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6036" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6647" }]
+  },
+  {
+    "name": "Autonomous Award sponsored by Google.org",
+    "award_type": 71,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9450" }]
+  },
+  {
+    "name": "Rising All-Star Award",
+    "award_type": 83,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc10979" }]
+  },
+  {
+    "name": "Engineering Inspiration Award sponsored by SpaceX",
+    "award_type": 9,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9128" }]
+  }
+]

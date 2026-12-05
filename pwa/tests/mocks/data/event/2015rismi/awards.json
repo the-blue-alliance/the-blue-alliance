@@ -1,0 +1,136 @@
+[
+  {
+    "name": "District Chairman's Award",
+    "award_type": 0,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc558" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1735" },
+      { "awardee": null, "team_key": "frc1100" },
+      { "awardee": null, "team_key": "frc2523" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5494" }]
+  },
+  {
+    "name": "Gracious Professionalism Award sponsored by Johnson & Johnson",
+    "award_type": 11,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc237" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc716" }]
+  },
+  {
+    "name": "Highest Rookie Seed",
+    "award_type": 14,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5494" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5738" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc125" }]
+  },
+  {
+    "name": "Quality Award sponsored by Motorola",
+    "award_type": 17,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc61" }]
+  },
+  {
+    "name": "Industrial Safety Award sponsored by Underwriters Laboratories",
+    "award_type": 18,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1517" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc61" },
+      { "awardee": null, "team_key": "frc176" },
+      { "awardee": null, "team_key": "frc2079" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Xerox",
+    "award_type": 20,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1100" }]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Delphi",
+    "award_type": 21,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc157" }]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4761" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4055" }]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by Rockwell Automation",
+    "award_type": 29,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc176" }]
+  },
+  {
+    "name": "Team Spirit Award sponsored by Chrysler",
+    "award_type": 30,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4151" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2015,
+    "event_key": "2015rismi",
+    "recipient_list": [{ "awardee": null, "team_key": "frc78" }]
+  }
+]

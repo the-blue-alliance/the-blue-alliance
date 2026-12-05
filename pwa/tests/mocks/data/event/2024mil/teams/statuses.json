@@ -1,0 +1,2561 @@
+{
+  "frc1058": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 46,
+        "team_key": "frc1058",
+        "record": { "wins": 5, "losses": 4, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 0.9, 83.3, 25.8, 5.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm120",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 1058 was <b>Rank 46/75</b> with a record of <b>5-4-1</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "frc1114": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 14,
+        "team_key": "frc1114",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.6, 1, 106.9, 34, 7.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 1114 was <b>Rank 14/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>."
+  },
+  "frc114": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 7,
+        "team_key": "frc114",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.9, 1, 108.1, 30.2, 11.1, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 114 was <b>Rank 7/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc1160": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 48,
+        "team_key": "frc1160",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 0.9, 70.3, 21.7, 8.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm115",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1160 was <b>Rank 48/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc1288": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 13,
+        "team_key": "frc1288",
+        "record": { "wins": 8, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.7, 1, 91.7, 29.3, 9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm121",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1288 was <b>Rank 13/75</b> with a record of <b>8-2-0</b> in quals."
+  },
+  "frc1318": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 4,
+        "team_key": "frc1318",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.1, 1, 104, 34, 14.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 1318 was <b>Rank 4/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>."
+  },
+  "frc1391": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 20,
+        "team_key": "frc1391",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.5, 0.9, 85.9, 28.5, 7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 1391 was <b>Rank 20/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>."
+  },
+  "frc1410": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 64,
+        "team_key": "frc1410",
+        "record": { "wins": 2, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.1, 0.9, 73, 28, 6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm122",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1410 was <b>Rank 64/75</b> with a record of <b>2-8-0</b> in quals."
+  },
+  "frc1458": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 74,
+        "team_key": "frc1458",
+        "record": { "wins": 1, "losses": 9, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [0.7, 0.7, 67.8, 24.3, 6.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm125",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1458 was <b>Rank 74/75</b> with a record of <b>1-9-0</b> in quals."
+  },
+  "frc1501": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 31,
+        "team_key": "frc1501",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.1, 0.8, 83.1, 27.9, 10.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm119",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 1501 was <b>Rank 31/75</b> with a record of <b>5-5-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc1533": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 56,
+        "team_key": "frc1533",
+        "record": { "wins": 3, "losses": 6, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.5, 0.8, 78.1, 26.4, 6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm121",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1533 was <b>Rank 56/75</b> with a record of <b>3-6-1</b> in quals."
+  },
+  "frc1591": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 19,
+        "team_key": "frc1591",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.5, 0.9, 96.5, 32.2, 8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 1591 was <b>Rank 19/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>."
+  },
+  "frc1727": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 16,
+        "team_key": "frc1727",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.6, 0.9, 94.2, 27.9, 7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 1727 was <b>Rank 16/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc1730": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 17,
+        "team_key": "frc1730",
+        "record": { "wins": 6, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.6, 0.9, 84.1, 26.2, 7.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm125",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 1730 was <b>Rank 17/75</b> with a record of <b>6-4-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "frc1731": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 6,
+        "team_key": "frc1731",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.1, 1, 101.4, 33, 12.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 1731 was <b>Rank 6/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc175": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 47,
+        "team_key": "frc175",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 0.9, 77.2, 27.1, 5.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm121",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 175 was <b>Rank 47/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc179": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 12,
+        "team_key": "frc179",
+        "record": { "wins": 8, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.8, 0.9, 96.3, 30.2, 12.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf5m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 179 was <b>Rank 12/75</b> with a record of <b>8-2-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc2073": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 21,
+        "team_key": "frc2073",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.5, 0.8, 90.5, 26.8, 7.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm124",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2073 was <b>Rank 21/75</b> with a record of <b>7-3-0</b> in quals."
+  },
+  "frc219": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 38,
+        "team_key": "frc219",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.9, 0.8, 78.1, 28.3, 6.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm118",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 219 was <b>Rank 38/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc226": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 57,
+        "team_key": "frc226",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.5, 0.8, 71.9, 24.7, 7.3, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm123",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 226 was <b>Rank 57/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc2338": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 35,
+        "team_key": "frc2338",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.9, 1, 84.5, 24.3, 9.3, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 2338 was <b>Rank 35/75</b> with a record of <b>4-6-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc2522": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 15,
+        "team_key": "frc2522",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.6, 1, 92.8, 28, 8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm122",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 2522 was <b>Rank 15/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc2609": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 59,
+        "team_key": "frc2609",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.4, 0.9, 78.2, 28.8, 5.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm123",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2609 was <b>Rank 59/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc2611": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 27,
+        "team_key": "frc2611",
+        "record": { "wins": 6, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.2, 1, 91, 30.2, 6.3, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm114",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 2611 was <b>Rank 27/75</b> with a record of <b>6-4-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc2614": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 29,
+        "team_key": "frc2614",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.1, 0.9, 91, 30.1, 10.9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf1m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 2614 was <b>Rank 29/75</b> with a record of <b>4-6-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc2689": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 62,
+        "team_key": "frc2689",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.3, 0.8, 84.5, 27.7, 5.1, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm119",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2689 was <b>Rank 62/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc2713": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 11,
+        "team_key": "frc2713",
+        "record": { "wins": 6, "losses": 3, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.8, 0.9, 99.5, 32.1, 9.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2024mil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 2713 was <b>Rank 11/75</b> with a record of <b>6-3-1</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "frc2930": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 23,
+        "team_key": "frc2930",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.4, 1, 89, 34.3, 10.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm121",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 2930 was <b>Rank 23/75</b> with a record of <b>5-5-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>."
+  },
+  "frc2987": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 24,
+        "team_key": "frc2987",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.4, 0.9, 83.5, 25.9, 7.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm120",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2987 was <b>Rank 24/75</b> with a record of <b>7-3-0</b> in quals."
+  },
+  "frc3075": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 37,
+        "team_key": "frc3075",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.9, 0.9, 77, 21.6, 8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm119",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3075 was <b>Rank 37/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc3341": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 39,
+        "team_key": "frc3341",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.9, 0.7, 80.6, 28.7, 6.3, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm120",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3341 was <b>Rank 39/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc3534": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 45,
+        "team_key": "frc3534",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 1, 87.1, 28.9, 6.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm118",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3534 was <b>Rank 45/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc3539": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 3,
+        "team_key": "frc3539",
+        "record": { "wins": 9, "losses": 1, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.2, 0.8, 97.1, 31.2, 9.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 3539 was <b>Rank 3/75</b> with a record of <b>9-1-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc3544": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 51,
+        "team_key": "frc3544",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 0.6, 73, 25.6, 5.1, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm117",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3544 was <b>Rank 51/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc4063": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 40,
+        "team_key": "frc4063",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.9, 0.6, 78.8, 27.5, 8.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 4063 was <b>Rank 40/75</b> with a record of <b>5-5-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc4125": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 54,
+        "team_key": "frc4125",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.6, 0.8, 80.7, 29.3, 5.1, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm116",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4125 was <b>Rank 54/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc4285": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 50,
+        "team_key": "frc4285",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 0.8, 86.3, 26, 5.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf5m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 4285 was <b>Rank 50/75</b> with a record of <b>3-7-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc4322": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 32,
+        "team_key": "frc4322",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.1, 0.8, 76.4, 26.6, 5.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm119",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4322 was <b>Rank 32/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc4400": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 43,
+        "team_key": "frc4400",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.8, 0.8, 87.5, 29, 6.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_qm125",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 4400 was <b>Rank 43/75</b> with a record of <b>4-6-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>."
+  },
+  "frc4501": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 63,
+        "team_key": "frc4501",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.2, 0.9, 71.1, 23.7, 4.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm121",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4501 was <b>Rank 63/75</b> with a record of <b>3-7-0</b> in quals."
+  },
+  "frc4630": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 65,
+        "team_key": "frc4630",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.1, 0.9, 64.3, 23.9, 6.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm124",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4630 was <b>Rank 65/75</b> with a record of <b>3-7-0</b> in quals."
+  },
+  "frc5417": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 41,
+        "team_key": "frc5417",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.8, 1, 75.4, 25.9, 7.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm123",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5417 was <b>Rank 41/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc5427": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 36,
+        "team_key": "frc5427",
+        "record": { "wins": 4, "losses": 5, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.9, 1, 79.8, 26, 8.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm115",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5427 was <b>Rank 36/75</b> with a record of <b>4-5-1</b> in quals."
+  },
+  "frc5461": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 61,
+        "team_key": "frc5461",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.3, 1, 74.9, 24.4, 6.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm116",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5461 was <b>Rank 61/75</b> with a record of <b>3-7-0</b> in quals."
+  },
+  "frc5712": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 10,
+        "team_key": "frc5712",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.8, 1, 90.1, 29.3, 11.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 5712 was <b>Rank 10/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc578": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 73,
+        "team_key": "frc578",
+        "record": { "wins": 2, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [0.7, 0.8, 67.2, 28.6, 5.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm116",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 578 was <b>Rank 73/75</b> with a record of <b>2-8-0</b> in quals."
+  },
+  "frc5885": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 67,
+        "team_key": "frc5885",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.1, 0.8, 73.3, 24.1, 6.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm116",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5885 was <b>Rank 67/75</b> with a record of <b>3-7-0</b> in quals."
+  },
+  "frc5892": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 69,
+        "team_key": "frc5892",
+        "record": { "wins": 2, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1, 0.9, 68.4, 26.7, 5.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm119",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5892 was <b>Rank 69/75</b> with a record of <b>2-8-0</b> in quals."
+  },
+  "frc604": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc604",
+        "record": { "wins": 9, "losses": 1, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.6, 1, 108.9, 35.6, 12.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024mil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 604 was <b>Rank 1/75</b> with a record of <b>9-1-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "frc6217": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 25,
+        "team_key": "frc6217",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.4, 0.8, 83.3, 25.8, 7.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm124",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6217 was <b>Rank 25/75</b> with a record of <b>7-3-0</b> in quals."
+  },
+  "frc6329": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 22,
+        "team_key": "frc6329",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.4, 1, 95.2, 30.5, 7.1, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2024mil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 6329 was <b>Rank 22/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "frc6413": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 42,
+        "team_key": "frc6413",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.8, 1, 71.5, 20.7, 5.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm116",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6413 was <b>Rank 42/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc6459": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 44,
+        "team_key": "frc6459",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.8, 0.5, 97.8, 30.4, 6.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 6459 was <b>Rank 44/75</b> with a record of <b>4-6-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc6586": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 75,
+        "team_key": "frc6586",
+        "record": { "wins": 1, "losses": 9, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [0.6, 0.7, 56.1, 18.6, 7.3, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm117",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6586 was <b>Rank 75/75</b> with a record of <b>1-9-0</b> in quals."
+  },
+  "frc67": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 53,
+        "team_key": "frc67",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.6, 0.8, 83.4, 30, 8.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 67 was <b>Rank 53/75</b> with a record of <b>4-6-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "frc6740": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 72,
+        "team_key": "frc6740",
+        "record": { "wins": 1, "losses": 9, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [0.8, 0.9, 70.2, 27.2, 4.9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm122",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6740 was <b>Rank 72/75</b> with a record of <b>1-9-0</b> in quals."
+  },
+  "frc6800": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 5,
+        "team_key": "frc6800",
+        "record": { "wins": 9, "losses": 1, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.1, 1, 103.6, 29.4, 9.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 6800 was <b>Rank 5/75</b> with a record of <b>9-1-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>."
+  },
+  "frc6902": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 68,
+        "team_key": "frc6902",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.1, 0.7, 60.9, 18.6, 6.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm118",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6902 was <b>Rank 68/75</b> with a record of <b>3-7-0</b> in quals."
+  },
+  "frc70": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 34,
+        "team_key": "frc70",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2, 1, 87.1, 24.8, 10.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm114",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 70 was <b>Rank 34/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc7174": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 30,
+        "team_key": "frc7174",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.1, 0.9, 78.3, 28.3, 7.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm117",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7174 was <b>Rank 30/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc7428": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 52,
+        "team_key": "frc7428",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.6, 1, 68.8, 24, 7.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm124",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7428 was <b>Rank 52/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc7457": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 18,
+        "team_key": "frc7457",
+        "record": { "wins": 6, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.5, 1, 95.3, 31.4, 10.9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 7457 was <b>Rank 18/75</b> with a record of <b>6-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>."
+  },
+  "frc7763": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 26,
+        "team_key": "frc7763",
+        "record": { "wins": 5, "losses": 4, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.3, 0.9, 96.2, 32.2, 5.9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm119",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7763 was <b>Rank 26/75</b> with a record of <b>5-4-1</b> in quals."
+  },
+  "frc78": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 28,
+        "team_key": "frc78",
+        "record": { "wins": 5, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 1,
+        "sort_orders": [2.2, 0.8, 83, 26.1, 8.3, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024mil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 78 was <b>Rank 28/75</b> with a record of <b>5-4-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "frc8019": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 60,
+        "team_key": "frc8019",
+        "record": { "wins": 4, "losses": 5, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.4, 0.9, 74.8, 28.9, 6.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm117",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8019 was <b>Rank 60/75</b> with a record of <b>4-5-1</b> in quals."
+  },
+  "frc8033": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc8033",
+        "record": { "wins": 10, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.3, 0.9, 106, 36.3, 6.6, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2024mil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 8033 was <b>Rank 2/75</b> with a record of <b>10-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "frc8840": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 49,
+        "team_key": "frc8840",
+        "record": { "wins": 5, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.7, 0.9, 70, 26.3, 6.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm124",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8840 was <b>Rank 49/75</b> with a record of <b>5-5-0</b> in quals."
+  },
+  "frc9431": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 58,
+        "team_key": "frc9431",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.5, 0.7, 66.8, 24.2, 7.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm125",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9431 was <b>Rank 58/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc9452": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 33,
+        "team_key": "frc9452",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2, 1, 89.8, 28.8, 9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm120",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9452 was <b>Rank 33/75</b> with a record of <b>4-6-0</b> in quals."
+  },
+  "frc9458": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 66,
+        "team_key": "frc9458",
+        "record": { "wins": 2, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.1, 0.8, 74.7, 25.3, 4.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm116",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9458 was <b>Rank 66/75</b> with a record of <b>2-8-0</b> in quals."
+  },
+  "frc9483": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 9,
+        "team_key": "frc9483",
+        "record": { "wins": 8, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.9, 0.9, 106.7, 31.4, 9.2, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024mil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 9483 was <b>Rank 9/75</b> with a record of <b>8-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "frc9498": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 70,
+        "team_key": "frc9498",
+        "record": { "wins": 3, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1, 0.8, 60.2, 23.5, 5.4, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm114",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9498 was <b>Rank 70/75</b> with a record of <b>3-7-0</b> in quals."
+  },
+  "frc9535": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 8,
+        "team_key": "frc9535",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.9, 1, 95.8, 31.2, 10.1, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mil_sf5m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 9535 was <b>Rank 8/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "frc9636": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 71,
+        "team_key": "frc9636",
+        "record": { "wins": 1, "losses": 9, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [0.9, 0.9, 65.7, 20.7, 6.9, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm123",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9636 was <b>Rank 71/75</b> with a record of <b>1-9-0</b> in quals."
+  },
+  "frc9764": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 55,
+        "team_key": "frc9764",
+        "record": { "wins": 4, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [1.6, 0.8, 66.7, 26.1, 5.7, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2024mil_qm118",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9764 was <b>Rank 55/75</b> with a record of <b>4-6-0</b> in quals."
+  }
+}

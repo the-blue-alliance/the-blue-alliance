@@ -1,0 +1,842 @@
+[
+  {
+    "key": "2025camb_pm1",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 1,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc9584", "frc3257", "frc1458"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1678", "frc3045", "frc4481"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740776400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm10",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 10,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc6884", "frc852", "frc581"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1458", "frc4481", "frc115"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740781560,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm11",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 11,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc253", "frc5480", "frc3189"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc3045", "frc3257", "frc9584"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740782100,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm12",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 12,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1678", "frc2473", "frc115"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc581", "frc6962", "frc1458"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740782640,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm13",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 13,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc3189", "frc3045", "frc9584"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc115", "frc8048", "frc192"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740783180,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm14",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 14,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2073", "frc581", "frc5480"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc972", "frc1678", "frc4481"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740783720,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm15",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 15,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc5104", "frc3045", "frc2473"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc9114", "frc7777", "frc6962"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740784260,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm16",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 16,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc9470", "frc7413", "frc5104"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5760", "frc4481", "frc9114"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740784800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm17",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 17,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc9584", "frc8048", "frc5274"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1458", "frc5924", "frc3045"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740785340,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm18",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 18,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc604", "frc6962", "frc10339"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc2073", "frc4481", "frc3970"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740785880,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm19",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 19,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc9584", "frc2813", "frc9470"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc581", "frc852", "frc604"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740786420,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm2",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 2,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc604", "frc581", "frc9470"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5274", "frc7413", "frc2813"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740776940,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm20",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 20,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc8048", "frc4481", "frc6884"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5480", "frc972", "frc581"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740786960,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm21",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 21,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc604", "frc581", "frc9470"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1671", "frc9584", "frc6506"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740787500,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm22",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 22,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc4481", "frc1678", "frc5480"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc8048", "frc604", "frc1671"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740788040,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm23",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 23,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc3045", "frc9470", "frc852"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc253", "frc2073", "frc1458"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740788580,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm24",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 24,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc604", "frc1678", "frc9114"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc8048", "frc10339", "frc3970"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740789120,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm25",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 25,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2813", "frc9470", "frc4481"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc2035", "frc1458", "frc1671"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740789660,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm26",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 26,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc3045", "frc9470", "frc3257"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5104", "frc2473", "frc5480"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740790200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm27",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 27,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1678", "frc604", "frc8048"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc192", "frc972", "frc9584"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740790740,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm28",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 28,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1671", "frc581", "frc1458"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc9470", "frc2035", "frc6962"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740791280,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm29",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 29,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2073", "frc5104", "frc5419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc115", "frc3189", "frc5924"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740791820,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm3",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 3,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1678", "frc115", "frc1671"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc2035", "frc4481", "frc5419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740777540,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm30",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 30,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc581", "frc5760", "frc115"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc7777", "frc3970", "frc2813"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740792360,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm4",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 4,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc852", "frc6962", "frc3970"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5480", "frc3189", "frc604"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740778140,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm5",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 5,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc581", "frc10339", "frc4481"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc3257", "frc9584", "frc1678"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740778740,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm6",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 6,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc3970", "frc253", "frc2035"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc604", "frc2813", "frc7413"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740779340,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm7",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 7,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc10339", "frc5419", "frc9584"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5104", "frc1678", "frc3045"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740779940,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm8",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 8,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc4481", "frc3189", "frc2035"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc581", "frc1671", "frc3970"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740780480,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2025camb_pm9",
+    "event_key": "2025camb",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 9,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc8048", "frc5480", "frc9584"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc9470", "frc2473", "frc2813"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1740781020,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  }
+]

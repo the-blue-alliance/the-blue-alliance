@@ -1,9 +1,23 @@
 import {
   getDistrictRankings,
+  getEvent,
   getEventAlliances,
   getEventAwards,
+  getEventCoprs,
   getEventDistrictPoints,
   getEventMatches,
+  getEventMedia,
+  getEventNexusInfo,
+  getEventOprs,
+  getEventPlayoffAdvancement,
+  getEventPracticeMatches,
+  getEventRankings,
+  getEventSimple,
+  getEventTeamMedia,
+  getEventTeams,
+  getEventTeamsStatuses,
+  getInsightsV2YearCategory,
+  getMatch,
   getRegionalAdvancement,
   getRegionalChampsPoolPoints,
   getRegionalRankings,
@@ -22,9 +36,409 @@ import {
   getTeamYearsParticipated,
 } from '~/api/tba/read';
 
-import type { MockTba } from '../fixtures';
+import { type MockTba, TbaStatus } from '../fixtures';
 
 const pages: Record<string, (mockTba: MockTba) => Promise<void>> = {
+  '/event/2007cmp': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2007cmp' } });
+    await mockTba(getEvent, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventAwards, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventOprs, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventRankings, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventTeams, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventMedia, { path: { event_key: '2007cmp' } });
+    await mockTba(getEventSimple, { path: { event_key: '2007arc' } });
+    await mockTba(getEventSimple, { path: { event_key: '2007cur' } });
+    await mockTba(getEventSimple, { path: { event_key: '2007gal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2007new' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2007cmp' } });
+  },
+  '/event/2015rismi': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2015rismi' } });
+    await mockTba(getEvent, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventPlayoffAdvancement, {
+      path: { event_key: '2015rismi' },
+    });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2015rismi' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventRankings, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventTeams, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventMedia, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventDistrictPoints, { path: { event_key: '2015rismi' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2015rismi' } });
+  },
+  '/event/2016casd': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2016casd' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2016casd' } });
+    await mockTba(getEvent, { path: { event_key: '2016casd' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2016casd' } });
+    await mockTba(getEventAwards, { path: { event_key: '2016casd' } });
+    await mockTba(getEventRankings, { path: { event_key: '2016casd' } });
+    await mockTba(getEventTeams, { path: { event_key: '2016casd' } });
+    await mockTba(getEventMedia, { path: { event_key: '2016casd' } });
+    await mockTba(getRegionalChampsPoolPoints, {
+      path: { event_key: '2016casd' },
+    });
+    await mockTba(
+      getRegionalAdvancement,
+      { path: { year: 2016 } },
+      new TbaStatus(404),
+    );
+    await mockTba(getEventNexusInfo, { path: { event_key: '2016casd' } });
+  },
+  '/event/2017casj': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2017casj' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2017casj' } });
+    await mockTba(getEvent, { path: { event_key: '2017casj' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2017casj' } });
+    await mockTba(getEventAwards, { path: { event_key: '2017casj' } });
+    await mockTba(getEventRankings, { path: { event_key: '2017casj' } });
+    await mockTba(getEventTeams, { path: { event_key: '2017casj' } });
+    await mockTba(getEventMedia, { path: { event_key: '2017casj' } });
+    await mockTba(getRegionalChampsPoolPoints, {
+      path: { event_key: '2017casj' },
+    });
+    await mockTba(
+      getRegionalAdvancement,
+      { path: { year: 2017 } },
+      new TbaStatus(404),
+    );
+    await mockTba(getEventNexusInfo, { path: { event_key: '2017casj' } });
+    await mockTba(getEventTeamMedia, { path: { event_key: '2017casj' } });
+    await mockTba(getEventTeamsStatuses, { path: { event_key: '2017casj' } });
+  },
+  '/event/2018nhmm': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEvent, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEventAwards, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEventRankings, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEventTeams, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEventMedia, { path: { event_key: '2018nhmm' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2018nhmm' } });
+  },
+  '/event/2019cmptx': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEvent, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEventPlayoffAdvancement, {
+      path: { event_key: '2019cmptx' },
+    });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2019cmptx' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEventRankings, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEventTeams, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEventMedia, { path: { event_key: '2019cmptx' } });
+    await mockTba(getEventSimple, { path: { event_key: '2019carv' } });
+    await mockTba(getEventSimple, { path: { event_key: '2019gal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2019hop' } });
+    await mockTba(getEventSimple, { path: { event_key: '2019new' } });
+    await mockTba(getEventSimple, { path: { event_key: '2019roe' } });
+    await mockTba(getEventSimple, { path: { event_key: '2019tur' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2019cmptx' } });
+  },
+  '/event/2020casj': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2020casj' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2020casj' } });
+    await mockTba(getEvent, { path: { event_key: '2020casj' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2020casj' } });
+    await mockTba(getEventAwards, { path: { event_key: '2020casj' } });
+    await mockTba(getEventRankings, { path: { event_key: '2020casj' } });
+    await mockTba(getEventTeams, { path: { event_key: '2020casj' } });
+    await mockTba(getEventTeamMedia, { path: { event_key: '2020casj' } });
+    await mockTba(getEventMedia, { path: { event_key: '2020casj' } });
+    await mockTba(getEventTeamsStatuses, { path: { event_key: '2020casj' } });
+    await mockTba(getRegionalChampsPoolPoints, {
+      path: { event_key: '2020casj' },
+    });
+    await mockTba(
+      getRegionalAdvancement,
+      { path: { year: 2020 } },
+      new TbaStatus(404),
+    );
+    await mockTba(getEventNexusInfo, { path: { event_key: '2020casj' } });
+  },
+  '/event/2023cmptx': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEvent, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2023cmptx' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEventRankings, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEventTeams, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEventMedia, { path: { event_key: '2023cmptx' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023arc' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023cur' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023dal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023gal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023hop' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023joh' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023mil' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023new' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2023cmptx' } });
+  },
+  '/event/2023micmp': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2023micmp' } });
+    await mockTba(getEvent, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2023micmp' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventRankings, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventTeams, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventMedia, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventDistrictPoints, { path: { event_key: '2023micmp' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023micmp1' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023micmp2' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023micmp3' } });
+    await mockTba(getEventSimple, { path: { event_key: '2023micmp4' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2023micmp' } });
+  },
+  '/event/2024casj': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2024casj' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2024casj' } });
+    await mockTba(getEvent, { path: { event_key: '2024casj' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2024casj' } });
+    await mockTba(getEventAwards, { path: { event_key: '2024casj' } });
+    await mockTba(getEventRankings, { path: { event_key: '2024casj' } });
+    await mockTba(getEventTeams, { path: { event_key: '2024casj' } });
+    await mockTba(getEventMedia, { path: { event_key: '2024casj' } });
+    await mockTba(getRegionalChampsPoolPoints, {
+      path: { event_key: '2024casj' },
+    });
+    await mockTba(
+      getRegionalAdvancement,
+      { path: { year: 2024 } },
+      new TbaStatus(404),
+    );
+    await mockTba(getEventNexusInfo, { path: { event_key: '2024casj' } });
+  },
+  '/event/2024cc': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2024cc' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2024cc' } });
+    await mockTba(getEvent, { path: { event_key: '2024cc' } });
+    await mockTba(getEventAwards, { path: { event_key: '2024cc' } });
+    await mockTba(getEventRankings, { path: { event_key: '2024cc' } });
+    await mockTba(getEventTeams, { path: { event_key: '2024cc' } });
+    await mockTba(getEventMedia, { path: { event_key: '2024cc' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2024cc' } });
+  },
+  '/event/2024mawor': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2024mawor' } });
+    await mockTba(getEvent, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2024mawor' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventRankings, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventTeams, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventMedia, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventDistrictPoints, { path: { event_key: '2024mawor' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2024mawor' } });
+  },
+  '/event/2024mil': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2024mil' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2024mil' } });
+    await mockTba(getEvent, { path: { event_key: '2024mil' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2024mil' } });
+    await mockTba(getEventAwards, { path: { event_key: '2024mil' } });
+    await mockTba(getEventRankings, { path: { event_key: '2024mil' } });
+    await mockTba(getEventTeams, { path: { event_key: '2024mil' } });
+    await mockTba(getEventMedia, { path: { event_key: '2024mil' } });
+    await mockTba(getEvent, { path: { event_key: '2024cmptx' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2024mil' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024arc' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024cur' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024dal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024gal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024hop' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024joh' } });
+    await mockTba(getEventSimple, { path: { event_key: '2024new' } });
+    await mockTba(getInsightsV2YearCategory, {
+      path: { year: 2024, category: 'game_stats' },
+    });
+    await mockTba(getEventCoprs, { path: { event_key: '2024mil' } });
+    await mockTba(getEventTeamMedia, { path: { event_key: '2024mil' } });
+    await mockTba(getEventTeamsStatuses, { path: { event_key: '2024mil' } });
+    await mockTba(getTeamEventsByYear, {
+      path: { team_key: 'frc604', year: 2024 },
+    });
+    await mockTba(getTeamMatchesByYear, {
+      path: { team_key: 'frc604', year: 2024 },
+    });
+    await mockTba(getTeamAwardsByYear, {
+      path: { team_key: 'frc604', year: 2024 },
+    });
+    await mockTba(getTeamDistricts, { path: { team_key: 'frc604' } });
+    await mockTba(getTeamMediaByYear, {
+      path: { team_key: 'frc604', year: 2024 },
+    });
+    await mockTba(getTeamSocialMedia, { path: { team_key: 'frc604' } });
+    await mockTba(getTeamEventsStatusesByYear, {
+      path: { team_key: 'frc604', year: 2024 },
+    });
+    await mockTba(getTeam, { path: { team_key: 'frc604' } });
+    await mockTba(getTeamYearsParticipated, { path: { team_key: 'frc604' } });
+    await mockTba(getTeam, { path: { team_key: 'frc9636' } });
+    await mockTba(getTeamDistricts, { path: { team_key: 'frc9636' } });
+    await mockTba(getTeamSocialMedia, { path: { team_key: 'frc9636' } });
+    await mockTba(getTeamYearsParticipated, { path: { team_key: 'frc9636' } });
+    await mockTba(getTeamMediaByYear, {
+      path: { team_key: 'frc9636', year: 2024 },
+    });
+    await mockTba(getTeamMatchesByYear, {
+      path: { team_key: 'frc9636', year: 2024 },
+    });
+    await mockTba(getTeamAwardsByYear, {
+      path: { team_key: 'frc9636', year: 2024 },
+    });
+    await mockTba(getTeamEventsByYear, {
+      path: { team_key: 'frc9636', year: 2024 },
+    });
+    await mockTba(getTeamEventsStatusesByYear, {
+      path: { team_key: 'frc9636', year: 2024 },
+    });
+  },
+  '/event/2025camb': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2025camb' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2025camb' } });
+    await mockTba(getEvent, { path: { event_key: '2025camb' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2025camb' } });
+    await mockTba(getEventAwards, { path: { event_key: '2025camb' } });
+    await mockTba(getEventRankings, { path: { event_key: '2025camb' } });
+    await mockTba(getEventTeams, { path: { event_key: '2025camb' } });
+    await mockTba(getEventMedia, { path: { event_key: '2025camb' } });
+    await mockTba(getRegionalChampsPoolPoints, {
+      path: { event_key: '2025camb' },
+    });
+    await mockTba(getRegionalAdvancement, { path: { year: 2025 } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2025camb' } });
+  },
+  '/event/2026miliv': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2026miliv' } });
+    await mockTba(getEvent, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2026miliv' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventRankings, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventTeams, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventMedia, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventDistrictPoints, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventTeamMedia, { path: { event_key: '2026miliv' } });
+    await mockTba(getEventTeamsStatuses, { path: { event_key: '2026miliv' } });
+  },
+  '/event/2026necmp': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2026necmp' } });
+    await mockTba(getEvent, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2026necmp' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventRankings, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventTeams, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventMedia, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventDistrictPoints, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026necmp2' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2026necmp' } });
+  },
+  '/event/2026necmp1': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEvent, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventPracticeMatches, {
+      path: { event_key: '2026necmp1' },
+    });
+    await mockTba(getEventAwards, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventRankings, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventTeams, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventMedia, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEvent, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventDistrictPoints, {
+      path: { event_key: '2026necmp1' },
+    });
+    await mockTba(getEventTeamMedia, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventTeamsStatuses, { path: { event_key: '2026necmp1' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026necmp2' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2026necmp2' } });
+    await mockTba(getEventTeamsStatuses, { path: { event_key: '2026necmp2' } });
+  },
+  '/event/2026new': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2026new' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2026new' } });
+    await mockTba(getEvent, { path: { event_key: '2026new' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2026new' } });
+    await mockTba(getEventAwards, { path: { event_key: '2026new' } });
+    await mockTba(getEventRankings, { path: { event_key: '2026new' } });
+    await mockTba(getEventTeams, { path: { event_key: '2026new' } });
+    await mockTba(getEventMedia, { path: { event_key: '2026new' } });
+    await mockTba(getEvent, { path: { event_key: '2026cmptx' } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2026new' } });
+    await mockTba(getInsightsV2YearCategory, {
+      path: { year: 2026, category: 'game_stats' },
+    });
+    await mockTba(getEventCoprs, { path: { event_key: '2026new' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026arc' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026cur' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026dal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026gal' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026hop' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026joh' } });
+    await mockTba(getEventSimple, { path: { event_key: '2026mil' } });
+  },
+  '/event/2026nysu': async (mockTba) => {
+    await mockTba(getEventMatches, { path: { event_key: '2026nysu' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2026nysu' } });
+    await mockTba(getEvent, { path: { event_key: '2026nysu' } });
+    await mockTba(getEventPracticeMatches, { path: { event_key: '2026nysu' } });
+    await mockTba(getEventAwards, { path: { event_key: '2026nysu' } });
+    await mockTba(getEventRankings, { path: { event_key: '2026nysu' } });
+    await mockTba(getEventTeams, { path: { event_key: '2026nysu' } });
+    await mockTba(getEventMedia, { path: { event_key: '2026nysu' } });
+    await mockTba(getRegionalChampsPoolPoints, {
+      path: { event_key: '2026nysu' },
+    });
+    await mockTba(getRegionalAdvancement, { path: { year: 2026 } });
+    await mockTba(getEventNexusInfo, { path: { event_key: '2026nysu' } });
+  },
+  '/match/2024mil_f1m2': async (mockTba) => {
+    await mockTba(getEvent, { path: { event_key: '2024mil' } });
+    await mockTba(getMatch, { path: { match_key: '2024mil_f1m2' } });
+  },
+  '/match/2026cmptx_f1m1': async (mockTba) => {
+    await mockTba(getEvent, { path: { event_key: '2026cmptx' } });
+    await mockTba(getMatch, { path: { match_key: '2026cmptx_f1m1' } });
+  },
+  '/match/2026nysu_pm5': async (mockTba) => {
+    await mockTba(getEvent, { path: { event_key: '2026nysu' } });
+    await mockTba(getMatch, { path: { match_key: '2026nysu_pm5' } });
+  },
+  '/suggest/event/media?event_key=2026necmp': async (mockTba) => {
+    await mockTba(getEvent, { path: { event_key: '2026necmp' } });
+    await mockTba(getEventMedia, { path: { event_key: '2026necmp' } });
+  },
+  '/suggest/event/video?event_key=2024mil': async (mockTba) => {
+    await mockTba(getEvent, { path: { event_key: '2024mil' } });
+  },
+  '/suggest/match/video?match_key=2024mil_f1m2': async (mockTba) => {
+    await mockTba(getEvent, { path: { event_key: '2024mil' } });
+    await mockTba(getMatch, { path: { match_key: '2024mil_f1m2' } });
+  },
   '/team/1002/2017': async (mockTba) => {
     await mockTba(getTeamEventsByYear, {
       path: { team_key: 'frc1002', year: 2017 },
