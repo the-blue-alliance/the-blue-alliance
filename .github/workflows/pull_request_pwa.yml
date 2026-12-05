@@ -1,9 +1,7 @@
 name: On pull request (PWA)
 
 on:
-  # It needs to be pull_request_target because we need access to the repo variables in forks.
-  # pull_request_target runs on the base branch; pull_request runs on the head branch (fork).
-  pull_request_target:
+  pull_request:
     branches:
       - main
 
@@ -14,14 +12,15 @@ concurrency:
   group: ci-pwa-${{ github.head_ref }}
   cancel-in-progress: true
 
+# Fork and Dependabot runs may not receive repo variables, so fall back to .env.example values.
 env:
-  VITE_TBA_API_READ_KEY: ${{ vars.VITE_TBA_API_READ_KEY }}
-  VITE_FIREBASE_API_KEY: ${{ vars.VITE_FIREBASE_API_KEY }}
-  VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.VITE_FIREBASE_AUTH_DOMAIN }}
-  VITE_FIREBASE_PROJECT_ID: ${{ vars.VITE_FIREBASE_PROJECT_ID }}
-  VITE_FIREBASE_DATABASE_URL: ${{ vars.VITE_FIREBASE_DATABASE_URL }}
-  VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID }}
-  VITE_FIREBASE_MEASUREMENT_ID: ${{ vars.VITE_FIREBASE_MEASUREMENT_ID }}
+  VITE_TBA_API_READ_KEY: ${{ vars.VITE_TBA_API_READ_KEY || 'tba-dev-key' }}
+  VITE_FIREBASE_API_KEY: ${{ vars.VITE_FIREBASE_API_KEY || 'fake-api-key' }}
+  VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.VITE_FIREBASE_AUTH_DOMAIN || 'demo-test' }}
+  VITE_FIREBASE_PROJECT_ID: ${{ vars.VITE_FIREBASE_PROJECT_ID || 'demo-test' }}
+  VITE_FIREBASE_DATABASE_URL: ${{ vars.VITE_FIREBASE_DATABASE_URL || 'https://demo-test.firebaseio.com' }}
+  VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID || 'demo-test' }}
+  VITE_FIREBASE_MEASUREMENT_ID: ${{ vars.VITE_FIREBASE_MEASUREMENT_ID || 'demo-test' }}
 
 jobs:
   pwa-lint:
@@ -29,9 +28,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Check toolchain version consistency
         run: ./ops/pwa/check_node_versions.sh
@@ -56,9 +52,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -77,9 +70,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -105,9 +95,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -126,9 +113,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -165,9 +149,6 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
