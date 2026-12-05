@@ -1,0 +1,107 @@
+[
+  {
+    "key": "2027ca",
+    "year": 2027,
+    "abbreviation": "ca",
+    "display_name": "FIRST California",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fch",
+    "year": 2027,
+    "abbreviation": "fch",
+    "display_name": "FIRST Chesapeake",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fim",
+    "year": 2027,
+    "abbreviation": "fim",
+    "display_name": "FIRST in Michigan",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fin",
+    "year": 2027,
+    "abbreviation": "fin",
+    "display_name": "FIRST Indiana Robotics",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fit",
+    "year": 2027,
+    "abbreviation": "fit",
+    "display_name": "FIRST In Texas",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fma",
+    "year": 2027,
+    "abbreviation": "fma",
+    "display_name": "FIRST Mid-Atlantic",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fnc",
+    "year": 2027,
+    "abbreviation": "fnc",
+    "display_name": "FIRST North Carolina",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027fsc",
+    "year": 2027,
+    "abbreviation": "fsc",
+    "display_name": "FIRST South Carolina",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027isr",
+    "year": 2027,
+    "abbreviation": "isr",
+    "display_name": "FIRST Israel",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027ne",
+    "year": 2027,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027ont",
+    "year": 2027,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027pch",
+    "year": 2027,
+    "abbreviation": "pch",
+    "display_name": "Peachtree",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027pnw",
+    "year": 2027,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027tx",
+    "year": 2027,
+    "abbreviation": "tx",
+    "display_name": "Texas - FIRST Texas",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2027win",
+    "year": 2027,
+    "abbreviation": "win",
+    "display_name": "FIRST Wisconsin",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  }
+]

@@ -1,0 +1,978 @@
+[
+  {
+    "rank": 1,
+    "team_key": "frc11727",
+    "event_points": [],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 10
+  },
+  {
+    "rank": 2,
+    "team_key": "frc12545",
+    "event_points": [],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 10
+  },
+  {
+    "rank": 3,
+    "team_key": "frc12567",
+    "event_points": [],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 10
+  },
+  {
+    "rank": 4,
+    "team_key": "frc10991",
+    "event_points": [],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 5
+  },
+  {
+    "rank": 5,
+    "team_key": "frc11347",
+    "event_points": [],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 5
+  },
+  {
+    "rank": 6,
+    "team_key": "frc10079",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 7,
+    "team_key": "frc10416",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 8,
+    "team_key": "frc10423",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 9,
+    "team_key": "frc10455",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 10,
+    "team_key": "frc1294",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 11,
+    "team_key": "frc1318",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 12,
+    "team_key": "frc1359",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 13,
+    "team_key": "frc1425",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 14,
+    "team_key": "frc1540",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 15,
+    "team_key": "frc1595",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 16,
+    "team_key": "frc1778",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 17,
+    "team_key": "frc1899",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 18,
+    "team_key": "frc1983",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 19,
+    "team_key": "frc2046",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 20,
+    "team_key": "frc2147",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 21,
+    "team_key": "frc2374",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 22,
+    "team_key": "frc2412",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 23,
+    "team_key": "frc2471",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 24,
+    "team_key": "frc2521",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 25,
+    "team_key": "frc2522",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 26,
+    "team_key": "frc2550",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 27,
+    "team_key": "frc2557",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 28,
+    "team_key": "frc2635",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 29,
+    "team_key": "frc2733",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 30,
+    "team_key": "frc2811",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 31,
+    "team_key": "frc2898",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 32,
+    "team_key": "frc2903",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 33,
+    "team_key": "frc2906",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 34,
+    "team_key": "frc2910",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 35,
+    "team_key": "frc2915",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 36,
+    "team_key": "frc2926",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 37,
+    "team_key": "frc2927",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 38,
+    "team_key": "frc2928",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 39,
+    "team_key": "frc2929",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 40,
+    "team_key": "frc2930",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 41,
+    "team_key": "frc2976",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 42,
+    "team_key": "frc2980",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 43,
+    "team_key": "frc2990",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 44,
+    "team_key": "frc3024",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 45,
+    "team_key": "frc3049",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 46,
+    "team_key": "frc3070",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 47,
+    "team_key": "frc3218",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 48,
+    "team_key": "frc3219",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 49,
+    "team_key": "frc3268",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 50,
+    "team_key": "frc3393",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 51,
+    "team_key": "frc3574",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 52,
+    "team_key": "frc360",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 53,
+    "team_key": "frc3636",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 54,
+    "team_key": "frc3663",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 55,
+    "team_key": "frc3673",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 56,
+    "team_key": "frc3674",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 57,
+    "team_key": "frc3681",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 58,
+    "team_key": "frc3786",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 59,
+    "team_key": "frc3812",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 60,
+    "team_key": "frc3826",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 61,
+    "team_key": "frc3876",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 62,
+    "team_key": "frc4043",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 63,
+    "team_key": "frc4060",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 64,
+    "team_key": "frc4061",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 65,
+    "team_key": "frc4089",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 66,
+    "team_key": "frc4125",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 67,
+    "team_key": "frc4131",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 68,
+    "team_key": "frc4173",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 69,
+    "team_key": "frc4180",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 70,
+    "team_key": "frc4450",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 71,
+    "team_key": "frc4469",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 72,
+    "team_key": "frc4488",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 73,
+    "team_key": "frc4512",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 74,
+    "team_key": "frc4513",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 75,
+    "team_key": "frc4579",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 76,
+    "team_key": "frc4662",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 77,
+    "team_key": "frc4692",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 78,
+    "team_key": "frc488",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 79,
+    "team_key": "frc4911",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 80,
+    "team_key": "frc4915",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 81,
+    "team_key": "frc492",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 82,
+    "team_key": "frc4980",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 83,
+    "team_key": "frc5468",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 84,
+    "team_key": "frc5497",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 85,
+    "team_key": "frc5588",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 86,
+    "team_key": "frc5683",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 87,
+    "team_key": "frc5827",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 88,
+    "team_key": "frc5920",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 89,
+    "team_key": "frc5937",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 90,
+    "team_key": "frc5941",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 91,
+    "team_key": "frc5970",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 92,
+    "team_key": "frc5975",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 93,
+    "team_key": "frc6343",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 94,
+    "team_key": "frc6443",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 95,
+    "team_key": "frc6465",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 96,
+    "team_key": "frc6696",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 97,
+    "team_key": "frc6831",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 98,
+    "team_key": "frc6845",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 99,
+    "team_key": "frc7034",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 100,
+    "team_key": "frc7461",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 101,
+    "team_key": "frc749",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 102,
+    "team_key": "frc753",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 103,
+    "team_key": "frc7627",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 104,
+    "team_key": "frc8032",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 105,
+    "team_key": "frc8051",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 106,
+    "team_key": "frc8248",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 107,
+    "team_key": "frc8302",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 108,
+    "team_key": "frc8303",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 109,
+    "team_key": "frc847",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 110,
+    "team_key": "frc8896",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 111,
+    "team_key": "frc9023",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 112,
+    "team_key": "frc9036",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 113,
+    "team_key": "frc9430",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 114,
+    "team_key": "frc9438",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 115,
+    "team_key": "frc9446",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 116,
+    "team_key": "frc9450",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 117,
+    "team_key": "frc948",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 118,
+    "team_key": "frc949",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 119,
+    "team_key": "frc955",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 120,
+    "team_key": "frc9567",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 121,
+    "team_key": "frc957",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  },
+  {
+    "rank": 122,
+    "team_key": "frc997",
+    "event_points": [],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 0
+  }
+]
