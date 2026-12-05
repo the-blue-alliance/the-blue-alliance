@@ -19,9 +19,12 @@ export interface TbaRequest {
   validateResponse: (data: unknown) => Promise<unknown>;
 }
 
-export interface SsrMock {
+export interface TbaRequestKey {
   method: string;
   path: string;
+}
+
+export interface SsrMock extends TbaRequestKey {
   body: unknown;
 }
 

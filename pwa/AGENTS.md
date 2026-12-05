@@ -168,10 +168,14 @@ Type-aware rules are enabled via `oxlint-tsgolint`.
 
 - **Vitest**: every request goes through MSW, and a request without a handler fails the test. Use `mockTbaApi(sdkFn, options, body)` or `mockTbaApiWith(sdkFn, options, resolver)` from `~/test/msw`, and `renderWithClient` / `renderHookWithClient` from `~/test/render`. Do not `vi.mock` the generated API modules.
 - **Playwright**: import `test` and `expect` from `./fixtures` and call `mockTba(sdkFn, options, body)` before `page.goto`. It mocks the request for both the SSR render and the browser. Requests you don't mock go to production.
+  - `/sponsors` and `/search_index` are mocked as empty for every test. Call `mockTba` again to override them; the last mock for a request wins.
+  - Add `test.use({ tbaStrict: true })` to a spec once it mocks everything. Any request that reaches production then fails the test and is listed, from both the SSR render and the browser.
+  - Run a spec with `TBA_RECORD=1` to save every request it didn't mock as an unmodified production response under `tests/mocks/data/`. Existing files are left alone. Then load them with `mockTba` as shown below.
+  - To hold a request back, use `delayRequests` or `hangRequests` from `./helpers`. A delayed request still gets its mocked response.
 - **Stub any data a test asserts on that production can change**: the current season, live events, rankings, or anything else that is not settled history. Otherwise a season rollover or a data fix breaks CI.
 - Both helpers take the generated SDK function (`getEventsByYear`, `getTeam`, ...), so the URL follows the regenerated client and `pnpm typecheck` checks the body against the endpoint's response type. `mockTba` also validates the body with the endpoint's generated zod schema when it is registered, so a bad fixture fails on that line with a `ZodError` naming the field.
 - **Bodies longer than about 10 lines go in a JSON file named after the API route**, under `tests/mocks/data/`: `/events/2025` → `tests/mocks/data/events/2025.json`, `/team/frc604` → `tests/mocks/data/team/frc604.json`.
-  - Save the full, unmodified production response. Do not trim it by hand: `curl -H "X-TBA-Auth-Key: $VITE_TBA_API_READ_KEY" https://www.thebluealliance.com/api/v3/events/2025`.
+  - Save the full, unmodified production response with `TBA_RECORD=1`. Do not trim it by hand.
   - To add a variant, put a short note between the route and `.json`: `/event/2026nytr/matches` partway through the event → `tests/mocks/data/event/2026nytr/matches.partial.json`. Start from the production response and change only what the note says. A file without a note is always the unmodified response.
   - Import it with `with { type: 'json' }`, because Playwright loads specs as native ESM.
   - Cast it to the generated type (`events2025 as Event[]`). JSON imports widen string-literal unions such as a webcast's `type` to `string`, so they won't typecheck otherwise. The zod check covers what the cast skips.

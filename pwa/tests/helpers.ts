@@ -12,7 +12,7 @@ export async function hangRequests(page: Page, url: RegExp) {
 export async function delayRequests(page: Page, url: RegExp, ms: number) {
   await page.route(url, async (route) => {
     await new Promise((resolve) => setTimeout(resolve, ms));
-    await route.continue();
+    await route.fallback();
   });
 }
 
