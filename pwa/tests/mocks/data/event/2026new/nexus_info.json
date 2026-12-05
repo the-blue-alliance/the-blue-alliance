@@ -1,0 +1,275 @@
+{
+  "data_as_of_ms": null,
+  "now_queueing": null,
+  "matches": {},
+  "pit_map": {
+    "size": { "x": 850, "y": 1917 },
+    "pits": {
+      "A1": {
+        "position": { "x": 250, "y": 1585.0342 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "A2": {
+        "position": { "x": 350, "y": 1585.0342 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "A3": {
+        "position": { "x": 250, "y": 1685.0342 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "A4": {
+        "position": { "x": 350, "y": 1685.0342 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "B1": {
+        "position": { "x": 250, "y": 1369.5 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "B2": {
+        "position": { "x": 350, "y": 1369.5 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "B3": {
+        "position": { "x": 250, "y": 1469.5 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "B4": {
+        "position": { "x": 350, "y": 1469.5 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "C1": {
+        "position": { "x": 250, "y": 1151.7304 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "C2": {
+        "position": { "x": 350, "y": 1151.7304 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "C3": {
+        "position": { "x": 250, "y": 1251.7304 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "C4": {
+        "position": { "x": 350, "y": 1251.7304 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "D1": {
+        "position": { "x": 351.2696, "y": 880 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "D2": {
+        "position": { "x": 451.2696, "y": 880 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "D3": {
+        "position": { "x": 351.2696, "y": 980 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "D4": {
+        "position": { "x": 451.2696, "y": 980 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "E1": {
+        "position": { "x": 250, "y": 480 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "E2": {
+        "position": { "x": 350, "y": 480 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "E3": {
+        "position": { "x": 250, "y": 580 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "E4": {
+        "position": { "x": 350, "y": 580 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "F1": {
+        "position": { "x": 250, "y": 265 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "F2": {
+        "position": { "x": 350, "y": 265 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "F3": {
+        "position": { "x": 250, "y": 365 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "F4": {
+        "position": { "x": 350, "y": 365 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "G1": {
+        "position": { "x": 250, "y": 50 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "G2": {
+        "position": { "x": 350, "y": 50 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "G3": {
+        "position": { "x": 250, "y": 150 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "G4": {
+        "position": { "x": 350, "y": 150 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "H1": {
+        "position": { "x": 700, "y": 100 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "H2": {
+        "position": { "x": 800, "y": 100 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "H3": {
+        "position": { "x": 700, "y": 200 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      },
+      "H4": {
+        "position": { "x": 800, "y": 200 },
+        "size": { "x": 100, "y": 100 },
+        "team_key": null
+      }
+    },
+    "areas": {
+      "a0": {
+        "label": "Restrooms",
+        "position": { "x": 639, "y": 1777.19 },
+        "size": { "x": 100, "y": 100 }
+      }
+    },
+    "labels": {
+      "l0": {
+        "label": "Queue",
+        "position": { "x": 147.5, "y": 1812 },
+        "size": { "x": 74, "y": 74 }
+      },
+      "l1": {
+        "label": "Hall E",
+        "position": { "x": 481, "y": 1776.7671 },
+        "size": { "x": 63, "y": 63 }
+      },
+      "l10": {
+        "label": "Newton\nstands",
+        "position": { "x": 91, "y": 1313 },
+        "size": { "x": 120, "y": 120 }
+      },
+      "l11": {
+        "label": "Alliance 4",
+        "position": { "x": 559.5, "y": 930 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l2": {
+        "label": "Alliance 5",
+        "position": { "x": 466.5, "y": 522.2304 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l3": {
+        "label": "Alliance 6",
+        "position": { "x": 466.5, "y": 322.2304 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l4": {
+        "label": "Milstein\nstands",
+        "position": { "x": 100, "y": 247.2304 },
+        "size": { "x": 120, "y": 120 }
+      },
+      "l5": {
+        "label": "Alliance 7",
+        "position": { "x": 466.5, "y": 100 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l6": {
+        "label": "Alliance 8",
+        "position": { "x": 586.2304, "y": 150 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l7": {
+        "label": "Alliance 1",
+        "position": { "x": 466.5, "y": 1635.0342 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l8": {
+        "label": "Alliance 2",
+        "position": { "x": 466.5, "y": 1418 },
+        "size": { "x": 92, "y": 92 }
+      },
+      "l9": {
+        "label": "Alliance 3",
+        "position": { "x": 461.7304, "y": 1200.2304 },
+        "size": { "x": 92, "y": 92 }
+      }
+    },
+    "arrows": {
+      "r0": {
+        "angle": -90,
+        "position": { "x": 46, "y": 1812 },
+        "size": { "x": 46, "y": 86 },
+        "type": "single"
+      },
+      "r1": {
+        "angle": 180,
+        "position": { "x": 482.2304, "y": 1871 },
+        "size": { "x": 46, "y": 86 },
+        "type": "single"
+      }
+    },
+    "walls": {
+      "w0": {
+        "position": { "x": 200, "y": 1907 },
+        "size": { "x": 400, "y": 20 }
+      },
+      "w1": {
+        "position": { "x": 100, "y": 1260.0342 },
+        "size": { "x": 200, "y": 950 }
+      },
+      "w2": {
+        "position": { "x": 205, "y": 930 },
+        "size": { "x": 190, "y": 240 }
+      },
+      "w3": {
+        "position": { "x": 710, "y": 1812 },
+        "size": { "x": 280, "y": 210 }
+      },
+      "w4": {
+        "position": { "x": 100, "y": 315.2304 },
+        "size": { "x": 200, "y": 630 }
+      }
+    }
+  }
+}

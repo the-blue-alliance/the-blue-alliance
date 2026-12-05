@@ -1,0 +1,88 @@
+[
+  {
+    "name": "District Championship FIRST Impact Award",
+    "award_type": 0,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc6328" },
+      { "awardee": null, "team_key": "frc195" },
+      { "awardee": null, "team_key": "frc4905" },
+      { "awardee": null, "team_key": "frc131" }
+    ]
+  },
+  {
+    "name": "District Championship Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1768" },
+      { "awardee": null, "team_key": "frc5687" },
+      { "awardee": null, "team_key": "frc9644" },
+      { "awardee": null, "team_key": "frc8724" }
+    ]
+  },
+  {
+    "name": "District Championship Rookie All Star Award",
+    "award_type": 10,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc11269" }]
+  },
+  {
+    "name": "District Championship Finalist",
+    "award_type": 2,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc6329" },
+      { "awardee": null, "team_key": "frc3467" },
+      { "awardee": null, "team_key": "frc6201" },
+      { "awardee": null, "team_key": "frc2648" }
+    ]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": "Kyle Herren", "team_key": "frc1071" },
+      { "awardee": "Michelle Leach", "team_key": "frc5112" }
+    ]
+  },
+  {
+    "name": "FIRST Leadership Award Finalist",
+    "award_type": 4,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": "Evelyn B", "team_key": "frc4905" },
+      { "awardee": "Parnitha K", "team_key": "frc190" },
+      { "awardee": "Everett H", "team_key": "frc172" },
+      { "awardee": "Auritro D", "team_key": "frc999" },
+      { "awardee": "Charlotte L", "team_key": "frc8626" },
+      { "awardee": "Abinayya A", "team_key": "frc2342" }
+    ]
+  },
+  {
+    "name": "Volunteer of the Year",
+    "award_type": 5,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": "Manisha Rajaghatta", "team_key": "frc1100" }
+    ]
+  },
+  {
+    "name": "District Championship Engineering Inspiration Award sponsored by SpaceX",
+    "award_type": 9,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc178" },
+      { "awardee": null, "team_key": "frc999" }
+    ]
+  }
+]

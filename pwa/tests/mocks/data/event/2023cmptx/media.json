@@ -1,0 +1,65 @@
+[
+  {
+    "type": "youtube",
+    "foreign_key": "2qAp6SRHdfI",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/2qAp6SRHdfI",
+    "direct_url": "https://img.youtube.com/vi/2qAp6SRHdfI/hqdefault.jpg",
+    "team_keys": []
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "KDVWk81Wd88",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/KDVWk81Wd88",
+    "direct_url": "https://img.youtube.com/vi/KDVWk81Wd88/hqdefault.jpg",
+    "team_keys": []
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "LIaTDmWD91U",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/LIaTDmWD91U",
+    "direct_url": "https://img.youtube.com/vi/LIaTDmWD91U/hqdefault.jpg",
+    "team_keys": []
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "j2KauOZiCgo",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/j2KauOZiCgo",
+    "direct_url": "https://img.youtube.com/vi/j2KauOZiCgo/hqdefault.jpg",
+    "team_keys": []
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "kIwmSh-8FpE",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/kIwmSh-8FpE",
+    "direct_url": "https://img.youtube.com/vi/kIwmSh-8FpE/hqdefault.jpg",
+    "team_keys": []
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "m_hcYoAFRYg",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/m_hcYoAFRYg",
+    "direct_url": "https://img.youtube.com/vi/m_hcYoAFRYg/hqdefault.jpg",
+    "team_keys": []
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "y8hnb_sqUiI",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/y8hnb_sqUiI",
+    "direct_url": "https://img.youtube.com/vi/y8hnb_sqUiI/hqdefault.jpg",
+    "team_keys": []
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "FIRST Impact Award",
+    "award_type": 0,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [{ "awardee": null, "team_key": "frc321" }]
+  },
+  {
+    "name": "Championship Winner",
+    "award_type": 1,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc4414" },
+      { "awardee": null, "team_key": "frc4096" },
+      { "awardee": null, "team_key": "frc2609" }
+    ]
+  },
+  {
+    "name": "Championship Finalist",
+    "award_type": 2,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc5460" },
+      { "awardee": null, "team_key": "frc125" },
+      { "awardee": null, "team_key": "frc870" },
+      { "awardee": null, "team_key": "frc2590" }
+    ]
+  },
+  {
+    "name": "Woodie Flowers Award",
+    "award_type": 3,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [{ "awardee": "Mark Buckner", "team_key": "frc4265" }]
+  },
+  {
+    "name": "FIRST Dean's List Award",
+    "award_type": 4,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [
+      { "awardee": "Abigail Lafon", "team_key": "frc401" },
+      { "awardee": "Ana-Lois Davis", "team_key": "frc176" },
+      { "awardee": "Audrey Smith", "team_key": "frc1296" },
+      { "awardee": "Brianna Adewinmbi", "team_key": "frc687" },
+      { "awardee": "Bruno Ósio Jerônimo", "team_key": "frc1772" },
+      { "awardee": "Elise Rina", "team_key": "frc6473" },
+      { "awardee": "Ian Frankel", "team_key": "frc3926" },
+      { "awardee": "Joveline Alice F. Alvarez", "team_key": "frc2465" },
+      { "awardee": "Sanjith Udupa", "team_key": "frc503" },
+      { "awardee": "Shaan Merchant", "team_key": "frc2638" }
+    ]
+  },
+  {
+    "name": "Volunteer of the Year",
+    "award_type": 5,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [{ "awardee": "Ali Marinari", "team_key": null }]
+  },
+  {
+    "name": "Founder's Award",
+    "award_type": 6,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [{ "awardee": "Don Bossi", "team_key": null }]
+  },
+  {
+    "name": "FIRST Impact Award Finalist",
+    "award_type": 69,
+    "year": 2023,
+    "event_key": "2023cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc118" },
+      { "awardee": null, "team_key": "frc321" },
+      { "awardee": null, "team_key": "frc3284" },
+      { "awardee": null, "team_key": "frc5665" },
+      { "awardee": null, "team_key": "frc5985" },
+      { "awardee": null, "team_key": "frc6865" }
+    ]
+  }
+]

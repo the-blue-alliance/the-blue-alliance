@@ -1,0 +1,1491 @@
+{
+  "frc10590": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 40,
+        "team_key": "frc10590",
+        "record": { "wins": 2, "losses": 10, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1, 105.92, 25.83, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm77",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 10590 was <b>Rank 40/41</b> with a record of <b>2-10-0</b> in quals.",
+    "pit_location": "Y6"
+  },
+  "frc10659": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 35,
+        "team_key": "frc10659",
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.5, 125.25, 26.92, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm82",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 10659 was <b>Rank 35/41</b> with a record of <b>4-8-0</b> in quals.",
+    "pit_location": "Y3"
+  },
+  "frc10664": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 25,
+        "team_key": "frc10664",
+        "record": { "wins": 5, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.08, 190.92, 39, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm80",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 10664 was <b>Rank 25/41</b> with a record of <b>5-7-0</b> in quals.",
+    "pit_location": "Y4"
+  },
+  "frc10672": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 26,
+        "team_key": "frc10672",
+        "record": { "wins": 5, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2, 167, 32.83, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm77",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 10672 was <b>Rank 26/41</b> with a record of <b>5-7-0</b> in quals.",
+    "pit_location": "Y5"
+  },
+  "frc11361": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 33,
+        "team_key": "frc11361",
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.67, 126.08, 30.25, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm76",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 11361 was <b>Rank 33/41</b> with a record of <b>4-8-0</b> in quals.",
+    "pit_location": "Y7"
+  },
+  "frc11455": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 34,
+        "team_key": "frc11455",
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.5, 132.42, 28.75, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm82",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 11455 was <b>Rank 34/41</b> with a record of <b>4-8-0</b> in quals.",
+    "pit_location": "Y8"
+  },
+  "frc1189": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc1189",
+        "record": { "wins": 10, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4, 306.75, 61.58, 1.67, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 1189 was <b>Rank 2/41</b> with a record of <b>10-2-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>.",
+    "pit_location": "O4"
+  },
+  "frc123": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 18,
+        "team_key": "frc123",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.5, 206.33, 31.5, 17.92, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 123 was <b>Rank 18/41</b> with a record of <b>7-5-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>.",
+    "pit_location": "O2"
+  },
+  "frc1250": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 17,
+        "team_key": "frc1250",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.5, 233.42, 39.67, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf5m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 1250 was <b>Rank 17/41</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "O5"
+  },
+  "frc1481": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 15,
+        "team_key": "frc1481",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.58, 212.33, 42.67, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf4m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 1481 was <b>Rank 15/41</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "O6"
+  },
+  "frc2604": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 36,
+        "team_key": "frc2604",
+        "record": { "wins": 3, "losses": 9, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.42, 139.25, 28.25, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm78",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2604 was <b>Rank 36/41</b> with a record of <b>3-9-0</b> in quals.",
+    "pit_location": "O7"
+  },
+  "frc27": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc27",
+        "record": { "wins": 12, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.92, 499.17, 113.17, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 27 was <b>Rank 1/41</b> with a record of <b>12-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "O1"
+  },
+  "frc2832": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 27,
+        "team_key": "frc2832",
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.92, 189, 37.67, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf5m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 2832 was <b>Rank 27/41</b> with a record of <b>4-8-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "G1"
+  },
+  "frc3414": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 5,
+        "team_key": "frc3414",
+        "record": { "wins": 9, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.42, 252.92, 56.75, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 3414 was <b>Rank 5/41</b> with a record of <b>9-3-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>.",
+    "pit_location": "B8"
+  },
+  "frc3538": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 3,
+        "team_key": "frc3538",
+        "record": { "wins": 10, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.67, 343.92, 59.33, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 3538 was <b>Rank 3/41</b> with a record of <b>10-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "O8"
+  },
+  "frc4405": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 20,
+        "team_key": "frc4405",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.42, 191.33, 42.75, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 4405 was <b>Rank 20/41</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "B2"
+  },
+  "frc4768": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 19,
+        "team_key": "frc4768",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.5, 183, 38.92, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm80",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4768 was <b>Rank 19/41</b> with a record of <b>7-5-0</b> in quals.",
+    "pit_location": "B3"
+  },
+  "frc5050": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 22,
+        "team_key": "frc5050",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.25, 128.08, 24.33, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 5050 was <b>Rank 22/41</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>.",
+    "pit_location": "B4"
+  },
+  "frc5467": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 30,
+        "team_key": "frc5467",
+        "record": { "wins": 5, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 1,
+        "sort_orders": [1.92, 134.58, 32.58, 1.25, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm79",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5467 was <b>Rank 30/41</b> with a record of <b>5-6-0</b> in quals.",
+    "pit_location": "B5"
+  },
+  "frc5533": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 11,
+        "team_key": "frc5533",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.83, 249, 41.58, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 5533 was <b>Rank 11/41</b> with a record of <b>7-5-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>.",
+    "pit_location": "B6"
+  },
+  "frc5559": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 8,
+        "team_key": "frc5559",
+        "record": { "wins": 9, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.17, 202.33, 40.25, 1.25, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 5",
+      "number": 5,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf5m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 5</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 5559 was <b>Rank 8/41</b> with a record of <b>9-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "B7"
+  },
+  "frc5843": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 9,
+        "team_key": "frc5843",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.92, 228.42, 42, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 5843 was <b>Rank 9/41</b> with a record of <b>7-5-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "G2"
+  },
+  "frc5907": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 4,
+        "team_key": "frc5907",
+        "record": { "wins": 9, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.42, 255.33, 51.67, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 5907 was <b>Rank 4/41</b> with a record of <b>9-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>.",
+    "pit_location": "G3"
+  },
+  "frc6099": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 38,
+        "team_key": "frc6099",
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.42, 130.33, 22.08, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm79",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6099 was <b>Rank 38/41</b> with a record of <b>4-8-0</b> in quals.",
+    "pit_location": "G4"
+  },
+  "frc6152": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 7,
+        "team_key": "frc6152",
+        "record": { "wins": 8, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.17, 287.5, 54.25, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 6152 was <b>Rank 7/41</b> with a record of <b>8-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>.",
+    "pit_location": "G5"
+  },
+  "frc6861": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 13,
+        "team_key": "frc6861",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.67, 217, 25.75, 0.83, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 6861 was <b>Rank 13/41</b> with a record of <b>7-5-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "G6"
+  },
+  "frc6914": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 24,
+        "team_key": "frc6914",
+        "record": { "wins": 5, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.08, 196.67, 28.17, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 6914 was <b>Rank 24/41</b> with a record of <b>5-7-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>.",
+    "pit_location": "G7"
+  },
+  "frc7145": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 29,
+        "team_key": "frc7145",
+        "record": { "wins": 5, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.92, 162.83, 36.92, 1.25, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm79",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7145 was <b>Rank 29/41</b> with a record of <b>5-7-0</b> in quals.",
+    "pit_location": "G8"
+  },
+  "frc7147": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 12,
+        "team_key": "frc7147",
+        "record": { "wins": 8, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.83, 192.08, 42.5, 2.92, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 7147 was <b>Rank 12/41</b> with a record of <b>8-4-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "G9"
+  },
+  "frc7174": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 6,
+        "team_key": "frc7174",
+        "record": { "wins": 9, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.25, 256.25, 52.92, 1.25, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 7174 was <b>Rank 6/41</b> with a record of <b>9-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "P1"
+  },
+  "frc7553": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 14,
+        "team_key": "frc7553",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.67, 174.33, 25.08, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 8",
+      "number": 8,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 8</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 7553 was <b>Rank 14/41</b> with a record of <b>7-5-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 8</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "P2"
+  },
+  "frc8115": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 28,
+        "team_key": "frc8115",
+        "record": { "wins": 5, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.92, 168.67, 38.5, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 8115 was <b>Rank 28/41</b> with a record of <b>5-7-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "P3"
+  },
+  "frc8297": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 16,
+        "team_key": "frc8297",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.58, 179.67, 35, 0.83, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm82",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8297 was <b>Rank 16/41</b> with a record of <b>7-5-0</b> in quals.",
+    "pit_location": "P4"
+  },
+  "frc830": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 31,
+        "team_key": "frc830",
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.75, 149.08, 33.17, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 830 was <b>Rank 31/41</b> with a record of <b>4-8-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>.",
+    "pit_location": "O3"
+  },
+  "frc8426": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 21,
+        "team_key": "frc8426",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.42, 169, 37.67, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 8426 was <b>Rank 21/41</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "P5"
+  },
+  "frc8427": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 32,
+        "team_key": "frc8427",
+        "record": { "wins": 5, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.75, 121.58, 29.75, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm81",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8427 was <b>Rank 32/41</b> with a record of <b>5-7-0</b> in quals.",
+    "pit_location": "P6"
+  },
+  "frc8623": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 41,
+        "team_key": "frc8623",
+        "record": { "wins": 1, "losses": 11, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [0.92, 103.83, 25.58, 2.08, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm77",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8623 was <b>Rank 41/41</b> with a record of <b>1-11-0</b> in quals.",
+    "pit_location": "P7"
+  },
+  "frc9205": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 39,
+        "team_key": "frc9205",
+        "record": { "wins": 2, "losses": 10, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.17, 145.92, 34.08, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm78",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9205 was <b>Rank 39/41</b> with a record of <b>2-10-0</b> in quals.",
+    "pit_location": "P8"
+  },
+  "frc9572": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 10,
+        "team_key": "frc9572",
+        "record": { "wins": 7, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.83, 250.25, 59.25, 0.83, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 9572 was <b>Rank 10/41</b> with a record of <b>7-5-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "P9"
+  },
+  "frc9735": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 37,
+        "team_key": "frc9735",
+        "record": { "wins": 3, "losses": 9, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [1.42, 136.75, 30.33, 1.25, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026miliv_qm77",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 9735 was <b>Rank 37/41</b> with a record of <b>3-9-0</b> in quals.",
+    "pit_location": "Y1"
+  },
+  "frc9751": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 23,
+        "team_key": "frc9751",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.17, 159.67, 28.17, 0, 0, 0]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 3,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026miliv_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>3rd Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 9751 was <b>Rank 23/41</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>3rd Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>.",
+    "pit_location": "Y2"
+  }
+}

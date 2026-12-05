@@ -1,0 +1,613 @@
+{
+  "rankings": [
+    {
+      "qual_average": null,
+      "rank": 1,
+      "record": { "wins": 8, "losses": 1, "ties": 0 },
+      "sort_orders": [3.11, 3027, 866, 1280, 1100, 422],
+      "team_key": "frc254",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [28]
+    },
+    {
+      "qual_average": null,
+      "rank": 2,
+      "record": { "wins": 7, "losses": 2, "ties": 0 },
+      "sort_orders": [2.44, 2531, 414, 980, 850, 381],
+      "team_key": "frc971",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [22]
+    },
+    {
+      "qual_average": null,
+      "rank": 3,
+      "record": { "wins": 8, "losses": 1, "ties": 0 },
+      "sort_orders": [2.33, 2579, 474, 1340, 900, 44],
+      "team_key": "frc604",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [21]
+    },
+    {
+      "qual_average": null,
+      "rank": 4,
+      "record": { "wins": 8, "losses": 0, "ties": 1 },
+      "sort_orders": [2.11, 2655, 555, 1300, 1050, 0],
+      "team_key": "frc2473",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [19]
+    },
+    {
+      "qual_average": null,
+      "rank": 5,
+      "record": { "wins": 7, "losses": 2, "ties": 0 },
+      "sort_orders": [2, 2518, 406, 1160, 1050, 88],
+      "team_key": "frc100",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [18]
+    },
+    {
+      "qual_average": null,
+      "rank": 6,
+      "record": { "wins": 7, "losses": 2, "ties": 0 },
+      "sort_orders": [2, 2238, 295, 1040, 900, 83],
+      "team_key": "frc841",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [18]
+    },
+    {
+      "qual_average": null,
+      "rank": 7,
+      "record": { "wins": 7, "losses": 2, "ties": 0 },
+      "sort_orders": [1.88, 2455, 586, 1260, 850, 95],
+      "team_key": "frc114",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [17]
+    },
+    {
+      "qual_average": null,
+      "rank": 8,
+      "record": { "wins": 6, "losses": 2, "ties": 1 },
+      "sort_orders": [1.88, 2393, 343, 1180, 950, 43],
+      "team_key": "frc6418",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [17]
+    },
+    {
+      "qual_average": null,
+      "rank": 9,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.66, 2377, 381, 1160, 900, 67],
+      "team_key": "frc3482",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [15]
+    },
+    {
+      "qual_average": null,
+      "rank": 10,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.66, 2327, 422, 1260, 800, 2],
+      "team_key": "frc5924",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [15]
+    },
+    {
+      "qual_average": null,
+      "rank": 11,
+      "record": { "wins": 7, "losses": 2, "ties": 0 },
+      "sort_orders": [1.66, 2225, 365, 1080, 900, 0],
+      "team_key": "frc5677",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [15]
+    },
+    {
+      "qual_average": null,
+      "rank": 12,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.55, 2494, 434, 1260, 1050, 4],
+      "team_key": "frc5026",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [14]
+    },
+    {
+      "qual_average": null,
+      "rank": 13,
+      "record": { "wins": 7, "losses": 2, "ties": 0 },
+      "sort_orders": [1.55, 2385, 430, 1180, 1000, 20],
+      "team_key": "frc2035",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [14]
+    },
+    {
+      "qual_average": null,
+      "rank": 14,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.55, 2018, 605, 1060, 700, 98],
+      "team_key": "frc6665",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [14]
+    },
+    {
+      "qual_average": null,
+      "rank": 15,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.44, 2416, 467, 1100, 850, 46],
+      "team_key": "frc852",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [13]
+    },
+    {
+      "qual_average": null,
+      "rank": 16,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.33, 2462, 464, 1100, 1050, 57],
+      "team_key": "frc192",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 17,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.33, 2459, 432, 1100, 1000, 9],
+      "team_key": "frc668",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 18,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1.33, 2382, 452, 1260, 900, 42],
+      "team_key": "frc751",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 19,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1.33, 2343, 397, 1240, 900, 53],
+      "team_key": "frc8",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 20,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.33, 2250, 527, 1120, 900, 45],
+      "team_key": "frc4990",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 21,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.33, 2116, 387, 1080, 850, 26],
+      "team_key": "frc6036",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 22,
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "sort_orders": [1.33, 2110, 370, 1040, 850, 5],
+      "team_key": "frc4159",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 23,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.33, 2075, 433, 1080, 700, 105],
+      "team_key": "frc670",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [12]
+    },
+    {
+      "qual_average": null,
+      "rank": 24,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1.22, 2483, 523, 1200, 850, 43],
+      "team_key": "frc115",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [11]
+    },
+    {
+      "qual_average": null,
+      "rank": 25,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1.22, 2472, 435, 1260, 1000, 2],
+      "team_key": "frc581",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [11]
+    },
+    {
+      "qual_average": null,
+      "rank": 26,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.22, 2379, 613, 1160, 1000, 4],
+      "team_key": "frc1868",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [11]
+    },
+    {
+      "qual_average": null,
+      "rank": 27,
+      "record": { "wins": 5, "losses": 3, "ties": 1 },
+      "sort_orders": [1.22, 2248, 243, 1080, 950, 3],
+      "team_key": "frc4255",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [11]
+    },
+    {
+      "qual_average": null,
+      "rank": 28,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.22, 2145, 524, 1160, 800, 45],
+      "team_key": "frc766",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [11]
+    },
+    {
+      "qual_average": null,
+      "rank": 29,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1.11, 2400, 585, 1220, 950, 45],
+      "team_key": "frc2135",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 30,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.11, 2281, 431, 1100, 800, 1],
+      "team_key": "frc972",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 31,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.11, 2203, 368, 1040, 1000, 3],
+      "team_key": "frc2367",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 32,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1.11, 2118, 533, 1120, 750, 58],
+      "team_key": "frc5905",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 33,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.11, 2095, 305, 940, 850, 0],
+      "team_key": "frc4171",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 34,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.11, 2010, 240, 960, 850, 0],
+      "team_key": "frc1967",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 35,
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "sort_orders": [1.11, 1980, 245, 1040, 800, 0],
+      "team_key": "frc4186",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [10]
+    },
+    {
+      "qual_average": null,
+      "rank": 36,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1, 2250, 435, 1140, 850, 0],
+      "team_key": "frc4904",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [9]
+    },
+    {
+      "qual_average": null,
+      "rank": 37,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1, 2124, 527, 1120, 700, 44],
+      "team_key": "frc299",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [9]
+    },
+    {
+      "qual_average": null,
+      "rank": 38,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1, 2095, 430, 1020, 800, 0],
+      "team_key": "frc1280",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [9]
+    },
+    {
+      "qual_average": null,
+      "rank": 39,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [1, 2079, 344, 980, 800, 44],
+      "team_key": "frc2813",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [9]
+    },
+    {
+      "qual_average": null,
+      "rank": 40,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [0.88, 1906, 370, 960, 800, 6],
+      "team_key": "frc256",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [8]
+    },
+    {
+      "qual_average": null,
+      "rank": 41,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.88, 1855, 345, 940, 700, 55],
+      "team_key": "frc5737",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [8]
+    },
+    {
+      "qual_average": null,
+      "rank": 42,
+      "record": { "wins": 4, "losses": 5, "ties": 0 },
+      "sort_orders": [0.88, 1739, 310, 1020, 550, 29],
+      "team_key": "frc6059",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [8]
+    },
+    {
+      "qual_average": null,
+      "rank": 43,
+      "record": { "wins": 3, "losses": 5, "ties": 0 },
+      "sort_orders": [0.88, 1607, 297, 840, 500, 92],
+      "team_key": "frc5773",
+      "matches_played": 9,
+      "dq": 1,
+      "extra_stats": [8]
+    },
+    {
+      "qual_average": null,
+      "rank": 44,
+      "record": { "wins": 3, "losses": 5, "ties": 1 },
+      "sort_orders": [0.77, 2228, 437, 1180, 850, 8],
+      "team_key": "frc846",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [7]
+    },
+    {
+      "qual_average": null,
+      "rank": 45,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.77, 2054, 461, 980, 800, 49],
+      "team_key": "frc1351",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [7]
+    },
+    {
+      "qual_average": null,
+      "rank": 46,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.77, 1973, 297, 1020, 800, 8],
+      "team_key": "frc2643",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [7]
+    },
+    {
+      "qual_average": null,
+      "rank": 47,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.77, 1871, 281, 1000, 650, 46],
+      "team_key": "frc5728",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [7]
+    },
+    {
+      "qual_average": null,
+      "rank": 48,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.66, 2010, 305, 980, 800, 5],
+      "team_key": "frc6619",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [6]
+    },
+    {
+      "qual_average": null,
+      "rank": 49,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.66, 1980, 315, 940, 850, 0],
+      "team_key": "frc6039",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [6]
+    },
+    {
+      "qual_average": null,
+      "rank": 50,
+      "record": { "wins": 3, "losses": 6, "ties": 0 },
+      "sort_orders": [0.66, 1968, 201, 940, 850, 8],
+      "team_key": "frc5171",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [6]
+    },
+    {
+      "qual_average": null,
+      "rank": 51,
+      "record": { "wins": 2, "losses": 7, "ties": 0 },
+      "sort_orders": [0.55, 2100, 427, 1060, 800, 50],
+      "team_key": "frc5104",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [5]
+    },
+    {
+      "qual_average": null,
+      "rank": 52,
+      "record": { "wins": 2, "losses": 6, "ties": 1 },
+      "sort_orders": [0.55, 2068, 298, 1060, 750, 3],
+      "team_key": "frc2468",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [5]
+    },
+    {
+      "qual_average": null,
+      "rank": 53,
+      "record": { "wins": 2, "losses": 6, "ties": 0 },
+      "sort_orders": [0.55, 1802, 365, 880, 650, 67],
+      "team_key": "frc6688",
+      "matches_played": 9,
+      "dq": 1,
+      "extra_stats": [5]
+    },
+    {
+      "qual_average": null,
+      "rank": 54,
+      "record": { "wins": 2, "losses": 7, "ties": 0 },
+      "sort_orders": [0.55, 1678, 320, 820, 650, 48],
+      "team_key": "frc2489",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [5]
+    },
+    {
+      "qual_average": null,
+      "rank": 55,
+      "record": { "wins": 2, "losses": 6, "ties": 1 },
+      "sort_orders": [0.55, 1616, 365, 920, 500, 1],
+      "team_key": "frc6410",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [5]
+    },
+    {
+      "qual_average": null,
+      "rank": 56,
+      "record": { "wins": 2, "losses": 7, "ties": 0 },
+      "sort_orders": [0.55, 1610, 290, 840, 550, 45],
+      "team_key": "frc6380",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [5]
+    },
+    {
+      "qual_average": null,
+      "rank": 57,
+      "record": { "wins": 2, "losses": 7, "ties": 0 },
+      "sort_orders": [0.44, 2005, 365, 960, 800, 0],
+      "team_key": "frc199",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [4]
+    },
+    {
+      "qual_average": null,
+      "rank": 58,
+      "record": { "wins": 2, "losses": 7, "ties": 0 },
+      "sort_orders": [0.44, 1759, 373, 960, 550, 4],
+      "team_key": "frc253",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [4]
+    },
+    {
+      "qual_average": null,
+      "rank": 59,
+      "record": { "wins": 1, "losses": 8, "ties": 0 },
+      "sort_orders": [0.33, 2029, 374, 1040, 800, 4],
+      "team_key": "frc5940",
+      "matches_played": 9,
+      "dq": 0,
+      "extra_stats": [3]
+    },
+    {
+      "qual_average": null,
+      "rank": 60,
+      "record": { "wins": 1, "losses": 7, "ties": 0 },
+      "sort_orders": [0.33, 1296, 146, 680, 400, 46],
+      "team_key": "frc5027",
+      "matches_played": 9,
+      "dq": 1,
+      "extra_stats": [3]
+    }
+  ],
+  "sort_order_info": [
+    { "name": "Ranking Score", "precision": 2 },
+    { "name": "Match Points", "precision": 0 },
+    { "name": "Auto", "precision": 0 },
+    { "name": "Rotor", "precision": 0 },
+    { "name": "Touchpad", "precision": 0 },
+    { "name": "Pressure", "precision": 0 }
+  ],
+  "extra_stats_info": [{ "name": "Total Ranking Points", "precision": 0 }]
+}

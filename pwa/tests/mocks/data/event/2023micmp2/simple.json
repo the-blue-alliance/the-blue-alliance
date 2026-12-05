@@ -1,0 +1,19 @@
+{
+  "key": "2023micmp2",
+  "name": "FIRST in Michigan State Championship presented by DTE Foundation - FORD Division",
+  "year": 2023,
+  "event_code": "micmp2",
+  "event_type": 5,
+  "district": {
+    "key": "2023fim",
+    "year": 2023,
+    "abbreviation": "fim",
+    "display_name": "FIRST in Michigan",
+    "official_advancement_counts": { "dcmp": 160, "cmp": 82 }
+  },
+  "start_date": "2023-04-06",
+  "end_date": "2023-04-08",
+  "city": "University Center",
+  "state_prov": "MI",
+  "country": "USA"
+}
