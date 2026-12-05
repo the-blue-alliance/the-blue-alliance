@@ -2,7 +2,12 @@ import { type NetworkFixture, defineNetworkFixture } from '@msw/playwright';
 import { test as base } from '@playwright/test';
 import { HttpResponse, http, passthrough } from 'msw';
 
-import { getSearchIndex, getSponsors } from '~/api/tba/read';
+import {
+  type ApiStatus,
+  getSearchIndex,
+  getSponsors,
+  getStatus,
+} from '~/api/tba/read';
 import {
   type SdkData,
   type SdkFn,
@@ -12,9 +17,10 @@ import {
   describeTbaRequest,
 } from '~/test/tbaRequest';
 
+import status from './mocks/data/status.json' with { type: 'json' };
 import { recordTbaResponses } from './mocks/record';
 
-type MockTba = <F extends SdkFn>(
+export type MockTba = <F extends SdkFn>(
   sdkFn: F,
   options: SdkOptions<F>,
   body: SdkData<F>,
@@ -74,6 +80,7 @@ export const test = base.extend<{
           http[method](`*/api/v3${path}`, () => HttpResponse.json(body)),
         );
       };
+      await mockTba(getStatus, {}, status as ApiStatus);
       await mockTba(getSponsors, {}, { sponsors: [] });
       await mockTba(getSearchIndex, {}, { teams: [], events: [] });
 

@@ -1,6 +1,7 @@
-import { expect, test } from '@playwright/test';
-
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+
+test.use({ tbaStrict: true });
 
 test.describe('/request/apiwrite', () => {
   test('prompts a signed-out user to sign in', async ({ page }) => {
