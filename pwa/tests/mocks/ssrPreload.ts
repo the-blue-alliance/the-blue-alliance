@@ -30,7 +30,7 @@ setupServer(
       .get(testId)
       ?.findLast((m) => m.method === request.method && m.path === path);
     if (mock) {
-      return Response.json(mock.body);
+      return Response.json(mock.body, { status: mock.status });
     }
     unmockedByTest.get(testId)?.push({ method: request.method, path });
     return passthrough();

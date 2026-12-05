@@ -2,3 +2,6 @@ old_py2/* linguist-documentation
 
 # Set the default behavior, in case people don't have core.autocrlf set
 *.sh text eol=lf
+
+# Recorded TBA API responses for the PWA Playwright tests
+pwa/tests/mocks/data/** linguist-generated=true

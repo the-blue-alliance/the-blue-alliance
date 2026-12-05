@@ -1,16 +1,10 @@
 import type { Page } from '@playwright/test';
 import { Temporal } from 'temporal-polyfill';
 
-import {
-  type Event,
-  type Sponsor,
-  getEventsByYear,
-  getSponsors,
-} from '~/api/tba/read';
+import { type Sponsor, getEventsByYear, getSponsors } from '~/api/tba/read';
 
 import { type MockTba, expect, test } from './fixtures';
 import { gotoHydrated, recordRequests } from './helpers';
-import events2027 from './mocks/data/events/2027.json' with { type: 'json' };
 
 test.use({ tbaStrict: true });
 
@@ -21,11 +15,7 @@ test.beforeEach(async ({ page, mockTba }) => {
     { path: { year: Temporal.Now.plainDateISO().year } },
     [],
   );
-  await mockTba(
-    getEventsByYear,
-    { path: { year: 2027 } },
-    events2027 as Event[],
-  );
+  await mockTba(getEventsByYear, { path: { year: 2027 } });
   await gotoHydrated(page, '/');
 });
 
