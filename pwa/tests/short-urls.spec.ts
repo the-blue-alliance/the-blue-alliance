@@ -1,4 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
+
+test.use({ tbaStrict: true });
 
 test.describe('short URLs', () => {
   [
@@ -8,9 +10,9 @@ test.describe('short URLs', () => {
     ['a district key', '/2024fim', '/district/fim/2024'],
   ].forEach(([name, path, expectedLocation]) => {
     test(`redirects ${name} permanently to ${expectedLocation}`, async ({
-      request,
+      page,
     }) => {
-      const response = await request.get(path, { maxRedirects: 0 });
+      const response = await page.request.get(path, { maxRedirects: 0 });
 
       expect(`${response.status()} ${response.headers()['location']}`).toBe(
         `301 ${expectedLocation}`,
@@ -19,9 +21,9 @@ test.describe('short URLs', () => {
   });
 
   test('returns not found for a key that is not a team, event or district', async ({
-    request,
+    page,
   }) => {
-    const response = await request.get('/notaroute', { maxRedirects: 0 });
+    const response = await page.request.get('/notaroute', { maxRedirects: 0 });
 
     expect(response.status()).toBe(404);
   });
@@ -38,8 +40,8 @@ test.describe('off-site redirects', () => {
       'https://www.amazon.com/s/ref=w_bl_sl_s_ap_web_7141123011?ie=UTF8&node=7141123011&field-brandtextbin=The+Blue+Alliance',
     ],
   ].forEach(([path, expectedLocation]) => {
-    test(`redirects ${path} to the external site`, async ({ request }) => {
-      const response = await request.get(path, { maxRedirects: 0 });
+    test(`redirects ${path} to the external site`, async ({ page }) => {
+      const response = await page.request.get(path, { maxRedirects: 0 });
 
       expect(`${response.status()} ${response.headers()['location']}`).toBe(
         `302 ${expectedLocation}`,

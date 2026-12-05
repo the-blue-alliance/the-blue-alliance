@@ -1,4 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
+
+test.use({ tbaStrict: true });
 
 test.beforeEach(async ({ page }) => {
   await page.goto('/brand');
