@@ -1,0 +1,98 @@
+[
+  {
+    "declines": [],
+    "picks": ["frc254", "frc1678", "frc5027"],
+    "status": {
+      "playoff_type": 3,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": null,
+      "playoff_average": 224.14285714285714
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc2085", "frc971", "frc649"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": null,
+      "playoff_average": 167.14285714285714
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc368", "frc846", "frc5026"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 133.6
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc670", "frc1280", "frc766"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 109.6
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc581", "frc1351", "frc1072"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 76
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc2643", "frc115", "frc2144"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 80
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc114", "frc1868", "frc192"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 74
+    }
+  },
+  {
+    "declines": [],
+    "picks": ["frc4255", "frc3482", "frc668"],
+    "status": {
+      "playoff_type": 3,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 72
+    }
+  }
+]

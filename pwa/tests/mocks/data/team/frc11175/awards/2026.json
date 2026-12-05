@@ -1,0 +1,13 @@
+[
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026vtbur",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc195" },
+      { "awardee": null, "team_key": "frc5687" },
+      { "awardee": null, "team_key": "frc11175" }
+    ]
+  }
+]

@@ -1,0 +1,6392 @@
+[
+  {
+    "rank": 1,
+    "team_key": "frc1768",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 59,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 66,
+        "elim_points": 90,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 219,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 30,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 381
+  },
+  {
+    "rank": 2,
+    "team_key": "frc5687",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 72,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 90,
+        "alliance_points": 48,
+        "award_points": 0,
+        "total": 201,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 30,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 376
+  },
+  {
+    "rank": 3,
+    "team_key": "frc3467",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 90,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 216,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 0,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 362
+  },
+  {
+    "rank": 4,
+    "team_key": "frc6329",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 71,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 63,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 66,
+        "elim_points": 90,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 219,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 0,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 353
+  },
+  {
+    "rank": 5,
+    "team_key": "frc6328",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 71,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 10,
+        "total": 78,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 60,
+        "elim_points": 60,
+        "alliance_points": 42,
+        "award_points": 0,
+        "total": 162,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 341
+  },
+  {
+    "rank": 6,
+    "team_key": "frc195",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 70,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 10,
+        "total": 75,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 60,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 156,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 331
+  },
+  {
+    "rank": 7,
+    "team_key": "frc125",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 63,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 60,
+        "alliance_points": 45,
+        "award_points": 15,
+        "total": 183,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 319
+  },
+  {
+    "rank": 8,
+    "team_key": "frc5000",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 53,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 57,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 39,
+        "alliance_points": 42,
+        "award_points": 15,
+        "total": 147,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 257
+  },
+  {
+    "rank": 9,
+    "team_key": "frc88",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 60,
+        "alliance_points": 42,
+        "award_points": 0,
+        "total": 159,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 256
+  },
+  {
+    "rank": 10,
+    "team_key": "frc2877",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 10,
+        "total": 38,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 8,
+        "total": 74,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 39,
+        "alliance_points": 36,
+        "award_points": 15,
+        "total": 141,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 253
+  },
+  {
+    "rank": 11,
+    "team_key": "frc176",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 72,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 45,
+        "award_points": 15,
+        "total": 105,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 250
+  },
+  {
+    "rank": 12,
+    "team_key": "frc190",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 8,
+        "total": 62,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 10,
+        "total": 74,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 21,
+        "alliance_points": 27,
+        "award_points": 15,
+        "total": 111,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 247
+  },
+  {
+    "rank": 13,
+    "team_key": "frc238",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 60,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 0,
+        "alliance_points": 33,
+        "award_points": 15,
+        "total": 102,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 235
+  },
+  {
+    "rank": 14,
+    "team_key": "frc133",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 60,
+        "elim_points": 39,
+        "alliance_points": 42,
+        "award_points": 0,
+        "total": 141,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 232
+  },
+  {
+    "rank": 15,
+    "team_key": "frc7407",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 60,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 0,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 108,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 226
+  },
+  {
+    "rank": 16,
+    "team_key": "frc5813",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 72,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 21,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 111,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 220
+  },
+  {
+    "rank": 17,
+    "team_key": "frc1922",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 49,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 39,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 129,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 219
+  },
+  {
+    "rank": 18,
+    "team_key": "frc2067",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 60,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 72,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 0,
+        "total": 81,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 213
+  },
+  {
+    "rank": 19,
+    "team_key": "frc4909",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 71,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 0,
+        "total": 75,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 207
+  },
+  {
+    "rank": 20,
+    "team_key": "frc2713",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 8,
+        "total": 59,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 21,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 114,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 207
+  },
+  {
+    "rank": 21,
+    "team_key": "frc1073",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 15,
+        "total": 111,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 205
+  },
+  {
+    "rank": 22,
+    "team_key": "frc9644",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 72,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 111,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 30,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 202
+  },
+  {
+    "rank": 23,
+    "team_key": "frc1699",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 20,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 53,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 0,
+        "total": 96,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 200
+  },
+  {
+    "rank": 24,
+    "team_key": "frc10254",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 56,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 24,
+        "award_points": 15,
+        "total": 87,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 199
+  },
+  {
+    "rank": 25,
+    "team_key": "frc131",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 10,
+        "total": 50,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 0,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 87,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 198
+  },
+  {
+    "rank": 26,
+    "team_key": "frc166",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 8,
+        "total": 54,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 49,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 0,
+        "total": 90,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 193
+  },
+  {
+    "rank": 27,
+    "team_key": "frc1058",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 40,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 70,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 81,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 191
+  },
+  {
+    "rank": 28,
+    "team_key": "frc236",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 46,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 39,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 93,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 190
+  },
+  {
+    "rank": 29,
+    "team_key": "frc2370",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 10,
+        "total": 57,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 72,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 190
+  },
+  {
+    "rank": 30,
+    "team_key": "frc6324",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 50,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 0,
+        "total": 78,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 189
+  },
+  {
+    "rank": 31,
+    "team_key": "frc1153",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 43,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 33,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 39,
+        "alliance_points": 15,
+        "award_points": 15,
+        "total": 105,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 181
+  },
+  {
+    "rank": 32,
+    "team_key": "frc95",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 21,
+        "alliance_points": 24,
+        "award_points": 0,
+        "total": 78,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 176
+  },
+  {
+    "rank": 33,
+    "team_key": "frc6201",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 7,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 72,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 111,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 0,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 175
+  },
+  {
+    "rank": 34,
+    "team_key": "frc571",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 0,
+        "total": 72,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 175
+  },
+  {
+    "rank": 35,
+    "team_key": "frc8046",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 10,
+        "total": 52,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 52,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 21,
+        "award_points": 0,
+        "total": 69,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 173
+  },
+  {
+    "rank": 36,
+    "team_key": "frc319",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 21,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 96,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 168
+  },
+  {
+    "rank": 37,
+    "team_key": "frc1729",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 26,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 60,
+        "alliance_points": 6,
+        "award_points": 15,
+        "total": 105,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 160
+  },
+  {
+    "rank": 38,
+    "team_key": "frc177",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 53,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 78,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 154
+  },
+  {
+    "rank": 39,
+    "team_key": "frc1071",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 60,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 96,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 153
+  },
+  {
+    "rank": 40,
+    "team_key": "frc5962",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 13,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 38,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 15,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 15,
+        "total": 96,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 149
+  },
+  {
+    "rank": 41,
+    "team_key": "frc8013",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 44,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 18,
+        "award_points": 0,
+        "total": 63,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 147
+  },
+  {
+    "rank": 42,
+    "team_key": "frc2079",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 10,
+        "total": 38,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 21,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 72,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 146
+  },
+  {
+    "rank": 43,
+    "team_key": "frc8724",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 39,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 21,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 66,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 140
+  },
+  {
+    "rank": 44,
+    "team_key": "frc178",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 8,
+        "total": 44,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 133
+  },
+  {
+    "rank": 45,
+    "team_key": "frc175",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 5,
+        "total": 25,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 21,
+        "award_points": 15,
+        "total": 78,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 133
+  },
+  {
+    "rank": 46,
+    "team_key": "frc230",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 45,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 132
+  },
+  {
+    "rank": 47,
+    "team_key": "frc8709",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 39,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 75,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 130
+  },
+  {
+    "rank": 48,
+    "team_key": "frc5422",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 13,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 44,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 54,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 124
+  },
+  {
+    "rank": 49,
+    "team_key": "frc7127",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 123
+  },
+  {
+    "rank": 50,
+    "team_key": "frc78",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 18,
+        "award_points": 0,
+        "total": 54,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 123
+  },
+  {
+    "rank": 51,
+    "team_key": "frc172",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 51,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 122
+  },
+  {
+    "rank": 52,
+    "team_key": "frc839",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 33,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 48,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 122
+  },
+  {
+    "rank": 53,
+    "team_key": "frc4905",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 10,
+        "total": 28,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 30,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 121
+  },
+  {
+    "rank": 54,
+    "team_key": "frc5112",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 32,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 60,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 120
+  },
+  {
+    "rank": 55,
+    "team_key": "frc2648",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 21,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 63,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 118
+  },
+  {
+    "rank": 56,
+    "team_key": "frc9710",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 49,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 115
+  },
+  {
+    "rank": 57,
+    "team_key": "frc10063",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 4,
+        "alliance_points": 3,
+        "award_points": 8,
+        "total": 27,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 115
+  },
+  {
+    "rank": 58,
+    "team_key": "frc1512",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 25,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 35,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 54,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 115
+  },
+  {
+    "rank": 59,
+    "team_key": "frc2170",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 8,
+        "total": 32,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 10,
+        "total": 36,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 110
+  },
+  {
+    "rank": 60,
+    "team_key": "frc2423",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 110
+  },
+  {
+    "rank": 61,
+    "team_key": "frc228",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 41,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 45,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 108
+  },
+  {
+    "rank": 62,
+    "team_key": "frc10973",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 8,
+        "total": 28,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 107
+  },
+  {
+    "rank": 63,
+    "team_key": "frc509",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 8,
+        "total": 28,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 48,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 105
+  },
+  {
+    "rank": 64,
+    "team_key": "frc8085",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 43,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 105
+  },
+  {
+    "rank": 65,
+    "team_key": "frc1119",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 42,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 104
+  },
+  {
+    "rank": 66,
+    "team_key": "frc1100",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 104
+  },
+  {
+    "rank": 67,
+    "team_key": "frc348",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 20,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 37,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 102
+  },
+  {
+    "rank": 68,
+    "team_key": "frc11483",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 8,
+        "total": 38,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 102
+  },
+  {
+    "rank": 69,
+    "team_key": "frc173",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 10,
+        "total": 28,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 100
+  },
+  {
+    "rank": 70,
+    "team_key": "frc7674",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 32,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 100
+  },
+  {
+    "rank": 71,
+    "team_key": "frc558",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 36,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 98
+  },
+  {
+    "rank": 72,
+    "team_key": "frc3566",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 43,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 97
+  },
+  {
+    "rank": 73,
+    "team_key": "frc3323",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 13,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 97
+  },
+  {
+    "rank": 74,
+    "team_key": "frc11131",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 95
+  },
+  {
+    "rank": 75,
+    "team_key": "frc11175",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 30,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 44,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 94
+  },
+  {
+    "rank": 76,
+    "team_key": "frc3654",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 42,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 93
+  },
+  {
+    "rank": 77,
+    "team_key": "frc4761",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 32,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 89
+  },
+  {
+    "rank": 78,
+    "team_key": "frc7153",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 26,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 87
+  },
+  {
+    "rank": 79,
+    "team_key": "frc1735",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 14,
+        "alliance_points": 2,
+        "award_points": 5,
+        "total": 25,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 87
+  },
+  {
+    "rank": 80,
+    "team_key": "frc3146",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 86
+  },
+  {
+    "rank": 81,
+    "team_key": "frc4311",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 86
+  },
+  {
+    "rank": 82,
+    "team_key": "frc3623",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 83
+  },
+  {
+    "rank": 83,
+    "team_key": "frc58",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 83
+  },
+  {
+    "rank": 84,
+    "team_key": "frc3182",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 24,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 33,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 80
+  },
+  {
+    "rank": 85,
+    "team_key": "frc2876",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 20,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 79
+  },
+  {
+    "rank": 86,
+    "team_key": "frc151",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 17,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 79
+  },
+  {
+    "rank": 87,
+    "team_key": "frc10910",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 14,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 79
+  },
+  {
+    "rank": 88,
+    "team_key": "frc4041",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 44,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 77
+  },
+  {
+    "rank": 89,
+    "team_key": "frc3597",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 76
+  },
+  {
+    "rank": 90,
+    "team_key": "frc155",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 35,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 76
+  },
+  {
+    "rank": 91,
+    "team_key": "frc8567",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 17,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 40,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 75
+  },
+  {
+    "rank": 92,
+    "team_key": "frc467",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 74
+  },
+  {
+    "rank": 93,
+    "team_key": "frc1991",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 73
+  },
+  {
+    "rank": 94,
+    "team_key": "frc8544",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 73
+  },
+  {
+    "rank": 95,
+    "team_key": "frc61",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 38,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 72
+  },
+  {
+    "rank": 96,
+    "team_key": "frc11269",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 22,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 13,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 69
+  },
+  {
+    "rank": 97,
+    "team_key": "frc8889",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 67
+  },
+  {
+    "rank": 98,
+    "team_key": "frc999",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 8,
+        "total": 26,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2026necmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 67
+  },
+  {
+    "rank": 99,
+    "team_key": "frc8708",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 20,
+        "alliance_points": 1,
+        "award_points": 8,
+        "total": 36,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 66
+  },
+  {
+    "rank": 100,
+    "team_key": "frc1350",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 14,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 10,
+        "total": 27,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026necmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 65
+  },
+  {
+    "rank": 101,
+    "team_key": "frc6153",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 64
+  },
+  {
+    "rank": 102,
+    "team_key": "frc4925",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 15,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 64
+  },
+  {
+    "rank": 103,
+    "team_key": "frc3958",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 42,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026necmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 62
+  },
+  {
+    "rank": 104,
+    "team_key": "frc4572",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 62
+  },
+  {
+    "rank": 105,
+    "team_key": "frc9055",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 37,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 60
+  },
+  {
+    "rank": 106,
+    "team_key": "frc429",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 7,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 57
+  },
+  {
+    "rank": 107,
+    "team_key": "frc4473",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 57
+  },
+  {
+    "rank": 108,
+    "team_key": "frc1307",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 55
+  },
+  {
+    "rank": 109,
+    "team_key": "frc11157",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 26,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 19,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 55
+  },
+  {
+    "rank": 110,
+    "team_key": "frc4564",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 7,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 53
+  },
+  {
+    "rank": 111,
+    "team_key": "frc69",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 13,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 22,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 51
+  },
+  {
+    "rank": 112,
+    "team_key": "frc1277",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 24,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 47
+  },
+  {
+    "rank": 113,
+    "team_key": "frc237",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 47
+  },
+  {
+    "rank": 114,
+    "team_key": "frc811",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 45
+  },
+  {
+    "rank": 115,
+    "team_key": "frc6333",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 45
+  },
+  {
+    "rank": 116,
+    "team_key": "frc11336",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 45
+  },
+  {
+    "rank": 117,
+    "team_key": "frc1757",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 118,
+    "team_key": "frc663",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 20,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 119,
+    "team_key": "frc501",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 120,
+    "team_key": "frc10245",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 121,
+    "team_key": "frc11409",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 8,
+        "total": 23,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 122,
+    "team_key": "frc157",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 43
+  },
+  {
+    "rank": 123,
+    "team_key": "frc7907",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 37,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 42
+  },
+  {
+    "rank": 124,
+    "team_key": "frc8626",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 14,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 42
+  },
+  {
+    "rank": 125,
+    "team_key": "frc6933",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 42
+  },
+  {
+    "rank": 126,
+    "team_key": "frc126",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 42
+  },
+  {
+    "rank": 127,
+    "team_key": "frc246",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 7,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 41
+  },
+  {
+    "rank": 128,
+    "team_key": "frc2342",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 41
+  },
+  {
+    "rank": 129,
+    "team_key": "frc2523",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 41
+  },
+  {
+    "rank": 130,
+    "team_key": "frc5902",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 131,
+    "team_key": "frc6731",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 132,
+    "team_key": "frc10592",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 133,
+    "team_key": "frc10133",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 18,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 134,
+    "team_key": "frc11464",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 18,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 135,
+    "team_key": "frc1740",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 39
+  },
+  {
+    "rank": 136,
+    "team_key": "frc10066",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 39
+  },
+  {
+    "rank": 137,
+    "team_key": "frc5735",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 25,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 39
+  },
+  {
+    "rank": 138,
+    "team_key": "frc3461",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 38
+  },
+  {
+    "rank": 139,
+    "team_key": "frc5459",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 38
+  },
+  {
+    "rank": 140,
+    "team_key": "frc6620",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 141,
+    "team_key": "frc5347",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 142,
+    "team_key": "frc10393",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 143,
+    "team_key": "frc9096",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 36
+  },
+  {
+    "rank": 144,
+    "team_key": "frc181",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 36
+  },
+  {
+    "rank": 145,
+    "team_key": "frc10912",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 17,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 36
+  },
+  {
+    "rank": 146,
+    "team_key": "frc2262",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 14,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 147,
+    "team_key": "frc138",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 148,
+    "team_key": "frc8410",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 19,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 16,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 149,
+    "team_key": "frc8023",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 34
+  },
+  {
+    "rank": 150,
+    "team_key": "frc2064",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 4,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 33
+  },
+  {
+    "rank": 151,
+    "team_key": "frc6346",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 33
+  },
+  {
+    "rank": 152,
+    "team_key": "frc7760",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 14,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 32
+  },
+  {
+    "rank": 153,
+    "team_key": "frc9101",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 31
+  },
+  {
+    "rank": 154,
+    "team_key": "frc1099",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 30
+  },
+  {
+    "rank": 155,
+    "team_key": "frc8421",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 30
+  },
+  {
+    "rank": 156,
+    "team_key": "frc4546",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 30
+  },
+  {
+    "rank": 157,
+    "team_key": "frc3464",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 29
+  },
+  {
+    "rank": 158,
+    "team_key": "frc11468",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 19,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 29
+  },
+  {
+    "rank": 159,
+    "team_key": "frc3205",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 160,
+    "team_key": "frc6367",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 161,
+    "team_key": "frc9729",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 162,
+    "team_key": "frc5142",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 163,
+    "team_key": "frc2084",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 18,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 164,
+    "team_key": "frc9443",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 12,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 5,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 165,
+    "team_key": "frc4176",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 25
+  },
+  {
+    "rank": 166,
+    "team_key": "frc7694",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 24
+  },
+  {
+    "rank": 167,
+    "team_key": "frc6895",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 15,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 24
+  },
+  {
+    "rank": 168,
+    "team_key": "frc9056",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 169,
+    "team_key": "frc4169",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026mabil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026marea",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 170,
+    "team_key": "frc3634",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 18,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 171,
+    "team_key": "frc10156",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 172,
+    "team_key": "frc4048",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 22
+  },
+  {
+    "rank": 173,
+    "team_key": "frc4034",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 22
+  },
+  {
+    "rank": 174,
+    "team_key": "frc2168",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 21
+  },
+  {
+    "rank": 175,
+    "team_key": "frc4628",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 21
+  },
+  {
+    "rank": 176,
+    "team_key": "frc10945",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 21
+  },
+  {
+    "rank": 177,
+    "team_key": "frc10937",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 21
+  },
+  {
+    "rank": 178,
+    "team_key": "frc2785",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 19
+  },
+  {
+    "rank": 179,
+    "team_key": "frc5491",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 12,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 19
+  },
+  {
+    "rank": 180,
+    "team_key": "frc716",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 181,
+    "team_key": "frc7314",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 182,
+    "team_key": "frc9193",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 183,
+    "team_key": "frc10138",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 184,
+    "team_key": "frc97",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 10,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 185,
+    "team_key": "frc10266",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 186,
+    "team_key": "frc1027",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026mawne",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 17
+  },
+  {
+    "rank": 187,
+    "team_key": "frc5494",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 16
+  },
+  {
+    "rank": 188,
+    "team_key": "frc6690",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 16
+  },
+  {
+    "rank": 189,
+    "team_key": "frc3719",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 16
+  },
+  {
+    "rank": 190,
+    "team_key": "frc1721",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 16
+  },
+  {
+    "rank": 191,
+    "team_key": "frc5856",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 15
+  },
+  {
+    "rank": 192,
+    "team_key": "frc1474",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026rikin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 11,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 15
+  },
+  {
+    "rank": 193,
+    "team_key": "frc5563",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 194,
+    "team_key": "frc1247",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026nhbed",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 195,
+    "team_key": "frc1761",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026marea",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026mabos",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 196,
+    "team_key": "frc10108",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026vtbur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 197,
+    "team_key": "frc5746",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026cthar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 13
+  },
+  {
+    "rank": 198,
+    "team_key": "frc2712",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026ctwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 13
+  },
+  {
+    "rank": 199,
+    "team_key": "frc6691",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026mefal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 13
+  },
+  {
+    "rank": 200,
+    "team_key": "frc6762",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026nhdur",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026mawor",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 9
+  }
+]

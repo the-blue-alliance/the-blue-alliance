@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Autonomous Award sponsored by Google.org",
+    "award_type": 71,
+    "year": 2026,
+    "event_key": "2026gal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1768" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2026,
+    "event_key": "2026mabil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4909" },
+      { "awardee": null, "team_key": "frc1768" },
+      { "awardee": null, "team_key": "frc1735" },
+      { "awardee": null, "team_key": "frc3182" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Littelfuse",
+    "award_type": 21,
+    "year": 2026,
+    "event_key": "2026mabil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1768" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026mawor",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc3467" },
+      { "awardee": null, "team_key": "frc1768" },
+      { "awardee": null, "team_key": "frc2262" },
+      { "awardee": null, "team_key": "frc8567" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by nVent",
+    "award_type": 29,
+    "year": 2026,
+    "event_key": "2026mawor",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1768" }]
+  },
+  {
+    "name": "District Championship Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026necmp1",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1768" },
+      { "awardee": null, "team_key": "frc5687" },
+      { "awardee": null, "team_key": "frc9644" },
+      { "awardee": null, "team_key": "frc8724" }
+    ]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2026,
+    "event_key": "2026necmp1",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1768" }]
+  },
+  {
+    "name": "District Championship Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026necmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1768" },
+      { "awardee": null, "team_key": "frc5687" },
+      { "awardee": null, "team_key": "frc9644" },
+      { "awardee": null, "team_key": "frc8724" }
+    ]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026rikin",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1768" },
+      { "awardee": null, "team_key": "frc5687" },
+      { "awardee": null, "team_key": "frc10063" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by nVent",
+    "award_type": 29,
+    "year": 2026,
+    "event_key": "2026rikin",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1768" }]
+  }
+]

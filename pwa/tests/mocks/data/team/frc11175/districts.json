@@ -1,0 +1,16 @@
+[
+  {
+    "key": "2026ne",
+    "year": 2026,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 32 }
+  },
+  {
+    "key": "2027ne",
+    "year": 2027,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  }
+]

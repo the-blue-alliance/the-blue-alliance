@@ -1,0 +1,75 @@
+[
+  {
+    "type": "avatar",
+    "foreign_key": "avatar_2026_frc3467",
+    "details": {
+      "base64Image": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAIAAAADnC86AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAUoSURBVFhH7ZZrTFRHFIDneXd5FASWNxpYgaIVWB5BFlYeNrBVa3UXrAgCuxWLoIgooXQLgkaRqAElAgutBYX6KlaotdqH2qAUf1BN1RijRaNJW1MpxtRUG9vcnnWvbW1IoIj2D19ubmbOPXPnnDNzzgwaZ5xx/h/CXsQ5aaTUQOvWs9JMIkmfAzWFVBRl0vMdnxaACbbIo6fhc91cn/RsTAmejPdW04GLQl8rO/Mevd7FxHNcvMCPbGcX2pn4QBB/EA7WsZiQR7aMCZPccUoCMs5CybFYziUhEOCNKnLp4Cku/iqIF7n4NYdINJRQ6fNT4u2KZkxD/l7QtLFKnFy88pcXRUQlIqSwShbOIoO9XLwr3OvltoJV9tQ42mMvb59VxZXmJnNCQnxKir66uqq//8rt27fy8/MkJYS8nFH/F1x8KOxfP0YeA2+bTHfuDPT0dK9bV5GamqJSqVxdFRER4fAoXBUYS4vqao9+OWuJ9ppFxEOBkyOeerH37dtz+HBXcHCw1P8HMplMaj0iKQyLg4LYx+9D5G8IsEz/GUqpnZ2dm5tbY2P96dPdMtlIl+6rbcySbD8L8G5ZO4KwY0KdnJz9/JRhYeGJiYl6vc5ozC4qWtXWvsvX11dSGgGQ098c5ZByfR3seAPLnEO0MSQsCHu7Yc4knX8B6Q/71gExZypMsLF1kMntOH8ikqNgoodlSpcJSC5HZMgCMz8e6+JRSiJaMBPp4iQhIGPo8e4ZAhdHNCcWL55FDHOIPoFETvlblY6wjhUvJlc62NndbGcZXbuEvGui7xhJfDiuyKG5OrJMR1ZmkMBJGCZInUnAynVvkrcyidIbbcwjlw+wHz9l0JgdQ94voyWZJC2JbMijC14mcSqsjcar08mBTVSXMJQtzSZ6o4td7eA7iimo9u1id4/z6508LZmsXEhudPGeD1lTKT3dzA5tZm2V9I8z/EiNZdEu7mWnmtlPxziorVhAjtez/o8YDC9II61raW0RhVmvHmTdO1l8+FATw7BFycQ4l2hC8UtKDL6CgZVL6eoMokvA6mAcE4wrlxJ9IlmmJznzyJLXyMxIS2Cr8ikIC14nU/0wxCbEH7+qwVV5dNMaCr8C1+FTupb4TxwurQWOXrCV2s8D2OuwAyOm4tkanD2XdG6lJ9rYlzvYiQ4OhktKT5KUlGQylSqV/tauVquNjdVAw93dfcWKAoXCPSoqKi8vPz09Q6mcbNUZDoxqVj06euHYEWW99UMkIFRKjSa2qalx9+5W6EJdu3nzmk43z8PDo7PzYGFhAec8Ojq6vLzs/PlzU6YEWUcNj4yjh7389kluOXTvCslhQzjt4+NjNjfA9AEB/mXlpoqKcqjeJSXFLS07s7IyPT09QcdgzDa+YbDqj5RAH2xni1anEVEU7n3LneWS3Ap4bGNjAwU1OzvLaDSYzY3gfW7u0u3ba+3t7ds/aFOr1aGhIXv2tksDRsGGHCLeFy5/zp3tJAkQFzejrm7b5s3VcFbK5XKVKrS2tsbBcYLBkNXcbF6+PB/MamjYERkZIQ0YHbeOcvE34fuTXKt5HHPsNF0d5+DoJHUBLCWDWh1t6WFsjfbogVwUH8gsl5tLXBwQrh3hhRnE58kjz9cThSiRh4vUHRsc7RHM9PsFywVj4DN+rJ4NdvP+T/iZFnZoC+3aQs+f4FDL/Lz+uhOMKUGTcM8xvvgVqez5euNL++HolVuyTpR/vHXsbjzDkjydNNeyUiPJmE9Ugc/C2XHGGWdYEPoTfRaCMqrHTl0AAAAASUVORK5CYII="
+    },
+    "preferred": false,
+    "view_url": "",
+    "direct_url": "",
+    "team_keys": ["frc3467"]
+  },
+  {
+    "type": "cd-thread",
+    "foreign_key": "508474",
+    "details": {
+      "thread_title": "3467 Windham Windup 2026 Build Blog",
+      "image_url": "https://www.chiefdelphi.com/uploads/default/optimized/4X/4/3/3/4331892237bd289bb7182bffd9e6e7b27deb2d55_2_1024x925.jpeg"
+    },
+    "preferred": false,
+    "view_url": "https://www.chiefdelphi.com/t/508474",
+    "direct_url": "https://www.chiefdelphi.com/t/508474",
+    "team_keys": ["frc3467"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "Eqr0wPf",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/Eqr0wPf",
+    "direct_url": "https://i.imgur.com/Eqr0wPf.jpeg",
+    "team_keys": ["frc3467"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "HwFkHKx",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/HwFkHKx",
+    "direct_url": "https://i.imgur.com/HwFkHKx.jpeg",
+    "team_keys": ["frc3467"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "XcW7PQO",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/XcW7PQO",
+    "direct_url": "https://i.imgur.com/XcW7PQO.jpeg",
+    "team_keys": ["frc3467"]
+  },
+  {
+    "type": "onshape",
+    "foreign_key": "7ef2c49c5bb48212a6b180ee/w/d8d5e96ccea2e7e9ddb671f1",
+    "details": {
+      "model_name": "2026 Build Blog Docs",
+      "model_description": null,
+      "model_image": "https://cad.onshape.com/api/thumbnails/d/7ef2c49c5bb48212a6b180ee/w/d8d5e96ccea2e7e9ddb671f1/s/300x300",
+      "model_created": "2025-11-21T17:04:54.606+00:00"
+    },
+    "preferred": false,
+    "view_url": "https://cad.onshape.com/documents/7ef2c49c5bb48212a6b180ee/w/d8d5e96ccea2e7e9ddb671f1",
+    "direct_url": "https://cad.onshape.com/api/thumbnails/d/7ef2c49c5bb48212a6b180ee/w/d8d5e96ccea2e7e9ddb671f1/s/600x340",
+    "team_keys": ["frc3467"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "XXEyiGw7u54",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/XXEyiGw7u54",
+    "direct_url": "https://img.youtube.com/vi/XXEyiGw7u54/hqdefault.jpg",
+    "team_keys": ["frc3467"]
+  }
+]

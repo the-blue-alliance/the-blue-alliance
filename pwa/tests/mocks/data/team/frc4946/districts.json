@@ -1,0 +1,79 @@
+[
+  {
+    "key": "2017ont",
+    "year": 2017,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 60, "cmp": 29 }
+  },
+  {
+    "key": "2018ont",
+    "year": 2018,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 80, "cmp": 29 }
+  },
+  {
+    "key": "2019ont",
+    "year": 2019,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 80, "cmp": 29 }
+  },
+  {
+    "key": "2020ont",
+    "year": 2020,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 80, "cmp": 27 }
+  },
+  {
+    "key": "2021ont",
+    "year": 2021,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2022ont",
+    "year": 2022,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 80, "cmp": 11 }
+  },
+  {
+    "key": "2023ont",
+    "year": 2023,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 80, "cmp": 23 }
+  },
+  {
+    "key": "2024ont",
+    "year": 2024,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 23 }
+  },
+  {
+    "key": "2025ont",
+    "year": 2025,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 22 }
+  },
+  {
+    "key": "2026ont",
+    "year": 2026,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 21 }
+  },
+  {
+    "key": "2027ont",
+    "year": 2027,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  }
+]

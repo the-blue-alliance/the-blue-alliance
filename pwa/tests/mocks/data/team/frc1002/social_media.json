@@ -1,0 +1,65 @@
+[
+  {
+    "type": "facebook-profile",
+    "foreign_key": "circuitrunners",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.facebook.com/circuitrunners",
+    "direct_url": "https://www.facebook.com/circuitrunners",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "github-profile",
+    "foreign_key": "circuitrunners",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/circuitrunners",
+    "direct_url": "https://github.com/circuitrunners",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "circuitrunners",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/circuitrunners",
+    "direct_url": "https://www.instagram.com/circuitrunners",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "circuitrunners1002",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/circuitrunners1002",
+    "direct_url": "https://www.instagram.com/circuitrunners1002",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "frc1002",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/frc1002",
+    "direct_url": "https://www.instagram.com/frc1002",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "twitter-profile",
+    "foreign_key": "circuitrunners",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://twitter.com/circuitrunners",
+    "direct_url": "https://twitter.com/circuitrunners",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "youtube-channel",
+    "foreign_key": "circuitrunners",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.youtube.com/circuitrunners",
+    "direct_url": "https://www.youtube.com/circuitrunners",
+    "team_keys": ["frc1002"]
+  }
+]

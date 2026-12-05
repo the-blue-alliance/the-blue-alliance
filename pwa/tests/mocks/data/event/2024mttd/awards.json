@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024mttd",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc1678" },
+      { "awardee": "", "team_key": "frc1323" },
+      { "awardee": "", "team_key": "frc254B" },
+      { "awardee": "", "team_key": "frc114" }
+    ]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024mttd",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc5940" },
+      { "awardee": "", "team_key": "frc4414" },
+      { "awardee": "", "team_key": "frc5817" },
+      { "awardee": "", "team_key": "frc2813" }
+    ]
+  }
+]

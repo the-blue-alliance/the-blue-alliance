@@ -1,0 +1,47 @@
+[
+  {
+    "type": "facebook-profile",
+    "foreign_key": "4946alphadogs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.facebook.com/4946alphadogs",
+    "direct_url": "https://www.facebook.com/4946alphadogs",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "github-profile",
+    "foreign_key": "frc4946",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/frc4946",
+    "direct_url": "https://github.com/frc4946",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "4946alphadogs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/4946alphadogs",
+    "direct_url": "https://www.instagram.com/4946alphadogs",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "twitter-profile",
+    "foreign_key": "4946alphadogs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://twitter.com/4946alphadogs",
+    "direct_url": "https://twitter.com/4946alphadogs",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "youtube-channel",
+    "foreign_key": "4946alphadogs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.youtube.com/4946alphadogs",
+    "direct_url": "https://www.youtube.com/4946alphadogs",
+    "team_keys": ["frc4946"]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "picks": ["frc3467", "frc5813", "frc501"],
+    "declines": [],
+    "status": {
+      "playoff_type": 4,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 7, "losses": 0, "ties": 0 },
+      "round_robin_rank": 1,
+      "advanced_to_round_robin_finals": true
+    }
+  },
+  { "picks": ["frc3467B", "frc1073", "frc1350"], "declines": [] },
+  {
+    "picks": ["frc2877", "frc6324", "frc3623"],
+    "declines": [],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 },
+      "round_robin_rank": 3,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "picks": ["frc1729", "frc131", "frc811"],
+    "declines": [],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 4, "ties": 0 },
+      "record": { "wins": 1, "losses": 4, "ties": 0 },
+      "round_robin_rank": 5,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "picks": ["frc238", "frc166", "frc1512"],
+    "declines": [],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 2, "losses": 3, "ties": 0 },
+      "record": { "wins": 2, "losses": 3, "ties": 0 },
+      "round_robin_rank": 4,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "picks": ["frc2423", "frc2342", "frc319"],
+    "declines": [],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 0, "losses": 5, "ties": 0 },
+      "record": { "wins": 0, "losses": 5, "ties": 0 },
+      "round_robin_rank": 6,
+      "advanced_to_round_robin_finals": false
+    }
+  }
+]

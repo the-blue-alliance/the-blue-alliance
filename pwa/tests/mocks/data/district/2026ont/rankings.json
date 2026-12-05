@@ -1,0 +1,4150 @@
+[
+  {
+    "rank": 1,
+    "team_key": "frc2056",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 10,
+        "total": 77,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 90,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 216,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 30,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 396
+  },
+  {
+    "rank": 2,
+    "team_key": "frc1114",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 72,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 66,
+        "elim_points": 90,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 219,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 30,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 394
+  },
+  {
+    "rank": 3,
+    "team_key": "frc7558",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 68,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 60,
+        "elim_points": 90,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 195,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 336
+  },
+  {
+    "rank": 4,
+    "team_key": "frc4946",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 8,
+        "total": 76,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 60,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 186,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 335
+  },
+  {
+    "rank": 5,
+    "team_key": "frc9785",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 71,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 66,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 60,
+        "elim_points": 90,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 195,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 332
+  },
+  {
+    "rank": 6,
+    "team_key": "frc1241",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 8,
+        "total": 73,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 49,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 66,
+        "elim_points": 60,
+        "alliance_points": 48,
+        "award_points": 0,
+        "total": 174,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 296
+  },
+  {
+    "rank": 7,
+    "team_key": "frc1325",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 63,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 10,
+        "total": 56,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 60,
+        "alliance_points": 45,
+        "award_points": 15,
+        "total": 177,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 296
+  },
+  {
+    "rank": 8,
+    "team_key": "frc4678",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 65,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 55,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 60,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 168,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 288
+  },
+  {
+    "rank": 9,
+    "team_key": "frc4476",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 10,
+        "total": 66,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 56,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 60,
+        "elim_points": 39,
+        "alliance_points": 42,
+        "award_points": 15,
+        "total": 156,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 278
+  },
+  {
+    "rank": 10,
+    "team_key": "frc5406",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 53,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 70,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 39,
+        "alliance_points": 42,
+        "award_points": 15,
+        "total": 150,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 273
+  },
+  {
+    "rank": 11,
+    "team_key": "frc7712",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 40,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 10,
+        "total": 31,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 90,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 135,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 30,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 236
+  },
+  {
+    "rank": 12,
+    "team_key": "frc610",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 63,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 0,
+        "alliance_points": 42,
+        "award_points": 15,
+        "total": 111,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 232
+  },
+  {
+    "rank": 13,
+    "team_key": "frc1360",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 10,
+        "total": 44,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 13,
+        "award_points": 8,
+        "total": 58,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 21,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 105,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 231
+  },
+  {
+    "rank": 14,
+    "team_key": "frc2702",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 47,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 66,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 0,
+        "alliance_points": 42,
+        "award_points": 0,
+        "total": 99,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 212
+  },
+  {
+    "rank": 15,
+    "team_key": "frc11270",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 8,
+        "total": 36,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 69,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 72,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 211
+  },
+  {
+    "rank": 16,
+    "team_key": "frc9098",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 40,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 41,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 39,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 129,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 210
+  },
+  {
+    "rank": 17,
+    "team_key": "frc10015",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 62,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 27,
+        "award_points": 15,
+        "total": 87,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 205
+  },
+  {
+    "rank": 18,
+    "team_key": "frc4039",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 63,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 15,
+        "total": 105,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 203
+  },
+  {
+    "rank": 19,
+    "team_key": "frc8884",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 15,
+        "total": 111,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 202
+  },
+  {
+    "rank": 20,
+    "team_key": "frc188",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 52,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 71,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 21,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 78,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 201
+  },
+  {
+    "rank": 21,
+    "team_key": "frc2200",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 20,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 81,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 200
+  },
+  {
+    "rank": 22,
+    "team_key": "frc3161",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 49,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 47,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 0,
+        "total": 96,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 192
+  },
+  {
+    "rank": 23,
+    "team_key": "frc4069",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 8,
+        "total": 43,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 50,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 15,
+        "total": 96,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 189
+  },
+  {
+    "rank": 24,
+    "team_key": "frc3683",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 48,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 42,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 15,
+        "total": 96,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 186
+  },
+  {
+    "rank": 25,
+    "team_key": "frc10554",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 39,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 123,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 185
+  },
+  {
+    "rank": 26,
+    "team_key": "frc7520",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 43,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 0,
+        "total": 90,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 184
+  },
+  {
+    "rank": 27,
+    "team_key": "frc4907",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 21,
+        "alliance_points": 33,
+        "award_points": 15,
+        "total": 117,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 183
+  },
+  {
+    "rank": 28,
+    "team_key": "frc8349",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 20,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 90,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 111,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 178
+  },
+  {
+    "rank": 29,
+    "team_key": "frc772",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 10,
+        "total": 34,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 60,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 90,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 30,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 178
+  },
+  {
+    "rank": 30,
+    "team_key": "frc4152",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 39,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 21,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 96,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 176
+  },
+  {
+    "rank": 31,
+    "team_key": "frc2935",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 84,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 173
+  },
+  {
+    "rank": 32,
+    "team_key": "frc5885",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 57,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 8,
+        "total": 36,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 0,
+        "total": 78,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 171
+  },
+  {
+    "rank": 33,
+    "team_key": "frc8089",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 25,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 33,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 21,
+        "alliance_points": 24,
+        "award_points": 15,
+        "total": 105,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 163
+  },
+  {
+    "rank": 34,
+    "team_key": "frc1305",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 38,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 0,
+        "total": 72,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 161
+  },
+  {
+    "rank": 35,
+    "team_key": "frc4920",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 0,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 90,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 157
+  },
+  {
+    "rank": 36,
+    "team_key": "frc3756",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 7,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 21,
+        "alliance_points": 18,
+        "award_points": 15,
+        "total": 84,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 149
+  },
+  {
+    "rank": 37,
+    "team_key": "frc1310",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 22,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 60,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 102,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 148
+  },
+  {
+    "rank": 38,
+    "team_key": "frc6978",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 37,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 39,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 84,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 146
+  },
+  {
+    "rank": 39,
+    "team_key": "frc7902",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 31,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 51,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 57,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 139
+  },
+  {
+    "rank": 40,
+    "team_key": "frc5409",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 43,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 21,
+        "award_points": 0,
+        "total": 66,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 139
+  },
+  {
+    "rank": 41,
+    "team_key": "frc5024",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 21,
+        "award_points": 0,
+        "total": 66,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 138
+  },
+  {
+    "rank": 42,
+    "team_key": "frc7200",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 24,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 8,
+        "total": 45,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 24,
+        "award_points": 0,
+        "total": 69,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 138
+  },
+  {
+    "rank": 43,
+    "team_key": "frc865",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 75,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 137
+  },
+  {
+    "rank": 44,
+    "team_key": "frc3739",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 35,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 44,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 15,
+        "total": 57,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 136
+  },
+  {
+    "rank": 45,
+    "team_key": "frc9562",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 39,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 87,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 129
+  },
+  {
+    "rank": 46,
+    "team_key": "frc5032",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 18,
+        "award_points": 0,
+        "total": 60,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 120
+  },
+  {
+    "rank": 47,
+    "team_key": "frc1229",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 5,
+        "total": 20,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 13,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 43,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 54,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 117
+  },
+  {
+    "rank": 48,
+    "team_key": "frc4308",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 8,
+        "total": 31,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 38,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 105
+  },
+  {
+    "rank": 49,
+    "team_key": "frc2609",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 105
+  },
+  {
+    "rank": 50,
+    "team_key": "frc4917",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 48,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 105
+  },
+  {
+    "rank": 51,
+    "team_key": "frc9575",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 30,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 43,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 104
+  },
+  {
+    "rank": 52,
+    "team_key": "frc781",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 104
+  },
+  {
+    "rank": 53,
+    "team_key": "frc2013",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 30,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 43,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 104
+  },
+  {
+    "rank": 54,
+    "team_key": "frc4976",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 104
+  },
+  {
+    "rank": 55,
+    "team_key": "frc919",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 33,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 102
+  },
+  {
+    "rank": 56,
+    "team_key": "frc9062",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 38,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 101
+  },
+  {
+    "rank": 57,
+    "team_key": "frc2386",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 100
+  },
+  {
+    "rank": 58,
+    "team_key": "frc11227",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 8,
+        "total": 24,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 100
+  },
+  {
+    "rank": 59,
+    "team_key": "frc7480",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 93
+  },
+  {
+    "rank": 60,
+    "team_key": "frc6632",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 20,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 45,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 93
+  },
+  {
+    "rank": 61,
+    "team_key": "frc3543",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 11,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 13,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 51,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 92
+  },
+  {
+    "rank": 62,
+    "team_key": "frc10611",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 91
+  },
+  {
+    "rank": 63,
+    "team_key": "frc1334",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 25,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 89
+  },
+  {
+    "rank": 64,
+    "team_key": "frc7476",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 88
+  },
+  {
+    "rank": 65,
+    "team_key": "frc5031",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 87
+  },
+  {
+    "rank": 66,
+    "team_key": "frc9569",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 48,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 87
+  },
+  {
+    "rank": 67,
+    "team_key": "frc5672",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 48,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 85
+  },
+  {
+    "rank": 68,
+    "team_key": "frc6865",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 10,
+        "total": 19,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 30,
+        "event_key": "2026oncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 84
+  },
+  {
+    "rank": 69,
+    "team_key": "frc4688",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 82
+  },
+  {
+    "rank": 70,
+    "team_key": "frc771",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 30,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 81
+  },
+  {
+    "rank": 71,
+    "team_key": "frc5036",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 79
+  },
+  {
+    "rank": 72,
+    "team_key": "frc10167",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 11,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 51,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 79
+  },
+  {
+    "rank": 73,
+    "team_key": "frc2708",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 78
+  },
+  {
+    "rank": 74,
+    "team_key": "frc10514",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 19,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 76
+  },
+  {
+    "rank": 75,
+    "team_key": "frc4951",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 76
+  },
+  {
+    "rank": 76,
+    "team_key": "frc9659",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 76
+  },
+  {
+    "rank": 77,
+    "team_key": "frc6875",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 32,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 73
+  },
+  {
+    "rank": 78,
+    "team_key": "frc2634",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 70
+  },
+  {
+    "rank": 79,
+    "team_key": "frc5689",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 7,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 69
+  },
+  {
+    "rank": 80,
+    "team_key": "frc9589",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 67
+  },
+  {
+    "rank": 81,
+    "team_key": "frc7659",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 15,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 67
+  },
+  {
+    "rank": 82,
+    "team_key": "frc5870",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 26,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 67
+  },
+  {
+    "rank": 83,
+    "team_key": "frc9580",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 65
+  },
+  {
+    "rank": 84,
+    "team_key": "frc2706",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 8,
+        "total": 22,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 65
+  },
+  {
+    "rank": 85,
+    "team_key": "frc7757",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 36,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 65
+  },
+  {
+    "rank": 86,
+    "team_key": "frc11428",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 19,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 65
+  },
+  {
+    "rank": 87,
+    "team_key": "frc5719",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 10,
+        "total": 32,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 63
+  },
+  {
+    "rank": 88,
+    "team_key": "frc9263",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 62
+  },
+  {
+    "rank": 89,
+    "team_key": "frc9262",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 61
+  },
+  {
+    "rank": 90,
+    "team_key": "frc5408",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 59
+  },
+  {
+    "rank": 91,
+    "team_key": "frc8789",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 16,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 42,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 58
+  },
+  {
+    "rank": 92,
+    "team_key": "frc6135",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 7,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2026onham",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 57
+  },
+  {
+    "rank": 93,
+    "team_key": "frc8729",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 57
+  },
+  {
+    "rank": 94,
+    "team_key": "frc2852",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 56
+  },
+  {
+    "rank": 95,
+    "team_key": "frc854",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 55
+  },
+  {
+    "rank": 96,
+    "team_key": "frc5596",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 55
+  },
+  {
+    "rank": 97,
+    "team_key": "frc11362",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 20,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 12,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 50
+  },
+  {
+    "rank": 98,
+    "team_key": "frc11002",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 12,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 49
+  },
+  {
+    "rank": 99,
+    "team_key": "frc6397",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 48
+  },
+  {
+    "rank": 100,
+    "team_key": "frc9782",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 12,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2026oncmp2",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 46
+  },
+  {
+    "rank": 101,
+    "team_key": "frc6110",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 43
+  },
+  {
+    "rank": 102,
+    "team_key": "frc6975",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 38
+  },
+  {
+    "rank": 103,
+    "team_key": "frc11215",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 14,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 104,
+    "team_key": "frc5912",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 105,
+    "team_key": "frc4617",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 22,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 33
+  },
+  {
+    "rank": 106,
+    "team_key": "frc6864",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 20,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 32
+  },
+  {
+    "rank": 107,
+    "team_key": "frc8081",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 32
+  },
+  {
+    "rank": 108,
+    "team_key": "frc6854",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2026onwel",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 31
+  },
+  {
+    "rank": 109,
+    "team_key": "frc8850",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 15,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2026onham",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 31
+  },
+  {
+    "rank": 110,
+    "team_key": "frc3560",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026oncmp1",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 111,
+    "team_key": "frc6725",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 10,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 112,
+    "team_key": "frc6859",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2026onnob",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 24
+  },
+  {
+    "rank": 113,
+    "team_key": "frc7603",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026onosh",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 24
+  },
+  {
+    "rank": 114,
+    "team_key": "frc4940",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 115,
+    "team_key": "frc4015",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026ontor",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 116,
+    "team_key": "frc7058",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 17
+  },
+  {
+    "rank": 117,
+    "team_key": "frc8764",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2026onwat",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 17
+  },
+  {
+    "rank": 118,
+    "team_key": "frc6162",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2026onham",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2026onwin",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 15
+  },
+  {
+    "rank": 119,
+    "team_key": "frc9592",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2026onbar",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 12
+  },
+  {
+    "rank": 120,
+    "team_key": "frc10924",
+    "event_points": [],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 10
+  }
+]

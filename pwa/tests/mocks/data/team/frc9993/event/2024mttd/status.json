@@ -1,0 +1,36 @@
+{
+  "qual": {
+    "status": "completed",
+    "ranking": {
+      "rank": 15,
+      "team_key": "frc254B",
+      "record": { "wins": 7, "losses": 3, "ties": 0 },
+      "qual_average": null,
+      "matches_played": 10,
+      "dq": 0,
+      "sort_orders": [1.6, 0, 55, 15.7, 3.8]
+    },
+    "num_teams": 48,
+    "sort_order_info": [
+      { "name": "Ranking Score", "precision": 2 },
+      { "name": "Avg Coop", "precision": 2 },
+      { "name": "Avg Match", "precision": 2 },
+      { "name": "Avg Auto", "precision": 2 },
+      { "name": "Avg Stage", "precision": 2 }
+    ]
+  },
+  "alliance": { "pick": 2, "name": "Alliance 1", "number": 1, "backup": null },
+  "playoff": {
+    "playoff_type": 10,
+    "status": "won",
+    "level": "f",
+    "double_elim_round": "Finals",
+    "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+    "record": { "wins": 5, "losses": 1, "ties": 0 }
+  },
+  "last_match_key": "2024mttd_f1m2",
+  "next_match_key": null,
+  "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 1</b>",
+  "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-1-0</b>",
+  "overall_status_str": "Team 254B was <b>Rank 15/48</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-1-0</b>."
+}

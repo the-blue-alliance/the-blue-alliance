@@ -1,0 +1,212 @@
+{
+  "2017gacmp": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": null,
+        "rank": 3,
+        "record": { "wins": 10, "losses": 2, "ties": 0 },
+        "sort_orders": [1.91, 3469, 597, 1700, 1500, 9],
+        "team_key": "frc1002",
+        "matches_played": 12,
+        "dq": 0
+      },
+      "num_teams": 45,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Match Points", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Rotor", "precision": 0 },
+        { "name": "Touchpad", "precision": 0 },
+        { "name": "Pressure", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 4, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2017gacmp_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>4-2-0</b>",
+    "overall_status_str": "Team 1002 was <b>Rank 3/45</b> with a record of <b>10-2-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 3</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>4-2-0</b>."
+  },
+  "2017gacol": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": null,
+        "rank": 7,
+        "record": { "wins": 8, "losses": 3, "ties": 1 },
+        "sort_orders": [1.41, 2218, 483, 1360, 650, 3],
+        "team_key": "frc1002",
+        "matches_played": 12,
+        "dq": 0
+      },
+      "num_teams": 37,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Match Points", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Rotor", "precision": 0 },
+        { "name": "Touchpad", "precision": 0 },
+        { "name": "Pressure", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 7",
+      "number": 7,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2017gacol_qf3m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 7</b>",
+    "playoff_status_str": "<b>Eliminated in the Quarterfinals</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 1002 was <b>Rank 7/37</b> with a record of <b>8-3-1</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 7</b>, and was eliminated in the <b>Quarterfinals</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "2017gagai": {
+    "qual": {
+      "status": "playing",
+      "ranking": {
+        "qual_average": null,
+        "rank": 5,
+        "record": { "wins": 7, "losses": 2, "ties": 1 },
+        "sort_orders": [1.5, 1502, 265, 980, 400, 2],
+        "team_key": "frc1002",
+        "matches_played": 10,
+        "dq": 0
+      },
+      "num_teams": 39,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Match Points", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Rotor", "precision": 0 },
+        { "name": "Touchpad", "precision": 0 },
+        { "name": "Pressure", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2017gagai_sf2m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Semifinals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 1002 is <b>Rank 5/39</b> with a record of <b>7-2-1</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Semifinals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "2017gagr": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": null,
+        "rank": 1,
+        "record": { "wins": 7, "losses": 2, "ties": 0 },
+        "sort_orders": [1.66, 2290, 485, 1240, 900, 5],
+        "team_key": "frc1002",
+        "matches_played": 9,
+        "dq": 0
+      },
+      "num_teams": 29,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Match Points", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Rotor", "precision": 0 },
+        { "name": "Touchpad", "precision": 0 },
+        { "name": "Pressure", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 2,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 4, "losses": 0, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2017gagr_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>4-0-0</b>",
+    "overall_status_str": "Team 1002 was <b>Rank 1/29</b> with a record of <b>7-2-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>4-0-0</b>."
+  },
+  "2017roe": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": null,
+        "rank": 14,
+        "record": { "wins": 6, "losses": 4, "ties": 0 },
+        "sort_orders": [1.8, 3045, 450, 1500, 1250, 10],
+        "team_key": "frc1002",
+        "matches_played": 10,
+        "dq": 0
+      },
+      "num_teams": 66,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Match Points", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Rotor", "precision": 0 },
+        { "name": "Touchpad", "precision": 0 },
+        { "name": "Pressure", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 0,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2017roe_sf2m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Semifinals</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 1002 was <b>Rank 14/66</b> with a record of <b>6-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Semifinals</b> with a playoff record of <b>3-2-0</b>."
+  }
+}

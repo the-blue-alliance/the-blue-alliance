@@ -1,0 +1,210 @@
+{
+  "2025cabe": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc254",
+        "record": { "wins": 9, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [5.89, 0.33, 162.78, 35.89, 17.11, 0]
+      },
+      "num_teams": 55,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Barge", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2025cabe_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 1/55</b> with a record of <b>9-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "F12"
+  },
+  "2025cada": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc254",
+        "record": { "wins": 10, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.83, 0.33, 147.75, 34.08, 18.33, 0]
+      },
+      "num_teams": 34,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Barge", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2025cada_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 2/34</b> with a record of <b>10-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "B1"
+  },
+  "2025cc": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc254",
+        "record": { "wins": 8, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [5.2, 0, 236.1, 52.9, 23.2]
+      },
+      "num_teams": 41,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Barge", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2025cc_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 1/41</b> with a record of <b>8-2-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "2025mil": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 4,
+        "team_key": "frc254",
+        "record": { "wins": 8, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [5.2, 0.7, 224.3, 51.1, 20.8, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Barge", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 5, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2025mil_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>5-3-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 4/75</b> with a record of <b>8-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>5-3-0</b>.",
+    "pit_location": "A2"
+  },
+  "2025mttd": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc254",
+        "record": { "wins": 7, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [5, 0, 202.77777, 48, 19.777779]
+      },
+      "num_teams": 48,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Barge", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 5, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2025mttd_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-2-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 2/48</b> with a record of <b>7-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-2-0</b>."
+  }
+}

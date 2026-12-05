@@ -1,0 +1,47 @@
+[
+  {
+    "type": "facebook-profile",
+    "foreign_key": "nashobarobotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.facebook.com/nashobarobotics",
+    "direct_url": "https://www.facebook.com/nashobarobotics",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "github-profile",
+    "foreign_key": "nashoba-robotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/nashoba-robotics",
+    "direct_url": "https://github.com/nashoba-robotics",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "nashobarobotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/nashobarobotics",
+    "direct_url": "https://www.instagram.com/nashobarobotics",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "twitter-profile",
+    "foreign_key": "frc1768",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://twitter.com/frc1768",
+    "direct_url": "https://twitter.com/frc1768",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "youtube-channel",
+    "foreign_key": "@nashobarobotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.youtube.com/@nashobarobotics",
+    "direct_url": "https://www.youtube.com/@nashobarobotics",
+    "team_keys": ["frc1768"]
+  }
+]

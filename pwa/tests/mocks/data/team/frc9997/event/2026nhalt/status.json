@@ -1,0 +1,35 @@
+{
+  "qual": {
+    "status": "completed",
+    "ranking": {
+      "rank": 7,
+      "team_key": "frc3467B",
+      "record": { "wins": 3, "losses": 2, "ties": 0 },
+      "qual_average": null,
+      "matches_played": 5,
+      "dq": 0,
+      "sort_orders": [3.4, 359.2, 87, 0, 0, 0]
+    },
+    "num_teams": 32,
+    "sort_order_info": [
+      { "name": "Ranking Score", "precision": 2 },
+      { "name": "Avg Match", "precision": 2 },
+      { "name": "Avg Auto Fuel", "precision": 2 },
+      { "name": "Avg Tower", "precision": 2 }
+    ]
+  },
+  "alliance": { "pick": 0, "name": "Alliance 5", "number": 5, "backup": null },
+  "playoff": {
+    "playoff_type": 10,
+    "status": "eliminated",
+    "level": "sf",
+    "double_elim_round": "Round 3",
+    "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+    "record": { "wins": 1, "losses": 2, "ties": 0 }
+  },
+  "last_match_key": "2026nhalt_sf9m1",
+  "next_match_key": null,
+  "alliance_status_str": "<b>Captain</b> of <b>Alliance 5</b>",
+  "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+  "overall_status_str": "Team 3467B was <b>Rank 7/32</b> with a record of <b>3-2-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 5</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+}

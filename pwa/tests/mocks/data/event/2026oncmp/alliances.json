@@ -1,0 +1,28 @@
+[
+  {
+    "picks": ["frc1114", "frc2056", "frc7712"],
+    "declines": [],
+    "name": "Science",
+    "status": {
+      "playoff_type": 9,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 2, "losses": 0, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc7558", "frc9785", "frc8349"],
+    "declines": [],
+    "name": "Technology",
+    "status": {
+      "playoff_type": 9,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  }
+]

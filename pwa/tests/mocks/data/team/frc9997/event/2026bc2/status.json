@@ -1,0 +1,40 @@
+{
+  "qual": {
+    "status": "completed",
+    "ranking": {
+      "rank": 15,
+      "team_key": "frc3467B",
+      "record": { "wins": 5, "losses": 4, "ties": 0 },
+      "qual_average": null,
+      "matches_played": 9,
+      "dq": 0,
+      "sort_orders": [2.89, 324.33, 48.89, 25.56, 0, 0]
+    },
+    "num_teams": 45,
+    "sort_order_info": [
+      { "name": "Ranking Score", "precision": 2 },
+      { "name": "Avg Match", "precision": 2 },
+      { "name": "Avg Auto Fuel", "precision": 2 },
+      { "name": "Avg Tower", "precision": 2 }
+    ]
+  },
+  "alliance": {
+    "pick": 0,
+    "name": "Alliance 11",
+    "number": 11,
+    "backup": null
+  },
+  "playoff": {
+    "playoff_type": 8,
+    "status": "won",
+    "level": "sf",
+    "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+    "record": { "wins": 2, "losses": 2, "ties": 0 },
+    "playoff_average": null
+  },
+  "last_match_key": "2026bc2_sf17m1",
+  "next_match_key": null,
+  "alliance_status_str": "<b>Captain</b> of <b>Alliance 11</b>",
+  "playoff_status_str": "<b>Won the Semifinals</b> with a playoff record of <b>2-2-0</b>",
+  "overall_status_str": "Team 3467B was <b>Rank 15/45</b> with a record of <b>5-4-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 11</b>, and <b>won the Semifinals</b> with a playoff record of <b>2-2-0</b>."
+}

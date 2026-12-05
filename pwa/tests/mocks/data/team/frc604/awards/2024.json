@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc4135" }
+    ]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024camb",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc2035" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024camb",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2024,
+    "event_key": "2024camb",
+    "recipient_list": [{ "awardee": "Eugene Fang", "team_key": "frc604" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3256" },
+      { "awardee": null, "team_key": "frc9470" }
+    ]
+  },
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024mil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc9483" },
+      { "awardee": null, "team_key": "frc1058" },
+      { "awardee": null, "team_key": "frc78" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024mil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024sunshow",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc604" },
+      { "awardee": "", "team_key": "frc1678" },
+      { "awardee": "", "team_key": "frc6238" },
+      { "awardee": "", "team_key": "frc696" }
+    ]
+  }
+]

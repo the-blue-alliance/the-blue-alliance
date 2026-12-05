@@ -1,0 +1,43 @@
+[
+  {
+    "type": "avatar",
+    "foreign_key": "avatar_2026_frc6324",
+    "details": {
+      "base64Image": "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"
+    },
+    "preferred": false,
+    "view_url": "",
+    "direct_url": "",
+    "team_keys": ["frc6324"]
+  },
+  {
+    "type": "cd-thread",
+    "foreign_key": "521844",
+    "details": {
+      "thread_title": "Team 6324 Presents: OSIRIS",
+      "image_url": "https://www.chiefdelphi.com/uploads/default/optimized/4X/b/f/4/bf46ad31d53c46ce62a858ac4157c4caf3a2eb7d_2_1024x682.jpeg"
+    },
+    "preferred": false,
+    "view_url": "https://www.chiefdelphi.com/t/521844",
+    "direct_url": "https://www.chiefdelphi.com/t/521844",
+    "team_keys": ["frc6324"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "ISXce2u",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/ISXce2u",
+    "direct_url": "https://i.imgur.com/ISXce2u.jpeg",
+    "team_keys": ["frc6324"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "eYZIPkb",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/eYZIPkb",
+    "direct_url": "https://i.imgur.com/eYZIPkb.jpeg",
+    "team_keys": ["frc6324"]
+  }
+]

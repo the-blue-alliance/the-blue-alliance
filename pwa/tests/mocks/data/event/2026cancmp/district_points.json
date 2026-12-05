@@ -1,0 +1,493 @@
+{
+  "points": {
+    "frc254": {
+      "qual_points": 66,
+      "elim_points": 90,
+      "alliance_points": 48,
+      "award_points": 15,
+      "total": 219
+    },
+    "frc9470": {
+      "qual_points": 66,
+      "elim_points": 60,
+      "alliance_points": 45,
+      "award_points": 0,
+      "total": 171
+    },
+    "frc1323": {
+      "qual_points": 63,
+      "elim_points": 90,
+      "alliance_points": 48,
+      "award_points": 0,
+      "total": 201
+    },
+    "frc6036": {
+      "qual_points": 60,
+      "elim_points": 21,
+      "alliance_points": 42,
+      "award_points": 15,
+      "total": 138
+    },
+    "frc3045": {
+      "qual_points": 60,
+      "elim_points": 0,
+      "alliance_points": 39,
+      "award_points": 0,
+      "total": 99
+    },
+    "frc1678": {
+      "qual_points": 57,
+      "elim_points": 60,
+      "alliance_points": 45,
+      "award_points": 30,
+      "total": 192
+    },
+    "frc972": {
+      "qual_points": 57,
+      "elim_points": 39,
+      "alliance_points": 36,
+      "award_points": 15,
+      "total": 147
+    },
+    "frc8": {
+      "qual_points": 54,
+      "elim_points": 0,
+      "alliance_points": 33,
+      "award_points": 0,
+      "total": 87
+    },
+    "frc581": {
+      "qual_points": 54,
+      "elim_points": 0,
+      "alliance_points": 39,
+      "award_points": 0,
+      "total": 93
+    },
+    "frc2813": {
+      "qual_points": 54,
+      "elim_points": 0,
+      "alliance_points": 30,
+      "award_points": 0,
+      "total": 84
+    },
+    "frc2073": {
+      "qual_points": 51,
+      "elim_points": 0,
+      "alliance_points": 27,
+      "award_points": 0,
+      "total": 78
+    },
+    "frc114": {
+      "qual_points": 51,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 15,
+      "total": 66
+    },
+    "frc3256": {
+      "qual_points": 51,
+      "elim_points": 39,
+      "alliance_points": 15,
+      "award_points": 0,
+      "total": 105
+    },
+    "frc5940": {
+      "qual_points": 48,
+      "elim_points": 21,
+      "alliance_points": 42,
+      "award_points": 0,
+      "total": 111
+    },
+    "frc6238": {
+      "qual_points": 48,
+      "elim_points": 90,
+      "alliance_points": 3,
+      "award_points": 15,
+      "total": 156
+    },
+    "frc3501": {
+      "qual_points": 48,
+      "elim_points": 21,
+      "alliance_points": 9,
+      "award_points": 0,
+      "total": 78
+    },
+    "frc8048": {
+      "qual_points": 48,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 48
+    },
+    "frc846": {
+      "qual_points": 45,
+      "elim_points": 0,
+      "alliance_points": 12,
+      "award_points": 15,
+      "total": 72
+    },
+    "frc4698": {
+      "qual_points": 45,
+      "elim_points": 0,
+      "alliance_points": 30,
+      "award_points": 0,
+      "total": 75
+    },
+    "frc7419": {
+      "qual_points": 45,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 45
+    },
+    "frc971": {
+      "qual_points": 45,
+      "elim_points": 39,
+      "alliance_points": 36,
+      "award_points": 0,
+      "total": 120
+    },
+    "frc3970": {
+      "qual_points": 42,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 42
+    },
+    "frc604": {
+      "qual_points": 42,
+      "elim_points": 0,
+      "alliance_points": 27,
+      "award_points": 0,
+      "total": 69
+    },
+    "frc841": {
+      "qual_points": 42,
+      "elim_points": 0,
+      "alliance_points": 18,
+      "award_points": 0,
+      "total": 60
+    },
+    "frc5507": {
+      "qual_points": 42,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 42
+    },
+    "frc1967": {
+      "qual_points": 42,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 42
+    },
+    "frc1868": {
+      "qual_points": 39,
+      "elim_points": 0,
+      "alliance_points": 24,
+      "award_points": 24,
+      "total": 87
+    },
+    "frc3257": {
+      "qual_points": 39,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 39
+    },
+    "frc1072": {
+      "qual_points": 39,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 39
+    },
+    "frc1671": {
+      "qual_points": 39,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 30,
+      "total": 69
+    },
+    "frc5026": {
+      "qual_points": 36,
+      "elim_points": 0,
+      "alliance_points": 33,
+      "award_points": 0,
+      "total": 69
+    },
+    "frc9400": {
+      "qual_points": 36,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 36
+    },
+    "frc7667": {
+      "qual_points": 36,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 36
+    },
+    "frc5104": {
+      "qual_points": 36,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 36
+    },
+    "frc3598": {
+      "qual_points": 36,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 36
+    },
+    "frc2135": {
+      "qual_points": 33,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 33
+    },
+    "frc6962": {
+      "qual_points": 33,
+      "elim_points": 0,
+      "alliance_points": 21,
+      "award_points": 0,
+      "total": 54
+    },
+    "frc840": {
+      "qual_points": 33,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 33
+    },
+    "frc8033": {
+      "qual_points": 33,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 33
+    },
+    "frc6665": {
+      "qual_points": 33,
+      "elim_points": 60,
+      "alliance_points": 6,
+      "award_points": 15,
+      "total": 114
+    },
+    "frc5817": {
+      "qual_points": 30,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 15,
+      "total": 45
+    },
+    "frc701": {
+      "qual_points": 30,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 15,
+      "total": 45
+    },
+    "frc10339": {
+      "qual_points": 30,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 15,
+      "total": 45
+    },
+    "frc8793": {
+      "qual_points": 30,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 30
+    },
+    "frc670": {
+      "qual_points": 27,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 27
+    },
+    "frc649": {
+      "qual_points": 27,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 27
+    },
+    "frc6662": {
+      "qual_points": 27,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 27
+    },
+    "frc6418": {
+      "qual_points": 27,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 27
+    },
+    "frc2204": {
+      "qual_points": 24,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 24
+    },
+    "frc7137": {
+      "qual_points": 24,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 24
+    },
+    "frc253": {
+      "qual_points": 24,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 24
+    },
+    "frc192": {
+      "qual_points": 21,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 21
+    },
+    "frc115": {
+      "qual_points": 21,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 21
+    },
+    "frc766": {
+      "qual_points": 21,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 15,
+      "total": 36
+    },
+    "frc4135": {
+      "qual_points": 18,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 18
+    },
+    "frc6305": {
+      "qual_points": 18,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 18
+    },
+    "frc4990": {
+      "qual_points": 15,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 15,
+      "total": 30
+    },
+    "frc5700": {
+      "qual_points": 15,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 15
+    },
+    "frc6814": {
+      "qual_points": 12,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 12
+    },
+    "frc5419": {
+      "qual_points": 9,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 9
+    },
+    "frc11463": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 24,
+      "total": 24
+    }
+  },
+  "tiebreakers": {
+    "frc6238": { "qual_wins": 0, "highest_match_scores": [869, 796, 708] },
+    "frc1323": { "qual_wins": 0, "highest_match_scores": [869, 849, 821] },
+    "frc254": { "qual_wins": 0, "highest_match_scores": [869, 849, 796] },
+    "frc6665": { "qual_wins": 0, "highest_match_scores": [698, 656, 644] },
+    "frc1678": { "qual_wins": 0, "highest_match_scores": [698, 656, 644] },
+    "frc9470": { "qual_wins": 0, "highest_match_scores": [766, 708, 698] },
+    "frc5507": { "qual_wins": 0, "highest_match_scores": [708, 479, 440] },
+    "frc4135": { "qual_wins": 0, "highest_match_scores": [414, 377, 357] },
+    "frc670": { "qual_wins": 0, "highest_match_scores": [682, 405, 355] },
+    "frc8033": { "qual_wins": 0, "highest_match_scores": [463, 437, 403] },
+    "frc1868": { "qual_wins": 0, "highest_match_scores": [707, 610, 550] },
+    "frc6814": { "qual_wins": 0, "highest_match_scores": [531, 438, 345] },
+    "frc5940": { "qual_wins": 0, "highest_match_scores": [814, 610, 568] },
+    "frc6662": { "qual_wins": 0, "highest_match_scores": [490, 397, 361] },
+    "frc8048": { "qual_wins": 0, "highest_match_scores": [528, 490, 444] },
+    "frc4990": { "qual_wins": 0, "highest_match_scores": [399, 361, 337] },
+    "frc8": { "qual_wins": 0, "highest_match_scores": [766, 550, 545] },
+    "frc192": { "qual_wins": 0, "highest_match_scores": [515, 351, 332] },
+    "frc701": { "qual_wins": 0, "highest_match_scores": [581, 440, 365] },
+    "frc1072": { "qual_wins": 0, "highest_match_scores": [482, 479, 455] },
+    "frc6036": { "qual_wins": 0, "highest_match_scores": [597, 571, 568] },
+    "frc2813": { "qual_wins": 0, "highest_match_scores": [788, 631, 568] },
+    "frc766": { "qual_wins": 0, "highest_match_scores": [479, 458, 365] },
+    "frc2204": { "qual_wins": 0, "highest_match_scores": [685, 483, 361] },
+    "frc972": { "qual_wins": 0, "highest_match_scores": [685, 575, 536] },
+    "frc2135": { "qual_wins": 0, "highest_match_scores": [489, 411, 377] },
+    "frc5700": { "qual_wins": 0, "highest_match_scores": [465, 343, 323] },
+    "frc3045": { "qual_wins": 0, "highest_match_scores": [821, 814, 693] },
+    "frc10339": { "qual_wins": 0, "highest_match_scores": [575, 414, 342] },
+    "frc5419": { "qual_wins": 0, "highest_match_scores": [368, 346, 315] },
+    "frc6418": { "qual_wins": 0, "highest_match_scores": [615, 584, 515] },
+    "frc3501": { "qual_wins": 0, "highest_match_scores": [568, 537, 535] },
+    "frc7667": { "qual_wins": 0, "highest_match_scores": [849, 615, 515] },
+    "frc8793": { "qual_wins": 0, "highest_match_scores": [550, 441, 405] },
+    "frc9400": { "qual_wins": 0, "highest_match_scores": [571, 471, 429] },
+    "frc6962": { "qual_wins": 0, "highest_match_scores": [617, 584, 463] },
+    "frc649": { "qual_wins": 0, "highest_match_scores": [497, 457, 441] },
+    "frc1671": { "qual_wins": 0, "highest_match_scores": [693, 646, 637] },
+    "frc971": { "qual_wins": 0, "highest_match_scores": [575, 571, 526] },
+    "frc1967": { "qual_wins": 0, "highest_match_scores": [579, 545, 410] },
+    "frc840": { "qual_wins": 0, "highest_match_scores": [610, 571, 486] },
+    "frc7419": { "qual_wins": 0, "highest_match_scores": [572, 557, 503] },
+    "frc7137": { "qual_wins": 0, "highest_match_scores": [504, 391, 359] },
+    "frc5817": { "qual_wins": 0, "highest_match_scores": [483, 469, 455] },
+    "frc6305": { "qual_wins": 0, "highest_match_scores": [637, 330, 324] },
+    "frc846": { "qual_wins": 0, "highest_match_scores": [821, 619, 581] },
+    "frc3257": { "qual_wins": 0, "highest_match_scores": [486, 479, 457] },
+    "frc5026": { "qual_wins": 0, "highest_match_scores": [814, 579, 557] },
+    "frc5104": { "qual_wins": 0, "highest_match_scores": [708, 575, 411] },
+    "frc3598": { "qual_wins": 0, "highest_match_scores": [463, 460, 388] },
+    "frc3970": { "qual_wins": 0, "highest_match_scores": [760, 646, 597] },
+    "frc581": { "qual_wins": 0, "highest_match_scores": [646, 619, 597] },
+    "frc115": { "qual_wins": 0, "highest_match_scores": [682, 572, 376] },
+    "frc2073": { "qual_wins": 0, "highest_match_scores": [788, 707, 615] },
+    "frc114": { "qual_wins": 0, "highest_match_scores": [568, 515, 471] },
+    "frc3256": { "qual_wins": 0, "highest_match_scores": [646, 575, 526] },
+    "frc841": { "qual_wins": 0, "highest_match_scores": [760, 631, 545] },
+    "frc604": { "qual_wins": 0, "highest_match_scores": [707, 631, 571] },
+    "frc4698": { "qual_wins": 0, "highest_match_scores": [646, 615, 556] },
+    "frc253": { "qual_wins": 0, "highest_match_scores": [378, 358, 351] }
+  }
+}

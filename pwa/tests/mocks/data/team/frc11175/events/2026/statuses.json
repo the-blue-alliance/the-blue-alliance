@@ -1,0 +1,168 @@
+{
+  "2026bc": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 39,
+        "team_key": "frc11175",
+        "record": { "wins": 3, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [1.44, 166.22, 22.22, 28.89, 0, 0]
+      },
+      "num_teams": 48,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 8,
+      "status": "playing",
+      "level": "f",
+      "current_level_record": { "wins": 1, "losses": 0, "ties": 0 },
+      "record": { "wins": 4, "losses": 0, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2026bc_f1m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "Currently <b>1-0-0</b> in the <b>Finals</b>",
+    "overall_status_str": "Team 11175 is <b>1-0-0</b> in the <b>Finals</b> as the <b>2nd Pick</b> of <b>Alliance 1</b>."
+  },
+  "2026ctsou": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 20,
+        "team_key": "frc11175",
+        "record": { "wins": 0, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 8,
+        "dq": 8,
+        "sort_orders": [0, 0, 0, 0, 0, 0]
+      },
+      "num_teams": 20,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026ctsou_qm24",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 11175 was <b>Rank 20/20</b> with a record of <b>0-0-0</b> in quals."
+  },
+  "2026necmp1": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 33,
+        "team_key": "frc11175",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.25, 264.25, 47.17, 1.25, 0, 0]
+      },
+      "num_teams": 50,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026necmp1_qm98",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 11175 was <b>Rank 33/50</b> with a record of <b>6-6-0</b> in quals.",
+    "pit_location": "M5"
+  },
+  "2026nhbed": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 31,
+        "team_key": "frc11175",
+        "record": { "wins": 4, "losses": 7, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 1,
+        "sort_orders": [1.25, 85.25, 18.42, 0.83, 0, 0]
+      },
+      "num_teams": 34,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": "2026nhbed_qm64",
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 11175 was <b>Rank 31/34</b> with a record of <b>4-7-0</b> in quals."
+  },
+  "2026vtbur": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 18,
+        "team_key": "frc11175",
+        "record": { "wins": 6, "losses": 6, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [2.25, 158.08, 26.17, 0, 0, 0]
+      },
+      "num_teams": 34,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 1 },
+      "record": { "wins": 5, "losses": 1, "ties": 1 }
+    },
+    "last_match_key": "2026vtbur_f1m4",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-1-1</b>",
+    "overall_status_str": "Team 11175 was <b>Rank 18/34</b> with a record of <b>6-6-0</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 2</b>, and <b>won the event</b> with a playoff record of <b>5-1-1</b>.",
+    "pit_location": "A33"
+  }
+}

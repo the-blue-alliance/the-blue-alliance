@@ -1,0 +1,135 @@
+[
+  {
+    "picks": ["frc1796", "frc1768", "frc1735", "frc6328"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "playing",
+      "level": "f",
+      "current_level_record": { "wins": 0, "losses": 1, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc88", "frc5687", "frc2791", "frc3623"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "playing",
+      "level": "f",
+      "current_level_record": { "wins": 1, "losses": 0, "ties": 0 },
+      "record": { "wins": 4, "losses": 0, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc3467", "frc190", "frc237"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc228", "frc5000", "frc501", "frc10413"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc9644", "frc7407", "frc8626", "frc4041"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "won",
+      "level": "sf",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc1740", "frc8046", "frc839"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 4, "losses": 2, "ties": 0 },
+      "record": { "wins": 4, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc1058", "frc2079", "frc2168", "frc2876"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc6324", "frc1073", "frc5962", "frc2712"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc271", "frc190B", "frc1601"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "won",
+      "level": "sf",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc78", "frc2877", "frc6911", "frc175"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  { "picks": ["frc3467B", "frc3950", "frc2872", "frc2084"], "declines": [] },
+  {
+    "picks": ["frc5422", "frc319", "frc1100", "frc4048"],
+    "declines": [],
+    "status": {
+      "playoff_type": 8,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  }
+]

@@ -1,0 +1,175 @@
+{
+  "2015cama": {
+    "last_match_key": "2015cama_qm77",
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": 45.4,
+        "rank": 24,
+        "record": null,
+        "sort_orders": [45.4, 80, 20, 140, 160, 73],
+        "team_key": "frc604",
+        "matches_played": 10,
+        "dq": 0
+      },
+      "num_teams": 49,
+      "sort_order_info": [
+        { "name": "Qual Avg.", "precision": 1 },
+        { "name": "Coopertition", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Container", "precision": 0 },
+        { "name": "Tote", "precision": 0 },
+        { "name": "Litter", "precision": 0 }
+      ]
+    },
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 604 was <b>Rank 24/49</b> with an average score of <b>45.4</b> in quals."
+  },
+  "2015casj": {
+    "last_match_key": "2015casj_qm90",
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": 69,
+        "rank": 25,
+        "record": null,
+        "sort_orders": [69, 160, 14, 200, 198, 125],
+        "team_key": "frc604",
+        "matches_played": 10,
+        "dq": 0
+      },
+      "num_teams": 57,
+      "sort_order_info": [
+        { "name": "Qual Avg.", "precision": 1 },
+        { "name": "Coopertition", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Container", "precision": 0 },
+        { "name": "Tote", "precision": 0 },
+        { "name": "Litter", "precision": 0 }
+      ]
+    },
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 604 was <b>Rank 25/57</b> with an average score of <b>69.0</b> in quals."
+  },
+  "2015cc": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": 100.36,
+        "rank": 18,
+        "record": null,
+        "sort_orders": [100.36, 0, 600, 20, 430, 60],
+        "team_key": "frc604",
+        "matches_played": 11,
+        "dq": 0
+      },
+      "num_teams": 31,
+      "sort_order_info": [
+        { "name": "Qual Avg.", "precision": 1 },
+        { "name": "Coopertition", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Container", "precision": 0 },
+        { "name": "Tote", "precision": 0 },
+        { "name": "Litter", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 2,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": null,
+      "playoff_average": 254.85714285714286
+    },
+    "last_match_key": "2015cc_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>2nd Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff average of <b>254.9</b>",
+    "overall_status_str": "Team 604 was <b>Rank 18/31</b> with an average score of <b>100.4</b> in quals, competed in the playoffs as the <b>2nd Pick</b> of <b>Alliance 1</b>, and was eliminated in the <b>Finals</b> with a playoff average of <b>254.9</b>."
+  },
+  "2015gal": {
+    "last_match_key": "2015gal_qm121",
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": 121.5,
+        "rank": 42,
+        "record": null,
+        "sort_orders": [121.5, 240, 0, 464, 370, 141],
+        "team_key": "frc604",
+        "matches_played": 10,
+        "dq": 0
+      },
+      "num_teams": 76,
+      "sort_order_info": [
+        { "name": "Qual Avg.", "precision": 1 },
+        { "name": "Coopertition", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Container", "precision": 0 },
+        { "name": "Tote", "precision": 0 },
+        { "name": "Litter", "precision": 0 }
+      ]
+    },
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 604 was <b>Rank 42/76</b> with an average score of <b>121.5</b> in quals."
+  },
+  "2015mttd": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "qual_average": null,
+        "rank": 21,
+        "record": { "wins": 4, "losses": 8, "ties": 0 },
+        "sort_orders": [8, 670, 315, 140, 359],
+        "team_key": "frc604",
+        "matches_played": 12,
+        "dq": 0
+      },
+      "num_teams": 25,
+      "sort_order_info": [
+        { "name": "Qual Score", "precision": 0 },
+        { "name": "Assist", "precision": 0 },
+        { "name": "Auto", "precision": 0 },
+        { "name": "Truss & Catch", "precision": 0 },
+        { "name": "Teleop", "precision": 0 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": null,
+      "record": null,
+      "playoff_average": 137.5
+    },
+    "last_match_key": "2015mttd_qf4m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Quarterfinals</b> with a playoff average of <b>137.5</b>",
+    "overall_status_str": "Team 604 was <b>Rank 21/25</b> with a record of <b>4-8-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 6</b>, and was eliminated in the <b>Quarterfinals</b> with a playoff average of <b>137.5</b>."
+  }
+}

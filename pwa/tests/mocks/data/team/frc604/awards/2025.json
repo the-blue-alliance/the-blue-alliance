@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025camb",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1678" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3257" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by nVent",
+    "award_type": 29,
+    "year": 2025,
+    "event_key": "2025camb",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2025,
+    "event_key": "2025capt",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2025,
+    "event_key": "2025capt",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3478" },
+      { "awardee": null, "team_key": "frc9143" }
+    ]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2025,
+    "event_key": "2025capt",
+    "recipient_list": [{ "awardee": "James Best", "team_key": "frc604" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025cc",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc604" },
+      { "awardee": "", "team_key": "frc581" },
+      { "awardee": "", "team_key": "frc9408" },
+      { "awardee": "", "team_key": "frc841" }
+    ]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2025,
+    "event_key": "2025sunshow",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc604" },
+      { "awardee": "", "team_key": "frc846" },
+      { "awardee": "", "team_key": "frc6662" }
+    ]
+  }
+]
