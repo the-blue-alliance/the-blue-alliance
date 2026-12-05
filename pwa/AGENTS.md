@@ -167,36 +167,32 @@ Type-aware rules are enabled via `oxlint-tsgolint`.
 #### Mocking the TBA API
 
 - **Vitest**: every request goes through MSW, and a request without a handler fails the test. Use `mockTbaApi(sdkFn, options, body)` or `mockTbaApiWith(sdkFn, options, resolver)` from `~/test/msw`, and `renderWithClient` / `renderHookWithClient` from `~/test/render`. Do not `vi.mock` the generated API modules.
-- **Playwright**: import `test` and `expect` from `./fixtures` and call `mockTba(sdkFn, options, body)` before `page.goto`. It mocks the request for both the SSR render and the browser. Requests you don't mock go to production.
+- **Playwright**: import `test` and `expect` from `./fixtures` and call `mockTba(sdkFn, options, body?)` before `page.goto`. It mocks the request for both the SSR render and the browser. Requests you don't mock go to production.
   - Every test gets `/status` from `tests/mocks/data/status.json`, which sets the current season (2027), and empty `/sponsors` and `/search_index`. Call `mockTba` again to override them; the last mock for a request wins.
   - Make HTTP requests with `page.request`, not the `request` fixture, so the server applies the test's mocks.
   - Pages listed in `staticRoutes` in `vite.config.ts` are prerendered at build time, so only their browser requests can be mocked.
   - Add `test.use({ tbaStrict: true })` to a spec once it mocks everything. Any request that reaches production then fails the test and is listed, from both the SSR render and the browser.
-  - Run a spec with `TBA_RECORD=1` to save every request it didn't mock as an unmodified production response under `tests/mocks/data/`. Existing files are left alone. Then load them with `mockTba` as shown below.
+  - Run a spec with `TBA_RECORD=1` to save every request it didn't mock as an unmodified production response under `tests/mocks/data/`. Existing files are left alone, and a `mockTba` call whose file is missing lets its request through so it gets recorded. Then mock each request with `mockTba` and no body, as shown below.
   - To hold a request back, use `delayRequests` or `hangRequests` from `./helpers`. A delayed request still gets its mocked response.
 - **Stub any data a test asserts on that production can change**: the current season, live events, rankings, or anything else that is not settled history. Otherwise a season rollover or a data fix breaks CI.
 - Both helpers take the generated SDK function (`getEventsByYear`, `getTeam`, ...), so the URL follows the regenerated client and `pnpm typecheck` checks the body against the endpoint's response type. `mockTba` also validates the body with the endpoint's generated zod schema when it is registered, so a bad fixture fails on that line with a `ZodError` naming the field.
 - **Bodies longer than about 10 lines go in a JSON file named after the API route**, under `tests/mocks/data/`: `/events/2025` → `tests/mocks/data/events/2025.json`, `/team/frc604` → `tests/mocks/data/team/frc604.json`.
   - Save the full, unmodified production response with `TBA_RECORD=1`. Do not trim it by hand.
+  - Leave out `mockTba`'s body to serve that file. The zod check still runs.
+  - For a request production answers with an error, pass `new TbaStatus(404)` (from `./fixtures`) as the body. `TBA_RECORD=1` lists those requests instead of saving them.
   - To add a variant, put a short note between the route and `.json`: `/event/2026nytr/matches` partway through the event → `tests/mocks/data/event/2026nytr/matches.partial.json`. Start from the production response and change only what the note says. A file without a note is always the unmodified response.
-  - Import it with `with { type: 'json' }`, because Playwright loads specs as native ESM.
-  - Cast it to the generated type (`events2025 as Event[]`). JSON imports widen string-literal unions such as a webcast's `type` to `string`, so they won't typecheck otherwise. The zod check covers what the cast skips.
+  - Pass a variant as the body. Import it with `with { type: 'json' }`, because Playwright loads specs as native ESM, and cast it to the generated type (`matches as Match[]`). JSON imports widen string-literal unions such as a webcast's `type` to `string`, so they won't typecheck otherwise. The zod check covers what the cast skips.
 
 ```ts
-import { type Event, getEventsByYear } from '~/api/tba/read';
+import { getEventsByYear } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
-import events2025 from './mocks/data/events/2025.json' with { type: 'json' };
 
 test('drops the parent event name from division rows', async ({
   page,
   mockTba,
 }) => {
-  await mockTba(
-    getEventsByYear,
-    { path: { year: 2025 } },
-    events2025 as Event[],
-  );
+  await mockTba(getEventsByYear, { path: { year: 2025 } });
 
   await page.goto('/events/2025');
 
