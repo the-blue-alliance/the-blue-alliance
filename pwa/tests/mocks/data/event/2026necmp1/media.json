@@ -1,0 +1,50 @@
+[
+  {
+    "type": "smugmug-album",
+    "foreign_key": "BQjXt2",
+    "details": {
+      "title": "2026 New England District Championship Day 1",
+      "web_uri": "https://nefirst.smugmug.com/2026-FIRST-AGE/2026-NEDCMP-1",
+      "image_count": 711,
+      "cover_url": "https://photos.smugmug.com/photos/i-D9tJvN9/0/LLcJJ8pD2XDLmJwM6vCQ7HwsV3fwD4XZ37kKjT6bk/L/i-D9tJvN9-L.png",
+      "cover_url_med": "https://photos.smugmug.com/photos/i-D9tJvN9/0/LwpgzVczNL9pPNwFGjjwzSHJvcLztXz8gxn6GhWhW/M/i-D9tJvN9-M.png",
+      "cover_url_sm": "https://photos.smugmug.com/photos/i-D9tJvN9/0/MCkmZpJzwQpfdCrntk5gT28q95RqMrPg6LLX3Mn7K/S/i-D9tJvN9-S.png"
+    },
+    "preferred": false,
+    "view_url": "https://nefirst.smugmug.com/2026-FIRST-AGE/2026-NEDCMP-1",
+    "direct_url": "https://photos.smugmug.com/photos/i-D9tJvN9/0/LLcJJ8pD2XDLmJwM6vCQ7HwsV3fwD4XZ37kKjT6bk/L/i-D9tJvN9-L.png",
+    "team_keys": []
+  },
+  {
+    "type": "smugmug-album",
+    "foreign_key": "R2R6Rn",
+    "details": {
+      "title": "2026 New England District Championship Day 2",
+      "web_uri": "https://nefirst.smugmug.com/2026-FIRST-AGE/2026-NEDCMP-2",
+      "image_count": 2436,
+      "cover_url": "https://photos.smugmug.com/photos/i-w5qQHSQ/0/MqPMS3qCwSkvFfBdJKCVbVmSMFBhHcJnXfhnKfQMB/L/i-w5qQHSQ-L.png",
+      "cover_url_med": "https://photos.smugmug.com/photos/i-w5qQHSQ/0/K9hD383nSLmgRqmBDrjjj2X5vhVhfnWHtvGcJwCdr/M/i-w5qQHSQ-M.png",
+      "cover_url_sm": "https://photos.smugmug.com/photos/i-w5qQHSQ/0/NgsDsvLwvtXJKTzQ8kzb2t6N9WbhTsM86zmSDfDp8/S/i-w5qQHSQ-S.png"
+    },
+    "preferred": false,
+    "view_url": "https://nefirst.smugmug.com/2026-FIRST-AGE/2026-NEDCMP-2",
+    "direct_url": "https://photos.smugmug.com/photos/i-w5qQHSQ/0/MqPMS3qCwSkvFfBdJKCVbVmSMFBhHcJnXfhnKfQMB/L/i-w5qQHSQ-L.png",
+    "team_keys": []
+  },
+  {
+    "type": "smugmug-album",
+    "foreign_key": "VzHpTs",
+    "details": {
+      "title": "2026 New England District Championship BURNS Playoffs + Awards",
+      "web_uri": "https://nefirst.smugmug.com/2026-FIRST-AGE/2026-BURNS-Awards",
+      "image_count": 891,
+      "cover_url": "https://photos.smugmug.com/photos/i-H2vW7qN/0/M8xSwCS5L9Q46gNMgRJkm4rcFBMsBpbxftLkdvcD7/L/i-H2vW7qN-L.png",
+      "cover_url_med": "https://photos.smugmug.com/photos/i-H2vW7qN/0/NHrR5v6VRWzJBRwgh3P22gh35DqX3Szbn4cgfd2zF/M/i-H2vW7qN-M.png",
+      "cover_url_sm": "https://photos.smugmug.com/photos/i-H2vW7qN/0/MBcdVJjfHJ3ghMtCrRvCBtn3djBZZP35Nv9KKrB5D/S/i-H2vW7qN-S.png"
+    },
+    "preferred": false,
+    "view_url": "https://nefirst.smugmug.com/2026-FIRST-AGE/2026-BURNS-Awards",
+    "direct_url": "https://photos.smugmug.com/photos/i-H2vW7qN/0/M8xSwCS5L9Q46gNMgRJkm4rcFBMsBpbxftLkdvcD7/L/i-H2vW7qN-L.png",
+    "team_keys": []
+  }
+]

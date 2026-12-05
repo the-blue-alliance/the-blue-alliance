@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2486" }]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc3021" },
+      { "awardee": null, "team_key": "frc2102" },
+      { "awardee": null, "team_key": "frc2486" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5805" }]
+  },
+  {
+    "name": "Gracious Professionalism Award sponsored by Johnson & Johnson",
+    "award_type": 11,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2543" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3882" }]
+  },
+  {
+    "name": "Highest Rookie Seed",
+    "award_type": 14,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5805" }]
+  },
+  {
+    "name": "Rookie Inspiration Award sponsored by National Instruments",
+    "award_type": 15,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5857" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4486" }]
+  },
+  {
+    "name": "Quality Award sponsored by Motorola Solutions Foundation",
+    "award_type": 17,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3255" }]
+  },
+  {
+    "name": "Industrial Safety Award sponsored by Underwriters Laboratories",
+    "award_type": 18,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1622" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2637" },
+      { "awardee": null, "team_key": "frc2443" },
+      { "awardee": null, "team_key": "frc1572" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Xerox",
+    "award_type": 20,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5199" }]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Delphi",
+    "award_type": 21,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2637" }]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1622" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5627" }]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by Rockwell Automation",
+    "award_type": 29,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2443" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": "Aulikki Flagan", "team_key": "frc1159" }]
+  },
+  {
+    "name": "Team Spirit Award sponsored by FCA Foundation",
+    "award_type": 30,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3341" }]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [
+      { "awardee": "George Troulis", "team_key": "frc3341" },
+      { "awardee": "Lizbeth Guzman", "team_key": "frc812" }
+    ]
+  },
+  {
+    "name": "Volunteer of the Year",
+    "award_type": 5,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": "Rick Segil", "team_key": null }]
+  },
+  {
+    "name": "Wildcard",
+    "award_type": 68,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2637" }]
+  },
+  {
+    "name": "Regional Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2016,
+    "event_key": "2016casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2485" }]
+  }
+]

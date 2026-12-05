@@ -1,0 +1,19 @@
+{
+  "key": "2026necmp1",
+  "name": "New England FIRST District Championship - Burns Division presented by GlobalFoundries",
+  "year": 2026,
+  "event_code": "necmp1",
+  "event_type": 5,
+  "district": {
+    "key": "2026ne",
+    "year": 2026,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 32 }
+  },
+  "start_date": "2026-04-15",
+  "end_date": "2026-04-18",
+  "city": "West Springfield",
+  "state_prov": "MA",
+  "country": "USA"
+}

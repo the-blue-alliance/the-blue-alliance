@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2020,
+    "event_key": "2020casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2020,
+    "event_key": "2020casj",
+    "recipient_list": [{ "awardee": "Irvin Cedeño", "team_key": "frc4707" }]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2020,
+    "event_key": "2020casj",
+    "recipient_list": [
+      { "awardee": "Mariana Berrio", "team_key": "frc4707" },
+      { "awardee": "Mira Shah", "team_key": "frc971" }
+    ]
+  },
+  {
+    "name": "Volunteer of the Year",
+    "award_type": 5,
+    "year": 2020,
+    "event_key": "2020casj",
+    "recipient_list": [{ "awardee": "Debbie Barone", "team_key": null }]
+  }
+]

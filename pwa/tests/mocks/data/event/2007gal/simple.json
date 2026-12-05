@@ -1,0 +1,13 @@
+{
+  "key": "2007gal",
+  "name": "Galileo Division",
+  "year": 2007,
+  "event_code": "gal",
+  "event_type": 3,
+  "district": null,
+  "start_date": "2007-04-12",
+  "end_date": "2007-04-14",
+  "city": "Atlanta",
+  "state_prov": "GA",
+  "country": "USA"
+}

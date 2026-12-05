@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Chairman's Award",
+    "award_type": 0,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1902" }]
+  },
+  {
+    "name": "Championship Winner",
+    "award_type": 1,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc973" },
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc5026" },
+      { "awardee": null, "team_key": "frc4201" }
+    ]
+  },
+  {
+    "name": "Championship Finalist",
+    "award_type": 2,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc3310" },
+      { "awardee": null, "team_key": "frc6986" },
+      { "awardee": null, "team_key": "frc948" }
+    ]
+  },
+  {
+    "name": "Woodie Flowers Award",
+    "award_type": 3,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [{ "awardee": "Allen Gregory IV", "team_key": "frc3847" }]
+  },
+  {
+    "name": "FIRST Dean's List Award",
+    "award_type": 4,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [
+      { "awardee": "Nicola Pang", "team_key": "frc6579" },
+      { "awardee": "Jacob Rodriguez", "team_key": "frc4322" },
+      { "awardee": "Chibale Anwisye", "team_key": "frc931" },
+      { "awardee": "Divya Satrawada", "team_key": "frc115" },
+      { "awardee": "Lauren Vitellaro", "team_key": "frc3574" }
+    ]
+  },
+  {
+    "name": "Volunteer of the Year",
+    "award_type": 5,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [{ "awardee": "Terrell Burch", "team_key": null }]
+  },
+  {
+    "name": "Chairman's Award Finalist",
+    "award_type": 69,
+    "year": 2019,
+    "event_key": "2019cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1902" },
+      { "awardee": null, "team_key": "frc2682" },
+      { "awardee": null, "team_key": "frc3646" }
+    ]
+  }
+]

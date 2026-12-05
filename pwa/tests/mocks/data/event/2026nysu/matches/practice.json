@@ -1,0 +1,898 @@
+[
+  {
+    "key": "2026nysu_pm1",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 1,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc6401", "frc10213", "frc2053"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc3419", "frc9636", "frc333"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773936000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm10",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 10,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc3419", "frc6401", "frc7759"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc4122", "frc10213", "frc10452"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773941400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm11",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 11,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc369", "frc7611", "frc1796"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc4091", "frc7730", "frc2053"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773942000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm12",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 12,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc11339", "frc2791", "frc10213"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc6463", "frc5298", "frc4122"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773942600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm13",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 13,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2791", "frc10922", "frc1796"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc4091", "frc6463", "frc4122"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773943200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm14",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 14,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1056", "frc3004", "frc2053"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc369", "frc3419", "frc10152"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773943800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm15",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 15,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc5806", "frc250", "frc10213"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10413", "frc7318", "frc9077"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773944400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm16",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 16,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc6300", "frc3419", "frc10262"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc639", "frc2601", "frc7718"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773945000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm17",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 17,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc4122", "frc11339", "frc6911"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc7504", "frc10213", "frc2053"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773945600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm18",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 18,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc3419", "frc7668", "frc4091"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc4122", "frc11331", "frc7748"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773946200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm19",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 19,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1056", "frc7759", "frc6621"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc369", "frc3004", "frc10229"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773946800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm2",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 2,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc6911", "frc4122", "frc7748"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc7589", "frc369", "frc5806"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773936600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm20",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 20,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1155", "frc4122", "frc10213"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10922", "frc2053", "frc7589"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773947400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm21",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 21,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1796", "frc3419", "frc7730"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc6300", "frc7748", "frc369"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773948000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm22",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 22,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc6593", "frc7318", "frc10452"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10152", "frc7718", "frc2265"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773948600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm23",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 23,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc369", "frc639", "frc10262"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10413", "frc5881", "frc1056"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773949200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm24",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 24,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc7589", "frc6593", "frc4122"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5123", "frc10213", "frc2601"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773949800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm25",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 25,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2053", "frc3419", "frc7611"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc3004", "frc6621", "frc11339"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773950400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm26",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 26,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc7759", "frc333", "frc6593"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc4122", "frc9077", "frc6300"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773951000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm27",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 27,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc369", "frc7718", "frc10229"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc5806", "frc2601", "frc10213"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773951600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm28",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 28,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1796", "frc7611", "frc10152"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc333", "frc3204", "frc639"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773952200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm29",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 29,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc5881", "frc1155", "frc5298"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10213", "frc9077", "frc3419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773952800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm3",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 3,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc6621", "frc6300", "frc3419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10262", "frc369", "frc1796"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773937200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm30",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 30,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1056", "frc7730", "frc2601"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc11331", "frc10229", "frc7318"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773953400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm31",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 31,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2053", "frc2265", "frc9077"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1796", "frc10262", "frc10413"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773954000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm32",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 32,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc5298", "frc10452", "frc5123"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc7504", "frc4091", "frc3419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773954600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm4",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 4,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc10213", "frc2053", "frc11331"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc6593", "frc1796", "frc7504"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773937800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm5",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 5,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2601", "frc4122", "frc369"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10452", "frc10922", "frc5881"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773938400,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm6",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 6,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc7730", "frc10413", "frc3419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc11339", "frc10152", "frc10262"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773939000,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm7",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 7,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc2601", "frc4091", "frc2265"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc7611", "frc639", "frc6593"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773939600,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm8",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 8,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc7589", "frc10213", "frc7759"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc10262", "frc2791", "frc3419"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773940200,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2026nysu_pm9",
+    "event_key": "2026nysu",
+    "comp_level": "pm",
+    "set_number": 1,
+    "match_number": 9,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc11331", "frc7504", "frc3204"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc9077", "frc6621", "frc2053"],
+        "score": -1,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "",
+    "score_breakdown": null,
+    "videos": [],
+    "time": 1773940800,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  }
+]

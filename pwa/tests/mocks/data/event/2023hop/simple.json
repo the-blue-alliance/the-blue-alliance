@@ -1,0 +1,13 @@
+{
+  "key": "2023hop",
+  "name": "Hopper Division",
+  "year": 2023,
+  "event_code": "hop",
+  "event_type": 3,
+  "district": null,
+  "start_date": "2023-04-19",
+  "end_date": "2023-04-22",
+  "city": "Houston",
+  "state_prov": "TX",
+  "country": "USA"
+}

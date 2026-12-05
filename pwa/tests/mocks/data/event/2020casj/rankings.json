@@ -1,0 +1,10 @@
+{
+  "rankings": [],
+  "sort_order_info": [
+    { "name": "Ranking Score", "precision": 2 },
+    { "name": "Auto", "precision": 0 },
+    { "name": "End Game", "precision": 0 },
+    { "name": "Teleop Cell + CPanel", "precision": 0 }
+  ],
+  "extra_stats_info": []
+}
