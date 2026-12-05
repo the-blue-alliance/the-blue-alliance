@@ -2,12 +2,7 @@ import { type NetworkFixture, defineNetworkFixture } from '@msw/playwright';
 import { test as base } from '@playwright/test';
 import { HttpResponse, http, passthrough } from 'msw';
 
-import {
-  type ApiStatus,
-  getSearchIndex,
-  getSponsors,
-  getStatus,
-} from '~/api/tba/read';
+import { getSearchIndex, getSponsors, getStatus } from '~/api/tba/read';
 import {
   type SdkData,
   type SdkFn,
@@ -17,13 +12,16 @@ import {
   describeTbaRequest,
 } from '~/test/tbaRequest';
 
-import status from './mocks/data/status.json' with { type: 'json' };
-import { recordTbaResponses } from './mocks/record';
+import { readRecordedResponse, recordTbaResponses } from './mocks/record';
+
+export class TbaStatus {
+  constructor(readonly status: number) {}
+}
 
 export type MockTba = <F extends SdkFn>(
   sdkFn: F,
   options: SdkOptions<F>,
-  body: SdkData<F>,
+  body?: SdkData<F> | TbaStatus,
 ) => Promise<void>;
 
 export const test = base.extend<{
@@ -43,7 +41,7 @@ export const test = base.extend<{
     await network.disable();
   },
   mockTba: [
-    async ({ context, network, tbaStrict }, use) => {
+    async ({ context, network, page, tbaStrict }, use) => {
       const mockId = crypto.randomUUID();
       const controlUrl = `http://localhost:3001/${mockId}`;
       const ssrMocks: SsrMock[] = [];
@@ -70,21 +68,45 @@ export const test = base.extend<{
           sdkFn,
           options,
         );
-        await validateResponse(body);
-        ssrMocks.push({ method: method.toUpperCase(), path, body });
+        const status = body instanceof TbaStatus ? body.status : 200;
+        const data =
+          body instanceof TbaStatus
+            ? {}
+            : (body ?? (await readRecordedResponse(path)));
+        if (data === undefined) {
+          return;
+        }
+        if (status === 200) {
+          await validateResponse(data);
+        }
+        ssrMocks.push({
+          method: method.toUpperCase(),
+          path,
+          status,
+          body: data,
+        });
         await fetch(controlUrl, {
           method: 'PUT',
           body: JSON.stringify(ssrMocks),
         });
         network.use(
-          http[method](`*/api/v3${path}`, () => HttpResponse.json(body)),
+          http[method](`*/api/v3${path}`, () =>
+            HttpResponse.json(data, { status }),
+          ),
         );
       };
-      await mockTba(getStatus, {}, status as ApiStatus);
+      await mockTba(getStatus, {});
       await mockTba(getSponsors, {}, { sponsors: [] });
       await mockTba(getSearchIndex, {}, { teams: [], events: [] });
 
       await use(mockTba);
+
+      if (process.env.TBA_RECORD) {
+        // Requests made after hydration can outlast a short test.
+        await page
+          .waitForLoadState('networkidle', { timeout: 5000 })
+          .catch(() => undefined);
+      }
 
       const ssrUnmocked: TbaRequestKey[] = await (
         await fetch(controlUrl)

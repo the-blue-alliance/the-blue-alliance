@@ -25,6 +25,7 @@ export interface TbaRequestKey {
 }
 
 export interface SsrMock extends TbaRequestKey {
+  status: number;
   body: unknown;
 }
 
