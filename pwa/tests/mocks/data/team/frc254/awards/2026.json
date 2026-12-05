@@ -1,0 +1,92 @@
+[
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026caclv",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc2367" }
+    ]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2026,
+    "event_key": "2026caclv",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "District Championship Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026cancmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc6238" }
+    ]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2026,
+    "event_key": "2026cancmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026casnv",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc9470" },
+      { "awardee": null, "team_key": "frc6665" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Littelfuse",
+    "award_type": 21,
+    "year": 2026,
+    "event_key": "2026casnv",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2026,
+    "event_key": "2026cc",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc254" },
+      { "awardee": "", "team_key": "frc581" },
+      { "awardee": "", "team_key": "frc694" },
+      { "awardee": "", "team_key": "frc841" }
+    ]
+  },
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026cur",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc6800" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc8613" },
+      { "awardee": null, "team_key": "frc1714" }
+    ]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026mttd",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4414" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc1868" },
+      { "awardee": null, "team_key": "frc3256" }
+    ]
+  }
+]

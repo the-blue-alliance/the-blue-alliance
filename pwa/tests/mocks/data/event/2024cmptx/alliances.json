@@ -1,0 +1,106 @@
+[
+  {
+    "picks": ["frc4613", "frc1678", "frc4206", "frc2718"],
+    "declines": [],
+    "name": "Archimedes",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc2590", "frc4476", "frc7028", "frc190"],
+    "declines": [],
+    "name": "Curie",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc1690", "frc4522", "frc9432", "frc321"],
+    "declines": [],
+    "name": "Daly",
+    "status": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 1, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc2056", "frc987", "frc1577", "frc7558"],
+    "declines": [],
+    "name": "Galileo",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc6328", "frc4481", "frc9072", "frc2370"],
+    "declines": [],
+    "name": "Hopper",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc5813", "frc1477", "frc3061", "frc2582"],
+    "declines": [],
+    "name": "Johnson",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc604", "frc9483", "frc1058", "frc78"],
+    "declines": [],
+    "name": "Milstein",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc254", "frc1323", "frc294", "frc1189"],
+    "declines": [],
+    "name": "Newton",
+    "status": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    }
+  }
+]

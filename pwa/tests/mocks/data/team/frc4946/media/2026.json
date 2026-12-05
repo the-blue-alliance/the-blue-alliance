@@ -1,0 +1,66 @@
+[
+  {
+    "type": "avatar",
+    "foreign_key": "avatar_2026_frc4946",
+    "details": {
+      "base64Image": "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"
+    },
+    "preferred": false,
+    "view_url": "",
+    "direct_url": "",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "cd-thread",
+    "foreign_key": "521568",
+    "details": {
+      "thread_title": "4946 The Alpha Dogs 2026 CAD and Documentation Release",
+      "image_url": null
+    },
+    "preferred": false,
+    "view_url": "https://www.chiefdelphi.com/t/521568",
+    "direct_url": "https://www.chiefdelphi.com/t/521568",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "bFXYefw",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/bFXYefw",
+    "direct_url": "https://i.imgur.com/bFXYefw.jpeg",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "q2GHkqr",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/q2GHkqr",
+    "direct_url": "https://i.imgur.com/q2GHkqr.jpeg",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "onshape",
+    "foreign_key": "705d953d40f0cc3373a8313b/w/deefd59a3b22618d064531b8",
+    "details": {
+      "model_name": "MOTO MOTO",
+      "model_description": null,
+      "model_image": "https://cad.onshape.com/api/thumbnails/d/705d953d40f0cc3373a8313b/w/deefd59a3b22618d064531b8/s/300x300",
+      "model_created": "2026-05-08T01:48:59.098+00:00"
+    },
+    "preferred": false,
+    "view_url": "https://cad.onshape.com/documents/705d953d40f0cc3373a8313b/w/deefd59a3b22618d064531b8",
+    "direct_url": "https://cad.onshape.com/api/thumbnails/d/705d953d40f0cc3373a8313b/w/deefd59a3b22618d064531b8/s/600x340",
+    "team_keys": ["frc4946"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "erjNKHhQVAw",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/erjNKHhQVAw",
+    "direct_url": "https://img.youtube.com/vi/erjNKHhQVAw/hqdefault.jpg",
+    "team_keys": ["frc4946"]
+  }
+]

@@ -1,0 +1,2358 @@
+[
+  {
+    "rank": 1,
+    "team_key": "frc4941",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 10,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 48,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 14,
+        "total": 50,
+        "award_points": 0,
+        "elim_points": 20,
+        "qual_points": 16,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 48,
+        "total": 219,
+        "award_points": 15,
+        "elim_points": 90,
+        "qual_points": 66,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 317
+  },
+  {
+    "rank": 2,
+    "team_key": "frc1746",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 30,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 62,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 15,
+        "total": 61,
+        "award_points": 5,
+        "elim_points": 20,
+        "qual_points": 21,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 48,
+        "total": 180,
+        "award_points": 0,
+        "elim_points": 90,
+        "qual_points": 42,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 303
+  },
+  {
+    "rank": 3,
+    "team_key": "frc2974",
+    "event_points": [
+      {
+        "alliance_points": 12,
+        "total": 70,
+        "award_points": 15,
+        "elim_points": 30,
+        "qual_points": 13,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 16,
+        "total": 77,
+        "award_points": 10,
+        "elim_points": 30,
+        "qual_points": 21,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 45,
+        "total": 150,
+        "award_points": 15,
+        "elim_points": 30,
+        "qual_points": 60,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 297
+  },
+  {
+    "rank": 4,
+    "team_key": "frc4188",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 10,
+        "alliance_points": 16,
+        "award_points": 8,
+        "total": 54,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 15,
+        "total": 53,
+        "award_points": 5,
+        "elim_points": 20,
+        "qual_points": 13,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 42,
+        "total": 180,
+        "award_points": 24,
+        "elim_points": 60,
+        "qual_points": 54,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 287
+  },
+  {
+    "rank": 5,
+    "team_key": "frc1002",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 10,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 49,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 10,
+        "total": 32,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 17,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 42,
+        "total": 162,
+        "award_points": 0,
+        "elim_points": 60,
+        "qual_points": 60,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 243
+  },
+  {
+    "rank": 6,
+    "team_key": "frc6705",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 48,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 16,
+        "total": 52,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 21,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 39,
+        "total": 117,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 48,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 227
+  },
+  {
+    "rank": 7,
+    "team_key": "frc6340",
+    "event_points": [
+      {
+        "alliance_points": 14,
+        "total": 57,
+        "award_points": 8,
+        "elim_points": 20,
+        "qual_points": 15,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 13,
+        "total": 58,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 15,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 30,
+        "total": 96,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 51,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 221
+  },
+  {
+    "rank": 8,
+    "team_key": "frc2415",
+    "event_points": [
+      {
+        "alliance_points": 12,
+        "total": 67,
+        "award_points": 8,
+        "elim_points": 30,
+        "qual_points": 17,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 16,
+        "total": 44,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 13,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 36,
+        "total": 105,
+        "award_points": 24,
+        "elim_points": 0,
+        "qual_points": 45,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 216
+  },
+  {
+    "rank": 9,
+    "team_key": "frc1648",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 30,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 66,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 12,
+        "total": 46,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 19,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 27,
+        "total": 90,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 48,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 202
+  },
+  {
+    "rank": 10,
+    "team_key": "frc4910",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 13,
+        "total": 70,
+        "award_points": 8,
+        "elim_points": 30,
+        "qual_points": 19,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 33,
+        "total": 99,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 51,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 199
+  },
+  {
+    "rank": 11,
+    "team_key": "frc3998",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 14,
+        "total": 57,
+        "award_points": 5,
+        "elim_points": 20,
+        "qual_points": 18,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 39,
+        "total": 126,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 57,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 198
+  },
+  {
+    "rank": 12,
+    "team_key": "frc4112",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 20,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 47,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 11,
+        "total": 38,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 17,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 9,
+        "total": 108,
+        "award_points": 0,
+        "elim_points": 60,
+        "qual_points": 39,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 193
+  },
+  {
+    "rank": 13,
+    "team_key": "frc5074",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 10,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 10,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 13,
+        "total": 45,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 17,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 3,
+        "total": 135,
+        "award_points": 0,
+        "elim_points": 90,
+        "qual_points": 42,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 190
+  },
+  {
+    "rank": 14,
+    "team_key": "frc3635",
+    "event_points": [
+      {
+        "alliance_points": 10,
+        "total": 26,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 16,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 11,
+        "total": 26,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 45,
+        "total": 138,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 63,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 190
+  },
+  {
+    "rank": 15,
+    "team_key": "frc832",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 30,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 41,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 15,
+        "total": 39,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 19,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 36,
+        "total": 105,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 54,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 185
+  },
+  {
+    "rank": 16,
+    "team_key": "frc4189",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 15,
+        "total": 53,
+        "award_points": 8,
+        "elim_points": 10,
+        "qual_points": 20,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 6,
+        "total": 87,
+        "award_points": 15,
+        "elim_points": 30,
+        "qual_points": 36,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 177
+  },
+  {
+    "rank": 17,
+    "team_key": "frc5293",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 10,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 46,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 16,
+        "total": 48,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 22,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 12,
+        "total": 78,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 36,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 172
+  },
+  {
+    "rank": 18,
+    "team_key": "frc6023",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 10,
+        "total": 34,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 14,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 33,
+        "total": 87,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 54,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 141
+  },
+  {
+    "rank": 19,
+    "team_key": "frc4516",
+    "event_points": [
+      {
+        "alliance_points": 9,
+        "total": 24,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 11,
+        "total": 39,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 18,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 30,
+        "total": 78,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 48,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 141
+  },
+  {
+    "rank": 20,
+    "team_key": "frc4468",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 14,
+        "total": 30,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 16,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 27,
+        "total": 72,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 45,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 136
+  },
+  {
+    "rank": 21,
+    "team_key": "frc4026",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 20,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 8,
+        "total": 27,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 14,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 18,
+        "total": 63,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 30,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 135
+  },
+  {
+    "rank": 22,
+    "team_key": "frc1683",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 16,
+        "total": 53,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 22,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 15,
+        "total": 54,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 39,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 132
+  },
+  {
+    "rank": 23,
+    "team_key": "frc4080",
+    "event_points": [
+      {
+        "alliance_points": 13,
+        "total": 27,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 14,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 14,
+        "total": 58,
+        "award_points": 5,
+        "elim_points": 20,
+        "qual_points": 19,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 42,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 42,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 127
+  },
+  {
+    "rank": 24,
+    "team_key": "frc1311",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 10,
+        "alliance_points": 2,
+        "award_points": 10,
+        "total": 28,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 11,
+        "total": 31,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 63,
+        "award_points": 30,
+        "elim_points": 0,
+        "qual_points": 33,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 122
+  },
+  {
+    "rank": 25,
+    "team_key": "frc3091",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 4,
+        "total": 45,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 11,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 24,
+        "total": 66,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 27,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 121
+  },
+  {
+    "rank": 26,
+    "team_key": "frc6325",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 10,
+        "alliance_points": 1,
+        "award_points": 8,
+        "total": 27,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 9,
+        "total": 30,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 16,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 45,
+        "award_points": 24,
+        "elim_points": 0,
+        "qual_points": 21,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 112
+  },
+  {
+    "rank": 27,
+    "team_key": "frc3329",
+    "event_points": [
+      {
+        "alliance_points": 1,
+        "total": 26,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 10,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 12,
+        "total": 34,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 17,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 51,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 36,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 111
+  },
+  {
+    "rank": 28,
+    "team_key": "frc1414",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 6,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 6,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 14,
+        "total": 39,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 20,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 21,
+        "total": 66,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 45,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 111
+  },
+  {
+    "rank": 29,
+    "team_key": "frc5582",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 10,
+        "total": 25,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 6,
+        "total": 40,
+        "award_points": 10,
+        "elim_points": 10,
+        "qual_points": 14,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 42,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 27,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 107
+  },
+  {
+    "rank": 30,
+    "team_key": "frc1771",
+    "event_points": [
+      {
+        "alliance_points": 5,
+        "total": 45,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 10,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 5,
+        "total": 19,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 39,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 39,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 103
+  },
+  {
+    "rank": 31,
+    "team_key": "frc5632",
+    "event_points": [
+      {
+        "alliance_points": 5,
+        "total": 19,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 15,
+        "total": 48,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 18,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 36,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 36,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 103
+  },
+  {
+    "rank": 32,
+    "team_key": "frc5608",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 11,
+        "total": 33,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 17,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 30,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 30,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 96
+  },
+  {
+    "rank": 33,
+    "team_key": "frc5900",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 18,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 3,
+        "total": 40,
+        "award_points": 5,
+        "elim_points": 20,
+        "qual_points": 12,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 27,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 27,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 90
+  },
+  {
+    "rank": 34,
+    "team_key": "frc5332",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 12,
+        "total": 27,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 39,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 39,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 89
+  },
+  {
+    "rank": 35,
+    "team_key": "frc5132",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 7,
+        "total": 34,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 12,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 24,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 24,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 84
+  },
+  {
+    "rank": 36,
+    "team_key": "frc4459",
+    "event_points": [
+      {
+        "alliance_points": 2,
+        "total": 11,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 13,
+        "total": 42,
+        "award_points": 5,
+        "elim_points": 10,
+        "qual_points": 14,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 30,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 30,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 83
+  },
+  {
+    "rank": 37,
+    "team_key": "frc5828",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 6,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 6,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 1,
+        "total": 37,
+        "award_points": 0,
+        "elim_points": 30,
+        "qual_points": 6,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 33,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 33,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 81
+  },
+  {
+    "rank": 38,
+    "team_key": "frc3815",
+    "event_points": [
+      {
+        "alliance_points": 15,
+        "total": 40,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 20,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 9,
+        "total": 23,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 14,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 18,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 18,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 81
+  },
+  {
+    "rank": 39,
+    "team_key": "frc4730",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 5,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 5,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 20,
+        "award_points": 10,
+        "elim_points": 0,
+        "qual_points": 10,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 48,
+        "award_points": 15,
+        "elim_points": 0,
+        "qual_points": 33,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 73
+  },
+  {
+    "rank": 40,
+    "team_key": "frc5734",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 10,
+        "total": 24,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 14,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 21,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 21,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 69
+  },
+  {
+    "rank": 41,
+    "team_key": "frc3581",
+    "event_points": [
+      {
+        "alliance_points": 7,
+        "total": 17,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 10,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 11,
+        "total": 27,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 16,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 24,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 24,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 68
+  },
+  {
+    "rank": 42,
+    "team_key": "frc6177",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 2,
+        "total": 33,
+        "award_points": 0,
+        "elim_points": 20,
+        "qual_points": 11,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 15,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 64
+  },
+  {
+    "rank": 43,
+    "team_key": "frc6349",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 20,
+        "award_points": 8,
+        "elim_points": 0,
+        "qual_points": 12,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 13,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 8,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 21,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 21,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 64
+  },
+  {
+    "rank": 44,
+    "team_key": "frc6471",
+    "event_points": [
+      {
+        "alliance_points": 9,
+        "total": 25,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 16,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 6,
+        "total": 26,
+        "award_points": 8,
+        "elim_points": 0,
+        "qual_points": 12,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 61
+  },
+  {
+    "rank": 45,
+    "team_key": "frc4235",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 13,
+        "total": 31,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 18,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 12,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 12,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 60
+  },
+  {
+    "rank": 46,
+    "team_key": "frc6750",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 8,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 8,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 2,
+        "total": 24,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 12,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 15,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gacmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 57
+  },
+  {
+    "rank": 47,
+    "team_key": "frc6712",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 8,
+        "total": 26,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 13,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 42
+  },
+  {
+    "rank": 48,
+    "team_key": "frc4749",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 10,
+        "total": 36,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 16,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 41
+  },
+  {
+    "rank": 49,
+    "team_key": "frc6714",
+    "event_points": [
+      {
+        "alliance_points": 3,
+        "total": 30,
+        "award_points": 0,
+        "elim_points": 20,
+        "qual_points": 7,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 50,
+    "team_key": "frc1261",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 8,
+        "total": 22,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 39
+  },
+  {
+    "rank": 51,
+    "team_key": "frc5109",
+    "event_points": [
+      {
+        "alliance_points": 6,
+        "total": 17,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 11,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 9,
+        "total": 22,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 13,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 39
+  },
+  {
+    "rank": 52,
+    "team_key": "frc6341",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 14,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 14,
+        "award_points": 5,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 38
+  },
+  {
+    "rank": 53,
+    "team_key": "frc3573",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 1,
+        "total": 23,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 12,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 54,
+    "team_key": "frc5536",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 8,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 8,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 12,
+        "total": 27,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 55,
+    "team_key": "frc4193",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 7,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 7,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 4,
+        "total": 25,
+        "award_points": 0,
+        "elim_points": 10,
+        "qual_points": 11,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 32
+  },
+  {
+    "rank": 56,
+    "team_key": "frc5482",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 6,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 6,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 10,
+        "total": 25,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 15,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 31
+  },
+  {
+    "rank": 57,
+    "team_key": "frc1795",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 3,
+        "total": 16,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 13,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 29
+  },
+  {
+    "rank": 58,
+    "team_key": "frc4701",
+    "event_points": [
+      {
+        "alliance_points": 4,
+        "total": 17,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 13,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 11,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 11,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 59,
+    "team_key": "frc5219",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 5,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 5,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 9,
+        "total": 22,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 13,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 60,
+    "team_key": "frc3694",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 8,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 8,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 7,
+        "total": 19,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 12,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 61,
+    "team_key": "frc3265",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 12,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 12,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 62,
+    "team_key": "frc6716",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 7,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 7,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 63,
+    "team_key": "frc6715",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 4,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 4,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 10,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 10,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 24
+  },
+  {
+    "rank": 64,
+    "team_key": "frc3344",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 12,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 12,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 65,
+    "team_key": "frc6139",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 7,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 7,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 11,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 11,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 66,
+    "team_key": "frc3318",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 11,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 11,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 22
+  },
+  {
+    "rank": 67,
+    "team_key": "frc5848",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 4,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 4,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 10,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 10,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 19
+  },
+  {
+    "rank": 68,
+    "team_key": "frc5840",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 9,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 4,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 4,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 69,
+    "team_key": "frc4240",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 9,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 9,
+        "event_key": "2017gacol",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 8,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 8,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 17
+  },
+  {
+    "rank": 70,
+    "team_key": "frc6710",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 71,
+    "team_key": "frc5651",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2017gagai",
+        "district_cmp": false
+      },
+      {
+        "alliance_points": 0,
+        "total": 5,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 5,
+        "event_key": "2017gaalb",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 12
+  },
+  {
+    "rank": 72,
+    "team_key": "frc4195",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 10,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 10,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 10
+  },
+  {
+    "rank": 73,
+    "team_key": "frc6756",
+    "event_points": [],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 10
+  },
+  {
+    "rank": 74,
+    "team_key": "frc6757",
+    "event_points": [],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 10
+  },
+  {
+    "rank": 75,
+    "team_key": "frc4509",
+    "event_points": [
+      {
+        "alliance_points": 0,
+        "total": 8,
+        "award_points": 0,
+        "elim_points": 0,
+        "qual_points": 8,
+        "event_key": "2017gadal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 8
+  }
+]

@@ -1,0 +1,791 @@
+[
+  {
+    "name": "Regional Winner",
+    "award_type": 1,
+    "year": 2005,
+    "event_key": "2005or",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc492" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc1595" }
+    ]
+  },
+  {
+    "name": "Safety Award",
+    "award_type": 18,
+    "year": 2005,
+    "event_key": "2005or",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Judge's Award (Day 1)",
+    "award_type": 13,
+    "year": 2006,
+    "event_key": "2006or",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1624" },
+      { "awardee": null, "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Underwriters Laboratories Industrial Safety Award",
+    "award_type": 18,
+    "year": 2006,
+    "event_key": "2006or",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "General Motors Industrial Design Award",
+    "award_type": 16,
+    "year": 2006,
+    "event_key": "2006sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Underwriters Laboratories Industrial Safety Award",
+    "award_type": 18,
+    "year": 2006,
+    "event_key": "2006sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2007,
+    "event_key": "2007sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2008,
+    "event_key": "2008sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Rockwell Automation Innovation in Control Award",
+    "award_type": 29,
+    "year": 2009,
+    "event_key": "2009sac",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Underwriters Laboratories Industrial Safety Award",
+    "award_type": 18,
+    "year": 2009,
+    "event_key": "2009sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Delphi \"Driving Tomorrow's Technology\" Award",
+    "award_type": 26,
+    "year": 2009,
+    "event_key": "2009sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Website Award",
+    "award_type": 31,
+    "year": 2009,
+    "event_key": "2009sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2010,
+    "event_key": "2010sac",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2010,
+    "event_key": "2010sac",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc2761" },
+      { "awardee": null, "team_key": "frc3256" }
+    ]
+  },
+  {
+    "name": "Coopertition Award",
+    "award_type": 12,
+    "year": 2010,
+    "event_key": "2010sac",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Award",
+    "award_type": 3,
+    "year": 2010,
+    "event_key": "2010sac",
+    "recipient_list": [{ "awardee": "Helen Arrington", "team_key": "frc604" }]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2010,
+    "event_key": "2010sj",
+    "recipient_list": [
+      { "awardee": "Eugene Fang", "team_key": "frc604" },
+      { "awardee": "Anne Liu", "team_key": "frc2489" }
+    ]
+  },
+  {
+    "name": "Outstanding Volunteer of the Year",
+    "award_type": 5,
+    "year": 2010,
+    "event_key": "2010sj",
+    "recipient_list": [
+      { "awardee": "John & Maggie Best", "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Engineering Inspiration",
+    "award_type": 9,
+    "year": 2010,
+    "event_key": "2010sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2011,
+    "event_key": "2011sac",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Award",
+    "award_type": 3,
+    "year": 2011,
+    "event_key": "2011sac",
+    "recipient_list": [{ "awardee": "Maggie Best", "team_key": "frc604" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2011,
+    "event_key": "2011sj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc1868" },
+      { "awardee": null, "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2012,
+    "event_key": "2012sac",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2012,
+    "event_key": "2012sj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2012,
+    "event_key": "2012sj",
+    "recipient_list": [{ "awardee": "Jim Mori", "team_key": "frc604" }]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2012,
+    "event_key": "2012sj",
+    "recipient_list": [
+      { "awardee": "Kunal Mehta", "team_key": "frc604" },
+      { "awardee": "Eric Bakan", "team_key": "frc254" }
+    ]
+  },
+  {
+    "name": "Quality Award sponsored by Motorola",
+    "award_type": 17,
+    "year": 2013,
+    "event_key": "2013casa",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2013,
+    "event_key": "2013casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2013,
+    "event_key": "2013casj",
+    "recipient_list": [{ "awardee": "John Best", "team_key": "frc604" }]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2014,
+    "event_key": "2014casd",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2014,
+    "event_key": "2014casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Programming Award",
+    "award_type": 64,
+    "year": 2014,
+    "event_key": "2014cc",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2015,
+    "event_key": "2015cama",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2015,
+    "event_key": "2015cc",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc973" }
+    ]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2016,
+    "event_key": "2016cada",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2016,
+    "event_key": "2016cada",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc1671" },
+      { "awardee": null, "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2016,
+    "event_key": "2016cc",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc971" },
+      { "awardee": null, "team_key": "frc1678" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc2135" }
+    ]
+  },
+  {
+    "name": "Safety Award sponsored by Underwriters Laboratories",
+    "award_type": 18,
+    "year": 2017,
+    "event_key": "2017casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2017,
+    "event_key": "2017casf",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3256" },
+      { "awardee": null, "team_key": "frc2035" }
+    ]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2017,
+    "event_key": "2017casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Wildcard",
+    "award_type": 68,
+    "year": 2017,
+    "event_key": "2017casf",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3256" }
+    ]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2017,
+    "event_key": "2017casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc4990" }
+    ]
+  },
+  {
+    "name": "Championship Subdivision Winner",
+    "award_type": 1,
+    "year": 2017,
+    "event_key": "2017hop",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc2848" },
+      { "awardee": null, "team_key": "frc1868" },
+      { "awardee": null, "team_key": "frc2903" }
+    ]
+  },
+  {
+    "name": "Safety Award sponsored by Underwriters Laboratories",
+    "award_type": 18,
+    "year": 2018,
+    "event_key": "2018casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2018,
+    "event_key": "2018casf",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc2383" },
+      { "awardee": null, "team_key": "frc100" }
+    ]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2018,
+    "event_key": "2018casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Wildcard",
+    "award_type": 68,
+    "year": 2018,
+    "event_key": "2018casf",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc100" }
+    ]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2018,
+    "event_key": "2018casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2019,
+    "event_key": "2019casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2019,
+    "event_key": "2019casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc972" },
+      { "awardee": null, "team_key": "frc7308" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by Rockwell Automation",
+    "award_type": 29,
+    "year": 2019,
+    "event_key": "2019casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2020,
+    "event_key": "2020casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "FIRST Dean's List Award",
+    "award_type": 4,
+    "year": 2021,
+    "event_key": "2021cmpaw",
+    "recipient_list": [
+      { "awardee": "Obike Anwisye", "team_key": "frc931" },
+      { "awardee": "Megan Enriquez", "team_key": "frc3932" },
+      { "awardee": "Ignacio Fernandez", "team_key": "frc7717" },
+      { "awardee": "Arseniy Ilinich", "team_key": "frc503" },
+      { "awardee": "Mim Macdonell", "team_key": "frc6035" },
+      { "awardee": "Kathleen O'Sullivan", "team_key": "frc8603" },
+      { "awardee": "Fikir Teklemedhin", "team_key": "frc3006" },
+      { "awardee": "Claudius Tewari", "team_key": "frc604" },
+      { "awardee": "Tatiana Vassiliev", "team_key": "frc118" },
+      { "awardee": "Eric Zhou", "team_key": "frc7461" }
+    ]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2021,
+    "event_key": "2021gsfaw",
+    "recipient_list": [
+      { "awardee": "Arnav dalal", "team_key": "frc115" },
+      { "awardee": "Kaasha Minocha", "team_key": "frc649" },
+      { "awardee": "Shweta Arun", "team_key": "frc2135" },
+      { "awardee": "Nikhita Law", "team_key": "frc4159" },
+      { "awardee": "Natalie Dean", "team_key": "frc3045" },
+      { "awardee": "Claudius Tewari", "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Autonomous Award sponsored by Ford",
+    "award_type": 71,
+    "year": 2021,
+    "event_key": "2021irhv",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2022,
+    "event_key": "2022carv",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc4153" },
+      { "awardee": null, "team_key": "frc3603" }
+    ]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2022,
+    "event_key": "2022casf",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc846" },
+      { "awardee": null, "team_key": "frc8852" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2022,
+    "event_key": "2022casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2022,
+    "event_key": "2022casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc971" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc8404" }
+    ]
+  },
+  {
+    "name": "Autonomous Award sponsored by Ford",
+    "award_type": 71,
+    "year": 2022,
+    "event_key": "2022casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2023,
+    "event_key": "2023casf",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2023,
+    "event_key": "2023casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc972" },
+      { "awardee": null, "team_key": "frc5171" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2023,
+    "event_key": "2023casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Wildcard",
+    "award_type": 68,
+    "year": 2023,
+    "event_key": "2023casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc9126" },
+      { "awardee": null, "team_key": "frc2489" },
+      { "awardee": null, "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2023,
+    "event_key": "2023cc",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc2910" },
+      { "awardee": "", "team_key": "frc5460" },
+      { "awardee": "", "team_key": "frc1619" },
+      { "awardee": "", "team_key": "frc604" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2023,
+    "event_key": "2023mil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc4135" }
+    ]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024camb",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc2035" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024camb",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2024,
+    "event_key": "2024camb",
+    "recipient_list": [{ "awardee": "Eugene Fang", "team_key": "frc604" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024casj",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024casj",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3256" },
+      { "awardee": null, "team_key": "frc9470" }
+    ]
+  },
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024mil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc9483" },
+      { "awardee": null, "team_key": "frc1058" },
+      { "awardee": null, "team_key": "frc78" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024mil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024sunshow",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc604" },
+      { "awardee": "", "team_key": "frc1678" },
+      { "awardee": "", "team_key": "frc6238" },
+      { "awardee": "", "team_key": "frc696" }
+    ]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025camb",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1678" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3257" }
+    ]
+  },
+  {
+    "name": "Innovation in Control Award sponsored by nVent",
+    "award_type": 29,
+    "year": 2025,
+    "event_key": "2025camb",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2025,
+    "event_key": "2025capt",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Regional Finalists",
+    "award_type": 2,
+    "year": 2025,
+    "event_key": "2025capt",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc3478" },
+      { "awardee": null, "team_key": "frc9143" }
+    ]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2025,
+    "event_key": "2025capt",
+    "recipient_list": [{ "awardee": "James Best", "team_key": "frc604" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025cc",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc604" },
+      { "awardee": "", "team_key": "frc581" },
+      { "awardee": "", "team_key": "frc9408" },
+      { "awardee": "", "team_key": "frc841" }
+    ]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2025,
+    "event_key": "2025sunshow",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc604" },
+      { "awardee": "", "team_key": "frc846" },
+      { "awardee": "", "team_key": "frc6662" }
+    ]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2026,
+    "event_key": "2026cahal",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc971" },
+      { "awardee": null, "team_key": "frc7413" }
+    ]
+  },
+  {
+    "name": "District Engineering Inspiration Award sponsored by SpaceX",
+    "award_type": 9,
+    "year": 2026,
+    "event_key": "2026cahal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026capin",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc581" },
+      { "awardee": null, "team_key": "frc7777" },
+      { "awardee": null, "team_key": "frc4171" }
+    ]
+  },
+  {
+    "name": "Industrial Design Award",
+    "award_type": 16,
+    "year": 2026,
+    "event_key": "2026capin",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Autonomous Award sponsored by Google.org",
+    "award_type": 71,
+    "year": 2026,
+    "event_key": "2026new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026sunshow",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc581" },
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc5507B" }
+    ]
+  },
+  {
+    "name": "Controls & Automation Award",
+    "award_type": 29,
+    "year": 2026,
+    "event_key": "2026sunshow",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  }
+]

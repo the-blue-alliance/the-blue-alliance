@@ -1,0 +1,16 @@
+[
+  {
+    "key": "2026ca",
+    "year": 2026,
+    "abbreviation": "ca",
+    "display_name": "FIRST California",
+    "official_advancement_counts": { "dcmp": 120, "cmp": 46 }
+  },
+  {
+    "key": "2027ca",
+    "year": 2027,
+    "abbreviation": "ca",
+    "display_name": "FIRST California",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  }
+]

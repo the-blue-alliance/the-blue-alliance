@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024mabri",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2713" }]
+  },
+  {
+    "name": "Championship Division Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024mil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc8033" },
+      { "awardee": null, "team_key": "frc6329" },
+      { "awardee": null, "team_key": "frc2713" },
+      { "awardee": null, "team_key": "frc1730" }
+    ]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024necmp2",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2713" }]
+  }
+]

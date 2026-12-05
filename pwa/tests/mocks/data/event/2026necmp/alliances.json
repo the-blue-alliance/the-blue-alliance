@@ -1,0 +1,28 @@
+[
+  {
+    "picks": ["frc6329", "frc3467", "frc6201", "frc2648"],
+    "declines": [],
+    "name": "Newsom",
+    "status": {
+      "playoff_type": 9,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "picks": ["frc1768", "frc5687", "frc9644", "frc8724"],
+    "declines": [],
+    "name": "Burns",
+    "status": {
+      "playoff_type": 9,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 2, "losses": 1, "ties": 0 },
+      "playoff_average": null
+    }
+  }
+]
