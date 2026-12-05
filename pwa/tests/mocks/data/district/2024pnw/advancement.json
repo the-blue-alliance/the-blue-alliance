@@ -1,0 +1,251 @@
+{
+  "teams": {
+    "frc2521": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc2811": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc2046": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc6443": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "dcmp_winner"
+    },
+    "frc1318": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "dcmp_winner"
+    },
+    "frc1778": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc2910": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc1540": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "dcmp_winner"
+    },
+    "frc3663": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc9023": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc2522": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc4043": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc4450": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc360": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc3070": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc1899": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc2930": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "district_points"
+    },
+    "frc2557": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc2471": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc9442": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc3674": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc1595": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc1294": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc4488": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc492": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc5827": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc2926": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc4125": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "dcmp_impact"
+    },
+    "frc9430": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc9036": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc6343": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc3712": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc1983": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc4682": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc9446": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc4469": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc4131": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "dcmp_impact"
+    },
+    "frc2980": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc7034": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc8032": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc1425": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc3218": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc2412": {
+      "dcmp": true,
+      "cmp": true,
+      "cmp_qualification": "dcmp_engineering_inspiration"
+    },
+    "frc2928": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc3876": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc4180": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc6831": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc3826": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc488": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc997": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc957": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc955": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4089": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2550": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc6696": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9613": {
+      "dcmp": false,
+      "cmp": true,
+      "cmp_qualification": "dcmp_rookie_all_star"
+    },
+    "frc847": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc948": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3049": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4915": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4513": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2976": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc1359": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2374": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2635": { "dcmp": true, "cmp": false, "cmp_qualification": null },
+    "frc5683": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9450": {
+      "dcmp": false,
+      "cmp": true,
+      "cmp_qualification": "dcmp_rookie_all_star"
+    },
+    "frc5468": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2990": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3636": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3681": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc6465": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5295": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2733": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc7627": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc749": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4980": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9567": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2903": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2147": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5941": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc753": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4061": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4060": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5920": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc8051": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4173": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3219": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9600": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4662": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc8896": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc8532": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5937": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2898": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4512": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4911": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9680": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc6350": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4692": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5588": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9438": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc8248": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5975": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2915": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3574": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4918": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc7461": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3673": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3786": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc8302": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4104": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2929": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc9581": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4579": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3588": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc6845": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc5970": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc8303": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc6076": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3393": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2907": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc4127": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3268": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc949": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2906": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc3024": { "dcmp": false, "cmp": false, "cmp_qualification": null },
+    "frc2927": { "dcmp": false, "cmp": false, "cmp_qualification": null }
+  },
+  "cutoffs": {
+    "dcmp_original": 64,
+    "dcmp_effective": 64,
+    "dcmp_declines": [],
+    "cmp_original": 182,
+    "cmp_effective": 182,
+    "cmp_declines": [],
+    "cmp_qualification": {
+      "frc1318": "dcmp_winner",
+      "frc1540": "dcmp_winner",
+      "frc6443": "dcmp_winner",
+      "frc4125": "dcmp_impact",
+      "frc4131": "dcmp_impact",
+      "frc2412": "dcmp_engineering_inspiration",
+      "frc9450": "dcmp_rookie_all_star",
+      "frc9613": "dcmp_rookie_all_star",
+      "frc2521": "district_points",
+      "frc2811": "district_points",
+      "frc2046": "district_points",
+      "frc1778": "district_points",
+      "frc2910": "district_points",
+      "frc3663": "district_points",
+      "frc9023": "district_points",
+      "frc2522": "district_points",
+      "frc4043": "district_points",
+      "frc4450": "district_points",
+      "frc360": "district_points",
+      "frc3070": "district_points",
+      "frc1899": "district_points",
+      "frc2930": "district_points"
+    }
+  }
+}

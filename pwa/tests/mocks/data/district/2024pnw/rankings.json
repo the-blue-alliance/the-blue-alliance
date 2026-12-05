@@ -1,0 +1,3881 @@
+[
+  {
+    "rank": 1,
+    "team_key": "frc2521",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 8,
+        "total": 76,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 68,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 60,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 162,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 306
+  },
+  {
+    "rank": 2,
+    "team_key": "frc2811",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 63,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 60,
+        "alliance_points": 45,
+        "award_points": 0,
+        "total": 168,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 304
+  },
+  {
+    "rank": 3,
+    "team_key": "frc2046",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 70,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 66,
+        "elim_points": 0,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 129,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 272
+  },
+  {
+    "rank": 4,
+    "team_key": "frc6443",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 64,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 90,
+        "alliance_points": 18,
+        "award_points": 15,
+        "total": 159,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 254
+  },
+  {
+    "rank": 5,
+    "team_key": "frc1318",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 54,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 90,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 177,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 254
+  },
+  {
+    "rank": 6,
+    "team_key": "frc1778",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 55,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 57,
+        "elim_points": 21,
+        "alliance_points": 42,
+        "award_points": 15,
+        "total": 135,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 251
+  },
+  {
+    "rank": 7,
+    "team_key": "frc2910",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 65,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 48,
+        "award_points": 15,
+        "total": 111,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 249
+  },
+  {
+    "rank": 8,
+    "team_key": "frc1540",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 90,
+        "alliance_points": 33,
+        "award_points": 0,
+        "total": 168,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 247
+  },
+  {
+    "rank": 9,
+    "team_key": "frc3663",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 67,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 55,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 39,
+        "alliance_points": 24,
+        "award_points": 0,
+        "total": 105,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 227
+  },
+  {
+    "rank": 10,
+    "team_key": "frc9023",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 20,
+        "alliance_points": 9,
+        "award_points": 8,
+        "total": 52,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 30,
+        "alliance_points": 2,
+        "award_points": 5,
+        "total": 47,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 60,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 15,
+        "total": 114,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 218
+  },
+  {
+    "rank": 11,
+    "team_key": "frc2522",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 63,
+        "elim_points": 21,
+        "alliance_points": 42,
+        "award_points": 0,
+        "total": 126,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 212
+  },
+  {
+    "rank": 12,
+    "team_key": "frc4043",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 61,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 54,
+        "elim_points": 0,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 90,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 212
+  },
+  {
+    "rank": 13,
+    "team_key": "frc4450",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 31,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 13,
+        "alliance_points": 11,
+        "award_points": 10,
+        "total": 48,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 39,
+        "alliance_points": 27,
+        "award_points": 15,
+        "total": 132,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 211
+  },
+  {
+    "rank": 14,
+    "team_key": "frc360",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 72,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 32,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 39,
+        "alliance_points": 27,
+        "award_points": 0,
+        "total": 105,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 209
+  },
+  {
+    "rank": 15,
+    "team_key": "frc3070",
+    "event_points": [
+      {
+        "qual_points": 22,
+        "elim_points": 30,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 73,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 59,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 21,
+        "award_points": 0,
+        "total": 54,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 186
+  },
+  {
+    "rank": 16,
+    "team_key": "frc1899",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 26,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 60,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 114,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 182
+  },
+  {
+    "rank": 17,
+    "team_key": "frc2930",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 40,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 39,
+        "award_points": 15,
+        "total": 105,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 182
+  },
+  {
+    "rank": 18,
+    "team_key": "frc2557",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 70,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 51,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 0,
+        "total": 81,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 180
+  },
+  {
+    "rank": 19,
+    "team_key": "frc2471",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 38,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 58,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 48,
+        "elim_points": 0,
+        "alliance_points": 36,
+        "award_points": 0,
+        "total": 84,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 180
+  },
+  {
+    "rank": 20,
+    "team_key": "frc9442",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 43,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 8,
+        "total": 37,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 30,
+        "award_points": 15,
+        "total": 90,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 180
+  },
+  {
+    "rank": 21,
+    "team_key": "frc3674",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 62,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 20,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 57,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 161
+  },
+  {
+    "rank": 22,
+    "team_key": "frc1595",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 20,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 60,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 141
+  },
+  {
+    "rank": 23,
+    "team_key": "frc1294",
+    "event_points": [
+      {
+        "qual_points": 20,
+        "elim_points": 0,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 35,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 30,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 66,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 140
+  },
+  {
+    "rank": 24,
+    "team_key": "frc4488",
+    "event_points": [
+      {
+        "qual_points": 21,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 5,
+        "total": 62,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 47,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 139
+  },
+  {
+    "rank": 25,
+    "team_key": "frc492",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 38,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 21,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 66,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 138
+  },
+  {
+    "rank": 26,
+    "team_key": "frc5827",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 34,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 22,
+        "elim_points": 20,
+        "alliance_points": 16,
+        "award_points": 0,
+        "total": 58,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 45,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 45,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 137
+  },
+  {
+    "rank": 27,
+    "team_key": "frc2926",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 20,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 53,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 54,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 134
+  },
+  {
+    "rank": 28,
+    "team_key": "frc4125",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 10,
+        "total": 42,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 8,
+        "total": 32,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 60,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 134
+  },
+  {
+    "rank": 29,
+    "team_key": "frc9430",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 43,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 51,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 130
+  },
+  {
+    "rank": 30,
+    "team_key": "frc9036",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 20,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 15,
+        "total": 60,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 5,
+    "adjustments": 0,
+    "point_total": 127
+  },
+  {
+    "rank": 31,
+    "team_key": "frc6343",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 13,
+        "alliance_points": 15,
+        "award_points": 5,
+        "total": 45,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 120
+  },
+  {
+    "rank": 32,
+    "team_key": "frc3712",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 20,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 37,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 39,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 39,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 118
+  },
+  {
+    "rank": 33,
+    "team_key": "frc1983",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 20,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 48,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 15,
+        "total": 33,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 113
+  },
+  {
+    "rank": 34,
+    "team_key": "frc4682",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 35,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 108
+  },
+  {
+    "rank": 35,
+    "team_key": "frc9446",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 8,
+        "total": 39,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 107
+  },
+  {
+    "rank": 36,
+    "team_key": "frc4469",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 13,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 37,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 42,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 106
+  },
+  {
+    "rank": 37,
+    "team_key": "frc4131",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 10,
+        "total": 24,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 21,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 30,
+        "total": 51,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 105
+  },
+  {
+    "rank": 38,
+    "team_key": "frc2980",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 47,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 10,
+        "total": 23,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 103
+  },
+  {
+    "rank": 39,
+    "team_key": "frc7034",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 13,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 51,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 102
+  },
+  {
+    "rank": 40,
+    "team_key": "frc8032",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 36,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 36,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 36,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 102
+  },
+  {
+    "rank": 41,
+    "team_key": "frc1425",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 7,
+        "alliance_points": 13,
+        "award_points": 5,
+        "total": 38,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 33,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 101
+  },
+  {
+    "rank": 42,
+    "team_key": "frc3218",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 8,
+        "total": 39,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 30,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 98
+  },
+  {
+    "rank": 43,
+    "team_key": "frc2412",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 8,
+        "total": 24,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 10,
+        "total": 25,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 48,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 97
+  },
+  {
+    "rank": 44,
+    "team_key": "frc2928",
+    "event_points": [
+      {
+        "qual_points": 18,
+        "elim_points": 7,
+        "alliance_points": 14,
+        "award_points": 5,
+        "total": 44,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 24,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 96
+  },
+  {
+    "rank": 45,
+    "team_key": "frc3876",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 13,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 5,
+        "total": 40,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 92
+  },
+  {
+    "rank": 46,
+    "team_key": "frc4180",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 13,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 42,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 22,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 91
+  },
+  {
+    "rank": 47,
+    "team_key": "frc6831",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 7,
+        "alliance_points": 4,
+        "award_points": 8,
+        "total": 27,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 10,
+        "total": 35,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 27,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 89
+  },
+  {
+    "rank": 48,
+    "team_key": "frc3826",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 7,
+        "alliance_points": 12,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 84
+  },
+  {
+    "rank": 49,
+    "team_key": "frc488",
+    "event_points": [
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 15,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 82
+  },
+  {
+    "rank": 50,
+    "team_key": "frc9613",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 8,
+        "total": 13,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 13,
+        "alliance_points": 2,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 77
+  },
+  {
+    "rank": 51,
+    "team_key": "frc9450",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 8,
+        "total": 28,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 11,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 0,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 24,
+        "total": 24,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 73
+  },
+  {
+    "rank": 52,
+    "team_key": "frc997",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 9,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 33,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 63
+  },
+  {
+    "rank": 53,
+    "team_key": "frc957",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 8,
+        "total": 33,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 63
+  },
+  {
+    "rank": 54,
+    "team_key": "frc955",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 13,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 44,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 62
+  },
+  {
+    "rank": 55,
+    "team_key": "frc4089",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 13,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 32,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 62
+  },
+  {
+    "rank": 56,
+    "team_key": "frc2550",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 20,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 31,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 61
+  },
+  {
+    "rank": 57,
+    "team_key": "frc6696",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 30,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 61
+  },
+  {
+    "rank": 58,
+    "team_key": "frc847",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 61
+  },
+  {
+    "rank": 59,
+    "team_key": "frc948",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 27,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 7,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 33,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 60
+  },
+  {
+    "rank": 60,
+    "team_key": "frc3049",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 43,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 59
+  },
+  {
+    "rank": 61,
+    "team_key": "frc4915",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 29,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 59
+  },
+  {
+    "rank": 62,
+    "team_key": "frc4513",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 19,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 32,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 59
+  },
+  {
+    "rank": 63,
+    "team_key": "frc2976",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 20,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 41,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 58
+  },
+  {
+    "rank": 64,
+    "team_key": "frc1359",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 13,
+        "alliance_points": 3,
+        "award_points": 5,
+        "total": 35,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 58
+  },
+  {
+    "rank": 65,
+    "team_key": "frc2374",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 58
+  },
+  {
+    "rank": 66,
+    "team_key": "frc2635",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 10,
+        "total": 29,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 14,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2024pncmp",
+        "district_cmp": true
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 58
+  },
+  {
+    "rank": 67,
+    "team_key": "frc5683",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 5,
+        "total": 24,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 17,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 33,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 57
+  },
+  {
+    "rank": 68,
+    "team_key": "frc9567",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 56
+  },
+  {
+    "rank": 69,
+    "team_key": "frc5468",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 24,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 7,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 55
+  },
+  {
+    "rank": 70,
+    "team_key": "frc2990",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 54
+  },
+  {
+    "rank": 71,
+    "team_key": "frc3636",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 7,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 30,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 53
+  },
+  {
+    "rank": 72,
+    "team_key": "frc3681",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 53
+  },
+  {
+    "rank": 73,
+    "team_key": "frc6465",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 40,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 52
+  },
+  {
+    "rank": 74,
+    "team_key": "frc5295",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 30,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 41,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 51
+  },
+  {
+    "rank": 75,
+    "team_key": "frc2733",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 5,
+        "total": 22,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 51
+  },
+  {
+    "rank": 76,
+    "team_key": "frc7627",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 21,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 5,
+        "total": 29,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 50
+  },
+  {
+    "rank": 77,
+    "team_key": "frc749",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 23,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 50
+  },
+  {
+    "rank": 78,
+    "team_key": "frc4980",
+    "event_points": [
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 30,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 49
+  },
+  {
+    "rank": 79,
+    "team_key": "frc2903",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 13,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 37,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 45
+  },
+  {
+    "rank": 80,
+    "team_key": "frc2147",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 14,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 45
+  },
+  {
+    "rank": 81,
+    "team_key": "frc5941",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 18,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 45
+  },
+  {
+    "rank": 82,
+    "team_key": "frc753",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 5,
+        "total": 33,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 83,
+    "team_key": "frc4061",
+    "event_points": [
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 24,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 5,
+        "total": 20,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 44
+  },
+  {
+    "rank": 84,
+    "team_key": "frc4060",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 17,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 7,
+        "alliance_points": 8,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 43
+  },
+  {
+    "rank": 85,
+    "team_key": "frc5920",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 5,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 27,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 43
+  },
+  {
+    "rank": 86,
+    "team_key": "frc8051",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 5,
+        "total": 28,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 41
+  },
+  {
+    "rank": 87,
+    "team_key": "frc4173",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 15,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 88,
+    "team_key": "frc3219",
+    "event_points": [
+      {
+        "qual_points": 16,
+        "elim_points": 0,
+        "alliance_points": 12,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 12,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 89,
+    "team_key": "frc9600",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 8,
+        "award_points": 8,
+        "total": 24,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 40
+  },
+  {
+    "rank": 90,
+    "team_key": "frc4662",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 17,
+        "elim_points": 0,
+        "alliance_points": 11,
+        "award_points": 0,
+        "total": 28,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 39
+  },
+  {
+    "rank": 91,
+    "team_key": "frc8896",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 20,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 34,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 38
+  },
+  {
+    "rank": 92,
+    "team_key": "frc8532",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 7,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 26,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 38
+  },
+  {
+    "rank": 93,
+    "team_key": "frc5937",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 14,
+        "elim_points": 7,
+        "alliance_points": 5,
+        "award_points": 5,
+        "total": 31,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 94,
+    "team_key": "frc2898",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 10,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 37
+  },
+  {
+    "rank": 95,
+    "team_key": "frc4512",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 18,
+        "elim_points": 0,
+        "alliance_points": 13,
+        "award_points": 0,
+        "total": 31,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 36
+  },
+  {
+    "rank": 96,
+    "team_key": "frc4911",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 4,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 97,
+    "team_key": "frc9680",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 16,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 35
+  },
+  {
+    "rank": 98,
+    "team_key": "frc6350",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 10,
+        "elim_points": 14,
+        "alliance_points": 1,
+        "award_points": 0,
+        "total": 25,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 33
+  },
+  {
+    "rank": 99,
+    "team_key": "frc4692",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 6,
+        "award_points": 5,
+        "total": 23,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 33
+  },
+  {
+    "rank": 100,
+    "team_key": "frc5588",
+    "event_points": [
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 16,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 33
+  },
+  {
+    "rank": 101,
+    "team_key": "frc9438",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 13,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 32
+  },
+  {
+    "rank": 102,
+    "team_key": "frc8248",
+    "event_points": [
+      {
+        "qual_points": 14,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 19,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 12,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 31
+  },
+  {
+    "rank": 103,
+    "team_key": "frc5975",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 5,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 17,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 11,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 28
+  },
+  {
+    "rank": 104,
+    "team_key": "frc2915",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 9,
+        "award_points": 0,
+        "total": 20,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 105,
+    "team_key": "frc3574",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 19,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 27
+  },
+  {
+    "rank": 106,
+    "team_key": "frc4918",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 16,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 26
+  },
+  {
+    "rank": 107,
+    "team_key": "frc7461",
+    "event_points": [
+      {
+        "qual_points": 13,
+        "elim_points": 0,
+        "alliance_points": 3,
+        "award_points": 0,
+        "total": 16,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 25
+  },
+  {
+    "rank": 108,
+    "team_key": "frc3673",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 7,
+        "award_points": 0,
+        "total": 15,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 23
+  },
+  {
+    "rank": 109,
+    "team_key": "frc3786",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 14,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 22
+  },
+  {
+    "rank": 110,
+    "team_key": "frc8302",
+    "event_points": [
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 2,
+        "award_points": 0,
+        "total": 14,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 21
+  },
+  {
+    "rank": 111,
+    "team_key": "frc4104",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 20
+  },
+  {
+    "rank": 112,
+    "team_key": "frc2929",
+    "event_points": [
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 12,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 12,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 20
+  },
+  {
+    "rank": 113,
+    "team_key": "frc9581",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 10,
+    "adjustments": 0,
+    "point_total": 19
+  },
+  {
+    "rank": 114,
+    "team_key": "frc4579",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 11,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 11,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 18
+  },
+  {
+    "rank": 115,
+    "team_key": "frc3588",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 17
+  },
+  {
+    "rank": 116,
+    "team_key": "frc6845",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 17
+  },
+  {
+    "rank": 117,
+    "team_key": "frc5970",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 16
+  },
+  {
+    "rank": 118,
+    "team_key": "frc8303",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 15
+  },
+  {
+    "rank": 119,
+    "team_key": "frc6076",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 11,
+        "event_key": "2024wayak",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 15
+  },
+  {
+    "rank": 120,
+    "team_key": "frc3393",
+    "event_points": [
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 8,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 8,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 121,
+    "team_key": "frc2907",
+    "event_points": [
+      {
+        "qual_points": 10,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 10,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 14
+  },
+  {
+    "rank": 122,
+    "team_key": "frc4127",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2024orore",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 5,
+        "total": 9,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 13
+  },
+  {
+    "rank": 123,
+    "team_key": "frc3268",
+    "event_points": [
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 12
+  },
+  {
+    "rank": 124,
+    "team_key": "frc949",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2024wasno",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 7,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 7,
+        "event_key": "2024wasam",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 11
+  },
+  {
+    "rank": 125,
+    "team_key": "frc2906",
+    "event_points": [
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 6,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 6,
+        "event_key": "2024wabon",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 11
+  },
+  {
+    "rank": 126,
+    "team_key": "frc3024",
+    "event_points": [
+      {
+        "qual_points": 4,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 4,
+        "event_key": "2024orsal",
+        "district_cmp": false
+      },
+      {
+        "qual_points": 5,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 5,
+        "event_key": "2024orwil",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 9
+  },
+  {
+    "rank": 127,
+    "team_key": "frc2927",
+    "event_points": [
+      {
+        "qual_points": 9,
+        "elim_points": 0,
+        "alliance_points": 0,
+        "award_points": 0,
+        "total": 9,
+        "event_key": "2024waahs",
+        "district_cmp": false
+      }
+    ],
+    "rookie_bonus": 0,
+    "adjustments": 0,
+    "point_total": 9
+  }
+]

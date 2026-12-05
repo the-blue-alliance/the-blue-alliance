@@ -1,0 +1,4133 @@
+[
+  {
+    "key": "frc1500",
+    "team_number": 1500,
+    "nickname": "Metal-Morphose",
+    "name": "Tric Tool LTD/Whitson Insulation /Zormot/ITT/Re-Soures Industies/Best Metal Products/North Coast Components/Tas CNC/Randall Tool & Manufacturing/Zatkoff Family Founation/Bond FluidAir Inc & Hudsonville Public   & Jenison Public & Home Schools & Freedom Baptist",
+    "city": "Hudsonville",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1501",
+    "team_number": 1501,
+    "nickname": "Team THRUST",
+    "name": "PHD, Inc./Carrier/Medical Informatics Engineering/Indiana Department of Education/Ecolab/Duke Energy/Don Wood Foundation/Huntington County Community Learning Center/BAE Systems/Raytheon/Rockwell Automation/Gene Haas Foundation/Beacon Credit Union/YRG Robotics/Community Link FCU/Shuttleworth/Northern Indiana Anodize/Huntington County 4H&4-H",
+    "city": "Huntington",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1502",
+    "team_number": 1502,
+    "nickname": "Technical Difficulties",
+    "name": "Chelsea School District/Thrivent: Pathfinder Consultants/Bosch/VanHevel Family/Stephen & Kathleen Eberle/Craige Butcher/Kepler Eberle&Chelsea High School",
+    "city": "Chelsea",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1503",
+    "team_number": 1503,
+    "nickname": "Spartonics",
+    "name": "District School Board of Niagara / General Motors St. Catharines Powertrain / Airbus Helicopters / Ontario Power Generation & Westlane Secondary School",
+    "city": "Niagara Falls",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1504",
+    "team_number": 1504,
+    "nickname": "Desperate Penguins",
+    "name": "Molex/Gene Haas Foundation&Okemos High School",
+    "city": "Okemos",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1505",
+    "team_number": 1505,
+    "nickname": "Roybotics",
+    "name": "NASA Ames Research Center/Boeing/Aerojet/Stevens Henager College/Qwest & Roy High School",
+    "city": "Roy",
+    "state_prov": "UT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1506",
+    "team_number": 1506,
+    "nickname": "Metal Muscle",
+    "name": "Kettering University/General Motors/APTIV/Michigan Eye Institute/The Hougen Foundation/The Gene Haas Foundation/Northwest Automotive Supply/3Sixty Interactive&Family/Community",
+    "city": "Flint",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1507",
+    "team_number": 1507,
+    "nickname": "Warlocks",
+    "name": "MAHLE/GM/ExxonMobil/Reid Petroleum/Suzie Vasko/UAW Local 686/Molex&Lockport High School",
+    "city": "Lockport",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1508",
+    "team_number": 1508,
+    "nickname": "RoboWizards",
+    "name": "Ford Motor Company/ArvinMeritor/General Motors & Southwestern HS & Western International HS",
+    "city": "Detroit",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1509",
+    "team_number": 1509,
+    "nickname": "Screamin Eagles",
+    "name": "Convergence Education Foundation/Hayes Lemmerz & Ferndale High School",
+    "city": "Ferndale",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1510",
+    "team_number": 1510,
+    "nickname": "Wildcats",
+    "name": "Intel/Boeing/LAM Foundation/Autodesk/iQ Credit Union/Bonneville/Microchip/Oregon Dept of Education (ODE)/Tektronix/Southwest Trailer Service/BPS Robotics & Family/Community",
+    "city": "Portland",
+    "state_prov": "Oregon",
+    "country": "USA"
+  },
+  {
+    "key": "frc1511",
+    "team_number": 1511,
+    "nickname": "Rolling Thunder",
+    "name": "L3Harris/Dematic/Raytheon/Intuitive Foundation&Penfield High School",
+    "city": "Penfield",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1512",
+    "team_number": 1512,
+    "nickname": "The Big Red",
+    "name": "St Paul'S School",
+    "city": "Concord",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1513",
+    "team_number": 1513,
+    "nickname": "Cyclones",
+    "name": "ExxonMobil/ITT/Lone Star College- North Harris & Carl Wunsche Sr. High School",
+    "city": "Spring",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1514",
+    "team_number": 1514,
+    "nickname": "The Vikes",
+    "name": "TDSB & West Humber CI",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1515",
+    "team_number": 1515,
+    "nickname": "MorTorq",
+    "name": "Enterprise/BHHS Career Technical Education/BHEF&Beverly Hills High School",
+    "city": "Beverly Hills",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1516",
+    "team_number": 1516,
+    "nickname": "Fightin' Grizzlies",
+    "name": "W & K Automotive/ROP Contra Costa Co, CA/San Ramon Valley Education Foundation & California High School",
+    "city": "San Ramon",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1517",
+    "team_number": 1517,
+    "nickname": "AMP'D UP",
+    "name": "Grossman, Tucker, Perreault & Pfleger, PLLC / TEC - Technology Education Concepts / Bishop Brady High School / Dartmouth-Hitchcock Hospital / Allegro Microsystems LLC / Bittware / FIRST / SolidWorks & Bishop Brady High School",
+    "city": "Concord",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1518",
+    "team_number": 1518,
+    "nickname": "Raider Robotics",
+    "name": "Garlock Sealing Technologies/Jrlong&Palmyra-Macedon High School",
+    "city": "Palmyra",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1519",
+    "team_number": 1519,
+    "nickname": "Mechanical Mayhem",
+    "name": "BAE Systems/Rockwell Automation/Cirtronics/Vertex&Milford Area Youth Homeschoolers Enriching Minds",
+    "city": "Milford",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1520",
+    "team_number": 1520,
+    "nickname": "Omega - 13",
+    "name": "City College of New York/Pershing Square Foundation/Access International/Zazzle & HSMSE",
+    "city": "New York",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1522",
+    "team_number": 1522,
+    "nickname": "DOTM - Defenders of the Multiverse",
+    "name": "Hanover County School Board/HHS Robotics Booster Club/DOTM Alumni/Hanover High School&Hanover High School",
+    "city": "Mechanicsville",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1523",
+    "team_number": 1523,
+    "nickname": "MARS (Mega Awesome Robotic Systems)",
+    "name": "John C. Bills Properties/Motorola Solutions Foundation/COMCAST NBCUniversal/Lockheed Martin&William T Dwyer High School&Jupiter Cmty High School",
+    "city": "Jupiter",
+    "state_prov": "Florida",
+    "country": "USA"
+  },
+  {
+    "key": "frc1524",
+    "team_number": 1524,
+    "nickname": "Gladiators",
+    "name": "NASA/The Stanley Works & E.C.Goodwin Technical High School",
+    "city": "New Britain",
+    "state_prov": "CT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1525",
+    "team_number": 1525,
+    "nickname": "Deerfield High School Warriors",
+    "name": "Colborne Engineering/Underwriter's Laboratory & Deerfield HS Warbots",
+    "city": "Deerfield",
+    "state_prov": "IL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1527",
+    "team_number": 1527,
+    "nickname": "Bionic Battalion",
+    "name": "SRT-Nypro / biogen idec Foundation / East county ROP / Alexandria Reality / Glass Pro / San Diego East County Economics Developement council / Ranesco / Qualcomm & Granite Hills High School",
+    "city": "El Cajon",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1528",
+    "team_number": 1528,
+    "nickname": "MTR (Monroe Trojan Robotics)",
+    "name": "General Motors/The DTE Energy Foundation/DTE Energy Monroe Power Plant&Monroe High School",
+    "city": "Monroe",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1529",
+    "team_number": 1529,
+    "nickname": "CyberCards",
+    "name": "Renaissance Electronic Services / Innovation.Tools / Rolls-Royce / Jackson Systems / SMC Corporation of America / University of Indianapolis & Southport High School",
+    "city": "Greenwood",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1530",
+    "team_number": 1530,
+    "nickname": "Vikings",
+    "name": "Thomas Jefferson",
+    "city": "Richmond",
+    "state_prov": "VA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1531",
+    "team_number": 1531,
+    "nickname": "Team Lake Effect",
+    "name": "APW High School & Mexico High School & Oswego County BOCES & Oswego High School & Pulaski Central High School",
+    "city": "Mexico",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1532",
+    "team_number": 1532,
+    "nickname": "Royals",
+    "name": "Case Western Reserve University / NASA Glenn Research Center / George Gund Foundation / TFOME Sierra Lobo Inc. / SMART Consortium / CLEATS Club Seat Grille & SuccessTech Academy",
+    "city": "Cleveland",
+    "state_prov": "OH",
+    "country": "USA"
+  },
+  {
+    "key": "frc1533",
+    "team_number": 1533,
+    "nickname": "Triple Strange",
+    "name": "Qorvo/P&G/Gene Haas Corp/TE Connectivity/Tannenbaum Foundation/Honda Jet/Collins Aerospace - RTX-Raytheon/Intuitive Foundation/QualComm/Publix Charity/Cross Company/ECG Robotics, Inc./Harris Teeter/United Way&Family/Community",
+    "city": "Greensboro",
+    "state_prov": "North Carolina",
+    "country": "USA"
+  },
+  {
+    "key": "frc1534",
+    "team_number": 1534,
+    "nickname": "Abramson Robotic Soldiers",
+    "name": "Lockheed Martin & Marion Abramson Senior High",
+    "city": "New Orleans",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1535",
+    "team_number": 1535,
+    "nickname": "Knights of Alloy",
+    "name": "Tenaris Algoma Tubes / EPOH / PEO / Northern Credit Union / Rotary Sault North / OACETT / Sault PUC & Algoma District School Board",
+    "city": "Sault Ste Marie",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1537",
+    "team_number": 1537,
+    "nickname": "Robotic Knights",
+    "name": "Lockeed Martin & Home School",
+    "city": "Uniondale",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1538",
+    "team_number": 1538,
+    "nickname": "The Holy Cows",
+    "name": "High Tech High Mesa",
+    "city": "San Diego",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1539",
+    "team_number": 1539,
+    "nickname": "Clover Eagle Robotics",
+    "name": "Clover High School",
+    "city": "Clover",
+    "state_prov": "South Carolina",
+    "country": "USA"
+  },
+  {
+    "key": "frc1540",
+    "team_number": 1540,
+    "nickname": "Flaming Chickens",
+    "name": "Polymaker/TEL/FIRST Washington&Catlin Gabel School",
+    "city": "Portland",
+    "state_prov": "Oregon",
+    "country": "USA"
+  },
+  {
+    "key": "frc1541",
+    "team_number": 1541,
+    "nickname": "MidloCanics",
+    "name": "CraneMasters / Flexicell / John Tyler Community College / Northrop Grumman Corp. / Dominion Power / Virginia Commonweath University / Chesterfield County Public Schools / Showbest  Fixture Corporation / Capital One & Midlothian High & Cosby High",
+    "city": "Midlothian",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1542",
+    "team_number": 1542,
+    "nickname": "Heart of London",
+    "name": "exscitec/Imperial College & Issac Newton Centre",
+    "city": "London",
+    "state_prov": "ENG",
+    "country": "Kingdom"
+  },
+  {
+    "key": "frc1543",
+    "team_number": 1543,
+    "nickname": "The Riddler Revolution",
+    "name": "jcpenney/DisneyWorld & Poinciana High School",
+    "city": "Kissimmee",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1544",
+    "team_number": 1544,
+    "nickname": "One Byte Short",
+    "name": "British Petroleum & Bartlett HS",
+    "city": "Anchorage",
+    "state_prov": "Alaska",
+    "country": "USA"
+  },
+  {
+    "key": "frc1545",
+    "team_number": 1545,
+    "nickname": "DSF Robotics",
+    "name": "Verizon & Douglas Southall Freeman High School",
+    "city": "Richmond",
+    "state_prov": "VA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1546",
+    "team_number": 1546,
+    "nickname": "Chaos, Inc.",
+    "name": "Baldwin Union Free School District&Baldwin Senior High School",
+    "city": "Baldwin",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1547",
+    "team_number": 1547,
+    "nickname": "\"Where's Waldo?\"",
+    "name": "General Motors of Canada & Trafalgar Castle School",
+    "city": "Whitby",
+    "state_prov": "Ontario",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1548",
+    "team_number": 1548,
+    "nickname": "Highlanders",
+    "name": "Alaska Robotics Education Assoc./BP & Highland Tech High",
+    "city": "Anchorage",
+    "state_prov": "AK",
+    "country": "USA"
+  },
+  {
+    "key": "frc1549",
+    "team_number": 1549,
+    "nickname": "Fire TraXX",
+    "name": "Washtenaw Community College & Washtenaw Technical Middle College",
+    "city": "Ann Arbor",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1550",
+    "team_number": 1550,
+    "nickname": "The Botics Squad",
+    "name": "NASA & O. Perry Walker Senior High School",
+    "city": "New Orleans",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1551",
+    "team_number": 1551,
+    "nickname": "The Grapes of Wrath",
+    "name": "The Bausch Foundation/Elizabeth May Buffington Wende Fund/OC Driveshaft/Mr. Fix-It/Millennium Games and Hobbies/Bristol Springs Viticulture&Naples Jr Sr High School",
+    "city": "Naples",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1552",
+    "team_number": 1552,
+    "nickname": "CougarBots",
+    "name": "Seagate Corp./Xlinx Corp./Front Range Engineering/Applied Design/Lockheed Martin Coherent Technologies Inc./Micro Analysis /Niwot Florist & Niwot High School",
+    "city": "Niwot",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1553",
+    "team_number": 1553,
+    "nickname": "KC Robotics Team",
+    "name": "Kershaw County School District/Lugoff-Elgin High School/INVISTA & KC Robotics Team & Camden High School",
+    "city": "Lugoff",
+    "state_prov": "South Carolina",
+    "country": "USA"
+  },
+  {
+    "key": "frc1554",
+    "team_number": 1554,
+    "nickname": "Oceanside Kraken",
+    "name": "Zebra Technologies&School 7-Oceanside Senior High School",
+    "city": "Oceanside",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1555",
+    "team_number": 1555,
+    "nickname": "CryoFrost",
+    "name": "DataBunker1/BABSCO/Flexible Concepts/Welch Packaging /SURF Internet&Family/Community",
+    "city": "Elkhart",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1556",
+    "team_number": 1556,
+    "nickname": "Robo Raiders",
+    "name": "Glendale College/NASA & James Monroe High School",
+    "city": "North Hills",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1557",
+    "team_number": 1557,
+    "nickname": "12 Volt Bolt",
+    "name": "Disney/Mount Dora Community Trust/Doolittle Institute/Lockheed Martin/Power Grid Engineering/One Foundation Church&Family/Community",
+    "city": "Tavares",
+    "state_prov": "Florida",
+    "country": "USA"
+  },
+  {
+    "key": "frc1558",
+    "team_number": 1558,
+    "nickname": "ACCIdent",
+    "name": "TDSB & Albert Campbell CI",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1559",
+    "team_number": 1559,
+    "nickname": "Devil Tech",
+    "name": "Ametek Foundation, Inc./General Motors/Xerox Corporation/Carrier/Lockheed-Martin/C&R Vision&Victor High School",
+    "city": "Victor",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1560",
+    "team_number": 1560,
+    "nickname": "RoboPanthers",
+    "name": "Palo Alto Investors & Pinewood School",
+    "city": "Los Altos Hills",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1561",
+    "team_number": 1561,
+    "nickname": "Roboducks",
+    "name": "Francis Tuttle Technology Center",
+    "city": "Oklahoma City",
+    "state_prov": "Oklahoma",
+    "country": "USA"
+  },
+  {
+    "key": "frc1562",
+    "team_number": 1562,
+    "nickname": "RMSEL Robotics",
+    "name": "Nick's Volvo Shop/Technetronic Solutions, Inc/DATA Inc/MEA Consulting Engineers/Ciber Inc. & Rocky Mountain School of Expeditionary Learning",
+    "city": "Denver",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1563",
+    "team_number": 1563,
+    "nickname": "ROBO-CATS",
+    "name": "Arts High School",
+    "city": "Newark",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1564",
+    "team_number": 1564,
+    "nickname": "J.A.G.S.",
+    "name": "TDSB & A.Y. Jackson SS",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1565",
+    "team_number": 1565,
+    "nickname": "Think Tank Technologies (T3)",
+    "name": "ComDev & Jacob Hespeler Secondary School",
+    "city": "Cambridge",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1566",
+    "team_number": 1566,
+    "nickname": "AMMOKNIGHTS",
+    "name": "DoD STEM/Boeing/Gene Haas Foundation/Community Youth in Action (CYA)/Fastsigns/Derek Manwaring/Chick-Fil-A/Bank of Commerce/Intuitive Foundation/Design for Making&Family/Community",
+    "city": "Idaho Falls",
+    "state_prov": "Idaho",
+    "country": "USA"
+  },
+  {
+    "key": "frc1567",
+    "team_number": 1567,
+    "nickname": "Shock-a-bots",
+    "name": "M&T Bank/Bausch&Lomb & East High School",
+    "city": "Rochester",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1568",
+    "team_number": 1568,
+    "nickname": "Mechanicatz",
+    "name": "Raytheon Integrated Defense Systems/Cooley Group/Teknor-Apex/Igus Inc. & Tolman High School",
+    "city": "Pawtucket",
+    "state_prov": "RI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1569",
+    "team_number": 1569,
+    "nickname": "Haywire Robotics",
+    "name": "Pocatello-Chubbuck School District 25/Idaho State University - College of Technology/Titan Batteries/Argosy Foundation/Simplot Foundation&Highland Senior High School&Pocatello High School&Century High School",
+    "city": "Pocatello",
+    "state_prov": "Idaho",
+    "country": "USA"
+  },
+  {
+    "key": "frc1570",
+    "team_number": 1570,
+    "nickname": "Demons",
+    "name": "General Motors of Canada & Kitsilano Secondary",
+    "city": "Vancouver",
+    "state_prov": "British Columbia",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1571",
+    "team_number": 1571,
+    "nickname": "CALibrate Robotics",
+    "name": "The Boeing Company/MicroChip/Mentor Graphics/Oregon Dept of Education&Center for Advanced Learning",
+    "city": "Gresham",
+    "state_prov": "Oregon",
+    "country": "USA"
+  },
+  {
+    "key": "frc1572",
+    "team_number": 1572,
+    "nickname": "The Hammer Heads",
+    "name": "Qualcomm/Gene Haas Foundation/Raytheon/DOD STEM/Focal Point/DCR Manufacturing/Career Technical Education/IMIN&Kearny High Educational Complex",
+    "city": "San Diego",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1573",
+    "team_number": 1573,
+    "nickname": "Kfar Galim",
+    "name": "Microsoft & Kfar Galim & Galim school",
+    "city": "Kfar Galim",
+    "state_prov": "HaZafon",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1574",
+    "team_number": 1574,
+    "nickname": "MisCar",
+    "name": "Iscar/AKAD Progressive Dies/Gelfand Family Charitable Trust/Ministry of Education/JCA Charitable Foundation/Ledico Bosch/Klil Industries/Elbit Systems Cyclone/Volta Belting/Studio Keren/Noga Tools/Mirtec/Micro Metal Industries/Digmey Hagalil/Canopia by Palram/Jabil Shemer/KeyShot&Misgav High School",
+    "city": "Misgav",
+    "state_prov": "HaZafon",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1575",
+    "team_number": 1575,
+    "nickname": "Team 1575",
+    "name": "Team 1575",
+    "city": null,
+    "state_prov": null,
+    "country": null
+  },
+  {
+    "key": "frc1576",
+    "team_number": 1576,
+    "nickname": "Voltrix",
+    "name": "Tel Aviv Municipality/Bank Hapoalim & Ironi Chet Reshit & Eroni Chet- rashit",
+    "city": "Tel Aviv",
+    "state_prov": "Tel-Aviv",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1577",
+    "team_number": 1577,
+    "nickname": "Steampunk",
+    "name": "Boxter&Aviv High School - Raanana",
+    "city": "Raanana",
+    "state_prov": "HaMerkaz",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1578",
+    "team_number": 1578,
+    "nickname": "The Purple RoboSnails",
+    "name": "Tel Aviv Municipality/TAT & Gimnasia Hertzelia",
+    "city": "Tel Aviv",
+    "state_prov": "TA",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1579",
+    "team_number": 1579,
+    "nickname": "Shevach-Mofet",
+    "name": "Tel Aviv Municipality & Shevach Mofet",
+    "city": "Tel Aviv",
+    "state_prov": "TA",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1580",
+    "team_number": 1580,
+    "nickname": "The Blue Monkeys",
+    "name": "Ort Henri ronson",
+    "city": "Ashkelon",
+    "state_prov": "HaDarom",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1581",
+    "team_number": 1581,
+    "nickname": "Team 1581",
+    "name": "Team 1581",
+    "city": null,
+    "state_prov": null,
+    "country": null
+  },
+  {
+    "key": "frc1582",
+    "team_number": 1582,
+    "nickname": "Dantziger",
+    "name": "Ituran/Tadiran Communications & Danziger",
+    "city": "Kiryat Shmona",
+    "state_prov": "Z",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1583",
+    "team_number": 1583,
+    "nickname": "Ridge View Academy Rambotics",
+    "name": "Rite of Passage / Perficient Consulting & Ridgeview Academy Charter Sch",
+    "city": "Watkins",
+    "state_prov": "Colorado",
+    "country": "USA"
+  },
+  {
+    "key": "frc1584",
+    "team_number": 1584,
+    "nickname": "Pirates",
+    "name": "Ball Aerospace Systems/Medttronic plc/Indian Peaks ACE Hardware/Shortridge Family Foundation/Hypoxic Software LLC/Schedule Source Inc./Dan Martin Excavating/Gilpin County Commissioners & TEENS Inc.",
+    "city": "Nederland",
+    "state_prov": "Colorado",
+    "country": "USA"
+  },
+  {
+    "key": "frc1585",
+    "team_number": 1585,
+    "nickname": "Scitobor Robotics",
+    "name": "Gene Haas Foundation/Red Jacket Rotary/Manchester-Shortsville CSD&Red Jacket High School",
+    "city": "Shortsville",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1588",
+    "team_number": 1588,
+    "nickname": "The Crunken Masters",
+    "name": "National Society of Black Engineers/NASA & Westlake High School",
+    "city": "Atlanta",
+    "state_prov": "GA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1589",
+    "team_number": 1589,
+    "nickname": "DYNAMIC (Desgin Young New Advance Minds In Competition) BOTICS",
+    "name": "John F. Kennedy High School Computer Electronics & Robotics,NASA Lockeed Martin & UNO Engineering, Xavier University,R.J.Tricon Co.,Intralox Inc.",
+    "city": "New Orleans",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1590",
+    "team_number": 1590,
+    "nickname": "Titaniums",
+    "name": "Nordson Corporation & Lorain High School",
+    "city": "Lorain",
+    "state_prov": "Ohio",
+    "country": "USA"
+  },
+  {
+    "key": "frc1591",
+    "team_number": 1591,
+    "nickname": "Greece Gladiators",
+    "name": "Greece Central School District/L3Harris/Trippwells/Home Leasing, LLC/Forensic Failure Analysis/Friends of the Greece Gladiators&Arcadia High School&Athena High School&Odyssey Academy&Olympia High School",
+    "city": "Rochester",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1592",
+    "team_number": 1592,
+    "nickname": "Bionic Tigers",
+    "name": "NASA LAUNCH SERVICES PROGRAM/a. i. SOLUTIONS INC./Brevard Public School/Bechtel/Lockheed Martin/State of Florida/RDS Industrial&Cocoa Jr Sr High School",
+    "city": "Cocoa",
+    "state_prov": "Florida",
+    "country": "USA"
+  },
+  {
+    "key": "frc1593",
+    "team_number": 1593,
+    "nickname": "2 Hot 2 Trot",
+    "name": "Verizon & high school for environmental studies",
+    "city": "New York",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1594",
+    "team_number": 1594,
+    "nickname": "Double X",
+    "name": "The Brearley School & Brearley High School & Chapin High School",
+    "city": "New York",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1595",
+    "team_number": 1595,
+    "nickname": "The Dragons",
+    "name": "Apple&St George's School",
+    "city": "Spokane",
+    "state_prov": "Washington",
+    "country": "USA"
+  },
+  {
+    "key": "frc1596",
+    "team_number": 1596,
+    "nickname": "The Instigators",
+    "name": "General Motors/Michigan Department of Education/Boeing/Rotary Club of Sault Ste. Marie/DTE Energy Foundation/Roberts P. and Ella B. Hudson Foundation/Central Savings Bank/Soo Co-op Credit Union/Sault Lions Club/Lake Superior State University&Sault Area High School",
+    "city": "Sault Sainte Marie",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1597",
+    "team_number": 1597,
+    "nickname": "BxAero",
+    "name": "IBM /NASA/Verizon & Bronx Aerospace Academy",
+    "city": "Bronx",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1598",
+    "team_number": 1598,
+    "nickname": "TeamTalon 1598",
+    "name": "Mid-Atlantic Broadband Communities Corporation / Noblis Center for Applied High Performance Computing / Tractor Supply Co / Danville Public Schools Gifted Resources / Virginia International Raceway / Jarrett Welding & George Washington High School",
+    "city": "Danville",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1599",
+    "team_number": 1599,
+    "nickname": "CircuiTree",
+    "name": "Atlee Robotics Boosters/Tract/Gene Haas Foundation/Hanover County School Board/Anton Paar&Atlee High School",
+    "city": "Mechanicsville",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1600",
+    "team_number": 1600,
+    "nickname": "ROBO KINGS AND QUEENS",
+    "name": "Pershing Square/Con Edison&High School For Civil Rights And Law",
+    "city": "Brooklyn",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1601",
+    "team_number": 1601,
+    "nickname": "Quantum Samurai",
+    "name": "JetBlue Foundation/WestCoast Products/BAE Systems/Gene Haas Foundation/Aviation High School Foundation&Aviation Career & Tech Ed HS",
+    "city": "Long Island City",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1602",
+    "team_number": 1602,
+    "nickname": "CougarBots",
+    "name": "Ford Motor Company & Consortium College Preparatory High School",
+    "city": "Detroit",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1603",
+    "team_number": 1603,
+    "nickname": "Libas",
+    "name": "Escola Tecnica Liberato",
+    "city": "Novo Hamburgo",
+    "state_prov": "RS",
+    "country": "Brazil"
+  },
+  {
+    "key": "frc1604",
+    "team_number": 1604,
+    "nickname": "Mekheads",
+    "name": "Osceola County School District / NASA / Lockheed Martin / Progress Energy / Walt Disney World Resorts / Walmart & HARMONY HIGH SCHOOL",
+    "city": "Harmony",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1605",
+    "team_number": 1605,
+    "nickname": "RoboHawks",
+    "name": "TDSB & George Harvey CI",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1606",
+    "team_number": 1606,
+    "nickname": "Division Dragons",
+    "name": "Division Ave. High School",
+    "city": "Levittown",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1607",
+    "team_number": 1607,
+    "nickname": "Rough Riders",
+    "name": "Northrop Grumman Corporation / jcpenney & ROOSEVELT HIGH SCHOOL",
+    "city": "Roosevelt",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1609",
+    "team_number": 1609,
+    "nickname": "West Allied Robotics -W.A.R.",
+    "name": "Boeing & Parkway West High School",
+    "city": "Ballwin",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1610",
+    "team_number": 1610,
+    "nickname": "⛴ Blackwater Robotics ⛴",
+    "name": "Franklin Southampton Charities/Collins Machine Works/BAE Systems/Hubbard Peanut Company/International Paper Foundation/Marine Specialty Painting/Hachey Construction/Crofton Industries/Técnico Corporation/Colonna's Shipyard/Solidworks/Intentional Innovation Foundation&Franklin High School",
+    "city": "Franklin",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1611",
+    "team_number": 1611,
+    "nickname": "NOS",
+    "name": "Collins Engineers, Inc/JCB, Inc./Temcor/Savannah Technical College & South Effingham High School",
+    "city": "Guyton",
+    "state_prov": "GA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1612",
+    "team_number": 1612,
+    "nickname": "Robo-Sharks",
+    "name": "jcpenney/The Hernando County Education Foundation/SolidWorks Corporation/A.M.E. International/National Asset Protection Agency, LLC/DcR Engineering Services, Inc./Petrotech Services, Inc./Polypack",
+    "city": "Brooksville",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1613",
+    "team_number": 1613,
+    "nickname": "StARC",
+    "name": "NASA & St Augustine High School",
+    "city": "San Diego",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1616",
+    "team_number": 1616,
+    "nickname": "weequahic indians",
+    "name": "New Jersey-New York Port Authority & Weequahic High School",
+    "city": "Newark",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1617",
+    "team_number": 1617,
+    "nickname": "The Mighty Bulldogs",
+    "name": "Newark Public Schools/The Port Authority of NY & NJ/New Jersey Institute of Technology",
+    "city": "Newark",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1618",
+    "team_number": 1618,
+    "nickname": "Capital Robotics ",
+    "name": "Colonial Supplemental Insurance/Richland County School District #1/Wood True Value Hardware/Intel & Columbia High School",
+    "city": "Columbia",
+    "state_prov": "SC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1619",
+    "team_number": 1619,
+    "nickname": "Up-A-Creek Robotics",
+    "name": "St Vrain Valley School District/Toro Robotics/BAE/Medtronic&The GEAR Alliance",
+    "city": "Longmont",
+    "state_prov": "Colorado",
+    "country": "USA"
+  },
+  {
+    "key": "frc1620",
+    "team_number": 1620,
+    "nickname": "Robolution",
+    "name": "OPG - Pickering/Linear Contours & Dunbarton High School",
+    "city": "Pickering",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1621",
+    "team_number": 1621,
+    "nickname": "Eniac",
+    "name": "Eniac HS (Educomp Educacao e Informatica LTDA)",
+    "city": "Guarulhos",
+    "state_prov": "SP",
+    "country": "Brazil"
+  },
+  {
+    "key": "frc1622",
+    "team_number": 1622,
+    "nickname": "Team Spyder",
+    "name": "San Diego County District 2/Gene Hass Foundation/Intuit/DoDSTEM/Apple Inc./Leidos/Raytheon RTX/Rotary Club Of Rancho Bernardo Sunrise/Qualcomm/City of Poway/Northrop Grumman/INCOSE/PTC/AFCEA/Google&Poway High School",
+    "city": "Poway",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1623",
+    "team_number": 1623,
+    "nickname": "Banner Bots",
+    "name": "Banner Engineering Corp. & Shattuck St. Mary's School",
+    "city": "Faribault",
+    "state_prov": "MN",
+    "country": "USA"
+  },
+  {
+    "key": "frc1624",
+    "team_number": 1624,
+    "nickname": "The Green Grinches",
+    "name": "Columbia River Girl Scout Council",
+    "city": "Vancouver",
+    "state_prov": "WA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1625",
+    "team_number": 1625,
+    "nickname": "Winnovation",
+    "name": "Winnebago High School/Pecatonica High School/Ginny Meyer/In Memory of Dale Falconer/Woodward Inc./RTX/Plumbers and Pipefitters Local 23/PCI Pharma Services&Pecatonica High School&Winnebago High School",
+    "city": "Winnebago",
+    "state_prov": "Illinois",
+    "country": "USA"
+  },
+  {
+    "key": "frc1626",
+    "team_number": 1626,
+    "nickname": "Falcon Robotics",
+    "name": "Saint Joseph High School/The Grotto Foundation/Nokia Labs&St Joseph's High School",
+    "city": "Metuchen",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1628",
+    "team_number": 1628,
+    "nickname": "SENAI Mechatronics",
+    "name": "SENAI-RS & Centro Tecnológico de Mecatrônica Senai",
+    "city": "Caxias Do Sul",
+    "state_prov": "RS",
+    "country": "Brazil"
+  },
+  {
+    "key": "frc1629",
+    "team_number": 1629,
+    "nickname": "Garrett Coalition (GaCo)",
+    "name": "Garrett County Public Schools / Pillar Innovations / Beitzel Corporation / Wilson Supply & Northern Garrett High School & Southern Garrett High School",
+    "city": "Accident",
+    "state_prov": "Maryland",
+    "country": "USA"
+  },
+  {
+    "key": "frc1631",
+    "team_number": 1631,
+    "nickname": "Rockin Robots",
+    "name": "CORONADO HIGH SCHOOL",
+    "city": "Henderson",
+    "state_prov": "NV",
+    "country": "USA"
+  },
+  {
+    "key": "frc1633",
+    "team_number": 1633,
+    "nickname": "RoboBuffs",
+    "name": "General Motors / State Farm Systems / Flight 33 / Tempe High Foundation / Tempe High School / Paul's ACE Hardware & Tempe High School",
+    "city": "Tempe",
+    "state_prov": "Arizona",
+    "country": "USA"
+  },
+  {
+    "key": "frc1634",
+    "team_number": 1634,
+    "nickname": "Wreckers",
+    "name": "Boeing/The Weatherly Institute for Robotics and Engineering/KG Projections, Inc./BAE Systems & The Weatherly Area School District",
+    "city": "Weatherly",
+    "state_prov": "PA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1635",
+    "team_number": 1635,
+    "nickname": "TECHNOTICS",
+    "name": "Argosy&Newtown High School",
+    "city": "Elmhurst",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1636",
+    "team_number": 1636,
+    "nickname": "Reds Robotics",
+    "name": "DeVry University & Arvada Senior High School",
+    "city": "Arvada",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1640",
+    "team_number": 1640,
+    "nickname": "Sab-BOT-age",
+    "name": "Comcast/Qualcomm/Boeing/Gene Hass Foundation/TE Connectivity/West/Motorola&Family/Community",
+    "city": "Downingtown",
+    "state_prov": "Pennsylvania",
+    "country": "USA"
+  },
+  {
+    "key": "frc1641",
+    "team_number": 1641,
+    "nickname": "Where's Waldo?",
+    "name": "Mojave High School",
+    "city": "Mojave",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1642",
+    "team_number": 1642,
+    "nickname": "Techno-Cats",
+    "name": "Bell Helicopter & Paul Laurence Dunbar High Sch",
+    "city": "Ft. Worth",
+    "state_prov": "Texas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1643",
+    "team_number": 1643,
+    "nickname": "Bob's Builders in Black",
+    "name": "Tallmadge Foundation/jcpenney/Lockheed Martin",
+    "city": "Tallmadge",
+    "state_prov": "OH",
+    "country": "USA"
+  },
+  {
+    "key": "frc1644",
+    "team_number": 1644,
+    "nickname": "The Robo-Skunks",
+    "name": "Lockheed Martin/Best Buy/The Boeing Company/Raytheon/Northrop Grumman/Amgen Foundation/AutoDesk/Aerospace Corporation/USC Viterbi School of Engineering/USC- SHPE/SHPE- L.A. SouthBay/Society of Hispanic Professional Engineers/MAES/Hawkins - MESA Club&Neighborhood Group",
+    "city": "Los Angeles",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1645",
+    "team_number": 1645,
+    "nickname": "Butte Bot Builders",
+    "name": "NASA/Montana Space Grant Consortium/Montana Tech/Pioneer Equipment/Resodyn/Synesis 7 & Butte High School",
+    "city": "Butte",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1646",
+    "team_number": 1646,
+    "nickname": "Precision Guessworks",
+    "name": "GAF/Indiana Department of Education/Arconic/Banes Machine Shop/Gaylor/Radian Research/John Park/Lafayette School Corporation&Jefferson High School",
+    "city": "Lafayette",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1647",
+    "team_number": 1647,
+    "nickname": "Iron Devils",
+    "name": "Lenape Regional High School District/DoW STEM/Gene Haas Foundation/MTG Services, Inc./Landreth Logistics/Durable Undercarriage, Inc./CJ Clancy and Associates&Seneca High School&Shawnee High School",
+    "city": "Tabernacle",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1648",
+    "team_number": 1648,
+    "nickname": "G3 Robotics",
+    "name": "Novelis/T.R. & N. Reddy Foundation/Factory Automation Systems/In Memory of Shanna Jackson/ClearPoint Strategy/Northside Hospital/Professor Bug/Gene Haas Foundation/Kinematek/Midtown High School PTSO/State Representative Stacey Evans/Dematic/REV Robotics/Equipment Controls/Earthly Dynamics/Liz Dawg/IEEE/Pelle Development Group/King of Pops&Midtown High School",
+    "city": "Atlanta",
+    "state_prov": "Georgia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1649",
+    "team_number": 1649,
+    "nickname": "Lakerbotics",
+    "name": "The State of Florida/Nord Anglia&Orange County 4-H",
+    "city": "Windermere",
+    "state_prov": "Florida",
+    "country": "USA"
+  },
+  {
+    "key": "frc1650",
+    "team_number": 1650,
+    "nickname": "Prodigies of Technology",
+    "name": "Richland One Middle College",
+    "city": "Columbia",
+    "state_prov": "SC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1651",
+    "team_number": 1651,
+    "nickname": "TBA",
+    "name": "Palm Beach County 4-H",
+    "city": "Palm Beach County",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1652",
+    "team_number": 1652,
+    "nickname": "LakeView Legends",
+    "name": "SRT-Nypro/jcpenney & LakeView Technology Academy",
+    "city": "Pleasant Prairie",
+    "state_prov": "WI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1653",
+    "team_number": 1653,
+    "nickname": "Washington High School RoboKatz",
+    "name": "Ewing Marion Kauffman Foundaton & Washington High School",
+    "city": "Kansas City",
+    "state_prov": "KS",
+    "country": "USA"
+  },
+  {
+    "key": "frc1654",
+    "team_number": 1654,
+    "nickname": "The Non Conformants",
+    "name": "Aalderink Electric Co./NASA & Phoenix High School",
+    "city": "Holland",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1655",
+    "team_number": 1655,
+    "nickname": "Screaming Eagles",
+    "name": "Smyth County School Board & Smyth Career and Technology Center",
+    "city": "Marion",
+    "state_prov": "VA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1656",
+    "team_number": 1656,
+    "nickname": "Angry Scotsmen",
+    "name": "Boeing/University of Pennsylvania Engineering School & The Haverford School",
+    "city": "Haverford",
+    "state_prov": "PA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1657",
+    "team_number": 1657,
+    "nickname": "Hamosad",
+    "name": "Mevohot Eron",
+    "city": "Ein Shemer",
+    "state_prov": "Haifa",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1658",
+    "team_number": 1658,
+    "nickname": "Tech Heads",
+    "name": "The Boeing Company & South Technical High School",
+    "city": "St. Louis",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1660",
+    "team_number": 1660,
+    "nickname": "Harlem Knights",
+    "name": "Robert Schwartz / Bloomberg / ConEdison / Xerox / Charles Hayden Foundation / HBO / Pershing Square Foundation / Numerati Partners/RiskEcon Lab @ Courant Institute (NYU) & Frederick Douglass Academy",
+    "city": "New York",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1661",
+    "team_number": 1661,
+    "nickname": "Griffitrons",
+    "name": "Galpin Motors/Online Metals/The Buckley School/Gene Haas Foundation/Anduril/PALI MTN/The Ory Giberstein Memorial Fund&The Buckley School",
+    "city": "Sherman Oaks",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1662",
+    "team_number": 1662,
+    "nickname": "Raptor Force Engineering",
+    "name": "Lodi Police Department Police Officers Association/exaChange Consultant/Lodi Realtors Association&Jim Elliot Christian High Sch",
+    "city": "Lodi",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1665",
+    "team_number": 1665,
+    "nickname": "Weapons of Mass Construction",
+    "name": "Richard and Jane Katzman Foundation / Hudson Teachers Association / Hudson City School District / 21st Century Afterschool Program / Hudson River Bank and Trust Foundation / Berkshire Taconic Foundation / Asian Cafe / DigiFabShop & Hudson High School",
+    "city": "Hudson",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1666",
+    "team_number": 1666,
+    "nickname": "REDSKINS",
+    "name": "Seward County Community Area Technical School & Liberal High School Redskin Robotics",
+    "city": "Liberal",
+    "state_prov": "KS",
+    "country": "USA"
+  },
+  {
+    "key": "frc1667",
+    "team_number": 1667,
+    "nickname": "Broncobotix",
+    "name": "Kansas Space Grant Consortium NASA & Spring Hill High School",
+    "city": "Spring Hill",
+    "state_prov": "KS",
+    "country": "USA"
+  },
+  {
+    "key": "frc1669",
+    "team_number": 1669,
+    "nickname": "The Jaganators",
+    "name": "NASA/DeVry Univeristy & Juan Rodriguez Cabrillo High School",
+    "city": "Long Beach",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1670",
+    "team_number": 1670,
+    "nickname": "FHJCC  Eagles",
+    "name": "Kansas High School 3",
+    "city": "Manhattan",
+    "state_prov": "KS",
+    "country": "USA"
+  },
+  {
+    "key": "frc1671",
+    "team_number": 1671,
+    "nickname": "Buchanan Bird Brains",
+    "name": "Motorola Solutions Foundation/Valley Iron Inc./Keiser Corp./West Coast Products/Lockheed Martin/Foundation for Clovis Schools/Clovis Rotary Club/CSM Aviation/Leyland Farms/PG&E&Buchanan High School",
+    "city": "Clovis",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1672",
+    "team_number": 1672,
+    "nickname": "Robo T-Birds",
+    "name": "Mahwah Board of Education & Mahwah High School/Orange and Rockland Electric/Gene Haas Foundation/Shock Tech, Inc./Inserra Supermarkets, Inc./Optimum/Bergen Fence/Mahwah Schools Foundation/Hytorc&Mahwah High School",
+    "city": "Mahwah",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1674",
+    "team_number": 1674,
+    "nickname": "Lake Effect ",
+    "name": "Onekama Lions Club / West Shore Medical Center / Manistee National Golf & Resort / Back Forty Express, Inc. & Onekama High School",
+    "city": "Onekama",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1675",
+    "team_number": 1675,
+    "nickname": "UPS (Ultimate Protection Squad)",
+    "name": "Rockwell Automation/Regal Rexnord/John Deere/Wisconsin Department of Public Instruction/Johnson Controls/GE Healthcare/Midcoast Carpentry/Milwaukee School of Engineering&Ronald W Reagan Prep HS&Rufus King Int'L High School&Bradley Tech & Trade School",
+    "city": "Milwaukee",
+    "state_prov": "Wisconsin",
+    "country": "USA"
+  },
+  {
+    "key": "frc1676",
+    "team_number": 1676,
+    "nickname": "The Pascack PI-oneers",
+    "name": "Orange and Rockland Electric/Picatinny STEM/Shop Rite-Inserra Supermarkets/Comcast/NBC Universal/BAE Systems/Crestron/REV Robotics/The Game Zone/B&G Foods/Nativend/Intuative Foundation/Nu Products Seasoning/Gene Haas Foundation&Pascack Valley Regional HIgh School District",
+    "city": "Montvale",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1677",
+    "team_number": 1677,
+    "nickname": "Qunatum Ninjas",
+    "name": "GM / Eaton Corporation / Western Michigan University / TechCare-TronLabs & Central High School & Kalamazoo Central High School",
+    "city": "Kalamazoo",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1678",
+    "team_number": 1678,
+    "nickname": "Citrus Circuits",
+    "name": "Davis Joint Unified School District/TechnipFMC/Sutter Health/Philleo Family Fund/Clifford I. Anderson/UC Davis Office of the Chancellor/Google/West Coast Products/Moyle-Marchand Family/Gene Haas Foundation/Woodstock's Pizza/BAE/Intuitive/DMG Mori/Far Western Anthropological Research Group/M.CUBED/Kurtural Family Vineyards/Larry Walker Associates/Recology/Bayer/fabworks/Dan Tolson Handyman/1678 Parents & Alumni&Davis Senior High School",
+    "city": "Davis",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1680",
+    "team_number": 1680,
+    "nickname": "Fort Erie Secondary School",
+    "name": "DMI Canada/EDS Canada & Fort Erie Secondary School & District School Board of Niagara",
+    "city": "Fort Erie",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1682",
+    "team_number": 1682,
+    "nickname": "Eye Bots",
+    "name": "The Boeing Company & La Sierra HS",
+    "city": "Riverside",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1683",
+    "team_number": 1683,
+    "nickname": "Techno Titans",
+    "name": "Nordson Corporation/PMMI/General Motors/WePartner Group/Rockwell/Gene Haas Foundation&Northview High School",
+    "city": "Johns Creek",
+    "state_prov": "Georgia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1684",
+    "team_number": 1684,
+    "nickname": "The Chimeras",
+    "name": "General Motors/Cypress Integration Solutions/Tom & Linda Wagner/Thrifty Bot/Optimist Club of Lapeer/Big Ben Enterprises/Myers Electric LLC/Timbergate Construction/Dan's Excavating/Etna Supply/Sharon Gorsline/Rotary Club of Lapeer&Center for Innovation",
+    "city": "Lapeer",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1685",
+    "team_number": 1685,
+    "nickname": "Tech-Know Commandos",
+    "name": "EMC & Worcester Vocational High School",
+    "city": "Worcester",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1686",
+    "team_number": 1686,
+    "nickname": "Team Navigator",
+    "name": "Bromberg and Sunstein & Accelerated Learning Laboratory",
+    "city": "Worcester",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1687",
+    "team_number": 1687,
+    "nickname": "Highlander Robotics",
+    "name": "National Grid / WPI / Sigler Machine Company",
+    "city": "Worcester",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1688",
+    "team_number": 1688,
+    "nickname": "Team Stick Shift",
+    "name": "Port Authority of NY & NJ/Bloomberg LP/Richmond County Savings Foundation & Port Richmond High School",
+    "city": "Staten Island",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1689",
+    "team_number": 1689,
+    "nickname": "Blazing Bengals",
+    "name": "Port Authority of New York New Jersey & Bloomfield High School",
+    "city": "Bloomfield",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1690",
+    "team_number": 1690,
+    "nickname": "Orbit",
+    "name": "Atid Educational Network/Zivudim/Wonder Robotics LTD./WCP/ARAN/ScopusTech/Beth El Education/Salesforce/Onshape/Markforged&cramim atid binyamina",
+    "city": "Binyamina",
+    "state_prov": "HaZafon",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1691",
+    "team_number": 1691,
+    "nickname": "EaglesBots",
+    "name": "Friends of Sidney High School Science & SIDNEY HIGH SCHOOL",
+    "city": "Sidney",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1692",
+    "team_number": 1692,
+    "nickname": "CougarBots",
+    "name": "The Boeing Company/Amgen Foundation/Aerospace Corporation/ITT Tech/UCLA-MESA/UMOJA",
+    "city": "Los Angeles",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1693",
+    "team_number": 1693,
+    "nickname": "Robo Lobos",
+    "name": "EMC Corporation/Google/Santa Clara University & Downtown College Prep",
+    "city": "San Jose",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1694",
+    "team_number": 1694,
+    "nickname": "Walt Disney Robo Warriors",
+    "name": "Walt Disney World & Dr Phillips High School",
+    "city": "Orlando",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1695",
+    "team_number": 1695,
+    "nickname": "Bearly Robotics- \"Your Best Alloy\"",
+    "name": "Capital City Optimists / The Boeing Company / Morrison-Maierle / Great West Engineering / Robert Peccia and Associates / Don Hurd and Family / Boeing  Helena & Capital High School Boosters & Capital High School",
+    "city": "Helena",
+    "state_prov": "Montana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1696",
+    "team_number": 1696,
+    "nickname": "RoboRevolution",
+    "name": "NASA/jcpenney",
+    "city": "Sun River",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1697",
+    "team_number": 1697,
+    "nickname": "Gyros",
+    "name": "American Institute of Aeronautics and Astronautics & Gyros",
+    "city": "Long Beach",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1698",
+    "team_number": 1698,
+    "nickname": "Metal Cougars (MC^2)",
+    "name": "City College of New York (CUNY)/L. Ackman & A. Phillip Randolph HS",
+    "city": "New York",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1699",
+    "team_number": 1699,
+    "nickname": "Robocats",
+    "name": "Dominion Energy/ReadyCT/Gene Haas Foundation/Pratt and Whitney/TrueFlow/ABB/Tsunami Tsolutions&Bacon Academy",
+    "city": "Colchester",
+    "state_prov": "Connecticut",
+    "country": "USA"
+  },
+  {
+    "key": "frc1700",
+    "team_number": 1700,
+    "nickname": "Gatorbotics",
+    "name": "GGV Capital/Google/IDEO/Crane Technologies/Brin Wojcicki Foundation/SolidWorks/Il Fornaio/Olander&Castilleja School",
+    "city": "Palo Alto",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1701",
+    "team_number": 1701,
+    "nickname": "Robocubs",
+    "name": "Myrtle and William Hess Charitable Trust/Carolyn P. Makowsky Estate/The Hess Foundation/Bosch/W.J. O'Neil Company&University of Detroit Jesuit High School and Academy",
+    "city": "Detroit",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1702",
+    "team_number": 1702,
+    "nickname": "Team 1702",
+    "name": "Boeing/BAE Systems/UCLA-MESA & CITY HONORS HIGH SCHOOL",
+    "city": "Ingelwood",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1703",
+    "team_number": 1703,
+    "nickname": "RAT's ",
+    "name": "The Boeing Company/Christine Schulze Foundation/PTC/jcpenney",
+    "city": "Las Vegas",
+    "state_prov": "NV",
+    "country": "USA"
+  },
+  {
+    "key": "frc1704",
+    "team_number": 1704,
+    "nickname": "Steelers",
+    "name": "Steelers:     Fontana High School & San Bernardino Valley College",
+    "city": "Fontana",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1705",
+    "team_number": 1705,
+    "nickname": "Vikings",
+    "name": "North High School",
+    "city": "Denver",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1706",
+    "team_number": 1706,
+    "nickname": "Ratchet Rockers",
+    "name": "Boeing&Holt, Liberty, North Point, and Timberland High School in Wentzville, MO",
+    "city": "Wentzville",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1707",
+    "team_number": 1707,
+    "nickname": "NH Indians",
+    "name": "Heinz Foundation & North Hills Senior High",
+    "city": "Pghp",
+    "state_prov": "PA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1708",
+    "team_number": 1708,
+    "nickname": "AMP'D Robotics",
+    "name": "Boeing/The McKeesport Foundation/DOW&Mckeesport Area High School",
+    "city": "McKeesport",
+    "state_prov": "Pennsylvania",
+    "country": "USA"
+  },
+  {
+    "key": "frc1709",
+    "team_number": 1709,
+    "nickname": "Sparks",
+    "name": "Daisho Networks&Family/Community",
+    "city": "Poway",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1710",
+    "team_number": 1710,
+    "nickname": "The Ravonics Revolution",
+    "name": "Clay Blair Foundation/Chamber of Commerce/KC STEM Alliance/Justin and Melissa Boisseau/Black and Veatch/Garmin/Rockwell Automation&Olathe Northwest High School",
+    "city": "Olathe",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1711",
+    "team_number": 1711,
+    "nickname": "RAPTORS",
+    "name": "Britten Inc./Strata Design/Cone Drive/RJG, Inc./Cox Machine/Northwestern Michigan College/Bill Marsh Buick GMC/DTE Energy Foundation/Great Lakes Stainless/American Solutions for Business/Jimmy Johns&Traverse City Central High Sch",
+    "city": "Traverse City",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1712",
+    "team_number": 1712,
+    "nickname": "Dawgma",
+    "name": "Gene Haas Foundation/Lockheed Martin/Intuitive Foundation&Lower Merion High School",
+    "city": "Ardmore",
+    "state_prov": "Pennsylvania",
+    "country": "USA"
+  },
+  {
+    "key": "frc1713",
+    "team_number": 1713,
+    "nickname": "Gears",
+    "name": "New York Air Brake/Don's Prop Shop & Thousand Islands High School",
+    "city": "Cape Vincent / Clayton",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1714",
+    "team_number": 1714,
+    "nickname": "MORE Robotics",
+    "name": "Thomas More High School/Bliffert Lumber and Hardware/Turn-Key Solutions/GMAR Youth Foundation/Langer Roofing & Sheet Metal Inc&Saint Thomas More High School",
+    "city": "Milwaukee",
+    "state_prov": "Wisconsin",
+    "country": "USA"
+  },
+  {
+    "key": "frc1715",
+    "team_number": 1715,
+    "nickname": "RDA",
+    "name": "NASA/SEW Eurodrive & James F. Byrnes High School & Paul M. Dorman High School & Woodruff High School & R.D. Anderson Applied Technology Center",
+    "city": "Moore",
+    "state_prov": "SC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1716",
+    "team_number": 1716,
+    "nickname": "Redbird Robotics",
+    "name": "Paper Converting Machine Company&De Pere High School",
+    "city": "De Pere",
+    "state_prov": "Wisconsin",
+    "country": "USA"
+  },
+  {
+    "key": "frc1717",
+    "team_number": 1717,
+    "nickname": "D'Penguineers",
+    "name": "Raytheon/Mosher Foundation/Outhwaite Foundation/Valley Precision Products/lynda.com/P&G Alumni Association/Neal Feay Company/Edison International/Rincon Engineering/Amgen Foundation/ATK Space/Tecolote Research, Inc./Allergan Foundation/Downey's/Lockheed Martin/Enerpro, Inc./Toyon Research Corporation/FLIR/Montecito Bank & Trust/Rincon Technology/Las Cumbres Observatory Global Telescope/Citrix Online/Impulse Advanced Communications/AFAR Communications Inc./Silvergreens/City of Goleta/Santa Barbara County ROP & DOS PUEBLOS SENIOR HIGH",
+    "city": "Goleta",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1718",
+    "team_number": 1718,
+    "nickname": "The Fighting Pi",
+    "name": "Richmond Rotary/DoD STEM/Wahl Apiaries&Armada High School",
+    "city": "Armada",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1719",
+    "team_number": 1719,
+    "nickname": "The Umbrella Corporation",
+    "name": "Rockwell Automation&Park School of Baltimore&Pikesville High",
+    "city": "Baltimore",
+    "state_prov": "Maryland",
+    "country": "USA"
+  },
+  {
+    "key": "frc1720",
+    "team_number": 1720,
+    "nickname": "PhyXTGears",
+    "name": "East Central Indiana Robotics/Avis Foundation/Boren Foundation/Don Wood Foundation/Community Foundation of Grant County/Caterpillar/Progress Rail/NearSpace Launch&Family/Community",
+    "city": "Matthews",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1721",
+    "team_number": 1721,
+    "nickname": "Tidal Force",
+    "name": "Schneider Electric/NH Technical Institute/JCB Precision, LLC/Lonza/LeMay School of Real Estate/Sedutto Motorsport/Spain Family/Sedutto Family/Slavin Family/Harris Family/Speedy Printing&Concord High School",
+    "city": "Concord",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1722",
+    "team_number": 1722,
+    "nickname": "Rebel Innovators",
+    "name": "ALLFAST Fastening Systems, Inc. / Nelson Nameplate / Kinohi Institute & Flintridge Preparatory School",
+    "city": "La Canada",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1723",
+    "team_number": 1723,
+    "nickname": "The FBI - FIRST Bots of Independence",
+    "name": "Independence 30 School District/Dell Technologies/Integrated Health Systems/Midwest LRIG/OSHCUT/NOVUS Precision Timing Products/Electrical Corporation of America&Truman High School&William Chrisman High School&Van Horn High School",
+    "city": "Independence",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1724",
+    "team_number": 1724,
+    "nickname": "Weber Fever",
+    "name": "Weber High School",
+    "city": "Pleasant View",
+    "state_prov": "UT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1725",
+    "team_number": 1725,
+    "nickname": "Worcester Public School Girls All Star",
+    "name": "Intel/National Grid & Worcester Public Schools",
+    "city": "Worcester",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1726",
+    "team_number": 1726,
+    "nickname": "N.E.R.D.S. (Nifty Engineering Robotics Design Squad)",
+    "name": "Buena High School",
+    "city": "Sierra Vista",
+    "state_prov": "Arizona",
+    "country": "USA"
+  },
+  {
+    "key": "frc1727",
+    "team_number": 1727,
+    "nickname": "REX",
+    "name": "Nasa/Boeing/Haas Automation/Maryland Space Business Roundtable/Supertech HVAC/Bolt Depot/Lockheed Martin/Rose Manufacturing/Sim Capital Area/Eggspectation/Dulaney High School PTSA/Apple&Dulaney High School",
+    "city": "Lutherville Timonium",
+    "state_prov": "Maryland",
+    "country": "USA"
+  },
+  {
+    "key": "frc1728",
+    "team_number": 1728,
+    "nickname": "B.L.I.N.G.  (Bausch & Lomb Inspires & Nurtures Growth)",
+    "name": "Bausch & Lomb & School Without Walls High School, Rochester City School District",
+    "city": "Rochester",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1729",
+    "team_number": 1729,
+    "nickname": "Team Inconceivable!",
+    "name": "Law Offices of Wyatt & Associates/William H. Wildes General Contracting/New Hampshire 4-H Association&Monadnock 4-H Robotics Club",
+    "city": "Keene",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1730",
+    "team_number": 1730,
+    "nickname": "Team Driven",
+    "name": "Millennium International/Freestyle Graphics/University of Kansas Physics & Astronomy Dept./Issco, Inc./KC Dumpster Company/PTC/MasterCam/AskCathy&Lee's Summit High School",
+    "city": "Lees Summit",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1731",
+    "team_number": 1731,
+    "nickname": "Fresta Valley Robotics Club",
+    "name": "Riverside Research/Altamira Corp/Waltz Family/Shaw Family/TE Connectivity/Bush Foundation/DeWayne Leppke/GH Engineering/Mathnasium - Warrenton/Carmen Rivera State Farm Agency/Platinum Technologies&Family/Community",
+    "city": "Warrenton",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1732",
+    "team_number": 1732,
+    "nickname": "Hilltopper Robotics",
+    "name": "Regal Rexnord/Arnhold Family/Gene Haas Foundation/Rev Robotics/Lewis Financial Group/Wisconsin Department of Public Instruction&Divine Savior-Holy Angels HS&Marquette Univ High School",
+    "city": "Milwaukee",
+    "state_prov": "Wisconsin",
+    "country": "USA"
+  },
+  {
+    "key": "frc1733",
+    "team_number": 1733,
+    "nickname": "PolarBots",
+    "name": "EMC/Quinsigamond Community College & Worcester North High School",
+    "city": "Worcester",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1734",
+    "team_number": 1734,
+    "nickname": "1734 Sesame Street",
+    "name": "University of West Florida/NASA & Choctawhatchee High School",
+    "city": "Fort Walton Beach",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1735",
+    "team_number": 1735,
+    "nickname": "Green Reapers",
+    "name": "WPI/Boston Scientific&Burncoat High School",
+    "city": "Worcester",
+    "state_prov": "Massachusetts",
+    "country": "USA"
+  },
+  {
+    "key": "frc1736",
+    "team_number": 1736,
+    "nickname": "Robot Casserole",
+    "name": "Caterpillar/Meister Shane/TaDoughs/Catrina's Mexican Express&Peoria Area High Schools",
+    "city": "Peoria",
+    "state_prov": "Illinois",
+    "country": "USA"
+  },
+  {
+    "key": "frc1737",
+    "team_number": 1737,
+    "nickname": "Project X",
+    "name": "Gregg Williams Foundation / KC Machine / Kansas City STEM Alliance / FIRST / Magna LMV Automotive Systems & Excelsior Springs High School",
+    "city": "Excelsior Springs",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1738",
+    "team_number": 1738,
+    "nickname": "Team 1738",
+    "name": "Team 1738",
+    "city": null,
+    "state_prov": null,
+    "country": null
+  },
+  {
+    "key": "frc1739",
+    "team_number": 1739,
+    "nickname": "Chicago Knights Robotics",
+    "name": "After School Matters/Baxter International Foundation/UIC Neighborhood Center Auburn-Gresham/Argosy/Chicago Sky/State Farm Insurance/Agape Werks&Chicago Knights Robotics",
+    "city": "Chicago",
+    "state_prov": "Illinois",
+    "country": "USA"
+  },
+  {
+    "key": "frc1740",
+    "team_number": 1740,
+    "nickname": "Cyber Colonels",
+    "name": "Dominion Energy/ReadyCT&Ledyard High School",
+    "city": "Ledyard",
+    "state_prov": "Connecticut",
+    "country": "USA"
+  },
+  {
+    "key": "frc1741",
+    "team_number": 1741,
+    "nickname": "Red Alert",
+    "name": "Crossroads Engineers/The Poul Due Jensen Foundation (Peerless Pump Company)/Toyota Materials Handling (TMH)/Center Grove Education Foundation/Cummins Inc./Red Alert Robotics Parent Organization&Center Grove High School",
+    "city": "Greenwood",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1742",
+    "team_number": 1742,
+    "nickname": "Shockwave",
+    "name": "Boeing /OU College of Engineering & Moore Norman Technology Center",
+    "city": "Norman",
+    "state_prov": "Oklahoma",
+    "country": "USA"
+  },
+  {
+    "key": "frc1743",
+    "team_number": 1743,
+    "nickname": "Short Circuits",
+    "name": "Caterpillar Inc/Comcast/The Heinz Endowments/National Instruments (LabVIEW)/Solidworks/Autodesk & City Charter High School",
+    "city": "Pittsburgh",
+    "state_prov": "Pennsylvania",
+    "country": "USA"
+  },
+  {
+    "key": "frc1744",
+    "team_number": 1744,
+    "nickname": "Robo-Rays Robotics",
+    "name": "Kitchens by clay/Henning Construction/West Marine/Mid Florida Community Credit Union/Veranda E at Hotel Escalante/The Med &Seacrest Country Day School",
+    "city": "Naples",
+    "state_prov": "Florida",
+    "country": "USA"
+  },
+  {
+    "key": "frc1745",
+    "team_number": 1745,
+    "nickname": "Solid State",
+    "name": "The Boeing Company/Exolambda/Texas instruments/RTX&Lake Highlands H S&Pearce H S&Richardson H S&Berkner H S",
+    "city": "Richardson",
+    "state_prov": "Texas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1746",
+    "team_number": 1746,
+    "nickname": "Team OTTO",
+    "name": "Automation Direct/Stephen Brown and Family&Forsyth Central High School",
+    "city": "Cumming",
+    "state_prov": "Georgia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1747",
+    "team_number": 1747,
+    "nickname": "Harrison Boiler Robotics",
+    "name": "McAllister Foundation/Indiana Department of Education/Gene Haas Foundation/IN-Mac/Arconic/TIPMONT REMC/Radian Research/Haynes International/The Tippecanoe School Corporation&William Henry Harrison HS",
+    "city": "West Lafayette",
+    "state_prov": "Indiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1748",
+    "team_number": 1748,
+    "nickname": "Lab Rats",
+    "name": "2014 FRC Hardship Grant / NASA / Booz-Allen Hamilton / ARL / Northrop Grumman / Johns Hopkins Pathology & PAUL LAURENCE DUNBAR HIGH",
+    "city": "Baltimore",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1749",
+    "team_number": 1749,
+    "nickname": "Wapack Renaissance Robotics",
+    "name": "Creating Positive Change/BAE Systems/UNH Cooperative Extension/JCPenney & Wapack Youth Robotics 4-H Club",
+    "city": "Peterborough",
+    "state_prov": "NH",
+    "country": "USA"
+  },
+  {
+    "key": "frc1750",
+    "team_number": 1750,
+    "nickname": "ThunderStorm Robotics",
+    "name": "Oklahoma State University/GENE HAAS Foundation/DoDEA /Optimum/Central Community Foundation/Beth Powers&Stillwater Christian Homeschool Educators Fellowship",
+    "city": "Stillwater",
+    "state_prov": "Oklahoma",
+    "country": "USA"
+  },
+  {
+    "key": "frc1751",
+    "team_number": 1751,
+    "nickname": "The Warriors",
+    "name": "Comsewogue School District & Comsewogue High School",
+    "city": "Port Jefferson Station",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1752",
+    "team_number": 1752,
+    "nickname": "Tonka",
+    "name": "Ewing Marion Kauffman Foundation / Wattmaster Controls Inc / Clayco Electric / WHS Booster Club & Winnetonka HIgh School",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1753",
+    "team_number": 1753,
+    "nickname": "Goz-Bot",
+    "name": "NASA & Watertown High School Robotics",
+    "city": "Watertown",
+    "state_prov": "WI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1754",
+    "team_number": 1754,
+    "nickname": "Nitro Knights",
+    "name": "National Grid / BJ's Wholesale Club / Boston University & Excel High School",
+    "city": "Boston",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1755",
+    "team_number": 1755,
+    "nickname": "Jaguarbotics",
+    "name": "Boeing Corp./JCPenney & Percy L. Julian High School",
+    "city": "Chicago",
+    "state_prov": "IL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1756",
+    "team_number": 1756,
+    "nickname": "Argos",
+    "name": "Caterpillar Inc/Pringle Robotics/Gene Haas Foundation/Limestone Community High School/Playing with Fusion&Limestone Cmty High School",
+    "city": "Peoria",
+    "state_prov": "Illinois",
+    "country": "USA"
+  },
+  {
+    "key": "frc1757",
+    "team_number": 1757,
+    "nickname": "Wolverines",
+    "name": "Heartlander Surgical/Westwood Public Schools/Medtronic/Act Fasteners/Gene Haas Foundation/TE Connectivity/General Dynamics/Ira Motor Group&Westwood High School",
+    "city": "Westwood",
+    "state_prov": "Massachusetts",
+    "country": "USA"
+  },
+  {
+    "key": "frc1758",
+    "team_number": 1758,
+    "nickname": "Technomancers",
+    "name": "Florence One Schools/Otis/Argosy Foundation&Florence Career Center",
+    "city": "Florence",
+    "state_prov": "South Carolina",
+    "country": "USA"
+  },
+  {
+    "key": "frc1759",
+    "team_number": 1759,
+    "nickname": "Potatoes",
+    "name": "Raytheon/El Segundo Ed! Foundation&El Segundo High School",
+    "city": "El Segundo",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1760",
+    "team_number": 1760,
+    "nickname": "Robo-Titans",
+    "name": "Delphi / Andymark / The Pendergast Family / Dr Richard Lasbury DDS & TAYLOR HIGH SCHOOL",
+    "city": "Kokomo",
+    "state_prov": "IN",
+    "country": "USA"
+  },
+  {
+    "key": "frc1761",
+    "team_number": 1761,
+    "nickname": "STEAMpunk Tigers",
+    "name": "Schneider Electric/General Electric Aerospace&Lynn Voc Tech Institute",
+    "city": "Lynn",
+    "state_prov": "Massachusetts",
+    "country": "USA"
+  },
+  {
+    "key": "frc1763",
+    "team_number": 1763,
+    "nickname": "Paséliens",
+    "name": "MRIGlobal/KC STEM Alliance/UMKC School of Computing and Engineering/KCPS/US Engineering&Paseo Academy Performing Arts",
+    "city": "Kansas City",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1764",
+    "team_number": 1764,
+    "nickname": "Liberty Robotics",
+    "name": "Liberty Robotics Foundation/KC STEM Alliance&Liberty Senior High School",
+    "city": "Liberty",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1765",
+    "team_number": 1765,
+    "nickname": "E1Bots",
+    "name": "Ferguson Electric & Harkness Career & Technical Center",
+    "city": "Buffalo",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1766",
+    "team_number": 1766,
+    "nickname": "TM",
+    "name": "Columbus Area Career Connection High School",
+    "city": "Columbus",
+    "state_prov": "IN",
+    "country": "USA"
+  },
+  {
+    "key": "frc1767",
+    "team_number": 1767,
+    "nickname": "Widget Warriors",
+    "name": "CSK/ABB & Kensington Woods High School",
+    "city": "Howell",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1768",
+    "team_number": 1768,
+    "nickname": "Nashoba Robotics",
+    "name": "SynQor/Raytheon&Nashoba Regional High School",
+    "city": "Bolton",
+    "state_prov": "Massachusetts",
+    "country": "USA"
+  },
+  {
+    "key": "frc1769",
+    "team_number": 1769,
+    "nickname": "Digital Hawks",
+    "name": "KC Stem Alliance&J C Harmon High School",
+    "city": "Kansas City",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1770",
+    "team_number": 1770,
+    "nickname": "Alpha Woverines",
+    "name": "Simeon Career Academy",
+    "city": "Chicago",
+    "state_prov": "IL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1771",
+    "team_number": 1771,
+    "nickname": "North Gwinnett Robotics",
+    "name": "Family/Community & North Gwinnett High School",
+    "city": "Suwanee",
+    "state_prov": "Georgia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1772",
+    "team_number": 1772,
+    "nickname": "The Brazilian Trail Blazers",
+    "name": "Prefeitura de Gravataí/Metalúrgica FIMAC/Qualcomm&AIDTEC",
+    "city": "Gravataí",
+    "state_prov": "Rio Grande do Sul",
+    "country": "Brazil"
+  },
+  {
+    "key": "frc1774",
+    "team_number": 1774,
+    "nickname": "Athena's Engineers",
+    "name": "jcpenney/Texas Work Force Commission & Pittsburg High School",
+    "city": "Pittsburg",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1775",
+    "team_number": 1775,
+    "nickname": "Tigerbytes",
+    "name": "KC STEM Alliance/Kansas City Public Schools/Kisik Construction&Lincoln College Prep Academy",
+    "city": "Kansas City",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1776",
+    "team_number": 1776,
+    "nickname": "Declaration",
+    "name": "Sprint Corporation/Deloitte Services LP/The Lazarus Group & DeLaSalle Education Center",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1777",
+    "team_number": 1777,
+    "nickname": "Viking Robotics",
+    "name": "RTE Technologies, Inc./KC STEM Alliance/Price Chopper&Shawnee Mission West High Sch",
+    "city": "Overland Park",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1778",
+    "team_number": 1778,
+    "nickname": "Chill Out",
+    "name": "Edmonds School District/Alderwood Terrace Rotary Club/BRPH/TAP Plastics/West Coast Products/Swerve Drive Specialties/Onshape/Gene Haas Foundation/Philips Ultrasound/Boeing/SPEEA/Puget Sound Plumbing & Heating/Lynnwood Rotary&Mountlake Terrace High School",
+    "city": "Mountlake Terrace",
+    "state_prov": "Washington",
+    "country": "USA"
+  },
+  {
+    "key": "frc1779",
+    "team_number": 1779,
+    "nickname": "G. St. Techies",
+    "name": "Excel High School",
+    "city": "South Boston",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1780",
+    "team_number": 1780,
+    "nickname": "Wolves Robotics",
+    "name": "Olin Corporation / TRONOX / Broadbent & Associates & Basic High School",
+    "city": "Henderson",
+    "state_prov": "NV",
+    "country": "USA"
+  },
+  {
+    "key": "frc1781",
+    "team_number": 1781,
+    "nickname": "Lindblom Electric Eagles",
+    "name": "Baxter, Inc./Shure Inc./RTX-Raytheon/State Farm/Molex/Gene Haas Foundation&Lindblom Math Science Academy",
+    "city": "Chicago",
+    "state_prov": "Illinois",
+    "country": "USA"
+  },
+  {
+    "key": "frc1782",
+    "team_number": 1782,
+    "nickname": "RADICAL RAYTOWN ROBOTICS",
+    "name": "Ewing Marion Kauffman Foundation/KCP&L,/HONEYWELL/TIME WARNER CABLE/Vector Machining and Engineering & RAYTOWN QUALITY SCHOOLS & RAYTOWN HIGH",
+    "city": "RAYTOWN",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1783",
+    "team_number": 1783,
+    "nickname": "Falcon Firebots",
+    "name": "North Central Michigan Community Foundation / Sandvik, Inc. / Wangler's Welding / Kiwanis Club of West Branch / Phil Clancy Scholarship / Optimist Club of West Branch / Spartan Stores / Bunting Sand & Gravel / Hart Pontiac / West Branch Machine, LLC / Northland Area FCU / Eddie K Electric & Ogemaw Heights High School",
+    "city": "West Branch",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1784",
+    "team_number": 1784,
+    "nickname": "Litchbots",
+    "name": "UTCHQ / Protedyne / SSyD / Litchfield Education Foundation / Litchfield Lions & Litchfield High School & Wamogo High School",
+    "city": "Litchfield",
+    "state_prov": "CT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1785",
+    "team_number": 1785,
+    "nickname": "Blue Springs Robocats",
+    "name": "Blue Springs School District/Sunset Optimist Club of Blue Springs/Blue Springs Education Foundation/Fike/Cerner & Blue Springs High School & Blue Springs South High School",
+    "city": "Blue Springs",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1786",
+    "team_number": 1786,
+    "nickname": "The Robotics Team",
+    "name": "Dublin School",
+    "city": "Dublin",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1787",
+    "team_number": 1787,
+    "nickname": "The Flying Circuits",
+    "name": "Rockwell Automation/JD Construction Company/Orange Boosters/Willoughby Family Dentistry/Mintz Window Company/Orange City Schools&Orange High School",
+    "city": "Pepper Pike",
+    "state_prov": "Ohio",
+    "country": "USA"
+  },
+  {
+    "key": "frc1788",
+    "team_number": 1788,
+    "nickname": "Ravage",
+    "name": "GE Volunteers & Maynard Jackson High School",
+    "city": "Atlanta",
+    "state_prov": "GA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1789",
+    "team_number": 1789,
+    "nickname": "Cliffhangers",
+    "name": "Climax Molybdenum/Mountain Parks Concrete & West Grand High School Robotics",
+    "city": "Kremmling",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1790",
+    "team_number": 1790,
+    "nickname": "Team 1881",
+    "name": "Garret Morgan International High School",
+    "city": "Paterson",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1791",
+    "team_number": 1791,
+    "nickname": "Voyagers",
+    "name": "Clayton Public Schools&Clayton High",
+    "city": "Clayton",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1792",
+    "team_number": 1792,
+    "nickname": "Round Table Robotics",
+    "name": "Oak Creek Franklin Schools District/Emerson/Regal Rexnord/PPG/Rockwell Automation/Maestro Moterworks/Oak Creek Lions Club/Air Products/Gene Haas Foundation&Oak Creek High School",
+    "city": "Oak Creek",
+    "state_prov": "Wisconsin",
+    "country": "USA"
+  },
+  {
+    "key": "frc1793",
+    "team_number": 1793,
+    "nickname": "The Aviators",
+    "name": "Accurate Machine Inc./The Leadership Center for the Sciences and Engineering/Waterfront Training Solutions Inc.&Norview High School",
+    "city": "Norfolk",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1794",
+    "team_number": 1794,
+    "nickname": "N.I.R.D.",
+    "name": "Central Pattern Co/NASA/Rolla Alumni of Beta Sigma Psi & Lutheran High North",
+    "city": "St. Louis",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1795",
+    "team_number": 1795,
+    "nickname": "Carver Clutch",
+    "name": "Comcast/Legacy Professional Services/Our Legacy Investment Group/Vandorvel Inc./Purpose Built Schools Atlanta/Johnson STEM Activity Center/State Farm/Argosy Foundation&Carver Early College High Sch&Carver High School",
+    "city": "Atlanta",
+    "state_prov": "Georgia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1796",
+    "team_number": 1796,
+    "nickname": "RoboTigers",
+    "name": "Boyce Technologies/Sunnyside Community Services/West Coast Products/Bloomberg/Gene Haas Foundation/BAE Systems/Turner Construction/RoboTigers Alumni Association&Queens Technical High School",
+    "city": "Queens",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1797",
+    "team_number": 1797,
+    "nickname": "Phoenix",
+    "name": "APAX Foundation/Dojo/PIMCO/Gene Haas Foundation&The American School in London",
+    "city": "London",
+    "state_prov": "England",
+    "country": "United Kingdom"
+  },
+  {
+    "key": "frc1798",
+    "team_number": 1798,
+    "nickname": "RoboKnights",
+    "name": "DATAFORTH/jcpenney & Flowing Wells High School",
+    "city": "Tucson",
+    "state_prov": "AZ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1799",
+    "team_number": 1799,
+    "nickname": "Wired-Up!",
+    "name": "Comcast NBCUniversal/Gene Haus Foundation/Beck Communications/Swagelok/Lockheed Martin/10xpeople, LLC&Dakota Ridge Senior High Sch",
+    "city": "Littleton",
+    "state_prov": "Colorado",
+    "country": "USA"
+  },
+  {
+    "key": "frc1800",
+    "team_number": 1800,
+    "nickname": "Bravebotics",
+    "name": "Ewing Marion Kauffman Foundation & Bonner Springs High School",
+    "city": "Bonner Springs",
+    "state_prov": "KS",
+    "country": "USA"
+  },
+  {
+    "key": "frc1801",
+    "team_number": 1801,
+    "nickname": "The Dapper Dans",
+    "name": "ICO Polymers / Willow Creek Investments & Kountze High School",
+    "city": "Kountze",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1802",
+    "team_number": 1802,
+    "nickname": "Team Stealth",
+    "name": "KC STEM Alliance&Piper High School",
+    "city": "Kansas City",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1803",
+    "team_number": 1803,
+    "nickname": "Vikings",
+    "name": "The Peter and Jeri DeJana Foundation/Schreiber High School HSA/The Port Washington Ed Foundation&Paul D Schreiber High School",
+    "city": "Port Washington",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1804",
+    "team_number": 1804,
+    "nickname": "Northmen",
+    "name": "Harley-Davidson Kansas City Plant / Ewing Marion Kauffman Foundation & Oak Park High School",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1805",
+    "team_number": 1805,
+    "nickname": "HOT BOTS",
+    "name": "Boeing / State Street Investments / Under Tech, Inc. / Central Alumni Educational Foundation / DeVry University / Kansas City Power and Light / James and Charolette Dobbins / PREP-KC & Central High School House of Technology",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1806",
+    "team_number": 1806,
+    "nickname": "S.W.A.T.",
+    "name": "Meta/Smithville School District/Gene Haas Foundation/Impulsive Fab Workz/Polyfortech/KC STEM Alliance/DG Electric&Smithville High School",
+    "city": "Smithville",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1807",
+    "team_number": 1807,
+    "nickname": "Redbird Robotics",
+    "name": "Johnson & Johnson/Kubik Maltbie/DoD STEM/Lockheed - Martin/Gene Haas Foundation&Allentown High School",
+    "city": "Allentown",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1808",
+    "team_number": 1808,
+    "nickname": "Red Devil Robotics",
+    "name": "Freeport High School",
+    "city": "Freeport",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1809",
+    "team_number": 1809,
+    "nickname": "The MidKnight Inventors",
+    "name": "West Windsor-Plainsboro Regional School District/RoBART, Inc/SOLIDWORKS /Friends & Families of 1923&W Windsor-Plainsboro Hs-North&W Windsor-Plainsboro Hs-South",
+    "city": "Plainsboro",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1810",
+    "team_number": 1810,
+    "nickname": "CATATRONICS",
+    "name": "USD 232/CTEC/CAPS/Neighbor's Construction/Mill Valley & De Soto High School Booster Clubs/Friends & Family of 1810/FreshLemonade/Mike Pentecost Family/John Stutz Family/Chipotle/Smoothie King/Polymershapes/TK Metals/Garmin/Mike Comer Family/Chick fil A/Rotary Club of De Soto, KS/Hovey Williams Law Firm/Patti Cowen Family/Hutamäki/Bibibop/Hormel Foods/Price Chopper/Record News/Security Equipment Supply/Rockler Woodworking/Betty Rae's Ice Cream&Mill Valley High School&Desoto High School",
+    "city": "Lenexa",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1811",
+    "team_number": 1811,
+    "nickname": "FRESH",
+    "name": "Panasonic/BAE Systems/Newark Board of Education&East Side High School",
+    "city": "Newark",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1812",
+    "team_number": 1812,
+    "nickname": "Blackbird Robotics",
+    "name": "Allentown High School",
+    "city": "Allentown",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1813",
+    "team_number": 1813,
+    "nickname": "Roboegal",
+    "name": "ADP/Mercedes Benz/New Jersey Institute of Technology/PES&G & NEWARK PUBLIC SCHOOLS",
+    "city": "Newark",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1814",
+    "team_number": 1814,
+    "nickname": "Phoenix In Fight",
+    "name": "TDSB & Northview Heights SS",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1815",
+    "team_number": 1815,
+    "nickname": "Black Scots",
+    "name": "TDSB & Sir John A Macdonald Collegiate Institute",
+    "city": "Toronto",
+    "state_prov": "Ontario",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1816",
+    "team_number": 1816,
+    "nickname": "\"The Green Machine\"",
+    "name": "Shotwell Co. Metal Fabrication/ADP/DuPont/Gene Haas Foundation/Green Machine Alumni, Families, and Superfans/NewsCorp/Intuitive Foundation/Dunn & Semington/Edina Robotics Foundation&Edina High School",
+    "city": "Edina",
+    "state_prov": "Minnesota",
+    "country": "USA"
+  },
+  {
+    "key": "frc1817",
+    "team_number": 1817,
+    "nickname": "Llano Estacado RoboRaiders",
+    "name": "CMS Properties / Texas Tech University / Bezos Family Foundation / Texas Workforce Commission / Altice / Dell & Lubbock-Cooper High School & Talkington Sch Young Women & Premier Hs-Lubbock & All Saints Episcopal School & Lubbock Senior High School & Coronado High School",
+    "city": "Lubbock",
+    "state_prov": "Texas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1818",
+    "team_number": 1818,
+    "nickname": "Opossumistic",
+    "name": "LaSTEM/Argosy Foundation/FIRST Louisiana-Mississippi&Family/Community",
+    "city": "Shreveport",
+    "state_prov": "Louisiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1819",
+    "team_number": 1819,
+    "nickname": "The Quacken",
+    "name": "Boeing&Francis Tuttle Technology Center",
+    "city": "Edmond",
+    "state_prov": "Oklahoma",
+    "country": "USA"
+  },
+  {
+    "key": "frc1820",
+    "team_number": 1820,
+    "nickname": "Havoc",
+    "name": "Planet Technologies/BAE/Intelligent Automation, Inc./Materials Handling Systems, Inc. & Colonel Zadok Magruder High School",
+    "city": "Rockville",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1822",
+    "team_number": 1822,
+    "nickname": "Electric Calamari",
+    "name": "Gene Haas Foundation/Global Foundaries/BAE Systems&Loveland High School",
+    "city": "Loveland",
+    "state_prov": "Colorado",
+    "country": "USA"
+  },
+  {
+    "key": "frc1823",
+    "team_number": 1823,
+    "nickname": "The New Victorians",
+    "name": "The Boeing Company/Cypress Semiconductor Corporation/Robert Matteri, MD/Portland Trail Blazers/Leotta Gordon Foundation/jcpenney & Lincoln High School",
+    "city": "portland",
+    "state_prov": "OR",
+    "country": "USA"
+  },
+  {
+    "key": "frc1824",
+    "team_number": 1824,
+    "nickname": "1824",
+    "name": "ES3 & Region 14 ATC & ConVal High School",
+    "city": "Peterborough",
+    "state_prov": "NH",
+    "country": "USA"
+  },
+  {
+    "key": "frc1825",
+    "team_number": 1825,
+    "nickname": "The Cyborgs",
+    "name": "High Tech Solutions/Aechelon Technology/Horsey Tech/Gene Haas Foundation/Horn Law/St. Louis - Kansas City Carpenters Regional Council/Inverted Pursuits Lab/EXP Realty/Goldenrealm/Instacart/Boyson Tax Services/The Chartiers/Hutchison Family/Dan and Lisa Stacy/Patty and Lonnie Moore/Fishtech/Cyderes/TheWiseGuys/Kalena Photography LLC/Escape This Place&Metro Homeschool Robotics, Inc.",
+    "city": "Kansas City",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1826",
+    "team_number": 1826,
+    "nickname": "Team 1826, The Fuse",
+    "name": "NASA / Water Remediation Technology, LLC / Electric Power Training Center & Faith Christian Academy",
+    "city": "Golden",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1827",
+    "team_number": 1827,
+    "nickname": "THE HIVE",
+    "name": "Center Education Foundation/KC STEM Alliance/Krause Family Foundation&Center High School",
+    "city": "Kansas City",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1828",
+    "team_number": 1828,
+    "nickname": "BoxerBots",
+    "name": "Caterpillar/Vail Unified School District/RTX/Vail Coffee Stop&Vail Academy & High School",
+    "city": "Vail",
+    "state_prov": "Arizona",
+    "country": "USA"
+  },
+  {
+    "key": "frc1829",
+    "team_number": 1829,
+    "nickname": "Carbonauts",
+    "name": "NASA Robotics Alliance Project / Navy Surface Combat Systems Center / DoD STEM / NASA Wallops Flight Facility / ShopBot / Lulzbot / Rommel's Ace Hardware / Stein Air & Accomack County TEC Hub",
+    "city": "Accomack County",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1830",
+    "team_number": 1830,
+    "nickname": "Mighty Bookers",
+    "name": "Old Dominion University / Massimo-Zanetta / Coast to Coast Contracting / Norfolk State University  & Booker T Washington High School",
+    "city": "Norfolk",
+    "state_prov": "VA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1831",
+    "team_number": 1831,
+    "nickname": "Screaming Eagles",
+    "name": "New Hampshire Ball Bearing/Gilford Rotary Club/Heart and Hands&Gilford High School",
+    "city": "Gilford",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1832",
+    "team_number": 1832,
+    "nickname": "Duck Tape",
+    "name": "Francis Tuttle Technology Center",
+    "city": "Oklahoma City",
+    "state_prov": "Oklahoma",
+    "country": "USA"
+  },
+  {
+    "key": "frc1833",
+    "team_number": 1833,
+    "nickname": "Team BEAN",
+    "name": "Advanced Instrument Technologies/Microsoft/Automation Direct/Jones Utilities Construction, Inc./NASA/Ignite Wireless/Banks Bookkeeping/Lead Coverage/Price Industries/BoldVu by MRI/Intuitive Foundation Grant/ADP/Cobb Community Foundation/Allstate/Conway & Owen/Gene Haas Foundation Grant/Agilox/PTC Grant/Thrifty Bot/Atlanta Creative Graphics Inc/Hopewell Designs, Inc/TAG Inc/Intuitive Foundation Grant/Trent Callan/Formlabs/David and Mary Kelton/Avery Banks/Kelton Holdings/Empower Sports Chiropractic&Family/Community",
+    "city": "Cumming",
+    "state_prov": "Georgia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1834",
+    "team_number": 1834,
+    "nickname": "Evolution",
+    "name": "NASA/Google/NASA Robotics Education FIRST Sponsorship Program/San Jose Job Corps/MetroED & SIATech",
+    "city": "San Jose",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1835",
+    "team_number": 1835,
+    "nickname": "Wreckless Creation",
+    "name": "TDSB/Scarborough Toyota/Segway of Ontario/MTCService & RH King Academy",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1836",
+    "team_number": 1836,
+    "nickname": "The MilkenKnights",
+    "name": "Mitchell Academy of Science and Technology/Leslie Zola Science Scholarship/The Schloss Group at Merrill Lynch/Republic Lagun Machine Tool/Haas Automation, Inc.&Milken Community School&Milken Community School",
+    "city": "Los Angeles",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1837",
+    "team_number": 1837,
+    "nickname": "Madi",
+    "name": "Ford Motors & LouisianaTechnical College & Madison High School",
+    "city": "Tallulah",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1838",
+    "team_number": 1838,
+    "nickname": "Bobcats",
+    "name": "NASA Idaho Space Grant Consortium/Idaho National Laboratory & Madison High School",
+    "city": "Rexburg",
+    "state_prov": "ID",
+    "country": "USA"
+  },
+  {
+    "key": "frc1839",
+    "team_number": 1839,
+    "nickname": "Techattack",
+    "name": "NASA/Idaho National Laboratory & South Fremont High School",
+    "city": "Saint Anthony",
+    "state_prov": "ID",
+    "country": "USA"
+  },
+  {
+    "key": "frc1840",
+    "team_number": 1840,
+    "nickname": "Diggers",
+    "name": "Brigham Young University - Idaho/NASA & Sugar-Salem High School",
+    "city": "Sugar City",
+    "state_prov": "ID",
+    "country": "USA"
+  },
+  {
+    "key": "frc1841",
+    "team_number": 1841,
+    "nickname": "Crazy Bred......Yeeeeaah!!",
+    "name": "Bank of America, Ace Underwriting Group, Devry University,  Lucas Orthodontics, Prospect Plastics, EPTS,  Identity Eye Wear,  Identity Resort Wear & South Plantation High School",
+    "city": "plantation",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1842",
+    "team_number": 1842,
+    "nickname": "Twisted E.G.O.",
+    "name": "Indian River Community College & Port St. Lucie  H.S. & Fort Pierce Westwood H.S. & Morningside Academy & Lincon Park Academy & Fort Pierce Central High School & St. Lucie West Centennial H.S.",
+    "city": "Fort Pierce",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1843",
+    "team_number": 1843,
+    "nickname": "Trobots",
+    "name": "Brigham Young University - Idaho/NASA & Rigby High School",
+    "city": "Rigby",
+    "state_prov": "ID",
+    "country": "USA"
+  },
+  {
+    "key": "frc1844",
+    "team_number": 1844,
+    "nickname": "The Eggineers",
+    "name": "Polymaker/Argosy Foundation/FIRST Washington&Catlin Gabel School",
+    "city": "Portland",
+    "state_prov": "Oregon",
+    "country": "USA"
+  },
+  {
+    "key": "frc1845",
+    "team_number": 1845,
+    "nickname": "Cyber Panthers",
+    "name": "National Soc. Black Engineers / Teradata Corporation / ITT Technical Institute / Arthur Blank Family Foundation & D. M. Therrell High School",
+    "city": "Atlanta",
+    "state_prov": "GA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1846",
+    "team_number": 1846,
+    "nickname": "Le Vortex",
+    "name": "Ontario Power Generation & ECOLE SECONDAIRE ST. FRANCOIS XAVIER",
+    "city": "Sarnia",
+    "state_prov": "Ontario",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1847",
+    "team_number": 1847,
+    "nickname": "WRATH",
+    "name": "Kansas City Kansas Public Schools&Wyandotte High School",
+    "city": "Kansas City",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1848",
+    "team_number": 1848,
+    "nickname": "SOUP",
+    "name": "COACH Robotics/Johnson Research & Development/GE Volunteers/SRT-Nypro/Kimberly-Clark Corporation/Teradata/Qcept Technologies & Georgia Robotics Alliance",
+    "city": "Atlanta",
+    "state_prov": "GA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1849",
+    "team_number": 1849,
+    "nickname": "Griffins",
+    "name": "District of Columbia Public Schools/The Boeing Company/NDEP & COLUMBIA HEIGHTS EC",
+    "city": "Washington",
+    "state_prov": "DC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1850",
+    "team_number": 1850,
+    "nickname": "Mechanicats",
+    "name": "Ace Technical Charter High School",
+    "city": "Chicago",
+    "state_prov": "Illinois",
+    "country": "USA"
+  },
+  {
+    "key": "frc1851",
+    "team_number": 1851,
+    "nickname": "Manic Mechanics",
+    "name": "William C. Bannerman Foundation & Robert H. Lewis High School",
+    "city": "Sun Valley",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1852",
+    "team_number": 1852,
+    "nickname": "Team Amore",
+    "name": "Boeing & Desert Mountain High School",
+    "city": "Scottsdale",
+    "state_prov": "AZ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1853",
+    "team_number": 1853,
+    "nickname": "Ruskin Eagles",
+    "name": "Ewing Marion Kauffman Foundation & RUSKIN HIGH SCHOOL",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1854",
+    "team_number": 1854,
+    "nickname": "The Chomp Bots",
+    "name": "Castilleja School",
+    "city": "Palo Alto",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1855",
+    "team_number": 1855,
+    "nickname": "MagnoBots",
+    "name": "The Annenberg Foundation / FIRST & Magnolia Science Academy High School",
+    "city": "Reseda",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1856",
+    "team_number": 1856,
+    "nickname": "Gear Heads",
+    "name": "Michigan Technical Academy",
+    "city": "Redford",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1857",
+    "team_number": 1857,
+    "nickname": "Citrus Sparks",
+    "name": "Davis Joint Unified School District/NASA/Argosy Foundation & Davis Senior High",
+    "city": "Davis",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1858",
+    "team_number": 1858,
+    "nickname": "Spartans",
+    "name": "NASA/Lockheed Martin Michoud Space Systems & Salmen High School",
+    "city": "Slidell",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1859",
+    "team_number": 1859,
+    "nickname": "RoboJacks",
+    "name": "Temple Inland -Bogalusa / Lockheed Martin / AmericanLegion Post # 24 & Bogalusa High School",
+    "city": "Bogalusa",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1860",
+    "team_number": 1860,
+    "nickname": "Alphabots",
+    "name": "West Coast Products/Teaga Group&Instituto Alpha Lumen",
+    "city": "Sao Jose dos Campos",
+    "state_prov": "São Paulo",
+    "country": "Brazil"
+  },
+  {
+    "key": "frc1861",
+    "team_number": 1861,
+    "nickname": "SHARC",
+    "name": "LOWE'S / NASA / Quantum / ROBOT Magazine / Image Projections West / Eaton Aerospace / LabJack / Nilar & Smoky Hill High School & Eaglecrest High School & Grandview High School & Gateway High School",
+    "city": "Aurora",
+    "state_prov": "CO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1862",
+    "team_number": 1862,
+    "nickname": "Red Raiders ",
+    "name": "Port Authority of New York New Jersey & Cliffside Park High School & cliffside Park Bd of Ed",
+    "city": "Cliffside Park",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1863",
+    "team_number": 1863,
+    "nickname": "Titan it up!",
+    "name": "Oklahoma State Department of Education/Williams Companies & McLain Magnet High School for Science and Technology",
+    "city": "Tulsa",
+    "state_prov": "OK",
+    "country": "USA"
+  },
+  {
+    "key": "frc1864",
+    "team_number": 1864,
+    "nickname": "Automata",
+    "name": "Rockwell Automation / Milwaukee School of Engineering / DRS Technologies / Astronautics Corp. of America / Marquette University / Mat-tech Machining / American Cottage Industries / Sussex Ace Hardware / Mr. Tom Ludorf & Shorewood High School & Messmer High School",
+    "city": "Milwaukee",
+    "state_prov": "WI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1865",
+    "team_number": 1865,
+    "nickname": "RoboBuffs",
+    "name": "Thurgood Marshall High School/Texas Workforce/ITT Technical Institute & Thurgood Marshall",
+    "city": "Missouri City",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1866",
+    "team_number": 1866,
+    "nickname": "The Cardinals",
+    "name": "NASA & Joseph Case High School",
+    "city": "Swansea",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1867",
+    "team_number": 1867,
+    "nickname": "The Prowlers",
+    "name": "C-STEM Teacher & Student Support Services, Inc./Shell & Phillis Wheatley High School",
+    "city": "Houston",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1868",
+    "team_number": 1868,
+    "nickname": "Space Cookies",
+    "name": "Gene Haas Foundation/John Deere/Google/Blue River Technology/Intuitive Foundation/Lockheed Martin/EngFlow/PG&E/PTC/WestCoast Products/Dream Maker Fund/Aunt Flow/Vivid Hosting/Slack/Cupertino Rotary Club&Girl Scouts",
+    "city": "Mountain View",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1870",
+    "team_number": 1870,
+    "nickname": "The Lightning Arx",
+    "name": "Hunting Hills High School",
+    "city": "Red Deer",
+    "state_prov": "AB",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1871",
+    "team_number": 1871,
+    "nickname": "Panter Machine",
+    "name": "NASA & Charles City High School",
+    "city": "CHarles City",
+    "state_prov": "VA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1872",
+    "team_number": 1872,
+    "nickname": "Steel Lions",
+    "name": "Colegio San Ignacio de Loyola",
+    "city": "San Juan",
+    "state_prov": "Puerto Rico",
+    "country": "USA"
+  },
+  {
+    "key": "frc1873",
+    "team_number": 1873,
+    "nickname": "CRT",
+    "name": "AON/NASA & Rock Bridge High School",
+    "city": "Columbia",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1875",
+    "team_number": 1875,
+    "nickname": "Purple Haze",
+    "name": "BAE Systems/IR3 Creative Engineering/PTC & Space Coast High School & Brevard Public Schools",
+    "city": "Cocoa",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1876",
+    "team_number": 1876,
+    "nickname": "Beachbotics",
+    "name": "Baird Family / Beaufort County School District / Palmetto Electric Co-op / Hilton Head Concours de Elegance / Spartina 449 / Sunset Rentals & Hilton Head Island High School",
+    "city": "Hilton Head Island",
+    "state_prov": "South Carolina",
+    "country": "USA"
+  },
+  {
+    "key": "frc1877",
+    "team_number": 1877,
+    "nickname": "Mechanical Mafia",
+    "name": "Teradata/jcpenney & Lumpkin County High School",
+    "city": "Dahlonega",
+    "state_prov": "GA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1879",
+    "team_number": 1879,
+    "nickname": "Minor High School",
+    "name": "Armstrong Engineering Consulting/NASA & Minor High School",
+    "city": "Adamsville",
+    "state_prov": "AL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1880",
+    "team_number": 1880,
+    "nickname": "Warriors of East Harlem",
+    "name": "East Harlem Tutorial Program/BAE Systems",
+    "city": "New York",
+    "state_prov": "New York",
+    "country": "USA"
+  },
+  {
+    "key": "frc1881",
+    "team_number": 1881,
+    "nickname": "Gamma Elite",
+    "name": "New Jersey Community Development Corporation / jcpenney / State Farm / Grand Canyon University / NY Yankees & Garrett Morgan Academy High School",
+    "city": "Paterson",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1882",
+    "team_number": 1882,
+    "nickname": "Rebel Robotics",
+    "name": "NASA/SBTI & Howell High School",
+    "city": "Farmingdale",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1883",
+    "team_number": 1883,
+    "nickname": "Dragons",
+    "name": "BAE Systems/UNLV & Del Sol High School",
+    "city": "Las Vegas",
+    "state_prov": "NV",
+    "country": "USA"
+  },
+  {
+    "key": "frc1884",
+    "team_number": 1884,
+    "nickname": "Griffins",
+    "name": "The American School in London",
+    "city": "London",
+    "state_prov": "England",
+    "country": "United Kingdom"
+  },
+  {
+    "key": "frc1885",
+    "team_number": 1885,
+    "nickname": "Comet Robotics",
+    "name": "Prince William County Public Schools/Battlefield Robotics Booster Club/TechStellar/Lockheed Martin/SAIC&Battlefield High School",
+    "city": "Haymarket",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1886",
+    "team_number": 1886,
+    "nickname": "Hawks",
+    "name": "BAE Systems & Urbana High School",
+    "city": "Ijamsville",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1887",
+    "team_number": 1887,
+    "nickname": "Russet Robotix",
+    "name": "Idaho National Laboratory / Idaho State University & Shelley High School",
+    "city": "Shelley",
+    "state_prov": "ID",
+    "country": "USA"
+  },
+  {
+    "key": "frc1888",
+    "team_number": 1888,
+    "nickname": "West Robotics",
+    "name": "NASA/Houston Robotics/ITT & Plano West Senior High",
+    "city": "plano",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1889",
+    "team_number": 1889,
+    "nickname": "Haze",
+    "name": "VEI Systems, LLC & Palm Beach Central High School",
+    "city": "Wellington",
+    "state_prov": "FL",
+    "country": "USA"
+  },
+  {
+    "key": "frc1890",
+    "team_number": 1890,
+    "nickname": "EOT",
+    "name": "NASA/Tennessee State University-SEMAA & Middle Tennessee High Schools",
+    "city": "Nashville",
+    "state_prov": "TN",
+    "country": "USA"
+  },
+  {
+    "key": "frc1891",
+    "team_number": 1891,
+    "nickname": "Bullbots",
+    "name": "Bishop Kelly High School/Sangam Foundation&Family/Community",
+    "city": "Boise",
+    "state_prov": "Idaho",
+    "country": "USA"
+  },
+  {
+    "key": "frc1893",
+    "team_number": 1893,
+    "nickname": "High Tech Parrots",
+    "name": "Parametric Technology Corporation/PTC/BAE Systems/Lockhead Martin/Applied Control Engineering, Inc/Baltimore Polytechnic Institute Alumni Assication/Community Colleges of Baltimore County/Capitol College & Baltimore Polytechnic Institute",
+    "city": "Baltimore",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1894",
+    "team_number": 1894,
+    "nickname": "The Elite",
+    "name": "Datta Consultants, Inc./Maryland Space  Grant Consortium/Morgan State University/NASA/Sylvan Laureate Foundation & WEB DuBois High School",
+    "city": "Baltimore",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1895",
+    "team_number": 1895,
+    "nickname": "Lambda Corps",
+    "name": "Manassas City Public Schools/Micron/Dominion Power&Osbourn High School",
+    "city": "Manassas",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1896",
+    "team_number": 1896,
+    "nickname": "Concussive Engineers",
+    "name": "General Motors/Grand Traverse Manufacturers' Golf Outing/Cone Drive Operations, Inc. & Home School",
+    "city": "Traverse City",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1897",
+    "team_number": 1897,
+    "nickname": "Red Hot Chile Dragons",
+    "name": "Intel/Society of Mexican American Engineers and Scientists (MAES) & South Valley Academy High School",
+    "city": "Albuquerque",
+    "state_prov": "NM",
+    "country": "USA"
+  },
+  {
+    "key": "frc1898",
+    "team_number": 1898,
+    "nickname": "Westside Wolves",
+    "name": "BAE Systems & Westside High School",
+    "city": "Houston",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1899",
+    "team_number": 1899,
+    "nickname": "Saints Robotics",
+    "name": "Microsoft/Youngmoores Family/Apple&Interlake Senior High School",
+    "city": "Bellevue",
+    "state_prov": "Washington",
+    "country": "USA"
+  },
+  {
+    "key": "frc1900",
+    "team_number": 1900,
+    "nickname": "Rough Riders",
+    "name": "NASA & T. Roosevelt Senior High School",
+    "city": "Washington",
+    "state_prov": "DC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1901",
+    "team_number": 1901,
+    "nickname": "Ramrod",
+    "name": "INNO-TECH & St. Marys DCVI",
+    "city": "St. Marys",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1902",
+    "team_number": 1902,
+    "nickname": "Exploding Bacon",
+    "name": "Novelis/Ball/Rev Robotics/Metal Essence/Rockwell/Orange County/Leidos&4-H",
+    "city": "Orlando",
+    "state_prov": "Florida",
+    "country": "USA"
+  },
+  {
+    "key": "frc1904",
+    "team_number": 1904,
+    "nickname": "Warbots",
+    "name": "Maryland Space Grant Consortium / Morgan State University & Walbrook High School Campus",
+    "city": "Baltimore",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1905",
+    "team_number": 1905,
+    "nickname": "KCbotics",
+    "name": "Ewing Marion Kauffman Foundation & Alta Vista High School",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1906",
+    "team_number": 1906,
+    "nickname": "WeBeRoyBotics",
+    "name": "NASA & Roy High School",
+    "city": "Roy",
+    "state_prov": "UT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1907",
+    "team_number": 1907,
+    "nickname": "Birds of Prey",
+    "name": "Prince Edward High School",
+    "city": "Farmville",
+    "state_prov": "VA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1908",
+    "team_number": 1908,
+    "nickname": "ShoreBots",
+    "name": "NASA Wallops Flight Facility/Northampton County Public Schools/Rommel's ACE Hardware/Gene Haas Foundation/Eastern Shore Signs, LLC&Northampton High School",
+    "city": "Eastville",
+    "state_prov": "Virginia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1909",
+    "team_number": 1909,
+    "nickname": "G-Tech",
+    "name": "Smith Family Foundation & Parkway Academy of Technology and Health",
+    "city": "Boston",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1910",
+    "team_number": 1910,
+    "nickname": "Hawlets",
+    "name": "Ewing Marion Kauffman Foundation & Rockhurst High School",
+    "city": "Kansas City",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1911",
+    "team_number": 1911,
+    "nickname": "Techno-Horns",
+    "name": "NASA/Eagle Rider Motorcycle Rental/Triangle Ag-Services & Fort Benton High",
+    "city": "Fort Benton",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1912",
+    "team_number": 1912,
+    "nickname": "Team Combustion",
+    "name": "NASA/Mike's Hardware and Building Supply/Gene Haas Foundation/DoDSTEM/L3Harris/Novelis/Boeing/Ball/Lockheed Martin/Hi-Tech Electric/Sierra Lobo Inc./St. Tammany Parish School Board&Salmen High School&Slidell High School&Northshore High School",
+    "city": "Slidell",
+    "state_prov": "Louisiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1913",
+    "team_number": 1913,
+    "nickname": "Livewire",
+    "name": "NASA / Lockheed Martin & Covington High School",
+    "city": "Covington",
+    "state_prov": "LA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1914",
+    "team_number": 1914,
+    "nickname": "The MidKnight Inventors",
+    "name": "West Windsor-Plainsboro Regional School District/Apple/NASA/RoBART, Inc/SOLIDWORKS /Picatinny Arsenal/DoD STEM/Friends & Families of 1923&W Windsor-Plainsboro Hs-North&W Windsor-Plainsboro Hs-South",
+    "city": "Princeton Junction",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1915",
+    "team_number": 1915,
+    "nickname": "Firebird Robotics",
+    "name": "DC Public Schools/Morgan Stanley/Serve Robotics/Waymo/OnlineMetals/RTX&Mckinley Tech High School",
+    "city": "Washington",
+    "state_prov": "District of Columbia",
+    "country": "USA"
+  },
+  {
+    "key": "frc1916",
+    "team_number": 1916,
+    "nickname": "MP Robotics",
+    "name": "Boston Scientific/Textron & Madison Park Tech Voc High School",
+    "city": "Roxbury",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1917",
+    "team_number": 1917,
+    "nickname": "T.O.M. (Teckies Operating Machinery)",
+    "name": "NASA/Embry-Riddle & Tri City College Prep High School",
+    "city": "Prescott",
+    "state_prov": "AZ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1918",
+    "team_number": 1918,
+    "nickname": "Newaygo County GEARS",
+    "name": "NC PEERS, Inc./IPM/The Ploeg Legacy Foundation/Women Who Care of Newaygo County/The Boeing Company/The Gerber Foundation/Gene Haas Foundation/GM Wood Products/The Lynema Family/Toyota/Newaygo Insurance Agency/The TenBrink Family/The Traxler Family/The Barstow Family&Family/Community",
+    "city": "Fremont",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1919",
+    "team_number": 1919,
+    "nickname": "Knights of the Heights",
+    "name": "Smith Family Foundation & Monument High School",
+    "city": "South Boston",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1920",
+    "team_number": 1920,
+    "nickname": "McMain Hurricanes",
+    "name": "Orleans Parish Public Schools & Eleanor Mcmain Secondary School",
+    "city": "New Orleans",
+    "state_prov": "Louisiana",
+    "country": "USA"
+  },
+  {
+    "key": "frc1922",
+    "team_number": 1922,
+    "nickname": "Oz-Ram",
+    "name": "Osram Sylvania/New Hampshire Department of Education&Hopkinton High School",
+    "city": "Contoocook",
+    "state_prov": "New Hampshire",
+    "country": "USA"
+  },
+  {
+    "key": "frc1923",
+    "team_number": 1923,
+    "nickname": "The MidKnight Inventors",
+    "name": "West Windsor Plainsboro Regional School District/West Coast Products/Gene Haas Foundation/RoBART Inc./Friends & Families of 1923&W Windsor-Plainsboro Hs-North&W Windsor-Plainsboro Hs-South",
+    "city": "Plainsboro",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1925",
+    "team_number": 1925,
+    "nickname": "Jags",
+    "name": "NASA & New Community Jewish High School",
+    "city": "West Hills",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1926",
+    "team_number": 1926,
+    "nickname": "Team 8-Bit",
+    "name": "NASA / Embry Riddle University / Wilson Electric / NAU / Troops To Teachers / Intel / Microchip Technology & NATIVE and EVIT High School",
+    "city": "Mesa",
+    "state_prov": "AZ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1927",
+    "team_number": 1927,
+    "nickname": "Tempest",
+    "name": "NASA/Stennis Space Center/Argosy/Mississippi Power Company/St. Patrick Catholic High School&St Patrick Cath Mid High Sch",
+    "city": "Biloxi",
+    "state_prov": "Mississippi",
+    "country": "USA"
+  },
+  {
+    "key": "frc1929",
+    "team_number": 1929,
+    "nickname": "FoxyBots",
+    "name": "Credit Suisse & Montclair Board of Education",
+    "city": "Montclair",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1930",
+    "team_number": 1930,
+    "nickname": "Comets",
+    "name": "Lee Garelick / Read's Ice Cream / Gripa / Rochester Software Associates / Cleaning with Care / Mr. and Mrs. Murray / Mark's Remodeling / Klein Steel / T & T Materials & Rush Henrietta",
+    "city": "Henrietta",
+    "state_prov": "NY",
+    "country": "USA"
+  },
+  {
+    "key": "frc1931",
+    "team_number": 1931,
+    "nickname": "Hornets",
+    "name": "BAE & Passaic Valley Regional High School",
+    "city": "Little Falls",
+    "state_prov": "NJ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1932",
+    "team_number": 1932,
+    "nickname": "RoboRustlers",
+    "name": "NASA/Montana Space Grant Consortium /Johnson Madison Lumber Company/Big R Stores & Great Falls Public Schools",
+    "city": "Great Falls",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1933",
+    "team_number": 1933,
+    "nickname": "Doncaster Destroyers",
+    "name": "Campsmount Technology College & Ridgewood high school",
+    "city": "Doncaster",
+    "state_prov": "ENG",
+    "country": "Kingdom"
+  },
+  {
+    "key": "frc1934",
+    "team_number": 1934,
+    "nickname": "AI",
+    "name": "Heart of London",
+    "city": "London",
+    "state_prov": "ENG",
+    "country": "Kingdom"
+  },
+  {
+    "key": "frc1935",
+    "team_number": 1935,
+    "nickname": "Team Happycat",
+    "name": "University of Toronto Schools",
+    "city": "Toronto",
+    "state_prov": "ON",
+    "country": "Canada"
+  },
+  {
+    "key": "frc1937",
+    "team_number": 1937,
+    "nickname": "Elysium",
+    "name": "Municipality of Modi'in-Maccabim-Reut/Israeli Ministry Of Education/Apple&Maccabim Reut Mor High School&Ironi Alef Modiin High School",
+    "city": "Modi'in-Maccabim Reu't",
+    "state_prov": "HaMerkaz",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1938",
+    "team_number": 1938,
+    "nickname": "Manhattan High School",
+    "name": "NASA & Manhattan High School",
+    "city": "Manhattan",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1939",
+    "team_number": 1939,
+    "nickname": "THE KUHNIGHTS",
+    "name": "IDEA Space Kansas city&THE BARSTOW SCHOOL",
+    "city": "Kansas City",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1940",
+    "team_number": 1940,
+    "nickname": "Tech Tigers 1940",
+    "name": "Whirlpool Corporation/Bosch/Intercare Health & Benton Harbor High School",
+    "city": "Benton Harbor",
+    "state_prov": "Michigan",
+    "country": "USA"
+  },
+  {
+    "key": "frc1941",
+    "team_number": 1941,
+    "nickname": "Detroit Rocks Robotics",
+    "name": "ITT Technical Institute / The Chrysler Foundation / D.R.M. Stakor and Associates / GM & DOUGLASS ACADEMY FOR YOUNG MEN",
+    "city": "Detroit",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1942",
+    "team_number": 1942,
+    "nickname": "Cinderella Tel-Nof",
+    "name": "IAF-ASSOCIATION/ROBOTEC TECNOLOGIES(INTELITEK)/IAF-DEPOT 22&ORT TEL NOF&0RT ISRAEL",
+    "city": "Gadera",
+    "state_prov": "HaMerkaz",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1943",
+    "team_number": 1943,
+    "nickname": "Neat Team",
+    "name": "Begin high school/municipality of Rosh Ha'ain/EID Electronics Ltd&begin high scool",
+    "city": "rosh ha'ayin",
+    "state_prov": "HaMerkaz",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1944",
+    "team_number": 1944,
+    "nickname": "Airforce High School",
+    "name": "Israel Air force/el-av Compressors&Airforce High School ",
+    "city": "Haifa",
+    "state_prov": "Haifa",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1945",
+    "team_number": 1945,
+    "nickname": "Most Wanted Robotics",
+    "name": "Technion & Ort Nazareth High School",
+    "city": "Nazareth",
+    "state_prov": "Z",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1946",
+    "team_number": 1946,
+    "nickname": " FG",
+    "name": "FIRST HAGLIL Comunity/Tamra municipality/Neighborhood Group",
+    "city": "Tamra GLIL",
+    "state_prov": "HaZafon (Northern)",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1947",
+    "team_number": 1947,
+    "nickname": "BlacKnight Robotics",
+    "name": "Alliance Industries/GM UMI Israel & Sciences & Arts Amal1 H.S.",
+    "city": "Hadera",
+    "state_prov": "M",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1948",
+    "team_number": 1948,
+    "nickname": "GreenGang",
+    "name": "Cellcom & Ort Shapirah High School",
+    "city": "Kfar Saba",
+    "state_prov": "M",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1949",
+    "team_number": 1949,
+    "nickname": "shapira",
+    "name": "Shapira, Natanya H.S.",
+    "city": "Natanya",
+    "state_prov": "M",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1950",
+    "team_number": 1950,
+    "nickname": "Emek Hefer",
+    "name": "James Richardson & Emek Hefer High School",
+    "city": "Emek Hefer",
+    "state_prov": "Z",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1951",
+    "team_number": 1951,
+    "nickname": "Ort Singolovsky",
+    "name": "Tel Aviv Municipality & Ort Singolovsky",
+    "city": "Tel Aviv",
+    "state_prov": "TA",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1952",
+    "team_number": 1952,
+    "nickname": "Arming High School",
+    "name": "HOME SCHOOL",
+    "city": "tzrifin",
+    "state_prov": "HaMerkaz (Central)",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1954",
+    "team_number": 1954,
+    "nickname": "ElectroBunny",
+    "name": "Rash foundation & AMAL RAMOT BEER SHEVA",
+    "city": "Be'er Sheva",
+    "state_prov": "HaDarom",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1955",
+    "team_number": 1955,
+    "nickname": "Beit Yerah",
+    "name": "Beit Yerah",
+    "city": "Emek Hayarden",
+    "state_prov": "Z",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1956",
+    "team_number": 1956,
+    "nickname": "UA",
+    "name": "Hoom El Phachem",
+    "city": "Umm Alfahem",
+    "state_prov": "Z",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1957",
+    "team_number": 1957,
+    "nickname": "LighTeam",
+    "name": "Altshuler Shaham/Assatec/Intel & Nofey Golan",
+    "city": "Katzrin",
+    "state_prov": "Z",
+    "country": "Israel"
+  },
+  {
+    "key": "frc1959",
+    "team_number": 1959,
+    "nickname": "Bengal Bots",
+    "name": "FN Manufacturing / Dennis Corporation / B.W. Clark, Inc / Gilmore Consulting LLC / Cadillac Quality Vending / Blue Cross Blue Shield / Gillam & Assoc & Blythewood High School",
+    "city": "Blythewood",
+    "state_prov": "SC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1960",
+    "team_number": 1960,
+    "nickname": "GO DARBY!",
+    "name": "NASA & Darby High School",
+    "city": "Darby",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1961",
+    "team_number": 1961,
+    "nickname": "GreenvilleSeniorHigh",
+    "name": "Greenville Senior High School",
+    "city": "Greenville",
+    "state_prov": "SC",
+    "country": "USA"
+  },
+  {
+    "key": "frc1962",
+    "team_number": 1962,
+    "nickname": "Zilch",
+    "name": "Smith Family Foundation & East Boston High School",
+    "city": "Boston",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1963",
+    "team_number": 1963,
+    "nickname": "PSC Robotics",
+    "name": "Peter Symonds College",
+    "city": "Winchester",
+    "state_prov": "ENG",
+    "country": "Kingdom"
+  },
+  {
+    "key": "frc1965",
+    "team_number": 1965,
+    "nickname": "Firebirds",
+    "name": "Analog Devices Inc/Raytheon & Family/Community",
+    "city": "Cambridge",
+    "state_prov": "Massachusetts",
+    "country": "USA"
+  },
+  {
+    "key": "frc1966",
+    "team_number": 1966,
+    "nickname": "Knights",
+    "name": "Hellgate High School",
+    "city": "Missoula",
+    "state_prov": "MT",
+    "country": "USA"
+  },
+  {
+    "key": "frc1967",
+    "team_number": 1967,
+    "nickname": "The Janksters",
+    "name": "Apple/Google/ARM Inc/KLA Foundation/PG&E Dream Maker/BAE/Intuitive Foundation/PTC/Kettering GMI Alumni Association/Santos Family/Labonville Family/Mulla & Carrillo Family/Kirkland Family&Notre Dame High School",
+    "city": "San Jose",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1970",
+    "team_number": 1970,
+    "nickname": "Bulldogs",
+    "name": "Google & East Palo Alto High School",
+    "city": "Menlo Park",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1972",
+    "team_number": 1972,
+    "nickname": "Searing Engineering",
+    "name": "Central Union High School",
+    "city": "El Centro",
+    "state_prov": "California",
+    "country": "USA"
+  },
+  {
+    "key": "frc1973",
+    "team_number": 1973,
+    "nickname": "Burning Tiger   #1973",
+    "name": "Boston Scientific / Gentle Giants Moving Company / The Makery @ Coolidge Corner / Gelfand Family Foundation / Textron Corporation / Harvard Business School / Irene Chan / MIT / Boston University College of Engineering / Joan K Sexton Foundation / Search Results The Hamilton Company / Tufts University & Family/Community & Brighton High School",
+    "city": "Boston",
+    "state_prov": "Massachusetts",
+    "country": "USA"
+  },
+  {
+    "key": "frc1974",
+    "team_number": 1974,
+    "nickname": "Weber Tech",
+    "name": "Boeing & Weber Tech",
+    "city": "Stockton",
+    "state_prov": "CA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1975",
+    "team_number": 1975,
+    "nickname": "Team QUEEN",
+    "name": "Akamai Foundation & Fontbonne Academy",
+    "city": "Millton",
+    "state_prov": "MA",
+    "country": "USA"
+  },
+  {
+    "key": "frc1976",
+    "team_number": 1976,
+    "nickname": "The Missing Lynx",
+    "name": "AEP/Ethicon & Eden High School",
+    "city": "Eden",
+    "state_prov": "TX",
+    "country": "USA"
+  },
+  {
+    "key": "frc1977",
+    "team_number": 1977,
+    "nickname": "The PowerSquids",
+    "name": "Gene Haas Foundation/MIPS&Loveland High School",
+    "city": "Loveland",
+    "state_prov": "Colorado",
+    "country": "USA"
+  },
+  {
+    "key": "frc1978",
+    "team_number": 1978,
+    "nickname": "Bulldogs",
+    "name": "NASA/Honeywell Int. & Barry Goldwater High School",
+    "city": "Phoenix",
+    "state_prov": "AZ",
+    "country": "USA"
+  },
+  {
+    "key": "frc1980",
+    "team_number": 1980,
+    "nickname": "The Brigade",
+    "name": "CERDEC / Battelle / SAIC / Raytheon & Aberdeen High School",
+    "city": "Aberdeen",
+    "state_prov": "MD",
+    "country": "USA"
+  },
+  {
+    "key": "frc1981",
+    "team_number": 1981,
+    "nickname": "The Gearheads",
+    "name": "Boeing/Ewing Marion Kauffman Foundation & Van Horn High School",
+    "city": "Independence",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1982",
+    "team_number": 1982,
+    "nickname": "Cougar Robotics",
+    "name": "Shawnee Mission School District&Shawnee Mission Northwest HS",
+    "city": "Shawnee",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1983",
+    "team_number": 1983,
+    "nickname": "Skunk Works Robotics",
+    "name": "Lockheed Martin/The Boeing Company/Small Moon Development/Online Metals/Calsak Plastics&4H",
+    "city": "Seattle",
+    "state_prov": "Washington",
+    "country": "USA"
+  },
+  {
+    "key": "frc1984",
+    "team_number": 1984,
+    "nickname": "Raider Robotics",
+    "name": "Garmin / KC STEM / Shawnee Mission Education Foundation / Price Chopper / Home Depot / Papa John's / Art Wells / View Sign and Light / Heatron & Shawnee Mission South High Sch",
+    "city": "Overland Park",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1985",
+    "team_number": 1985,
+    "nickname": "Robohawks",
+    "name": "BAYER Fund/The Boeing Company/Hazelwood School District/Leidos/Navy/SIEMENS&Hazelwood Central High School",
+    "city": "Florissant",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1986",
+    "team_number": 1986,
+    "nickname": "Team Titanium",
+    "name": "Stahl Family Foundation/R&D Leverage/Venture Industrial Products/PTC/Chris Hope/Garmin/Hawthorn Bank/Andrew Phipps/John Deere/Online Metals/Nick and Brooke Moore&Lee's Summit West High School",
+    "city": "Lees Summit",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1987",
+    "team_number": 1987,
+    "nickname": "Broncobots",
+    "name": "Charles, Melanie, and Scott Hasek/Garden City Plastic Equipment/RTX/Talley Family/Venture Industrial Products Inc/Limelight/Grider Orthodontics/Levi Madden/JE Dunn/VFW/Quilters Guild/Jonathan Smith/Gene Haas Foundation/Reed Family/Ken Tinkering/Chuck Stephenson/DoAll Saws/Ben Glodowski/Connie Sperry/Jonathan Hampton/FRC Team 1987 Coaches & Mentors&Lee's Summit North High School",
+    "city": "Lees Summit",
+    "state_prov": "Missouri",
+    "country": "USA"
+  },
+  {
+    "key": "frc1988",
+    "team_number": 1988,
+    "nickname": "The Sweetie Pies",
+    "name": "Rockwell Automation / Generac Power Systems, Inc. / Johnson Controls Inc / Mathison Metalfab, Inc & School District of Kettle Moraine",
+    "city": "Wales",
+    "state_prov": "WI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1989",
+    "team_number": 1989,
+    "nickname": "Viking Robotics",
+    "name": "NDEP / Thor Labs / Picatinny Arsenel & Vernon Twp High School",
+    "city": "Vernon",
+    "state_prov": "New Jersey",
+    "country": "USA"
+  },
+  {
+    "key": "frc1990",
+    "team_number": 1990,
+    "nickname": "Colts",
+    "name": "Cloverleaf Local Schools",
+    "city": "Lodi",
+    "state_prov": "OH",
+    "country": "USA"
+  },
+  {
+    "key": "frc1991",
+    "team_number": 1991,
+    "nickname": "The Dragons",
+    "name": "4-H & University High School",
+    "city": "Hartford",
+    "state_prov": "Connecticut",
+    "country": "USA"
+  },
+  {
+    "key": "frc1992",
+    "team_number": 1992,
+    "nickname": "Raytown South Robocards",
+    "name": "DST Sytems, Inc./Ewing Marion Kauffman Foundation & Raytown South High School",
+    "city": "Raytown",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1994",
+    "team_number": 1994,
+    "nickname": "Quixote",
+    "name": "Orange EV/KC Stem Alliance/Kansas City Kansas Public Schools&F L Schlagle High School",
+    "city": "Kansas City",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1995",
+    "team_number": 1995,
+    "nickname": "Fatal Error",
+    "name": "University of Maine & United Technologies Center  Region #4",
+    "city": "Bangor",
+    "state_prov": "ME",
+    "country": "USA"
+  },
+  {
+    "key": "frc1996",
+    "team_number": 1996,
+    "nickname": "Wildcat Robotics",
+    "name": "Ewing Marion Kauffman Foundation/Kansas City Power and Light/Fike Corporation/Hollis & Miller Architects/Honeywell/JE Dunn Construction/HDR Archer One Company/May Technology and Manufacturing/Hot Rod Express/Siemens & Blue Springs High School",
+    "city": "Blue Springs",
+    "state_prov": "MO",
+    "country": "USA"
+  },
+  {
+    "key": "frc1997",
+    "team_number": 1997,
+    "nickname": "STAGROBOTICS",
+    "name": "Friends of STAGROBOTICS/Shadow Tech Machine/Starfish Project/Musselfork Inc./Revest LLC/Cupini's/United States Systems, Inc.&Bishop Miege High School",
+    "city": "Roeland Park",
+    "state_prov": "Kansas",
+    "country": "USA"
+  },
+  {
+    "key": "frc1998",
+    "team_number": 1998,
+    "nickname": "Robodogz",
+    "name": "Robichaud High School",
+    "city": "Dearborn Heights",
+    "state_prov": "MI",
+    "country": "USA"
+  },
+  {
+    "key": "frc1999",
+    "team_number": 1999,
+    "nickname": "O.U.T.E.R L.I.M.I.T.",
+    "name": "S.A.M.E./BAE Systems- Ft Walton Beach, Fl/PTC/jcpenney & Fort Walton Beach High School",
+    "city": "Fort Walton Beach",
+    "state_prov": "FL",
+    "country": "USA"
+  }
+]

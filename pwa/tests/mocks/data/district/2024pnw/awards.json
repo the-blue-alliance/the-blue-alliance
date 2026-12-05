@@ -1,0 +1,1212 @@
+[
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2635" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2557" },
+      { "awardee": null, "team_key": "frc3674" },
+      { "awardee": null, "team_key": "frc6696" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9613" }]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc847" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc7034" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9430" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6343" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4488" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2811" },
+      { "awardee": null, "team_key": "frc4488" },
+      { "awardee": null, "team_key": "frc2550" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2557" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2811" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2733" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6443" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1359" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [
+      { "awardee": "Ashley B", "team_key": "frc2557" },
+      { "awardee": "Mila K", "team_key": "frc2635" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2926" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5468" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024orore",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6831" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4125" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2521" },
+      { "awardee": null, "team_key": "frc2046" },
+      { "awardee": null, "team_key": "frc3712" }
+    ]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1359" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc997" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3674" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4043" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4043" },
+      { "awardee": null, "team_key": "frc3674" },
+      { "awardee": null, "team_key": "frc753" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2046" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1540" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc847" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3636" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5975" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [
+      { "awardee": "Asher S", "team_key": "frc2046" },
+      { "awardee": "Logan F", "team_key": "frc957" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2471" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc753" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024orsal",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2521" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2811" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2521" },
+      { "awardee": null, "team_key": "frc1540" },
+      { "awardee": null, "team_key": "frc6465" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9600" }]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3636" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4692" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9680" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2471" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2898" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4043" },
+      { "awardee": null, "team_key": "frc2471" },
+      { "awardee": null, "team_key": "frc997" },
+      { "awardee": null, "team_key": "frc753" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5975" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2374" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2733" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1425" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4127" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [
+      { "awardee": "Olin D", "team_key": "frc7034" },
+      { "awardee": "Kianna H", "team_key": "frc5295" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4043" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2635" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024orwil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc957" }]
+  },
+  {
+    "name": "Regional FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4131" },
+      { "awardee": null, "team_key": "frc4125" }
+    ]
+  },
+  {
+    "name": "District Championship Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1318" },
+      { "awardee": null, "team_key": "frc1540" },
+      { "awardee": null, "team_key": "frc6443" }
+    ]
+  },
+  {
+    "name": "District Championship Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc9450" },
+      { "awardee": null, "team_key": "frc9613" }
+    ]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9036" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4450" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9442" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2046" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6443" }]
+  },
+  {
+    "name": "District Championship Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2811" },
+      { "awardee": null, "team_key": "frc2521" },
+      { "awardee": null, "team_key": "frc1899" },
+      { "awardee": null, "team_key": "frc3674" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9430" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1983" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1778" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2910" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9023" }]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [
+      { "awardee": "Ruby Claire J", "team_key": "frc4061" },
+      { "awardee": "Akash K", "team_key": "frc4131" },
+      { "awardee": "Lukas B", "team_key": "frc9023" },
+      { "awardee": "Anuj K", "team_key": "frc7461" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2930" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2926" }]
+  },
+  {
+    "name": "Regional Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024pncmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2412" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4450" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc3070" },
+      { "awardee": null, "team_key": "frc3663" },
+      { "awardee": null, "team_key": "frc5295" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9446" }]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3786" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2928" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9442" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5683" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc8051" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc9023" },
+      { "awardee": null, "team_key": "frc1983" },
+      { "awardee": null, "team_key": "frc2976" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2976" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1983" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2903" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1425" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5588" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [
+      { "awardee": "Lukas B", "team_key": "frc9023" },
+      { "awardee": "Kate N", "team_key": "frc5588" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3070" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1899" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024waahs",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9023" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2980" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2046" },
+      { "awardee": null, "team_key": "frc2910" },
+      { "awardee": null, "team_key": "frc6350" },
+      { "awardee": null, "team_key": "frc5683" }
+    ]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc8032" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5937" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9446" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2930" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc7627" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1778" },
+      { "awardee": null, "team_key": "frc3663" },
+      { "awardee": null, "team_key": "frc8896" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3826" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2046" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3219" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4915" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5683" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [
+      { "awardee": "Tim E", "team_key": "frc2930" },
+      { "awardee": "Amelia B", "team_key": "frc5937" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1778" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2557" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024wabon",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3218" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2412" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2046" },
+      { "awardee": null, "team_key": "frc1294" },
+      { "awardee": null, "team_key": "frc9023" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9442" }]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1294" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc8248" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9450" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1983" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3070" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc5827" },
+      { "awardee": null, "team_key": "frc3070" },
+      { "awardee": null, "team_key": "frc4131" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1595" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2046" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4918" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9023" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5588" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [
+      { "awardee": "Anuj K", "team_key": "frc7461" },
+      { "awardee": "Aditya S", "team_key": "frc1294" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc492" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc948" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024wasam",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1318" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4131" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2910" },
+      { "awardee": null, "team_key": "frc360" },
+      { "awardee": null, "team_key": "frc3049" },
+      { "awardee": null, "team_key": "frc8248" }
+    ]
+  },
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9450" }]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2980" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2522" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc8248" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2910" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1778" },
+      { "awardee": null, "team_key": "frc2522" },
+      { "awardee": null, "team_key": "frc4915" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4089" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc948" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3826" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2930" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9036" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [
+      { "awardee": "Athena S", "team_key": "frc948" },
+      { "awardee": "Matt S", "team_key": "frc4682" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc360" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5827" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024wasno",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2412" }]
+  },
+  {
+    "name": "District FIRST Impact Award",
+    "award_type": 0,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6831" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2811" },
+      { "awardee": null, "team_key": "frc6443" },
+      { "awardee": null, "team_key": "frc3876" }
+    ]
+  },
+  {
+    "name": "Gracious Professionalism Award",
+    "award_type": 11,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4061" }]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc3876" }]
+  },
+  {
+    "name": "Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9613" }]
+  },
+  {
+    "name": "Industrial Design Award sponsored by General Motors",
+    "award_type": 16,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6343" }]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1595" }]
+  },
+  {
+    "name": "District Event Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc2926" },
+      { "awardee": null, "team_key": "frc1595" },
+      { "awardee": null, "team_key": "frc3712" }
+    ]
+  },
+  {
+    "name": "Creativity Award sponsored by Rockwell Automation",
+    "award_type": 20,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc5468" }]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc492" }]
+  },
+  {
+    "name": "Imagery Award in honor of Jack Kamen",
+    "award_type": 27,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc6076" }]
+  },
+  {
+    "name": "Innovation in Control Award",
+    "award_type": 29,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4089" }]
+  },
+  {
+    "name": "Team Spirit Award",
+    "award_type": 30,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2811" }]
+  },
+  {
+    "name": "District Championship Dean's List Semi-Finalist",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [
+      { "awardee": "Akash K", "team_key": "frc4131" },
+      { "awardee": "Ruby Claire J", "team_key": "frc4061" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2926" }]
+  },
+  {
+    "name": "Team Sustainability Award sponsored by Dow",
+    "award_type": 82,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1318" }]
+  },
+  {
+    "name": "District Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2024,
+    "event_key": "2024wayak",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4125" }]
+  }
+]

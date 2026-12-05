@@ -1,5 +1,11 @@
 import {
+  getDistrictAdvancement,
+  getDistrictAwards,
+  getDistrictEvents,
+  getDistrictHistory,
   getDistrictRankings,
+  getDistrictTeamsKeys,
+  getDistrictsByYear,
   getEvent,
   getEventAlliances,
   getEventAwards,
@@ -16,6 +22,8 @@ import {
   getEventTeamMedia,
   getEventTeams,
   getEventTeamsStatuses,
+  getEventsByYear,
+  getInsightsV2Year,
   getInsightsV2YearCategory,
   getMatch,
   getRegionalAdvancement,
@@ -34,6 +42,7 @@ import {
   getTeamMediaByYear,
   getTeamSocialMedia,
   getTeamYearsParticipated,
+  getTeamsSimple,
 } from '~/api/tba/read';
 
 import { type MockTba, TbaStatus } from '../fixtures';
@@ -415,6 +424,68 @@ const pages: Record<string, (mockTba: MockTba) => Promise<void>> = {
     });
     await mockTba(getRegionalAdvancement, { path: { year: 2026 } });
     await mockTba(getEventNexusInfo, { path: { event_key: '2026nysu' } });
+  },
+  '/events': async (mockTba) => {
+    await mockTba(getEventsByYear, { path: { year: 2027 } });
+    await mockTba(getDistrictsByYear, { path: { year: 2027 } });
+  },
+  '/events/2024': async (mockTba) => {
+    await mockTba(getEventsByYear, { path: { year: 2024 } });
+    await mockTba(getDistrictsByYear, { path: { year: 2024 } });
+    await mockTba(getEventsByYear, { path: { year: 2027 } });
+    await mockTba(getDistrictsByYear, { path: { year: 2027 } });
+  },
+  '/events/2025': async (mockTba) => {
+    await mockTba(getDistrictsByYear, { path: { year: 2025 } });
+    await mockTba(getEventsByYear, { path: { year: 2025 } });
+    await mockTba(getEventMatches, { path: { event_key: '2025cmptx' } });
+    await mockTba(getEventAlliances, { path: { event_key: '2025cmptx' } });
+    await mockTba(getEventTeams, { path: { event_key: '2025cmptx' } });
+    await mockTba(getEvent, { path: { event_key: '2025cmptx' } });
+    await mockTba(getRegionalRankings, { path: { year: 2025 } });
+    await mockTba(getRegionalAdvancement, { path: { year: 2025 } });
+  },
+  '/events/pnw': async (mockTba) => {
+    await mockTba(getDistrictHistory, {
+      path: { district_abbreviation: 'pnw' },
+    });
+    await mockTba(getDistrictRankings, { path: { district_key: '2027pnw' } });
+    await mockTba(getDistrictTeamsKeys, { path: { district_key: '2027pnw' } });
+    await mockTba(getDistrictEvents, { path: { district_key: '2027pnw' } });
+    await mockTba(getDistrictAwards, { path: { district_key: '2027pnw' } });
+    await mockTba(getDistrictAdvancement, {
+      path: { district_key: '2027pnw' },
+    });
+  },
+  '/events/pnw/2024': async (mockTba) => {
+    await mockTba(getDistrictHistory, {
+      path: { district_abbreviation: 'pnw' },
+    });
+    await mockTba(getDistrictRankings, { path: { district_key: '2024pnw' } });
+    await mockTba(getDistrictTeamsKeys, { path: { district_key: '2024pnw' } });
+    await mockTba(getDistrictEvents, { path: { district_key: '2024pnw' } });
+    await mockTba(getDistrictAwards, { path: { district_key: '2024pnw' } });
+    await mockTba(getDistrictAdvancement, {
+      path: { district_key: '2024pnw' },
+    });
+  },
+  '/events/regional': async (mockTba) => {
+    await mockTba(getRegionalRankings, { path: { year: 2027 } });
+    await mockTba(getRegionalAdvancement, { path: { year: 2027 } });
+    await mockTba(getEventsByYear, { path: { year: 2027 } });
+    await mockTba(getRegionalRankings, { path: { year: 2026 } });
+    await mockTba(getRegionalAdvancement, { path: { year: 2026 } });
+    await mockTba(getEventsByYear, { path: { year: 2026 } });
+  },
+  '/events/regional/2024': async () => {},
+  '/events/regional/2025': async (mockTba) => {
+    await mockTba(getRegionalRankings, { path: { year: 2025 } });
+    await mockTba(getRegionalAdvancement, { path: { year: 2025 } });
+    await mockTba(getEventsByYear, { path: { year: 2025 } });
+  },
+  '/insights/2026': async (mockTba) => {
+    await mockTba(getInsightsV2Year, { path: { year: 2026 } });
+    await mockTba(getEventsByYear, { path: { year: 2026 } });
   },
   '/match/2024mil_f1m2': async (mockTba) => {
     await mockTba(getEvent, { path: { event_key: '2024mil' } });
@@ -978,6 +1049,17 @@ const pages: Record<string, (mockTba: MockTba) => Promise<void>> = {
     });
     await mockTba(getTeam, { path: { team_key: 'frc6324' } });
     await mockTba(getTeamHistory, { path: { team_key: 'frc6324' } });
+  },
+  '/teams': async (mockTba) => {
+    await mockTba(getTeamsSimple, { path: { page_num: 0 } });
+    await mockTba(getTeamsSimple, { path: { page_num: 1 } });
+  },
+  '/teams/2': async (mockTba) => {
+    await mockTba(getTeamsSimple, { path: { page_num: 2 } });
+    await mockTba(getTeamsSimple, { path: { page_num: 3 } });
+  },
+  '/webcasts': async (mockTba) => {
+    await mockTba(getEventsByYear, { path: { year: 2027 } });
   },
 };
 

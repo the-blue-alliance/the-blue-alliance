@@ -2,11 +2,15 @@ import { getEventsByYear } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import { mockPage } from './mocks/pages';
+
+test.use({ tbaStrict: true });
 
 test('/events/2025 drops the parent event name from division rows', async ({
   page,
   mockTba,
 }) => {
+  await mockPage(mockTba, '/events/2025');
   await mockTba(getEventsByYear, { path: { year: 2025 } });
 
   await page.goto('/events/2025');
@@ -17,7 +21,8 @@ test('/events/2025 drops the parent event name from division rows', async ({
 });
 
 test.describe('/events/2025', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockPage(mockTba, '/events/2025');
     await gotoHydrated(page, '/events/2025');
   });
 
@@ -78,7 +83,9 @@ test.describe('/events/2025', () => {
 
 test('/events/2024 leaves Regional Events out of the district selector', async ({
   page,
+  mockTba,
 }) => {
+  await mockPage(mockTba, '/events/2024');
   await gotoHydrated(page, '/events/2024');
   await page.getByRole('combobox').filter({ hasText: 'All Events' }).click();
 
@@ -88,7 +95,8 @@ test('/events/2024 leaves Regional Events out of the district selector', async (
 });
 
 test.describe('/events', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockPage(mockTba, '/events');
     await gotoHydrated(page, '/events');
   });
 
@@ -101,7 +109,9 @@ test.describe('/events', () => {
 
 test('/events/pnw redirects to the current-season district page', async ({
   page,
+  mockTba,
 }) => {
+  await mockPage(mockTba, '/events/pnw');
   await page.goto('/events/pnw');
 
   await expect(page).toHaveURL('/district/pnw');
@@ -109,7 +119,9 @@ test('/events/pnw redirects to the current-season district page', async ({
 
 test('/events/pnw/2024 redirects to that year of the district page', async ({
   page,
+  mockTba,
 }) => {
+  await mockPage(mockTba, '/events/pnw/2024');
   await page.goto('/events/pnw/2024');
 
   await expect(page).toHaveURL('/district/pnw/2024');
@@ -117,7 +129,9 @@ test('/events/pnw/2024 redirects to that year of the district page', async ({
 
 test('opens the current season from the mobile menu on a past year mobile', async ({
   page,
+  mockTba,
 }) => {
+  await mockPage(mockTba, '/events/2024');
   await gotoHydrated(page, '/events/2024');
   await page.getByRole('button', { name: 'Toggle Menu' }).click();
   await page.getByRole('link', { name: 'Events', exact: true }).click();

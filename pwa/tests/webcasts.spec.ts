@@ -1,8 +1,13 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
+import { mockPage } from './mocks/pages';
+
+test.use({ tbaStrict: true });
 
 test('hydrates when the viewer is on a different date than the server', async ({
   page,
+  mockTba,
 }) => {
+  await mockPage(mockTba, '/webcasts');
   const pageErrors: Error[] = [];
   page.on('pageerror', (error) => pageErrors.push(error));
   // Every event is in the future for this viewer, but not for the server

@@ -1,9 +1,12 @@
-import { expect, test } from '@playwright/test';
-
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import { mockPage } from './mocks/pages';
+
+test.use({ tbaStrict: true });
 
 test.describe('/teams/2', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockPage(mockTba, '/teams/2');
     await gotoHydrated(page, '/teams/2');
   });
 
@@ -19,7 +22,8 @@ test.describe('/teams/2', () => {
 });
 
 test.describe('/teams', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockPage(mockTba, '/teams');
     await gotoHydrated(page, '/teams');
   });
 
