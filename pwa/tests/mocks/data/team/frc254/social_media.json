@@ -1,0 +1,47 @@
+[
+  {
+    "type": "facebook-profile",
+    "foreign_key": "team254robotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.facebook.com/team254robotics",
+    "direct_url": "https://www.facebook.com/team254robotics",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "github-profile",
+    "foreign_key": "team254",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/team254",
+    "direct_url": "https://github.com/team254",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "team254",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/team254",
+    "direct_url": "https://www.instagram.com/team254",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "twitter-profile",
+    "foreign_key": "team254",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://twitter.com/team254",
+    "direct_url": "https://twitter.com/team254",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "youtube-channel",
+    "foreign_key": "254cheesypoofs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.youtube.com/254cheesypoofs",
+    "direct_url": "https://www.youtube.com/254cheesypoofs",
+    "team_keys": ["frc254"]
+  }
+]

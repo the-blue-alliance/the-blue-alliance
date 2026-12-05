@@ -1,0 +1,1713 @@
+{
+  "frc4481": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025camb",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5449": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cnsh",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1678": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025camb",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc180": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025flor",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc8159": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc9609": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuis",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4400": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caph",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc7539": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuis",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc7563": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025brba",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3937": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025arli",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc1156": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025brba",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc233": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025flta",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2383": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu2",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4788": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ausc",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4499": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025arli",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6431": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuis2",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc9432": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc9134": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025azfg",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2481": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025arli",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc694": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nysu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc987": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc3276": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ndgf",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc10541": {
+    "cmp": false,
+    "cmp_status": "Declined",
+    "qualifying_event": "2025tuhc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1323": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casj",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc5940": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casj",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc254": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cada",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1756": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mose",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4414": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caph",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1706": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mosl",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3990": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc1796": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nysu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc111": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu2",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc9483": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuis2",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3255": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caph",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4270": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025bcvi",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc2338": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025alhu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4728": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wila",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4415": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caoc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc340": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyro",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc359": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025bcvi",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4145": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025paca",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2438": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc6352": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025azgl",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5026": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025azgl",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc9408": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc1730": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc4253": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025bcvi",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4607": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc3015": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025qcmo",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4028": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc5736": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc10523": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casf",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1710": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mose",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc3478": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc8033": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caoc",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6941": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cnsh",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc9029": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuak",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1902": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc9199": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025brba",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc604": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025camb",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc7426": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cave",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3313": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ndgf",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc6989": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuak",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc1197": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cala",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc5801": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc3061": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ilch",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4611": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyro",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc5584": {
+    "cmp": false,
+    "cmp_status": "Declined",
+    "qualifying_event": "2025ausc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc6436": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuak",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1619": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc6995": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caoc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc6358": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025idbo",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc6014": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuis",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4613": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc1987": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mokc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc498": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caph",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc34": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025alhu",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5665": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuis",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc353": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc6147": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4522": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc8044": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc2530": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wimu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3492": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc7028": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnmi2",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc876": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ndgf",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3128": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc3792": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnmi",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4646": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc8570": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnmi",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc581": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc7565": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025brsp",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4020": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025alhu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc6424": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025oktu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1561": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc1108": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ksla",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc167": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025iacf",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc2847": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc6459": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc3928": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mose",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc8557": {
+    "cmp": false,
+    "cmp_status": "Declined",
+    "qualifying_event": "2025tuis2",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc3132": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc2491": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnmi",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4635": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxmo",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4403": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc456": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mslr",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc2992": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mslr",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1138": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ilpe",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc8020": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casd",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc973": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cafr",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc9126": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ntwc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3284": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025code",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5454": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025oktu",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc3197": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wila",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc4947": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc16": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025lake",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc9401": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc3354": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxle",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc1732": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc10479": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tnkn",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1986": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc2783": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc7840": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc6996": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc6702": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxto",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc1538": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc4738": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc1511": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ohcl",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2883": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnmi2",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4256": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mosl",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5199": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc2122": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc3986": { "cmp": false, "cmp_status": "Declined" },
+  "frc7444": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc10428": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc10698": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc7531": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025iacf",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2052": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnum",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc5528": {
+    "cmp": false,
+    "cmp_status": "Declined",
+    "qualifying_event": "2025qcmo",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc1148": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025idbo",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc801": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc1339": { "cmp": false, "cmp_status": "Declined" },
+  "frc6017": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc6421": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc7421": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ksla",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc9635": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc9024": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc6948": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc766": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casj",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4068": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025okok",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc6647": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc8711": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025oktu",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc9787": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc4143": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc9692": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ilch",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc386": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025flta",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc5913": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc649": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025capt",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc108": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc7567": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc6940": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc179": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025flor",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc10337": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc3045": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc1388": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc5526": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc8595": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc7536": { "cmp": false, "cmp_status": "Declined" },
+  "frc3008": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025hiho",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2637": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caav",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4786": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wimi",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1787": {
+    "cmp": false,
+    "cmp_status": "Declined",
+    "qualifying_event": "2025ohcl",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc7433": { "cmp": false, "cmp_status": "Declined" },
+  "frc971": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc10291": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc2429": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nvlv",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc9484": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc7632": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ntwc",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3794": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxmo",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc695": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ohcl",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc6911": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyro",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6749": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc8808": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc4500": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc2129": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc8214": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc9576": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc4122": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc870": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc3501": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025hiho",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc2240": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu2",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc8613": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ntwc",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc8503": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc10120": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc564": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyli2",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc1671": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc3006": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc3256": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casf",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5968": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc10011": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc6706": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc7522": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc2485": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casd",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5516": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cnsh",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4585": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025utwv",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc6348": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc3130": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc1880": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nysu",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc10213": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc1038": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025alhu",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc10598": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc1507": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc9459": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc537": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wila",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc6621": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nytr",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc1468": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc9427": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc9545": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ohcl",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc9301": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc1329": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc5800": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc3544": { "cmp": false, "cmp_status": "Declined" },
+  "frc5348": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc9085": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025brsp",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3863": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc4655": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc59": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc6510": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc294": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc86": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc9016": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc10142": { "cmp": false, "cmp_status": "Declined" },
+  "frc9037": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025utwv",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc1825": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ksla",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc3173": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc4009": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc1493": { "cmp": false, "cmp_status": "Declined" },
+  "frc3297": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc4467": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025paca",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3891": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc6083": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc3166": { "cmp": false, "cmp_status": "Declined" },
+  "frc2813": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc1860": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc3044": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc5472": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc2228": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc4421": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc9234": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc10466": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc6574": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc5653": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc7021": { "cmp": false, "cmp_status": "Declined" },
+  "frc1072": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc9280": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc6838": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc3882": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc2022": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc6238": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc930": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wimi",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc8169": { "cmp": false, "cmp_status": "Declined" },
+  "frc8777": { "cmp": false, "cmp_status": "Declined" },
+  "frc7257": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc1792": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc9523": { "cmp": false, "cmp_status": "Declined" },
+  "frc5655": { "cmp": false, "cmp_status": "Declined" },
+  "frc6146": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc10002": { "cmp": false, "cmp_status": "Declined" },
+  "frc6909": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnmi",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5124": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc6483": { "cmp": false, "cmp_status": "Declined" },
+  "frc7050": { "cmp": false, "cmp_status": "Declined" },
+  "frc6873": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc1625": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc589": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cabe",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6665": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc117": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc10154": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 6
+  },
+  "frc329": { "cmp": false, "cmp_status": "Declined" },
+  "frc2638": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc1847": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc7709": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 2
+  },
+  "frc2073": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cada",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc2826": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wimi",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6832": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxto",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5847": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc4005": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc9717": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc2987": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ndgf",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4322": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 3
+  },
+  "frc3100": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc3880": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casj",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5298": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 5
+  },
+  "frc3473": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caoc",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2614": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc1868": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025casf",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5985": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc2601": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nytr",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5553": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cala",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3970": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cafr",
+    "qualifying_award_name": "Regional Winner"
+  },
+  "frc5013": {
+    "cmp": true,
+    "cmp_status": "PoolQualified",
+    "qualifying_pool_week": 4
+  },
+  "frc4013": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mslr",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc4146": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025azfg",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4329": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mosl",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc5705": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxmo",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc7525": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ohmv",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc2470": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mnum",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc8739": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nysu",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3814": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ohmv",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc8393": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyro",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc9077": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025flwp",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc6652": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025ksla",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc2341": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025okok",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6413": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc1466": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mslr",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc3598": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025capt",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc1369": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025flta",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4091": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc5089": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cala",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc706": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wila",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6429": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc1700": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025caav",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4135": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cada",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc6606": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mxle",
+    "qualifying_award_name": "FIRST Impact Award"
+  },
+  "frc5817": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025cafr",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc2486": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc7048": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025mndu2",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc1816": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc333": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyny",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc2080": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025lake",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6806": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nyli2",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6024": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025wimu",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc9583": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025tuak",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc6401": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nytr",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc597": { "cmp": true, "cmp_status": "PreQualified" },
+  "frc7415": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025code",
+    "qualifying_award_name": "Engineering Inspiration Award"
+  },
+  "frc4": {
+    "cmp": true,
+    "cmp_status": "EventQualified",
+    "qualifying_event": "2025nvlv",
+    "qualifying_award_name": "FIRST Impact Award"
+  }
+}

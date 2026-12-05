@@ -1,0 +1,49 @@
+[
+  {
+    "type": "avatar",
+    "foreign_key": "avatar_2024_frc2713",
+    "details": {
+      "base64Image": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAABGdBTUEAALGPC/xhBQAAAW9JREFUWEftlTEvBEEUgC9IVChERKHRHEFIlBKJgk40pxBKP0AhKoULv0GiU2pcuJ6GSkKl5UpqV0gkrO/tvB1z59xt7lxc8b7kS2bmzbx52dmdzRiGYRiGYdQliqJtfMNOoowFHE6KnMIr7DQKcYEJDCxhEd8l2gGUtbRKCAzhOh7hDb7gf/CsJTWGyd0ohY+p4zjXZid0+/owUYqRp3ncpCs4WzWWxkUtoTFMXsAHbIZN3HHN1NzjgG6fDhb04AZe4wemZQZPXDM1F7ptc5BgEJdxC/NY64gSe/EOQy4xnCP3XojcJF26XWuQaBprveRiFuUDq/4ZzOvyGPprbtjzqKHWIdkk3sZpf3KK8pGFfGK/Lo+hfxBHvqm8pFuFhPJ+7uKrZA/Yw5xrekq6zMPYuQt58hr6W0g8gvJOJUe6ivuu6SnqdA9jTy7kyWmoPbCBXOry9EbxDEMOdVoM/T6UYw/JatgwDMMwDOM3MpkvUgmUHzuiswcAAAAASUVORK5CYII="
+    },
+    "preferred": false,
+    "view_url": "",
+    "direct_url": "",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "DV5uHMS",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/DV5uHMS",
+    "direct_url": "https://i.imgur.com/DV5uHMS.jpeg",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "cVmyHi1",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/cVmyHi1",
+    "direct_url": "https://i.imgur.com/cVmyHi1.jpeg",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "f31fLmm",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/f31fLmm",
+    "direct_url": "https://i.imgur.com/f31fLmm.jpeg",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "srsAKOp",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/srsAKOp",
+    "direct_url": "https://i.imgur.com/srsAKOp.jpeg",
+    "team_keys": ["frc2713"]
+  }
+]

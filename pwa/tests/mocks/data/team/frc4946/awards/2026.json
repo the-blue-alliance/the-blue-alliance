@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026joh",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc6324" },
+      { "awardee": null, "team_key": "frc4946" },
+      { "awardee": null, "team_key": "frc2337" },
+      { "awardee": null, "team_key": "frc2877" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Littelfuse",
+    "award_type": 21,
+    "year": 2026,
+    "event_key": "2026joh",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4946" }]
+  },
+  {
+    "name": "District Championship Finalist",
+    "award_type": 2,
+    "year": 2026,
+    "event_key": "2026oncmp2",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1241" },
+      { "awardee": null, "team_key": "frc4946" },
+      { "awardee": null, "team_key": "frc1310" },
+      { "awardee": null, "team_key": "frc7480" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Littelfuse",
+    "award_type": 21,
+    "year": 2026,
+    "event_key": "2026oncmp2",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4946" }]
+  },
+  {
+    "name": "Woodie Flowers Finalist Award",
+    "award_type": 3,
+    "year": 2026,
+    "event_key": "2026oncmp",
+    "recipient_list": [
+      { "awardee": "Terry Fisher", "team_key": "frc2702" },
+      { "awardee": "Cole Cyr", "team_key": "frc4946" }
+    ]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026onosh",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4946" },
+      { "awardee": null, "team_key": "frc1241" },
+      { "awardee": null, "team_key": "frc781" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award sponsored by Littelfuse",
+    "award_type": 21,
+    "year": 2026,
+    "event_key": "2026onosh",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4946" }]
+  },
+  {
+    "name": "District Event Winner",
+    "award_type": 1,
+    "year": 2026,
+    "event_key": "2026onwat",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc4946" },
+      { "awardee": null, "team_key": "frc4678" },
+      { "awardee": null, "team_key": "frc4308" }
+    ]
+  },
+  {
+    "name": "District Championship FIRST Leadership Award Semi-Finalist",
+    "award_type": 4,
+    "year": 2026,
+    "event_key": "2026onwat",
+    "recipient_list": [
+      { "awardee": "Ben M", "team_key": "frc4946" },
+      { "awardee": "Andrew N", "team_key": "frc8089" }
+    ]
+  },
+  {
+    "name": "District Engineering Inspiration Award sponsored by SpaceX",
+    "award_type": 9,
+    "year": 2026,
+    "event_key": "2026onwat",
+    "recipient_list": [{ "awardee": null, "team_key": "frc4946" }]
+  }
+]

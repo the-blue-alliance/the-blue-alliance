@@ -1,0 +1,114 @@
+[
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 1",
+    "picks": ["frc4941", "frc1746", "frc5074"],
+    "status": {
+      "playoff_type": null,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 6, "losses": 0, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": { "out": "frc4189", "in": "frc4080" },
+    "name": "Alliance 2",
+    "picks": ["frc3635", "frc2974", "frc4189"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 3",
+    "picks": ["frc1002", "frc4188", "frc4112"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 4, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 4",
+    "picks": ["frc3998", "frc6705", "frc5293"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 3, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 5",
+    "picks": ["frc832", "frc2415", "frc1683"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 6",
+    "picks": ["frc6023", "frc4910", "frc4026"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 7",
+    "picks": ["frc6340", "frc4516", "frc1414"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Alliance 8",
+    "picks": ["frc1648", "frc4468", "frc3091"],
+    "status": {
+      "playoff_type": null,
+      "status": "eliminated",
+      "level": "qf",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    }
+  }
+]

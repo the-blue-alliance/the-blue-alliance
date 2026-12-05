@@ -1,0 +1,36 @@
+{
+  "qual": {
+    "status": "completed",
+    "ranking": {
+      "rank": 10,
+      "team_key": "frc254B",
+      "record": { "wins": 6, "losses": 3, "ties": 0 },
+      "qual_average": null,
+      "matches_played": 9,
+      "dq": 0,
+      "sort_orders": [4.3333335, 0, 165.44444, 27.333334, 17.555555]
+    },
+    "num_teams": 48,
+    "sort_order_info": [
+      { "name": "Ranking Score", "precision": 2 },
+      { "name": "Avg Coop", "precision": 2 },
+      { "name": "Avg Match", "precision": 2 },
+      { "name": "Avg Auto", "precision": 2 },
+      { "name": "Avg Barge", "precision": 2 }
+    ]
+  },
+  "alliance": { "pick": 0, "name": "Alliance 7", "number": 7, "backup": null },
+  "playoff": {
+    "playoff_type": 10,
+    "status": "eliminated",
+    "level": "sf",
+    "double_elim_round": "Round 2",
+    "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+    "record": { "wins": 0, "losses": 2, "ties": 0 }
+  },
+  "last_match_key": "2025mttd_sf6m1",
+  "next_match_key": null,
+  "alliance_status_str": "<b>Captain</b> of <b>Alliance 7</b>",
+  "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+  "overall_status_str": "Team 254B was <b>Rank 10/48</b> with a record of <b>6-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 7</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+}

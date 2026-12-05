@@ -1,0 +1,504 @@
+{
+  "2026bc2": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 3,
+        "team_key": "frc1768",
+        "record": { "wins": 7, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [3.78, 390.67, 62.56, 20, 0, 0]
+      },
+      "num_teams": 45,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 8,
+      "status": "playing",
+      "level": "f",
+      "current_level_record": { "wins": 0, "losses": 1, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2026bc2_f1m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "Currently <b>0-1-0</b> in the <b>Finals</b>",
+    "overall_status_str": "Team 1768 is <b>0-1-0</b> in the <b>Finals</b> as the <b>1st Pick</b> of <b>Alliance 1</b>."
+  },
+  "2026bc": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 6,
+        "team_key": "frc1768",
+        "record": { "wins": 7, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [3.56, 342, 54.78, 27.78, 0, 0]
+      },
+      "num_teams": 48,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 8,
+      "status": "playing",
+      "level": "f",
+      "current_level_record": { "wins": 1, "losses": 0, "ties": 0 },
+      "record": { "wins": 4, "losses": 0, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2026bc_f1m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "Currently <b>1-0-0</b> in the <b>Finals</b>",
+    "overall_status_str": "Team 1768 is <b>1-0-0</b> in the <b>Finals</b> as the <b>1st Pick</b> of <b>Alliance 1</b>."
+  },
+  "2026gal": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 5,
+        "team_key": "frc1768",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.8, 562, 94.5, 0, 0, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 4",
+      "number": 4,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026gal_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 4</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 5/75</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 4</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "D1"
+  },
+  "2026iri": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 24,
+        "team_key": "frc1768",
+        "record": { "wins": 4, "losses": 5, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [2.89, 600.33, 110.56, 0, 0, 0]
+      },
+      "num_teams": 50,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026iri_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 24/50</b> with a record of <b>4-5-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>.",
+    "pit_location": "C1"
+  },
+  "2026mabil": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 4,
+        "team_key": "frc1768",
+        "record": { "wins": 9, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.25, 202, 34.25, 2.5, 0, 0]
+      },
+      "num_teams": 29,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2026mabil_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-3-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 4/29</b> with a record of <b>9-3-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>3-3-0</b>."
+  },
+  "2026matb": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc1768",
+        "record": { "wins": 5, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 5,
+        "dq": 0,
+        "sort_orders": [4.4, 384.6, 80.2, 0, 0, 0]
+      },
+      "num_teams": 30,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026matb_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 2/30</b> with a record of <b>5-0-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "A12"
+  },
+  "2026mawor": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 4,
+        "team_key": "frc1768",
+        "record": { "wins": 10, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.92, 333.08, 58.83, 0.83, 0, 0]
+      },
+      "num_teams": 39,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026mawor_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 4/39</b> with a record of <b>10-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "P12"
+  },
+  "2026necmp1": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc1768",
+        "record": { "wins": 11, "losses": 1, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.5, 457.5, 96, 1.25, 0, 0]
+      },
+      "num_teams": 50,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 5, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026necmp1_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-2-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 1/50</b> with a record of <b>11-1-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-2-0</b>.",
+    "pit_location": "F6"
+  },
+  "2026necmp": {
+    "qual": null,
+    "alliance": { "pick": 0, "name": "Burns", "number": 2, "backup": null },
+    "playoff": {
+      "playoff_type": 9,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 2, "losses": 1, "ties": 0 },
+      "playoff_average": null
+    },
+    "last_match_key": "2026necmp_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Burns</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>2-1-0</b>",
+    "overall_status_str": "Team 1768 competed in the playoffs as the <b>Captain</b> of <b>Burns</b> and <b>won the event</b> with a playoff record of <b>2-1-0</b>."
+  },
+  "2026nhalt": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 3,
+        "team_key": "frc1768",
+        "record": { "wins": 5, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 5,
+        "dq": 0,
+        "sort_orders": [4.6, 397.2, 61.8, 0, 0, 0]
+      },
+      "num_teams": 32,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 5",
+      "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026nhalt_sf13m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 3/32</b> with a record of <b>5-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 2</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>."
+  },
+  "2026nhrr": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc1768",
+        "record": { "wins": 4, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 4,
+        "dq": 0,
+        "sort_orders": [5, 492.25, 94, 0, 0, 0]
+      },
+      "num_teams": 32,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 5, "losses": 1, "ties": 0 }
+    },
+    "last_match_key": "2026nhrr_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-1-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 1/32</b> with a record of <b>4-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-1-0</b>."
+  },
+  "2026rikin": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc1768",
+        "record": { "wins": 12, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.25, 349.67, 61.75, 2.08, 0, 0]
+      },
+      "num_teams": 32,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026rikin_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 1/32</b> with a record of <b>12-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "2026week0": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 15,
+        "team_key": "frc1768",
+        "record": { "wins": 1, "losses": 2, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 3,
+        "dq": 0,
+        "sort_orders": [1.67, 100.33, 14.33, 0, 0, 0]
+      },
+      "num_teams": 29,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 2",
+      "number": 2,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 4, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2026week0_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 2</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>4-3-0</b>",
+    "overall_status_str": "Team 1768 was <b>Rank 15/29</b> with a record of <b>1-2-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>4-3-0</b>."
+  }
+}

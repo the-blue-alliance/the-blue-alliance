@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024cabe",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc1678" },
+      { "awardee": null, "team_key": "frc1160" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024cabe",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc4135" }
+    ]
+  },
+  {
+    "name": "Quality Award",
+    "award_type": 17,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "FIRST Dean's List Finalist Award",
+    "award_type": 4,
+    "year": 2024,
+    "event_key": "2024cada",
+    "recipient_list": [
+      { "awardee": "Jason M", "team_key": "frc254" },
+      { "awardee": "Angel F", "team_key": "frc8048" }
+    ]
+  },
+  {
+    "name": "Championship Finalist",
+    "award_type": 2,
+    "year": 2024,
+    "event_key": "2024cmptx",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc294" },
+      { "awardee": null, "team_key": "frc1189" }
+    ]
+  },
+  {
+    "name": "Championship Division Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024new",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc1323" },
+      { "awardee": null, "team_key": "frc294" },
+      { "awardee": null, "team_key": "frc1189" }
+    ]
+  },
+  {
+    "name": "Excellence in Engineering Award",
+    "award_type": 21,
+    "year": 2024,
+    "event_key": "2024new",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2024,
+    "event_key": "2024sunshow",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc5940" },
+      { "awardee": "", "team_key": "frc254" },
+      { "awardee": "", "team_key": "frc5924" },
+      { "awardee": "", "team_key": "frc5507" }
+    ]
+  }
+]

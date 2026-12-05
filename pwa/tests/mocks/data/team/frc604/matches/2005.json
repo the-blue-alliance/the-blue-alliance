@@ -1,0 +1,366 @@
+[
+  {
+    "key": "2005gal_qm13",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 13,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc604", "frc1369", "frc1648"],
+        "score": 5,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc75", "frc546", "frc563"],
+        "score": 16,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "blue",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005gal_qm22",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 22,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc604", "frc1507", "frc16"],
+        "score": 71,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc514", "frc1590", "frc121"],
+        "score": 23,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005gal_qm33",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 33,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc272", "frc843", "frc358"],
+        "score": 38,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc151", "frc604", "frc346"],
+        "score": 8,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005gal_qm48",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 48,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc433", "frc1708", "frc801"],
+        "score": 31,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc604", "frc203", "frc1261"],
+        "score": 22,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005gal_qm59",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 59,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc47", "frc945", "frc1108"],
+        "score": 40,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc168", "frc604", "frc989"],
+        "score": 37,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005gal_qm82",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 82,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc365", "frc894", "frc384"],
+        "score": 10,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc604", "frc1596", "frc103"],
+        "score": 56,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "blue",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005gal_qm96",
+    "event_key": "2005gal",
+    "comp_level": "qm",
+    "set_number": 1,
+    "match_number": 96,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc1391", "frc811", "frc618"],
+        "score": 10,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc758", "frc1280", "frc604"],
+        "score": 46,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "blue",
+    "score_breakdown": null,
+    "videos": [{ "type": "youtube", "key": "biY5wfQ2PKk" }],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005or_f1m1",
+    "event_key": "2005or",
+    "comp_level": "f",
+    "set_number": 1,
+    "match_number": 1,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc492", "frc1595", "frc604"],
+        "score": 49,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1359", "frc948", "frc1569"],
+        "score": 23,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005or_f1m2",
+    "event_key": "2005or",
+    "comp_level": "f",
+    "set_number": 1,
+    "match_number": 2,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc492", "frc1595", "frc604"],
+        "score": 89,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1359", "frc948", "frc1569"],
+        "score": 4,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005or_qf1m1",
+    "event_key": "2005or",
+    "comp_level": "qf",
+    "set_number": 1,
+    "match_number": 1,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc492", "frc1595", "frc604"],
+        "score": 64,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc481", "frc955", "frc1441"],
+        "score": 14,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005or_qf1m2",
+    "event_key": "2005or",
+    "comp_level": "qf",
+    "set_number": 1,
+    "match_number": 2,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc492", "frc1595", "frc604"],
+        "score": 92,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc481", "frc955", "frc1441"],
+        "score": 12,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005or_sf1m1",
+    "event_key": "2005or",
+    "comp_level": "sf",
+    "set_number": 1,
+    "match_number": 1,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc492", "frc1595", "frc604"],
+        "score": 66,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1566", "frc1087", "frc1510"],
+        "score": 16,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  },
+  {
+    "key": "2005or_sf1m2",
+    "event_key": "2005or",
+    "comp_level": "sf",
+    "set_number": 1,
+    "match_number": 2,
+    "alliances": {
+      "red": {
+        "team_keys": ["frc492", "frc1595", "frc604"],
+        "score": 47,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      },
+      "blue": {
+        "team_keys": ["frc1566", "frc1087", "frc1510"],
+        "score": 0,
+        "surrogate_team_keys": [],
+        "dq_team_keys": []
+      }
+    },
+    "winning_alliance": "red",
+    "score_breakdown": null,
+    "videos": [],
+    "time": null,
+    "actual_time": null,
+    "predicted_time": null,
+    "post_result_time": null
+  }
+]

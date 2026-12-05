@@ -1,0 +1,103 @@
+{
+  "points": {
+    "frc6201": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 0
+    },
+    "frc3467": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 0
+    },
+    "frc6329": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 0
+    },
+    "frc9644": {
+      "qual_points": 0,
+      "elim_points": 30,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 30
+    },
+    "frc1768": {
+      "qual_points": 0,
+      "elim_points": 30,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 30
+    },
+    "frc5687": {
+      "qual_points": 0,
+      "elim_points": 30,
+      "alliance_points": 0,
+      "award_points": 0,
+      "total": 30
+    },
+    "frc6328": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 30,
+      "total": 30
+    },
+    "frc195": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 30,
+      "total": 30
+    },
+    "frc4905": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 30,
+      "total": 30
+    },
+    "frc131": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 30,
+      "total": 30
+    },
+    "frc11269": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 24,
+      "total": 24
+    },
+    "frc178": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 24,
+      "total": 24
+    },
+    "frc999": {
+      "qual_points": 0,
+      "elim_points": 0,
+      "alliance_points": 0,
+      "award_points": 24,
+      "total": 24
+    }
+  },
+  "tiebreakers": {
+    "frc6201": { "qual_wins": 0, "highest_match_scores": [520, 500, 498] },
+    "frc3467": { "qual_wins": 0, "highest_match_scores": [520, 500, 498] },
+    "frc6329": { "qual_wins": 0, "highest_match_scores": [520, 500, 498] },
+    "frc9644": { "qual_wins": 0, "highest_match_scores": [565, 506, 418] },
+    "frc1768": { "qual_wins": 0, "highest_match_scores": [565, 506, 418] },
+    "frc5687": { "qual_wins": 0, "highest_match_scores": [565, 506, 418] }
+  }
+}
