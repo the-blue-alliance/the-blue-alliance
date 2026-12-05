@@ -3,7 +3,7 @@ import time
 from datetime import timedelta
 
 from flask import abort, Flask, make_response, Response
-from flask_caching import CachedResponse
+from flask_caching import Cache, CachedResponse
 from freezegun import freeze_time
 from werkzeug.http import http_date
 
@@ -11,6 +11,12 @@ from backend.common.cache.flask_response_cache import MemcacheFlaskResponseCache
 from backend.common.decorators import cached_public, memoize
 from backend.common.flask_cache import configure_flask_cache, make_cached_response
 from backend.common.sitevars.turbo_mode import ContentType as TurboCfg, TurboMode
+
+
+def _cache_key(app: Flask, query_args: dict[str, str] | None = None) -> str:
+    cache: Cache = getattr(app, "cache")
+    probe = cache.cached(query_string=True)(lambda: None)
+    return probe.make_cache_key(path="/", query_args=query_args or {})
 
 
 def test_no_cached_public(app: Flask) -> None:
@@ -190,7 +196,7 @@ def test_flask_cache_with_memcache(app: Flask, memcache_stub) -> None:
     resp = app.test_client().get("/")
     assert resp.status_code == 200
 
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") == resp.data.decode()
+    assert app.cache.get(_cache_key(app)) == resp.data.decode()
 
 
 def test_flask_cache_with_memcache_static_timeout(app: Flask, memcache_stub) -> None:
@@ -207,10 +213,10 @@ def test_flask_cache_with_memcache_static_timeout(app: Flask, memcache_stub) -> 
     resp = app.test_client().get("/")
     assert resp.status_code == 200
 
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") == resp.data.decode()
+    assert app.cache.get(_cache_key(app)) == resp.data.decode()
     time.sleep(1)
     # cache is expired by now
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") is None
+    assert app.cache.get(_cache_key(app)) is None
 
 
 def test_flask_cache_with_memcache_dynamic_timeout(app: Flask, memcache_stub) -> None:
@@ -227,15 +233,15 @@ def test_flask_cache_with_memcache_dynamic_timeout(app: Flask, memcache_stub) ->
     resp = app.test_client().get("/")
     assert resp.status_code == 200
 
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") is not None
+    assert app.cache.get(_cache_key(app)) is not None
 
     # cache shouldn't be expired yet
     time.sleep(1)
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") is not None
+    assert app.cache.get(_cache_key(app)) is not None
 
     # but now it should
     time.sleep(1)
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") is None
+    assert app.cache.get(_cache_key(app)) is None
 
 
 def test_flask_cache_with_query_string(app: Flask, memcache_stub) -> None:
@@ -253,20 +259,21 @@ def test_flask_cache_with_query_string(app: Flask, memcache_stub) -> None:
     assert resp.status_code == 200
 
     # Make sure the query string version has a different cache key
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") is not None
-    assert app.cache.get("/556df1cd959b2932289548d8810cc66e") is None
+    assert app.cache.get(_cache_key(app)) is not None
+    assert app.cache.get(_cache_key(app, {"query_string": "TBA"})) is None
 
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") == resp.data.decode()
+    assert app.cache.get(_cache_key(app)) == resp.data.decode()
 
     resp_query = app.test_client().get("/?query_string=TBA")
     assert resp_query.status_code == 200
 
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") is not None
-    assert app.cache.get("/556df1cd959b2932289548d8810cc66e") is not None
+    assert app.cache.get(_cache_key(app)) is not None
+    assert app.cache.get(_cache_key(app, {"query_string": "TBA"})) is not None
 
-    assert app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc") == resp.data.decode()
+    assert app.cache.get(_cache_key(app)) == resp.data.decode()
     assert (
-        app.cache.get("/556df1cd959b2932289548d8810cc66e") == resp_query.data.decode()
+        app.cache.get(_cache_key(app, {"query_string": "TBA"}))
+        == resp_query.data.decode()
     )
 
 
@@ -402,7 +409,7 @@ def test_flask_cache_with_memcache_404_overrides_ttl(app: Flask, memcache_stub) 
     assert resp.status_code == 404
     assert calls == 1
 
-    cached_entry = app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc")
+    cached_entry = app.cache.get(_cache_key(app))
     assert cached_entry is not None
     assert isinstance(cached_entry, CachedResponse)
     assert cached_entry.timeout == 61
@@ -433,7 +440,7 @@ def test_flask_cache_with_memcache_abort_404_overrides_ttl(
     assert resp.status_code == 404
     assert calls == 1
 
-    cached_entry = app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc")
+    cached_entry = app.cache.get(_cache_key(app))
     assert cached_entry is not None
     assert isinstance(cached_entry, CachedResponse)
     assert cached_entry.timeout == 61
@@ -470,7 +477,7 @@ def test_flask_cache_with_memcache_404_custom_ttl(app: Flask, memcache_stub) -> 
     assert resp.status_code == 404
     assert calls == 1
 
-    cached_entry = app.cache.get("/bcd8b0c2eb1fce714eab6cef0d771acc")
+    cached_entry = app.cache.get(_cache_key(app))
     assert isinstance(cached_entry, CachedResponse)
     assert cached_entry.timeout == 86400
 
