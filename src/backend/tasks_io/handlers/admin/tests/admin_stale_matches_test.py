@@ -13,6 +13,7 @@ from backend.common.consts.comp_level import CompLevel
 from backend.common.consts.event_sync_type import EventSyncType
 from backend.common.consts.event_type import EventType
 from backend.common.futures import InstantFuture
+from backend.common.helpers.season_helper import SeasonHelper
 from backend.common.models.event import Event
 from backend.common.models.match import Match
 from backend.common.sitevars.fms_api_secrets import (
@@ -79,6 +80,17 @@ def put(*matches: Match) -> None:
 def test_unauthenticated(tasks_client: Client) -> None:
     assert tasks_client.get(EVENT_URL).status_code == 401
     assert tasks_client.get("/tasks/admin/matches/stale/year/2020").status_code == 401
+
+
+def test_index_unauthenticated(tasks_client: Client) -> None:
+    assert tasks_client.get("/tasks/admin/matches/stale").status_code == 401
+
+
+def test_index_links_every_year(tasks_client: Client, login_gae_admin) -> None:
+    resp = tasks_client.get("/tasks/admin/matches/stale")
+    assert resp.status_code == 200
+    for year in SeasonHelper.get_valid_years():
+        assert f'href="/tasks/admin/matches/stale/year/{year}"'.encode() in resp.data
 
 
 def test_invalid_key(tasks_client: Client, login_gae_admin) -> None:

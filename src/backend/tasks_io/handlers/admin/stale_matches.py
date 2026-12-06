@@ -7,6 +7,7 @@ from backend.common.consts.comp_level import CompLevel, ELIM_LEVELS
 from backend.common.consts.event_sync_type import EventSyncType
 from backend.common.helpers.event_remapteams_helper import EventRemapTeamsHelper
 from backend.common.helpers.listify import listify
+from backend.common.helpers.season_helper import SeasonHelper
 from backend.common.manipulators.match_manipulator import MatchManipulator
 from backend.common.models.event import Event
 from backend.common.models.keys import EventKey, MatchKey, Year
@@ -136,6 +137,14 @@ def admin_stale_matches_event(event_key: EventKey) -> str:
         frc_count=len(frc_matches),
         to_create=to_create,
         to_delete=to_delete,
+        stale_after_days=STALE_AFTER.days,
+    )
+
+
+def admin_stale_matches_index() -> str:
+    return render_template(
+        "admin/stale_matches_index.html",
+        years=list(reversed(SeasonHelper.get_valid_years())),
         stale_after_days=STALE_AFTER.days,
     )
 

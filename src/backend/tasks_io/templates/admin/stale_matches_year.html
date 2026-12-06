@@ -3,7 +3,7 @@
 {% block content %}
 <h1>Unplayed matches at {{ year }} events</h1>
 <p>Events that ended more than {{ stale_after_days }} days ago and still have unplayed qualification or playoff matches. Open an event to compare with FRC before deleting anything.</p>
-<p><a href="/tasks/admin/matches/stale/year/{{ year - 1 }}">{{ year - 1 }}</a> · <a href="/tasks/admin/matches/stale/year/{{ year + 1 }}">{{ year + 1 }}</a></p>
+<p><a href="/tasks/admin/matches/stale">All years</a> · <a href="/tasks/admin/matches/stale/year/{{ year - 1 }}">{{ year - 1 }}</a> · <a href="/tasks/admin/matches/stale/year/{{ year + 1 }}">{{ year + 1 }}</a></p>
 {% if rows %}
 <table class="table table-condensed" data-testid="events">
   <tr><th>Event</th><th>Official</th><th>Unplayed</th><th>Matches</th></tr>
