@@ -1,0 +1,57 @@
+{% extends "admin/_base.html" %}
+{% block title %}Stale matches: {{ event.key_name }}{% endblock %}
+{% block content %}
+<h1>Stale matches: <a href="/admin/event/{{ event.key_name }}">{{ event.key_name }}</a></h1>
+<p><a href="/tasks/admin/matches/stale/year/{{ event.year }}">All {{ event.year }} events</a></p>
+
+{% if too_recent %}
+<div class="alert alert-info">This event ended less than {{ stale_after_days }} days ago (or has no end date). Nothing to do yet.</div>
+{% else %}
+
+{% if applied %}
+<div class="alert alert-success" data-testid="applied">
+  Updated {{ frc_count }} matches from FRC and deleted {{ to_delete|length }} stale matches.
+</div>
+{% endif %}
+
+{% for warning in warnings %}
+<div class="alert alert-warning">{{ warning }}</div>
+{% endfor %}
+
+<p>
+  {% if event.official %}FRC returned <strong>{{ frc_count }}</strong> qualification and playoff matches.
+  {% else %}This event isn't official, so FRC has none of its matches.{% endif %}
+</p>
+
+<h2>{% if applied %}Deleted{% else %}Will delete{% endif %} {{ to_delete|length }} unplayed matches not in FRC's data</h2>
+{% if to_delete %}
+<table class="table table-condensed" data-testid="to-delete">
+  <tr><th>Match</th><th>Red</th><th>Blue</th><th>Scheduled</th></tr>
+  {% for m in to_delete %}
+  <tr>
+    <td>{% if not applied %}<a href="/admin/match/{{ m.key_name }}">{% endif %}{{ m.key_name }}{% if not applied %}</a>{% endif %}</td>
+    <td>{{ m.alliances.red.teams|join(", ") }}</td>
+    <td>{{ m.alliances.blue.teams|join(", ") }}</td>
+    <td>{{ m.time or "" }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>None.</p>
+{% endif %}
+
+{% if to_create %}
+<h2>{% if applied %}Added{% else %}Will add{% endif %} {{ to_create|length }} matches from FRC</h2>
+<p>{% for m in to_create %}{{ m.key_name }}{% if not loop.last %}, {% endif %}{% endfor %}</p>
+{% endif %}
+
+{% if not applied %}
+<form method="post">
+  <button type="submit" class="btn btn-danger">
+    Update from FRC{% if to_delete %} and delete {{ to_delete|length }} matches{% endif %}
+  </button>
+</form>
+<p class="text-muted">Updating overwrites team lists, scores and times with FRC's data. Played matches FRC doesn't list are kept, and so are practice matches.</p>
+{% endif %}
+{% endif %}
+{% endblock %}
