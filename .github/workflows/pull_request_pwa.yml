@@ -1,9 +1,10 @@
 name: On pull request (PWA)
 
 on:
-  # It needs to be pull_request_target because we need access to the repo variables in forks.
-  # pull_request_target runs on the base branch; pull_request runs on the head branch (fork).
-  pull_request_target:
+  # pull_request, not pull_request_target: these jobs run the PR's code, so they
+  # must not get secrets or a write token. Fork and Dependabot runs can't read
+  # repo variables, so the VITE_* values below fall back to pwa/.env.example.
+  pull_request:
     branches:
       - main
 
@@ -11,17 +12,17 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-pwa-${{ github.head_ref }}
+  group: ci-pwa-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 env:
-  VITE_TBA_API_READ_KEY: ${{ vars.VITE_TBA_API_READ_KEY }}
-  VITE_FIREBASE_API_KEY: ${{ vars.VITE_FIREBASE_API_KEY }}
-  VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.VITE_FIREBASE_AUTH_DOMAIN }}
-  VITE_FIREBASE_PROJECT_ID: ${{ vars.VITE_FIREBASE_PROJECT_ID }}
-  VITE_FIREBASE_DATABASE_URL: ${{ vars.VITE_FIREBASE_DATABASE_URL }}
-  VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID }}
-  VITE_FIREBASE_MEASUREMENT_ID: ${{ vars.VITE_FIREBASE_MEASUREMENT_ID }}
+  VITE_TBA_API_READ_KEY: ${{ vars.VITE_TBA_API_READ_KEY || 'tba-dev-key' }}
+  VITE_FIREBASE_API_KEY: ${{ vars.VITE_FIREBASE_API_KEY || 'fake-api-key' }}
+  VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.VITE_FIREBASE_AUTH_DOMAIN || 'demo-test' }}
+  VITE_FIREBASE_PROJECT_ID: ${{ vars.VITE_FIREBASE_PROJECT_ID || 'demo-test' }}
+  VITE_FIREBASE_DATABASE_URL: ${{ vars.VITE_FIREBASE_DATABASE_URL || 'https://demo-test.firebaseio.com' }}
+  VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID || 'demo-test' }}
+  VITE_FIREBASE_MEASUREMENT_ID: ${{ vars.VITE_FIREBASE_MEASUREMENT_ID || 'demo-test' }}
 
 jobs:
   pwa-lint:
@@ -30,8 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
+          persist-credentials: false
 
       - name: Check toolchain version consistency
         run: ./ops/pwa/check_node_versions.sh
@@ -57,8 +57,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
+          persist-credentials: false
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -78,8 +77,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
+          persist-credentials: false
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -93,10 +91,14 @@ jobs:
       - name: Run Test
         run: pnpm --dir pwa test
 
+      # CODECOV_TOKEN is empty on fork and Dependabot runs; Codecov accepts
+      # tokenless uploads from forks of public repos, and an upload failure
+      # never fails the job.
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v7.1.1
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: false
           directory: ./pwa/coverage/
           flags: pwa
 
@@ -106,8 +108,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
+          persist-credentials: false
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -127,8 +128,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
+          persist-credentials: false
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
@@ -166,8 +166,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
+          persist-credentials: false
 
       - name: Set up PWA toolchain
         uses: ./.github/actions/setup-pwa
