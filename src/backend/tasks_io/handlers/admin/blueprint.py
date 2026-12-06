@@ -43,10 +43,10 @@ admin_routes.add_url_rule(
     "/do/post_division_tasks/<event_key>", view_func=admin_post_division_tasks
 )
 admin_routes.add_url_rule(
-    "/stale_matches/<int:year>", view_func=admin_stale_matches_year
+    "/matches/stale/year/<int:year>", view_func=admin_stale_matches_year
 )
 admin_routes.add_url_rule(
-    "/stale_matches/event/<event_key>",
+    "/matches/stale/event/<event_key>",
     view_func=admin_stale_matches_event,
     methods=["GET", "POST"],
 )

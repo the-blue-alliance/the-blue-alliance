@@ -21,7 +21,7 @@ from backend.common.sitevars.fms_api_secrets import (
 )
 from backend.tasks_io.datafeeds.datafeed_fms_api import DatafeedFMSAPI
 
-EVENT_URL = "/tasks/admin/stale_matches/event/2020nyny"
+EVENT_URL = "/tasks/admin/matches/stale/event/2020nyny"
 
 
 @pytest.fixture(autouse=True)
@@ -78,11 +78,11 @@ def put(*matches: Match) -> None:
 
 def test_unauthenticated(tasks_client: Client) -> None:
     assert tasks_client.get(EVENT_URL).status_code == 401
-    assert tasks_client.get("/tasks/admin/stale_matches/2020").status_code == 401
+    assert tasks_client.get("/tasks/admin/matches/stale/year/2020").status_code == 401
 
 
 def test_invalid_key(tasks_client: Client, login_gae_admin) -> None:
-    resp = tasks_client.get("/tasks/admin/stale_matches/event/asdf")
+    resp = tasks_client.get("/tasks/admin/matches/stale/event/asdf")
     assert resp.status_code == 400
 
 
@@ -234,8 +234,8 @@ def test_year_lists_ended_events_with_unplayed(
         alliances_json=json.dumps({"red": {"score": -1}, "blue": {"score": -1}}),
     ).put()
 
-    resp = tasks_client.get("/tasks/admin/stale_matches/2020")
+    resp = tasks_client.get("/tasks/admin/matches/stale/year/2020")
     assert resp.status_code == 200
-    assert b"stale_matches/event/2020nyny" in resp.data
+    assert b"matches/stale/event/2020nyny" in resp.data
     assert b"qm2" in resp.data
     assert b"2020recent" not in resp.data

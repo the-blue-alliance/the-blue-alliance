@@ -2,7 +2,7 @@
 {% block title %}Stale matches: {{ event.key_name }}{% endblock %}
 {% block content %}
 <h1>Stale matches: <a href="/admin/event/{{ event.key_name }}">{{ event.key_name }}</a></h1>
-<p><a href="/tasks/admin/stale_matches/{{ event.year }}">All {{ event.year }} events</a></p>
+<p><a href="/tasks/admin/matches/stale/year/{{ event.year }}">All {{ event.year }} events</a></p>
 
 {% if too_recent %}
 <div class="alert alert-info">This event ended less than {{ stale_after_days }} days ago (or has no end date). Nothing to do yet.</div>
