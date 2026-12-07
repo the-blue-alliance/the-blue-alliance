@@ -136,8 +136,8 @@ importers:
         specifier: 0.99.0
         version: 0.99.0(magicast@0.5.5)(typescript@6.0.3)
       '@iconify/json':
-        specifier: 2.2.563
-        version: 2.2.563
+        specifier: 2.2.564
+        version: 2.2.564
       '@julr/vite-plugin-validate-env':
         specifier: 2.2.2
         version: 2.2.2(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -1562,8 +1562,8 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@iconify/json@2.2.563':
-    resolution: {integrity: sha512-kWI3J+eizpkjJV4U97KrTNe5IEfadSwPATyR/ktfT9db7WhSvsUNMc1+mkX0MkjcVuYHTCmuUwx7BwuJxjmADQ==}
+  '@iconify/json@2.2.564':
+    resolution: {integrity: sha512-S5LfJTXE+2QnPOI9rHZSrxeT4OM38WqjOIS7NTbue3k1xjGsGeZXFHl7e7u+YLFfWAkESYKsAZPdJR7ZKPe0Og==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -9731,7 +9731,7 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@iconify/json@2.2.563':
+  '@iconify/json@2.2.564':
     dependencies:
       '@iconify/types': 2.0.0
       pathe: 2.0.3
