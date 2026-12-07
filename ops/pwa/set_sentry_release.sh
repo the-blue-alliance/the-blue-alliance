@@ -1,15 +1,15 @@
 #!/bin/bash
 
 # Install the cli
-curl -sL https://sentry.io/get-cli/ | bash
+curl -sL https://sentry.io/get-cli/ | SENTRY_CLI_VERSION=4.6.0 bash
 
-VERSION=$(sentry-cli releases propose-version)
+VERSION=$(sentry release propose-version)
 
 # Create a release
-sentry-cli releases new "$VERSION" --org="$SENTRY_ORG" --project="$SENTRY_PROJECT" --auth-token="$SENTRY_AUTH_TOKEN"
+sentry release create "$VERSION"
 
 # Associate commits with the release
-sentry-cli releases set-commits "$VERSION" --auto --org="$SENTRY_ORG" --project="$SENTRY_PROJECT" --auth-token="$SENTRY_AUTH_TOKEN"
+sentry release set-commits "$VERSION" --auto
 
 # Finalize
-sentry-cli releases finalize "$VERSION" --org="$SENTRY_ORG" --project="$SENTRY_PROJECT" --auth-token="$SENTRY_AUTH_TOKEN"
+sentry release finalize "$VERSION"
