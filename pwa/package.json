@@ -49,7 +49,7 @@
     "firebase": "13.4.0",
     "isbot": "5.2.4",
     "lodash-es": "4.18.1",
-    "lru-cache": "11.5.3",
+    "lru-cache": "11.5.4",
     "minisearch": "7.2.0",
     "morgan": "1.12.1",
     "motion": "14.14.0",
