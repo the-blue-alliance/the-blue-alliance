@@ -1,0 +1,13 @@
+name: probe-1-minimal
+on:
+  pull_request:
+    branches:
+      - main
+permissions:
+  contents: read
+
+jobs:
+  j:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo ok

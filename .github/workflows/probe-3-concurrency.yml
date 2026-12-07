@@ -1,0 +1,15 @@
+name: probe-3-concurrency
+on:
+  pull_request:
+    branches:
+      - main
+permissions:
+  contents: read
+concurrency:
+  group: probe-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  j:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo ok

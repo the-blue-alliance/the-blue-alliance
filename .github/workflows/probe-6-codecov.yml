@@ -1,0 +1,17 @@
+name: probe-6-codecov
+on:
+  pull_request:
+    branches:
+      - main
+permissions:
+  contents: read
+
+jobs:
+  j:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: codecov/codecov-action@v7.1.1
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: false
+          dry_run: true

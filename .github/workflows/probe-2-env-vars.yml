@@ -1,0 +1,14 @@
+name: probe-2-env-vars
+on:
+  pull_request:
+    branches:
+      - main
+permissions:
+  contents: read
+env:
+  VITE_TBA_API_READ_KEY: ${{ vars.VITE_TBA_API_READ_KEY || 'tba-dev-key' }}
+jobs:
+  j:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "$VITE_TBA_API_READ_KEY" | wc -c
