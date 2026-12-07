@@ -338,6 +338,10 @@ export function getCurrentWeekEvents(events: Event[]) {
   return sortEvents(filteredEvents);
 }
 
+export function getCurrentWeekSeasons(currentSeason: number): number[] {
+  return [...new Set([Temporal.Now.plainDateISO().year, currentSeason])];
+}
+
 /**
  * Returns true on any calendar day the event is scheduled, from midnight on
  * start_date through midnight at the end of end_date (event's timezone).
