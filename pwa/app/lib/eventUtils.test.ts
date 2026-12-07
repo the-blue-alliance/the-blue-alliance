@@ -7,6 +7,7 @@ import {
   eventCacheControlHeaders,
   eventSsrTtlSeconds,
   getCurrentWeekEvents,
+  getCurrentWeekSeasons,
   getDivisionShortform,
   getEventCompactDateString,
   getEventDateString,
@@ -832,6 +833,28 @@ describe('isEventWithinDays timezone handling', () => {
     vi.setSystemTime(new Date('2024-04-09T13:00:00Z'));
     expect(isEventWithinDays(event, 0, 0)).toBe(true);
     vi.useRealTimers();
+  });
+});
+
+describe('getCurrentWeekSeasons', () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  test('includes the calendar year after the season rolls over', () => {
+    vi.spyOn(Temporal.Now, 'plainDateISO').mockReturnValue(
+      Temporal.PlainDate.from('2026-12-07'),
+    );
+
+    expect(getCurrentWeekSeasons(2027)).toEqual([2026, 2027]);
+  });
+
+  test('returns only the current season when it matches the calendar year', () => {
+    vi.spyOn(Temporal.Now, 'plainDateISO').mockReturnValue(
+      Temporal.PlainDate.from('2027-03-10'),
+    );
+
+    expect(getCurrentWeekSeasons(2027)).toEqual([2027]);
   });
 });
 
