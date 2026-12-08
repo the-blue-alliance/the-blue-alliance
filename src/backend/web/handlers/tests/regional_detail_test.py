@@ -103,3 +103,15 @@ def test_render_regionals_current_season_with_pool(
     assert "max-age=900" in resp.headers["Cache-Control"]
     soup = BeautifulSoup(resp.data, "html.parser")
     assert soup.find(id="rankings") is not None
+
+
+@freeze_time("2025-01-05")
+def test_render_regionals_with_pool_before_rankings(
+    ndb_stub, web_client: Client
+) -> None:
+    helpers.preseed_regional("2025nyc")
+    RegionalChampsPool(id=RegionalChampsPool.render_key_name(2025), year=2025).put()
+
+    resp = web_client.get("/events/regional/2025")
+    assert resp.status_code == 200
+    assert BeautifulSoup(resp.data, "html.parser").find(id="rankings") is None
