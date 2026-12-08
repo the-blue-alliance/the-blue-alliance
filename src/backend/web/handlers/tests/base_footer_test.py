@@ -54,7 +54,7 @@ def test_footer_default_credits_andymark(web_client: Client) -> None:
         ' title="AndyMark"><img alt="AndyMark"'
         ' height="18"'
         ' src="https://www.thebluealliance.com/images/sponsors/andymark-on-light.png"/>'
-        '</a></p>'
+        "</a></p>"
     )
 
 
