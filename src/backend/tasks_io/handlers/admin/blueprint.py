@@ -1,6 +1,11 @@
 from flask import abort, Blueprint, request
 from google.appengine.api import users as gae_login
 
+from backend.tasks_io.handlers.admin.stale_matches import (
+    admin_stale_matches_event,
+    admin_stale_matches_index,
+    admin_stale_matches_year,
+)
 from backend.tasks_io.handlers.admin.tasks import (
     admin_clear_eventteams,
     admin_post_division_tasks,
@@ -37,4 +42,13 @@ admin_routes.add_url_rule(
 )
 admin_routes.add_url_rule(
     "/do/post_division_tasks/<event_key>", view_func=admin_post_division_tasks
+)
+admin_routes.add_url_rule("/matches/stale", view_func=admin_stale_matches_index)
+admin_routes.add_url_rule(
+    "/matches/stale/year/<int:year>", view_func=admin_stale_matches_year
+)
+admin_routes.add_url_rule(
+    "/matches/stale/event/<event_key>",
+    view_func=admin_stale_matches_event,
+    methods=["GET", "POST"],
 )

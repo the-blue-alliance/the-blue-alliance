@@ -1,0 +1,22 @@
+{% extends "admin/_base.html" %}
+{% block title %}Stale matches {{ year }}{% endblock %}
+{% block content %}
+<h1>Unplayed matches at {{ year }} events</h1>
+<p>Events that ended more than {{ stale_after_days }} days ago and still have unplayed qualification or playoff matches. Open an event to compare with FRC before deleting anything.</p>
+<p><a href="/tasks/admin/matches/stale">All years</a> · <a href="/tasks/admin/matches/stale/year/{{ year - 1 }}">{{ year - 1 }}</a> · <a href="/tasks/admin/matches/stale/year/{{ year + 1 }}">{{ year + 1 }}</a></p>
+{% if rows %}
+<table class="table table-condensed" data-testid="events">
+  <tr><th>Event</th><th>Official</th><th>Unplayed</th><th>Matches</th></tr>
+  {% for event, unplayed in rows %}
+  <tr>
+    <td><a href="/tasks/admin/matches/stale/event/{{ event.key_name }}">{{ event.key_name }}</a></td>
+    <td>{{ "yes" if event.official else "no" }}</td>
+    <td>{{ unplayed|length }}</td>
+    <td>{% for m in unplayed[:12] %}{{ m.key_name.split("_")[1] }}{% if not loop.last %}, {% endif %}{% endfor %}{% if unplayed|length > 12 %}, …{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>None.</p>
+{% endif %}
+{% endblock %}
