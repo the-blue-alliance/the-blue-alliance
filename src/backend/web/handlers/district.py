@@ -314,7 +314,7 @@ def regional_detail(year: Optional[Year]) -> Response:
         regional_champs_pool := regional_champs_pool_future.get_result()
     ):
         rankings = regional_champs_pool.rankings
-        has_adjustments = any(r["adjustments"] > 0 for r in rankings)
+        has_adjustments = any(r["adjustments"] > 0 for r in rankings or [])
         cmp_advancement = regional_champs_pool.advancement
     else:
         rankings = None
