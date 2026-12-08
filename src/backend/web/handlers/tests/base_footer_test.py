@@ -52,9 +52,30 @@ def test_footer_default_credits_andymark(web_client: Client) -> None:
     assert str(credit) == (
         '<p>Thanks to our platinum sponsor <a href="https://www.andymark.com/"'
         ' title="AndyMark"><img alt="AndyMark"'
-        ' src="https://www.thebluealliance.com/images/sponsors/andymark-on-light.png"'
-        ' width="100"/></a></p>'
+        ' height="18"'
+        ' src="https://www.thebluealliance.com/images/sponsors/andymark-on-light.png"/>'
+        '</a></p>'
     )
+
+
+WIDE_WORDMARK = Sponsor(
+    name="Wide Co",
+    url="https://wide.example.com/",
+    logo_style="wordmark",
+    logo_url="https://wide.example.com/wordmark.png",
+    logo_url_dark=None,
+)
+
+
+def test_footer_wordmarks_share_a_height(web_client: Client) -> None:
+    PlatinumSponsors.put(ContentType(sponsors=[ANDYMARK, WIDE_WORDMARK]))
+    credit = _credit(web_client)
+    assert credit is not None
+    imgs = credit.find_all("img")
+    assert [(img.get("height"), img.get("width")) for img in imgs] == [
+        ("18", None),
+        ("18", None),
+    ]
 
 
 def test_footer_hidden_when_no_sponsors(web_client: Client) -> None:
