@@ -16,31 +16,12 @@ class ResizeObserverMock {
   disconnect() {}
 }
 
-// Recharts sizes the chart from the container's bounding box, which jsdom
-// reports as 0x0; give the container a real size (and leave every other
-// element, such as the measured tick text, at zero) so the chart lays out.
-const chartBox: DOMRect = {
-  x: 0,
-  y: 0,
-  top: 0,
-  left: 0,
-  right: 640,
-  bottom: 360,
-  width: 640,
-  height: 360,
-  toJSON: () => ({}),
-};
-const emptyBox: DOMRect = {
-  x: 0,
-  y: 0,
-  top: 0,
-  left: 0,
-  right: 0,
-  bottom: 0,
-  width: 0,
-  height: 0,
-  toJSON: () => ({}),
-};
+// Recharts sizes the chart from the container's clientWidth/clientHeight,
+// which jsdom reports as 0; give the container a real size (and leave every
+// other element at zero) so the chart lays out.
+function chartClientSize(element: Element, size: number) {
+  return element.classList.contains('recharts-responsive-container') ? size : 0;
+}
 
 // Recharts only draws point labels once its entry animation finishes, which
 // never happens in jsdom. It honours prefers-reduced-motion by skipping the
@@ -65,11 +46,14 @@ beforeAll(() => {
 // vitest restores spies and stubs between tests, so re-apply per test.
 beforeEach(() => {
   vi.stubGlobal('matchMedia', reducedMotionMatchMedia);
-  vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(
-    function (this: HTMLElement) {
-      return this.classList.contains('recharts-responsive-container')
-        ? chartBox
-        : emptyBox;
+  vi.spyOn(Element.prototype, 'clientWidth', 'get').mockImplementation(
+    function (this: Element) {
+      return chartClientSize(this, 640);
+    },
+  );
+  vi.spyOn(Element.prototype, 'clientHeight', 'get').mockImplementation(
+    function (this: Element) {
+      return chartClientSize(this, 360);
     },
   );
 });
