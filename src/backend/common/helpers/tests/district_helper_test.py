@@ -469,18 +469,14 @@ def _api_data(
 
 
 def _tied_team_totals() -> dict[str, DistrictRankingTeamTotal]:
-    # Two teams identical on every TBA tiebreaker but different events.
-    event_a1 = _mock_event("ABC")
-    event_a2 = _mock_event("DEF")
-    event_b1 = _mock_event("ABC")
-    event_b2 = _mock_event("DEF")
     return {
-        "frcA": _team_total(
+        team: _team_total(
             point_total=50,
             rookie_bonus=0,
+            tiebreakers=DistrictRankingTiebreakers(10, 5, 10, 5, 20),
             event_points=[
                 (
-                    event_a1,
+                    _mock_event(code),
                     TeamAtEventDistrictPoints(
                         qual_points=10,
                         elim_points=5,
@@ -488,45 +484,11 @@ def _tied_team_totals() -> dict[str, DistrictRankingTeamTotal]:
                         award_points=5,
                         total=25,
                     ),
-                ),
-                (
-                    event_a2,
-                    TeamAtEventDistrictPoints(
-                        qual_points=10,
-                        elim_points=5,
-                        alliance_points=5,
-                        award_points=5,
-                        total=25,
-                    ),
-                ),
+                )
+                for code in ("ABC", "DEF")
             ],
-        ),
-        "frcB": _team_total(
-            point_total=50,
-            rookie_bonus=0,
-            event_points=[
-                (
-                    event_b1,
-                    TeamAtEventDistrictPoints(
-                        qual_points=10,
-                        elim_points=5,
-                        alliance_points=5,
-                        award_points=5,
-                        total=25,
-                    ),
-                ),
-                (
-                    event_b2,
-                    TeamAtEventDistrictPoints(
-                        qual_points=10,
-                        elim_points=5,
-                        alliance_points=5,
-                        award_points=5,
-                        total=25,
-                    ),
-                ),
-            ],
-        ),
+        )
+        for team in ("frcA", "frcB")
     }
 
 
@@ -538,6 +500,32 @@ def test_break_ties_full_agreement_uses_first_rank() -> None:
     }
     result = DistrictHelper._break_ties_with_first_rank(team_totals, api_team_data)
     assert list(result.keys()) == ["frcB", "frcA"]
+
+
+def test_nonmember_at_event_does_not_veto_district_members_tie(ndb_context) -> None:
+    event = Event(
+        id="2025abc", year=2025, event_short="abc", event_type_enum=EventType.DISTRICT
+    )
+    points = TeamAtEventDistrictPoints(
+        qual_points=25, elim_points=0, alliance_points=0, award_points=0, total=25
+    )
+    EventDetails(
+        id=event.key_name,
+        district_points={
+            "points": {team: points for team in ("frc1", "frc2", "frc3")},
+            "tiebreakers": {},
+        },
+    ).put()
+    members = [Team(team_number=number) for number in (1, 2)]
+    local = DistrictHelper.calculate_rankings([event], members, 2025, None)
+    expected_order = list(reversed(local))
+    api = {
+        key: _api_data(rank=rank, total_points=25, event2_code=None, event2_points=0)
+        for rank, key in enumerate(expected_order, 1)
+    }
+    ranked = DistrictHelper.calculate_rankings([event], members, 2025, None, api)
+    assert list(ranked) == expected_order
+    assert ranked == local  # Only insertion order, not membership or points, changed.
 
 
 def test_break_ties_total_points_disagree_leaves_order() -> None:
@@ -588,60 +576,42 @@ def test_break_ties_missing_api_data_leaves_order() -> None:
     assert list(result.keys()) == ["frcA", "frcB"]
 
 
-def test_break_ties_untied_teams_unaffected() -> None:
-    # frcA and frcB are NOT tied (different point_totals); FIRST's ranks
-    # disagree with TBA's order, but we shouldn't touch them.
-    event_a = _mock_event("ABC")
-    event_b = _mock_event("ABC")
-    team_totals = {
-        "frcA": _team_total(
-            point_total=60,
-            rookie_bonus=0,
-            event_points=[
-                (
-                    event_a,
-                    TeamAtEventDistrictPoints(
-                        qual_points=10,
-                        elim_points=10,
-                        alliance_points=10,
-                        award_points=30,
-                        total=60,
-                    ),
-                )
-            ],
-        ),
-        "frcB": _team_total(
-            point_total=50,
-            rookie_bonus=0,
-            event_points=[
-                (
-                    event_b,
-                    TeamAtEventDistrictPoints(
-                        qual_points=10,
-                        elim_points=10,
-                        alliance_points=5,
-                        award_points=25,
-                        total=50,
-                    ),
-                )
-            ],
-        ),
+@pytest.mark.parametrize(
+    "code, points",
+    [("DCMP", 0), (None, 5), ("ABC", 25), ("DCMP", None)],
+)
+def test_break_ties_requires_exact_events_for_every_team(
+    code: str | None, points: int | None
+) -> None:
+    teams = _tied_team_totals()
+    teams["frcC"] = teams["frcB"]
+    api = {
+        "frcA": _api_data(rank=3),
+        "frcB": _api_data(rank=2),
+        "frcC": _api_data(rank=1, district_cmp_code=code, district_cmp_points=points),
     }
+    assert list(DistrictHelper._break_ties_with_first_rank(teams, api)) == list(teams)
+
+
+@pytest.mark.parametrize("different_score", [False, True])
+def test_first_cannot_override_a_local_tiebreaker(different_score: bool) -> None:
+    teams = _tied_team_totals()
+    if different_score:
+        teams["frcA"]["match_scores"] = [70, 60, 51]
+        teams["frcB"]["match_scores"] = [70, 60, 50]
+    else:
+        teams["frcA"]["tiebreakers"] = DistrictRankingTiebreakers(10, 6, 10, 5, 20)
+    api = {"frcA": _api_data(rank=2), "frcB": _api_data(rank=1)}
+    assert list(DistrictHelper._break_ties_with_first_rank(teams, api)) == list(teams)
+
+
+def test_break_ties_untied_teams_unaffected() -> None:
+    team_totals = _tied_team_totals()
+    team_totals["frcA"]["adjustments"] = 10
+    team_totals["frcA"]["point_total"] = 60
     api_team_data = {
-        "frcA": _api_data(
-            rank=2,
-            total_points=60,
-            event1_points=60,
-            event2_code=None,
-            event2_points=None,
-        ),
-        "frcB": _api_data(
-            rank=1,
-            total_points=50,
-            event1_points=50,
-            event2_code=None,
-            event2_points=None,
-        ),
+        "frcA": _api_data(rank=2, total_points=60),
+        "frcB": _api_data(rank=1),
     }
     result = DistrictHelper._break_ties_with_first_rank(team_totals, api_team_data)
     assert list(result.keys()) == ["frcA", "frcB"]

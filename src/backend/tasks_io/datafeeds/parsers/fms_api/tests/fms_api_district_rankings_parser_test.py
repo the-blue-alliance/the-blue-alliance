@@ -1,5 +1,6 @@
 import json
 
+from backend.common.frc_api.types import DistrictRankingListModelV2
 from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_district_rankings_parser import (
     FMSAPIDistrictRankingsParser,
 )
@@ -106,3 +107,14 @@ def test_parse_district_rankings_api_team_data(test_data_importer):
         "district_cmp_code": None,
         "district_cmp_points": 0,
     }
+
+
+def test_exact_match_evidence_preserves_fractional_event_points(test_data_importer):
+    path = test_data_importer._get_path(__file__, "data/2025fit_rankings.json")
+    with open(path) as f:
+        data: DistrictRankingListModelV2 = json.load(f)
+    assert data["districtRanks"]
+    row = data["districtRanks"][0]
+    row["event1Points"] = 73.5
+    parsed, _ = FMSAPIDistrictRankingsParser().parse(data)
+    assert parsed.api_team_data[f"frc{row['teamNumber']}"]["event1_points"] == 73.5

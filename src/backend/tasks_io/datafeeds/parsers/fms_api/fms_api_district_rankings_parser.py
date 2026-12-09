@@ -19,12 +19,18 @@ class TParsedDistrictRankings:
     api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData]
 
 
+@dataclass
+class TParsedDistrictRankingsPage(TParsedDistrictRankings):
+    page_number: int
+    total_teams: int
+
+
 class FMSAPIDistrictRankingsParser(
-    ParserPaginated[DistrictRankingListModelV2, TParsedDistrictRankings]
+    ParserPaginated[DistrictRankingListModelV2, TParsedDistrictRankingsPage]
 ):
     def parse(
         self, response: DistrictRankingListModelV2
-    ) -> Tuple[TParsedDistrictRankings, bool]:
+    ) -> Tuple[TParsedDistrictRankingsPage, bool]:
         current_page = response["pageCurrent"]
         total_pages = response["pageTotal"]
 
@@ -48,26 +54,20 @@ class FMSAPIDistrictRankingsParser(
                 total_points=ranking["totalPoints"],
                 team_age_points=ranking["teamAgePoints"],
                 event1_code=ranking.get("event1Code"),
-                event1_points=(
-                    int(p) if (p := ranking.get("event1Points")) is not None else None
-                ),
+                event1_points=ranking.get("event1Points"),
                 event2_code=ranking.get("event2Code"),
-                event2_points=(
-                    int(p) if (p := ranking.get("event2Points")) is not None else None
-                ),
+                event2_points=ranking.get("event2Points"),
                 district_cmp_code=ranking.get("districtCmpCode"),
-                district_cmp_points=(
-                    int(p)
-                    if (p := ranking.get("districtCmpPoints")) is not None
-                    else None
-                ),
+                district_cmp_points=ranking.get("districtCmpPoints"),
             )
 
         return (
-            TParsedDistrictRankings(
+            TParsedDistrictRankingsPage(
                 advancement=district_ranks,
                 adjustments=adjustments,
                 api_team_data=api_team_data,
+                page_number=current_page,
+                total_teams=response["rankingCountTotal"],
             ),
             (current_page < total_pages),
         )

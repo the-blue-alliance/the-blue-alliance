@@ -3,6 +3,7 @@ import logging
 import math
 from collections import defaultdict
 from datetime import timedelta
+from itertools import groupby
 from typing import (
     DefaultDict,
     Dict,
@@ -363,22 +364,23 @@ class DistrictHelper:
                     team_totals[team_key]["other_bonus"] = bonus
                     team_totals[team_key]["point_total"] += bonus
 
-        team_totals = dict(
+        ranked_teams = dict(
             sorted(
-                team_totals.items(),
-                key=lambda item: cls.ranking_sort_key(
-                    item[1]["point_total"],
-                    item[1]["tiebreakers"],
-                    item[1]["match_scores"],
-                ),
+                (item for item in team_totals.items() if item[0] in valid_team_keys),
+                key=cls._team_sort_key,
             )
         )
-
         if api_team_data:
-            team_totals = cls._break_ties_with_first_rank(team_totals, api_team_data)
+            return cls._break_ties_with_first_rank(ranked_teams, api_team_data)
+        return ranked_teams
 
-        return dict(
-            filter(lambda item: item[0] in valid_team_keys, team_totals.items())
+    @classmethod
+    def _team_sort_key(
+        cls, item: Tuple[TeamKey, DistrictRankingTeamTotal]
+    ) -> List[int]:
+        totals = item[1]
+        return cls.ranking_sort_key(
+            totals["point_total"], totals["tiebreakers"], totals["match_scores"]
         )
 
     @classmethod
@@ -395,34 +397,16 @@ class DistrictHelper:
         group disagrees, the group is left in its original order so the
         underlying calculation drift remains visible.
         """
-        sorted_items = list(team_totals.items())
-        i = 0
-        while i < len(sorted_items):
-            j = i + 1
-            while j < len(sorted_items) and cls._tie_key(
-                sorted_items[j][1]
-            ) == cls._tie_key(sorted_items[i][1]):
-                j += 1
-            if j - i > 1 and all(
+        ordered = {}
+        for _, tied_items in groupby(team_totals.items(), key=cls._team_sort_key):
+            group = list(tied_items)
+            if len(group) > 1 and all(
                 cls._team_agrees_with_first(totals, api_team_data.get(team_key))
-                for team_key, totals in sorted_items[i:j]
+                for team_key, totals in group
             ):
-                sorted_items[i:j] = sorted(
-                    sorted_items[i:j],
-                    key=lambda kv: api_team_data[kv[0]]["rank"],
-                )
-            i = j
-        return dict(sorted_items)
-
-    @staticmethod
-    def _tie_key(
-        totals: DistrictRankingTeamTotal,
-    ) -> Tuple[int, Tuple[int, ...], Tuple[int, ...]]:
-        return (
-            totals["point_total"],
-            tuple(totals["tiebreakers"]),
-            tuple(totals["match_scores"]),
-        )
+                group.sort(key=lambda item: api_team_data[item[0]]["rank"])
+            ordered.update(group)
+        return ordered
 
     @staticmethod
     def _team_agrees_with_first(
@@ -435,19 +419,26 @@ class DistrictHelper:
             return False
         if totals["rookie_bonus"] != api["team_age_points"]:
             return False
-        first_event_points: Dict[str, Optional[int]] = {
-            (api["event1_code"] or "").upper(): api["event1_points"],
-            (api["event2_code"] or "").upper(): api["event2_points"],
-            (api["district_cmp_code"] or "").upper(): api["district_cmp_points"],
-        }
-        first_event_points.pop("", None)
+        remaining: Dict[str, float] = {}
+        for raw_code, points in (
+            (api["event1_code"], api["event1_points"]),
+            (api["event2_code"], api["event2_points"]),
+            (api["district_cmp_code"], api["district_cmp_points"]),
+        ):
+            code = (raw_code or "").upper()
+            if not code and points in (None, 0):
+                continue  # FIRST uses both null and zero for unused event slots.
+            if not code or points is None or code in remaining:
+                return False
+            remaining[code] = points
+
         for event, team_event_points in totals["event_points"]:
-            code = event.first_api_code.upper()
-            if code not in first_event_points:
+            if (
+                remaining.pop(event.first_api_code.upper(), None)
+                != team_event_points["total"]
+            ):
                 return False
-            if first_event_points[code] != team_event_points["total"]:
-                return False
-        return True
+        return not remaining
 
     @classmethod
     def _get_rookie_bonus(cls, year: Year, team_rookie_year: Year) -> int:

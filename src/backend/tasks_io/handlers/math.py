@@ -46,7 +46,6 @@ from backend.common.queries.event_query import (
     RegionalEventsQuery,
 )
 from backend.common.queries.team_query import DistrictTeamsQuery, RegionalTeamsQuery
-from backend.tasks_io.datafeeds.datafeed_fms_api import DatafeedFMSAPI
 
 blueprint = Blueprint("math", __name__)
 
@@ -282,17 +281,12 @@ def district_rankings_calc(district_key: DistrictKey) -> Response:
         event.prep_details()
     events = EventHelper.sorted_events(events)
 
-    # Pull FIRST's published district rankings so we can use FIRST's rank to
-    # break ties between teams that are exactly tied across all of TBA's
-    # tiebreakers. The data is fetched fresh on every recompute (not stored).
-    api_data = DatafeedFMSAPI().get_district_rankings(district_key).get_result()
-
     team_totals = DistrictHelper.calculate_rankings(
         events,
         teams_future,
         district.year,
         adjustments=district.adjustments,
-        api_team_data=api_data.api_team_data,
+        api_team_data=district.first_rankings,
     )
 
     rankings: List[DistrictRanking] = []
@@ -323,9 +317,15 @@ def district_rankings_calc(district_key: DistrictKey) -> Response:
     if rankings:
         district.rankings = rankings
         cutoffs = DistrictAdvancementHelper.calculate_for_district(district, events)
-        if cutoffs:
-            district.advancement_cutoffs = cutoffs
-        DistrictManipulator.createOrUpdate(district)
+        DistrictManipulator.createOrUpdate(
+            District(
+                key=district.key,
+                year=district.year,
+                abbreviation=district.abbreviation,
+                rankings=rankings,
+                advancement_cutoffs=cutoffs,
+            )
+        )
 
     if (
         "X-Appengine-Taskname" not in request.headers
