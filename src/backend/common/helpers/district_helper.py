@@ -389,26 +389,29 @@ class DistrictHelper:
         team_totals: Dict[TeamKey, DistrictRankingTeamTotal],
         api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData],
     ) -> Dict[TeamKey, DistrictRankingTeamTotal]:
-        """
-        Re-orders runs of teams that are tied across all TBA tiebreakers
-        (point_total, DistrictRankingTiebreakers, top-3 match_scores) using
-        FIRST's published rank, but only when every team in the tie group
-        agrees with FIRST's per-event point math. If even one team in the
-        group disagrees, the group is left in its original order so the
-        underlying calculation drift remains visible.
-        """
+        """Use FIRST's published rank only to break ties TBA cannot resolve."""
         ordered = {}
+        # Teams tied on the full sort key are adjacent in TBA's standings.
         for _, tied_items in groupby(team_totals.items(), key=cls._team_sort_key):
             group = list(tied_items)
-            if len(group) > 1 and all(
+            if len(group) == 1:
+                ordered.update(group)
+                continue
+
+            # One missing record or points mismatch keeps the whole group in TBA order.
+            if not all(
                 cls._team_agrees_with_first(totals, api_team_data.get(team_key))
                 for team_key, totals in group
             ):
-                ranks = [api_team_data[key]["rank"] for key, _ in group]
-                if all(type(rank) is int and rank > 0 for rank in ranks) and len(
-                    set(ranks)
-                ) == len(group):
-                    group.sort(key=lambda item: api_team_data[item[0]]["rank"])
+                ordered.update(group)
+                continue
+
+            # FIRST's ranks must be unique within the tie, not necessarily consecutive.
+            ranks = [api_team_data[team_key]["rank"] for team_key, _ in group]
+            valid_ranks = all(type(rank) is int and rank > 0 for rank in ranks)
+            if valid_ranks and len(set(ranks)) == len(group):
+                group.sort(key=lambda item: api_team_data[item[0]]["rank"])
+
             ordered.update(group)
         return ordered
 
@@ -418,68 +421,84 @@ class DistrictHelper:
         totals: DistrictRankingTeamTotal,
         api: Optional[ApiDistrictRankingTeamData],
     ) -> bool:
-        if (
-            api is None
-            or totals["point_total"] != api["total_points"]
-            or totals["rookie_bonus"] != api["team_age_points"]
-        ):
+        if api is None:
             return False
-        first = cls._first_event_points(api)
-        return first is not None and first == cls._tba_event_points(
+        if totals["point_total"] != api["total_points"]:
+            return False
+        if totals["rookie_bonus"] != api["team_age_points"]:
+            return False
+
+        first_points = cls._first_event_points(api)
+        # None means the evidence is unusable; an empty map means no events.
+        if first_points is None:
+            return False
+
+        tba_points = cls._tba_event_points(
             totals["event_points"], api["district_cmp_code"]
         )
+        return tba_points == first_points
 
     @staticmethod
     def _first_event_points(
         api: ApiDistrictRankingTeamData,
     ) -> Optional[Dict[str, float]]:
-        by_code: Dict[str, float] = {}
-        for raw_code, points in (
+        slots = (
             (api["event1_code"], api["event1_points"]),
             (api["event2_code"], api["event2_points"]),
             (api["district_cmp_code"], api["district_cmp_points"]),
-        ):
-            code = (raw_code or "").upper()
-            if not code and points in (None, 0):
-                continue  # FIRST uses both null and zero for unused event slots.
-            if not code or points is None or code in by_code:
+        )
+        points_by_code: Dict[str, float] = {}
+        for raw_code, points in slots:
+            # An unused slot may contain null or zero. A named zero-point event counts.
+            if not raw_code:
+                if points not in (None, 0):
+                    return None
+                continue
+
+            code = raw_code.upper()
+            if points is None or code in points_by_code:
                 return None
-            by_code[code] = points
-        return by_code
+            points_by_code[code] = points
+        return points_by_code
 
     @staticmethod
     def _tba_event_points(
         event_points: List[Tuple[Event, TeamAtEventDistrictPoints]],
         first_cmp_code: Optional[str],
     ) -> Optional[Dict[str, int]]:
-        by_code = {e.first_api_code.upper(): p["total"] for e, p in event_points}
-        if len(by_code) != len(event_points):
-            return None
-        championships = {
-            e.first_api_code.upper(): e
-            for e, _ in event_points
-            if e.event_type_enum
-            in (EventType.DISTRICT_CMP, EventType.DISTRICT_CMP_DIVISION)
-        }
+        points_by_code: Dict[str, int] = {}
+        championships: Dict[str, Event] = {}
+        for event, points in event_points:
+            code = event.first_api_code.upper()
+            if code in points_by_code:
+                return None
+            points_by_code[code] = points["total"]
+            if event.event_type_enum in (
+                EventType.DISTRICT_CMP,
+                EventType.DISTRICT_CMP_DIVISION,
+            ):
+                championships[code] = event
+
+        # If FIRST has no championship slot, TBA must have no championship points entry.
         if not first_cmp_code:
-            return None if championships else by_code
-        code = first_cmp_code.upper()
-        reported = championships.get(code)
-        if reported is None:
+            return None if championships else points_by_code
+
+        cmp_code = first_cmp_code.upper()
+        reported_championship = championships.pop(cmp_code, None)
+        if reported_championship is None:
             return None
 
-        # FIRST can book a division and its parent final in the division's single slot.
-        for other_code, other in championships.items():
-            if other_code == code:
-                continue
-            if (
-                reported.event_type_enum != EventType.DISTRICT_CMP_DIVISION
-                or other.event_type_enum != EventType.DISTRICT_CMP
-                or reported.parent_event != other.key
-            ):
+        # FIRST can include a parent final's points under the team's division code.
+        for other_code, other_championship in championships.items():
+            is_parent_final = (
+                reported_championship.event_type_enum == EventType.DISTRICT_CMP_DIVISION
+                and other_championship.event_type_enum == EventType.DISTRICT_CMP
+                and reported_championship.parent_event == other_championship.key
+            )
+            if not is_parent_final:
                 return None
-            by_code[code] += by_code.pop(other_code)
-        return by_code
+            points_by_code[cmp_code] += points_by_code.pop(other_code)
+        return points_by_code
 
     @classmethod
     def _get_rookie_bonus(cls, year: Year, team_rookie_year: Year) -> int:
