@@ -384,7 +384,7 @@ def test_calc_with_adjustments(
     calc_mock: mock.Mock,
     tasks_client: Client,
 ) -> None:
-    api_team_data = {
+    api_district_rankings = {
         "frc254": ApiDistrictRankingTeamData(
             rank=1,
             total_points=5,
@@ -402,7 +402,7 @@ def test_calc_with_adjustments(
         year=2020,
         abbreviation="ne",
         adjustments={"frc254": 5},
-        first_rankings=api_team_data,
+        first_rankings=api_district_rankings,
     ).put()
     calc_mock.return_value = {
         "frc254": DistrictRankingTeamTotal(
@@ -431,7 +431,7 @@ def test_calc_with_adjustments(
         mock.ANY,
         mock.ANY,
         adjustments={"frc254": 5},
-        api_team_data=api_team_data,
+        api_district_rankings=api_district_rankings,
     )
 
     district = District.get_by_id("2020ne")

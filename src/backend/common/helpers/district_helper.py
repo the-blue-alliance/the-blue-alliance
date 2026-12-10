@@ -233,7 +233,9 @@ class DistrictHelper:
         teams: Union[List[Team], TypedFuture[List[Team]]],
         year: Year,
         adjustments: Optional[Dict[TeamKey, int]],
-        api_team_data: Optional[Dict[TeamKey, ApiDistrictRankingTeamData]] = None,
+        api_district_rankings: Optional[
+            Dict[TeamKey, ApiDistrictRankingTeamData]
+        ] = None,
     ) -> Dict[TeamKey, DistrictRankingTeamTotal]:
         # aggregate points from first two events and district championship
         events_by_key: Dict[EventKey, Event] = {}
@@ -370,8 +372,8 @@ class DistrictHelper:
                 key=cls._team_sort_key,
             )
         )
-        if api_team_data:
-            return cls._break_ties_with_first_rank(ranked_teams, api_team_data)
+        if api_district_rankings:
+            return cls._break_ties_with_first_rank(ranked_teams, api_district_rankings)
         return ranked_teams
 
     @classmethod
@@ -387,7 +389,7 @@ class DistrictHelper:
     def _break_ties_with_first_rank(
         cls,
         team_totals: Dict[TeamKey, DistrictRankingTeamTotal],
-        api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData],
+        api_district_rankings: Dict[TeamKey, ApiDistrictRankingTeamData],
     ) -> Dict[TeamKey, DistrictRankingTeamTotal]:
         """Use FIRST's published rank only to break ties TBA cannot resolve."""
         ordered = {}
@@ -400,17 +402,17 @@ class DistrictHelper:
 
             # One missing record or points mismatch keeps the whole group in TBA order.
             if not all(
-                cls._team_agrees_with_first(totals, api_team_data.get(team_key))
+                cls._team_agrees_with_first(totals, api_district_rankings.get(team_key))
                 for team_key, totals in group
             ):
                 ordered.update(group)
                 continue
 
             # FIRST's ranks must be unique within the tie, not necessarily consecutive.
-            ranks = [api_team_data[team_key]["rank"] for team_key, _ in group]
+            ranks = [api_district_rankings[team_key]["rank"] for team_key, _ in group]
             valid_ranks = all(type(rank) is int and rank > 0 for rank in ranks)
             if valid_ranks and len(set(ranks)) == len(group):
-                group.sort(key=lambda item: api_team_data[item[0]]["rank"])
+                group.sort(key=lambda item: api_district_rankings[item[0]]["rank"])
 
             ordered.update(group)
         return ordered
@@ -419,33 +421,33 @@ class DistrictHelper:
     def _team_agrees_with_first(
         cls,
         totals: DistrictRankingTeamTotal,
-        api: Optional[ApiDistrictRankingTeamData],
+        api_ranking: Optional[ApiDistrictRankingTeamData],
     ) -> bool:
-        if api is None:
+        if api_ranking is None:
             return False
-        if totals["point_total"] != api["total_points"]:
+        if totals["point_total"] != api_ranking["total_points"]:
             return False
-        if totals["rookie_bonus"] != api["team_age_points"]:
+        if totals["rookie_bonus"] != api_ranking["team_age_points"]:
             return False
 
-        first_points = cls._first_event_points(api)
+        first_points = cls._first_event_points(api_ranking)
         # None means the evidence is unusable; an empty map means no events.
         if first_points is None:
             return False
 
         tba_points = cls._tba_event_points(
-            totals["event_points"], api["district_cmp_code"]
+            totals["event_points"], api_ranking["district_cmp_code"]
         )
         return tba_points == first_points
 
     @staticmethod
     def _first_event_points(
-        api: ApiDistrictRankingTeamData,
+        api_ranking: ApiDistrictRankingTeamData,
     ) -> Optional[Dict[str, float]]:
         slots = (
-            (api["event1_code"], api["event1_points"]),
-            (api["event2_code"], api["event2_points"]),
-            (api["district_cmp_code"], api["district_cmp_points"]),
+            (api_ranking["event1_code"], api_ranking["event1_points"]),
+            (api_ranking["event2_code"], api_ranking["event2_points"]),
+            (api_ranking["district_cmp_code"], api_ranking["district_cmp_points"]),
         )
         points_by_code: Dict[str, float] = {}
         for raw_code, points in slots:

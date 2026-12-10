@@ -129,7 +129,9 @@ class RegionalChampsPoolHelper(DistrictHelper):
         teams: Union[List[Team], TypedFuture[List[Team]]],
         year: Year,
         adjustments: Optional[Dict[TeamKey, int]],
-        api_team_data: Optional[Dict[TeamKey, ApiDistrictRankingTeamData]] = None,
+        api_district_rankings: Optional[
+            Dict[TeamKey, ApiDistrictRankingTeamData]
+        ] = None,
     ) -> Dict[TeamKey, DistrictRankingTeamTotal]:
         # aggregate points from first two regional events
         team_attendance: DefaultDict[TeamKey, List[str]] = defaultdict(list)

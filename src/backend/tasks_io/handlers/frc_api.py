@@ -1038,7 +1038,7 @@ def district_adjustments(district_key: DistrictKey) -> Response:
                 year=district.year,
                 abbreviation=district.abbreviation,
                 adjustments=data.adjustments,
-                first_rankings=data.api_team_data,
+                first_rankings=data.api_district_rankings,
             ),
             update_manual_attrs=False,
         )

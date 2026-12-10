@@ -16,7 +16,7 @@ from backend.tasks_io.datafeeds.parsers.parser_paginated import ParserPaginated
 class TParsedDistrictRankings:
     advancement: DistrictAdvancement
     adjustments: Dict[TeamKey, int]
-    api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData]
+    api_district_rankings: Dict[TeamKey, ApiDistrictRankingTeamData]
 
 
 @dataclass
@@ -37,7 +37,7 @@ class FMSAPIDistrictRankingsParser(
 
         district_ranks: DistrictAdvancement = {}
         adjustments: Dict[TeamKey, int] = {}
-        api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
+        api_district_rankings: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
 
         api_ranks = response["districtRanks"] or []
         if (
@@ -57,7 +57,7 @@ class FMSAPIDistrictRankingsParser(
             if adjust := ranking.get("adjustmentPoints"):
                 adjustments[team_key] = adjust
 
-            api_team_data[team_key] = ApiDistrictRankingTeamData(
+            api_district_rankings[team_key] = ApiDistrictRankingTeamData(
                 rank=ranking["rank"],
                 total_points=ranking["totalPoints"],
                 team_age_points=ranking["teamAgePoints"],
@@ -73,7 +73,7 @@ class FMSAPIDistrictRankingsParser(
             TParsedDistrictRankingsPage(
                 advancement=district_ranks,
                 adjustments=adjustments,
-                api_team_data=api_team_data,
+                api_district_rankings=api_district_rankings,
                 page_number=current_page,
                 total_pages=total_pages,
                 total_teams=response["rankingCountTotal"],

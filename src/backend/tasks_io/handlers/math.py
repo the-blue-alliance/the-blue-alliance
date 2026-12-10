@@ -286,7 +286,7 @@ def district_rankings_calc(district_key: DistrictKey) -> Response:
         teams_future,
         district.year,
         adjustments=district.adjustments,
-        api_team_data=district.first_rankings,
+        api_district_rankings=district.first_rankings,
     )
 
     rankings: List[DistrictRanking] = []

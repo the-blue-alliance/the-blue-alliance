@@ -482,7 +482,7 @@ class DatafeedFMSAPI:
         district_short = district_key[4:]
         advancement: DistrictAdvancement = {}
         adjustments: Dict[TeamKey, int] = {}
-        api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
+        api_district_rankings: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
         expected_teams: Optional[int] = None
         expected_pages: Optional[int] = None
 
@@ -529,8 +529,10 @@ class DatafeedFMSAPI:
                 (rankings_page.page_number != page and not empty_page)
                 or rankings_page.total_teams != expected_teams
                 or rankings_page.total_pages != expected_pages
-                or not api_team_data.keys().isdisjoint(rankings_page.api_team_data)
-                or (more_pages and not rankings_page.api_team_data)
+                or not api_district_rankings.keys().isdisjoint(
+                    rankings_page.api_district_rankings
+                )
+                or (more_pages and not rankings_page.api_district_rankings)
             ):
                 logging.warning(
                     "Inconsistent district rankings for %s page %d", district_key, page
@@ -538,21 +540,21 @@ class DatafeedFMSAPI:
                 return None
             advancement.update(rankings_page.advancement)
             adjustments.update(rankings_page.adjustments)
-            api_team_data.update(rankings_page.api_team_data)
+            api_district_rankings.update(rankings_page.api_district_rankings)
             page = page + 1
 
-        if len(api_team_data) != expected_teams:
+        if len(api_district_rankings) != expected_teams:
             logging.warning(
                 "Incomplete district rankings for %s: got %d of %s teams",
                 district_key,
-                len(api_team_data),
+                len(api_district_rankings),
                 expected_teams,
             )
             return None
         return TParsedDistrictRankings(
             advancement=advancement,
             adjustments=adjustments,
-            api_team_data=api_team_data,
+            api_district_rankings=api_district_rankings,
         )
 
     @typed_tasklet

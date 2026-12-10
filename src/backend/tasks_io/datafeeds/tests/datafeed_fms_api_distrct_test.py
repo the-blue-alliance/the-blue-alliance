@@ -85,7 +85,7 @@ def test_get_empty_district_rankings() -> None:
         FRCAPI, "district_rankings", return_value=_rankings_page(0, [], 0, 0)
     ):
         result = DatafeedFMSAPI().get_district_rankings("2020ne").get_result()
-    assert result is not None and result.api_team_data == {}
+    assert result is not None and result.api_district_rankings == {}
 
 
 def test_get_district_rankings_paginated() -> None:
@@ -100,7 +100,9 @@ def test_get_district_rankings_paginated() -> None:
         result = DatafeedFMSAPI().get_district_rankings("2020ne").get_result()
     mock_api.assert_has_calls([call(2020, "ne", 1), call(2020, "ne", 2)])
     assert result is not None
-    assert {team: row["rank"] for team, row in result.api_team_data.items()} == {
+    assert {
+        team: row["rank"] for team, row in result.api_district_rankings.items()
+    } == {
         "frc177": 1,
         "frc195": 2,
     }

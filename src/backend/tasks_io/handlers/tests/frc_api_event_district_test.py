@@ -76,7 +76,7 @@ def test_district_rankings(api_mock, tasks_client: Client) -> None:
     adjustments = {"frc254": 5}
     api_mock.return_value = InstantFuture(
         TParsedDistrictRankings(
-            advancement=advancement, adjustments=adjustments, api_team_data={}
+            advancement=advancement, adjustments=adjustments, api_district_rankings={}
         )
     )
 
@@ -102,7 +102,7 @@ def test_district_rankings_no_output_in_taskqueue(
     adjustments = {"frc254": 5}
     api_mock.return_value = InstantFuture(
         TParsedDistrictRankings(
-            advancement=advancement, adjustments=adjustments, api_team_data={}
+            advancement=advancement, adjustments=adjustments, api_district_rankings={}
         )
     )
 
@@ -136,7 +136,7 @@ def test_district_adjustments(api_mock, tasks_client: Client) -> None:
     adjustments = {"frc254": 5}
     api_mock.return_value = InstantFuture(
         TParsedDistrictRankings(
-            advancement=advancement, adjustments=adjustments, api_team_data={}
+            advancement=advancement, adjustments=adjustments, api_district_rankings={}
         )
     )
 
@@ -162,7 +162,7 @@ def test_district_adjustments_no_output_in_taskqueue(
     adjustments = {"frc254": 5}
     api_mock.return_value = InstantFuture(
         TParsedDistrictRankings(
-            advancement=advancement, adjustments=adjustments, api_team_data={}
+            advancement=advancement, adjustments=adjustments, api_district_rankings={}
         )
     )
 
@@ -209,7 +209,7 @@ def test_refresh_and_event_recalculations_share_last_complete_rankings(
         district_key=district_key,
     ).put()
     snapshot = TParsedDistrictRankings(
-        advancement={}, adjustments={}, api_team_data=evidence
+        advancement={}, adjustments={}, api_district_rankings=evidence
     )
     refresh = "/backend-tasks/get/district_adjustments/2026ca"
     headers = {"X-Appengine-Taskname": "test"}

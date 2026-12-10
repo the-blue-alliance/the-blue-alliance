@@ -77,14 +77,14 @@ def test_parse_district_rankings_adjustments(test_data_importer):
     }
 
 
-def test_parse_district_rankings_api_team_data(test_data_importer):
+def test_parse_api_district_rankings(test_data_importer):
     path = test_data_importer._get_path(__file__, "data/2025fit_rankings.json")
     with open(path, "r") as f:
         data = json.load(f)
 
     data, _ = FMSAPIDistrictRankingsParser().parse(data)
 
-    assert data.api_team_data["frc118"] == {
+    assert data.api_district_rankings["frc118"] == {
         "rank": 1,
         "total_points": 149,
         "team_age_points": 0,
@@ -95,8 +95,8 @@ def test_parse_district_rankings_api_team_data(test_data_importer):
         "district_cmp_code": None,
         "district_cmp_points": 0,
     }
-    assert data.api_team_data["frc3005"]["rank"] == 2
-    assert data.api_team_data["frc6672"] == {
+    assert data.api_district_rankings["frc3005"]["rank"] == 2
+    assert data.api_district_rankings["frc6672"] == {
         "rank": 17,
         "total_points": 95,
         "team_age_points": 0,
@@ -117,4 +117,6 @@ def test_exact_match_evidence_preserves_fractional_event_points(test_data_import
     row = data["districtRanks"][0]
     row["event1Points"] = 73.5
     parsed, _ = FMSAPIDistrictRankingsParser().parse(data)
-    assert parsed.api_team_data[f"frc{row['teamNumber']}"]["event1_points"] == 73.5
+    assert (
+        parsed.api_district_rankings[f"frc{row['teamNumber']}"]["event1_points"] == 73.5
+    )
