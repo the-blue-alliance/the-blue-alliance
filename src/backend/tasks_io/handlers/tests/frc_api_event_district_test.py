@@ -256,6 +256,7 @@ def test_incomplete_refresh_preserves_district_data(
     ):
         resp = tasks_client.get(f"/backend-tasks/get/{endpoint}/2020ne")
     assert resp.status_code == 502
+    assert b"2020ne" not in resp.data
     district = District.get_by_id("2020ne")
     assert district is not None
     assert district.adjustments == adjustments

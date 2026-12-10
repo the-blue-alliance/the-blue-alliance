@@ -484,6 +484,7 @@ class DatafeedFMSAPI:
         adjustments: Dict[TeamKey, int] = {}
         api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
         expected_teams: Optional[int] = None
+        expected_pages: Optional[int] = None
 
         more_pages = True
         page = 1
@@ -500,9 +501,11 @@ class DatafeedFMSAPI:
                 return None
             try:
                 result = self._parse(api_result, parser)
-            except json.JSONDecodeError:
+            except KeyError, TypeError, ValueError:
                 logging.exception(
-                    "Invalid district rankings JSON for %s page %d", district_key, page
+                    "Invalid district rankings response for %s page %d",
+                    district_key,
+                    page,
                 )
                 return None
             if result is None:
@@ -514,6 +517,7 @@ class DatafeedFMSAPI:
             rankings_page, more_pages = result
             if expected_teams is None:
                 expected_teams = rankings_page.total_teams
+                expected_pages = rankings_page.total_pages
             # FIRST returns page 0 of 0 for an empty district.
             empty_page = (
                 page,
@@ -524,6 +528,7 @@ class DatafeedFMSAPI:
             if (
                 (rankings_page.page_number != page and not empty_page)
                 or rankings_page.total_teams != expected_teams
+                or rankings_page.total_pages != expected_pages
                 or not api_team_data.keys().isdisjoint(rankings_page.api_team_data)
                 or (more_pages and not rankings_page.api_team_data)
             ):

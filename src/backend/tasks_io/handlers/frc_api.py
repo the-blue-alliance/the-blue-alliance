@@ -995,9 +995,7 @@ def district_rankings(district_key: DistrictKey) -> Response:
     df = DatafeedFMSAPI()
     data = df.get_district_rankings(district_key).get_result()
     if data is None:
-        return make_response(
-            f"No complete FIRST district rankings for {district_key}", 502
-        )
+        return make_response("No complete FIRST district rankings", 502)
     district = DistrictManipulator.createOrUpdate(
         District(
             key=district.key,
@@ -1049,9 +1047,7 @@ def district_adjustments(district_key: DistrictKey) -> Response:
         "X-Appengine-Taskname" not in request.headers
     ):  # Only write out if not in taskqueue
         if data is None:
-            return make_response(
-                f"No complete FIRST district rankings for {district_key}", 502
-            )
+            return make_response("No complete FIRST district rankings", 502)
         return make_response(
             render_template(
                 "datafeeds/fms_district_adjustments_get.html", district=district

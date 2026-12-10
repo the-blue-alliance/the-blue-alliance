@@ -22,6 +22,7 @@ class TParsedDistrictRankings:
 @dataclass
 class TParsedDistrictRankingsPage(TParsedDistrictRankings):
     page_number: int
+    total_pages: int
     total_teams: int
 
 
@@ -38,9 +39,16 @@ class FMSAPIDistrictRankingsParser(
         adjustments: Dict[TeamKey, int] = {}
         api_team_data: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
 
-        api_ranks = response.get("districtRanks") or []
+        api_ranks = response["districtRanks"] or []
+        if (
+            not 0 <= current_page <= total_pages
+            or len(api_ranks) != response["rankingCountPage"]
+        ):
+            raise ValueError("Inconsistent FIRST district rankings page metadata")
         for ranking in api_ranks:
             team_key = f"frc{ranking["teamNumber"]}"
+            if team_key in district_ranks:
+                raise ValueError(f"Duplicate district rankings row for {team_key}")
             district_ranks[team_key] = {
                 "dcmp": ranking["qualifiedDistrictCmp"],
                 "cmp": ranking["qualifiedFirstCmp"],
@@ -67,6 +75,7 @@ class FMSAPIDistrictRankingsParser(
                 adjustments=adjustments,
                 api_team_data=api_team_data,
                 page_number=current_page,
+                total_pages=total_pages,
                 total_teams=response["rankingCountTotal"],
             ),
             (current_page < total_pages),

@@ -43,7 +43,12 @@ def test_get_district_list() -> None:
 
 
 def _rankings_page(
-    page: int, teams: list[int], total: int, pages: int
+    page: int,
+    teams: list[int],
+    total: int,
+    pages: int,
+    *,
+    count_on_page: int | None = None,
 ) -> InstantFuture:
     rows = [
         {
@@ -65,7 +70,9 @@ def _rankings_page(
                     "districtRanks": rows,
                     "pageCurrent": page,
                     "pageTotal": pages,
-                    "rankingCountPage": len(rows),
+                    "rankingCountPage": (
+                        len(rows) if count_on_page is None else count_on_page
+                    ),
                     "rankingCountTotal": total,
                 }
             ),
@@ -100,15 +107,36 @@ def test_get_district_rankings_paginated() -> None:
 
 
 @pytest.mark.parametrize(
-    "failure", ["http", "invalid_json", "repeated_team", "wrong_page", "missing_team"]
+    "failure",
+    [
+        "http",
+        "invalid_json",
+        "missing_metadata",
+        "repeated_team",
+        "duplicate_within_page",
+        "wrong_page",
+        "missing_team",
+        "changed_page_count",
+        "wrong_row_count",
+    ],
 )
 def test_incomplete_fetch_does_not_return_partial_rankings(failure: str) -> None:
+    first_page = _rankings_page(1, [177], 2, 2)
     if failure == "http":
         last_page = InstantFuture(URLFetchResult.mock_for_content("page2", 503, ""))
     elif failure == "invalid_json":
         last_page = InstantFuture(URLFetchResult.mock_for_content("page2", 200, "{"))
+    elif failure == "missing_metadata":
+        last_page = InstantFuture(URLFetchResult.mock_for_content("page2", 200, "{}"))
     elif failure == "repeated_team":
         last_page = _rankings_page(2, [177], 2, 2)
+    elif failure == "duplicate_within_page":
+        last_page = _rankings_page(2, [195, 195], 2, 2)
+    elif failure == "changed_page_count":
+        first_page = _rankings_page(1, [177], 2, 3)
+        last_page = _rankings_page(2, [195], 2, 2)
+    elif failure == "wrong_row_count":
+        last_page = _rankings_page(2, [195], 2, 2, count_on_page=2)
     elif failure == "wrong_page":
         last_page = _rankings_page(3, [195], 2, 3)
     else:
@@ -116,9 +144,6 @@ def test_incomplete_fetch_does_not_return_partial_rankings(failure: str) -> None
     with patch.object(
         FRCAPI,
         "district_rankings",
-        side_effect=[
-            _rankings_page(1, [177], 2, 2),
-            last_page,
-        ],
+        side_effect=[first_page, last_page],
     ):
         assert DatafeedFMSAPI().get_district_rankings("2020ne").get_result() is None

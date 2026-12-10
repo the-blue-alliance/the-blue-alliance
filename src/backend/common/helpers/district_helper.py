@@ -404,22 +404,36 @@ class DistrictHelper:
                 cls._team_agrees_with_first(totals, api_team_data.get(team_key))
                 for team_key, totals in group
             ):
-                group.sort(key=lambda item: api_team_data[item[0]]["rank"])
+                ranks = [api_team_data[key]["rank"] for key, _ in group]
+                if all(type(rank) is int and rank > 0 for rank in ranks) and len(
+                    set(ranks)
+                ) == len(group):
+                    group.sort(key=lambda item: api_team_data[item[0]]["rank"])
             ordered.update(group)
         return ordered
 
-    @staticmethod
+    @classmethod
     def _team_agrees_with_first(
+        cls,
         totals: DistrictRankingTeamTotal,
         api: Optional[ApiDistrictRankingTeamData],
     ) -> bool:
-        if api is None:
+        if (
+            api is None
+            or totals["point_total"] != api["total_points"]
+            or totals["rookie_bonus"] != api["team_age_points"]
+        ):
             return False
-        if totals["point_total"] != api["total_points"]:
-            return False
-        if totals["rookie_bonus"] != api["team_age_points"]:
-            return False
-        remaining: Dict[str, float] = {}
+        first = cls._first_event_points(api)
+        return first is not None and first == cls._tba_event_points(
+            totals["event_points"], api["district_cmp_code"]
+        )
+
+    @staticmethod
+    def _first_event_points(
+        api: ApiDistrictRankingTeamData,
+    ) -> Optional[Dict[str, float]]:
+        by_code: Dict[str, float] = {}
         for raw_code, points in (
             (api["event1_code"], api["event1_points"]),
             (api["event2_code"], api["event2_points"]),
@@ -428,17 +442,44 @@ class DistrictHelper:
             code = (raw_code or "").upper()
             if not code and points in (None, 0):
                 continue  # FIRST uses both null and zero for unused event slots.
-            if not code or points is None or code in remaining:
-                return False
-            remaining[code] = points
+            if not code or points is None or code in by_code:
+                return None
+            by_code[code] = points
+        return by_code
 
-        for event, team_event_points in totals["event_points"]:
+    @staticmethod
+    def _tba_event_points(
+        event_points: List[Tuple[Event, TeamAtEventDistrictPoints]],
+        first_cmp_code: Optional[str],
+    ) -> Optional[Dict[str, int]]:
+        by_code = {e.first_api_code.upper(): p["total"] for e, p in event_points}
+        if len(by_code) != len(event_points):
+            return None
+        championships = {
+            e.first_api_code.upper(): e
+            for e, _ in event_points
+            if e.event_type_enum
+            in (EventType.DISTRICT_CMP, EventType.DISTRICT_CMP_DIVISION)
+        }
+        if not first_cmp_code:
+            return None if championships else by_code
+        code = first_cmp_code.upper()
+        reported = championships.get(code)
+        if reported is None:
+            return None
+
+        # FIRST can book a division and its parent final in the division's single slot.
+        for other_code, other in championships.items():
+            if other_code == code:
+                continue
             if (
-                remaining.pop(event.first_api_code.upper(), None)
-                != team_event_points["total"]
+                reported.event_type_enum != EventType.DISTRICT_CMP_DIVISION
+                or other.event_type_enum != EventType.DISTRICT_CMP
+                or reported.parent_event != other.key
             ):
-                return False
-        return not remaining
+                return None
+            by_code[code] += by_code.pop(other_code)
+        return by_code
 
     @classmethod
     def _get_rookie_bonus(cls, year: Year, team_rookie_year: Year) -> int:

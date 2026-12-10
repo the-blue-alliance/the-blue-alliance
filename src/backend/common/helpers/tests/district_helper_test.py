@@ -420,7 +420,20 @@ def test_alliance_selections_to_points_error_is_logged(ndb_context) -> None:
 def _mock_event(first_api_code: str) -> Event:
     event = mock.MagicMock(spec=Event)
     event.first_api_code = first_api_code
+    event.event_type_enum = EventType.DISTRICT
     return event
+
+
+def _points(
+    qual: int, elim: int, alliance: int, award: int
+) -> TeamAtEventDistrictPoints:
+    return TeamAtEventDistrictPoints(
+        qual_points=qual,
+        elim_points=elim,
+        alliance_points=alliance,
+        award_points=award,
+        total=qual + elim + alliance + award,
+    )
 
 
 def _team_total(
@@ -477,13 +490,7 @@ def _tied_team_totals() -> dict[str, DistrictRankingTeamTotal]:
             event_points=[
                 (
                     _mock_event(code),
-                    TeamAtEventDistrictPoints(
-                        qual_points=10,
-                        elim_points=5,
-                        alliance_points=5,
-                        award_points=5,
-                        total=25,
-                    ),
+                    _points(qual=10, elim=5, alliance=5, award=5),
                 )
                 for code in ("ABC", "DEF")
             ],
@@ -500,6 +507,105 @@ def test_break_ties_full_agreement_uses_first_rank() -> None:
     }
     result = DistrictHelper._break_ties_with_first_rank(team_totals, api_team_data)
     assert list(result.keys()) == ["frcB", "frcA"]
+
+
+def test_2019_michigan_finalist_agrees_with_first(
+    test_data_importer, ndb_context
+) -> None:
+    events = []
+    for key in ("2019micmp", "2019micmp3"):
+        test_data_importer.import_event(__file__, f"data/{key}.json")
+        test_data_importer.import_event_district_points(
+            __file__, f"data/{key}_district_points.json", key
+        )
+        events.append(none_throws(Event.get_by_id(key)))
+    totals = DistrictHelper.calculate_rankings(
+        events, [Team(team_number=4362, rookie_year=2012)], 2019, None
+    )["frc4362"]
+    # Complete the fixture's championship results with 4362's two district events.
+    for code, points in (
+        ("mimil", _points(qual=15, elim=0, alliance=12, award=5)),
+        ("mijac", _points(qual=19, elim=30, alliance=15, award=5)),
+    ):
+        totals["event_points"].append((_mock_event(code), points))
+        totals["point_total"] += points["total"]
+    first = _api_data(
+        rank=3,
+        total_points=368,
+        event1_code="MIMIL",
+        event1_points=32,
+        event2_code="MIJAC",
+        event2_points=69,
+        district_cmp_code="MICMP3",
+        district_cmp_points=267,
+    )
+    assert DistrictHelper._team_agrees_with_first(totals, first)
+    assert [p["total"] for _, p in totals["event_points"]] == [60, 207, 32, 69]
+
+
+@pytest.mark.parametrize(
+    "final_code, division_type, first_code, first_points, agrees",
+    [
+        ("micmp", EventType.DISTRICT_CMP_DIVISION, "MICMP1", 159, True),
+        # 2019 frc1718: FIRST booked the final's 30 as an adjustment, not DCMP points.
+        ("micmp", EventType.DISTRICT_CMP_DIVISION, "MICMP1", 129, False),
+        ("micmp", EventType.DISTRICT_CMP_DIVISION, "MICMP2", 159, False),
+        ("other", EventType.DISTRICT_CMP_DIVISION, "MICMP1", 159, False),
+        ("micmp", EventType.DISTRICT_CMP, "MICMP1", 159, False),
+    ],
+)
+def test_only_combine_a_division_and_its_own_final(
+    final_code: str,
+    division_type: EventType,
+    first_code: str,
+    first_points: int,
+    agrees: bool,
+    ndb_context,
+) -> None:
+    division = Event(
+        id="2019micmp1",
+        event_short="micmp1",
+        year=2019,
+        event_type_enum=division_type,
+        parent_event=ndb.Key(Event, "2019micmp"),
+    )
+    final = Event(
+        id=f"2019{final_code}",
+        event_short=final_code,
+        year=2019,
+        event_type_enum=EventType.DISTRICT_CMP,
+    )
+    totals = _team_total(
+        point_total=302,
+        rookie_bonus=0,
+        event_points=[
+            (_mock_event("migib"), _points(qual=19, elim=30, alliance=16, award=5)),
+            (_mock_event("mitry"), _points(qual=18, elim=30, alliance=15, award=10)),
+            (division, _points(qual=57, elim=30, alliance=42, award=0)),
+            (final, _points(qual=0, elim=0, alliance=0, award=30)),
+        ],
+    )
+    api = _api_data(
+        rank=9,
+        total_points=302,
+        event1_code="MIGIB",
+        event1_points=70,
+        event2_code="MITRY",
+        event2_points=73,
+        district_cmp_code=first_code,
+        district_cmp_points=first_points,
+    )
+    assert DistrictHelper._team_agrees_with_first(totals, api) is agrees
+
+
+@pytest.mark.parametrize("ranks", [(2, 1, 1), (2, 0, 1)])
+def test_ambiguous_first_order_leaves_whole_group_alone(
+    ranks: tuple[int, int, int],
+) -> None:
+    teams = _tied_team_totals()
+    teams["frcC"] = teams["frcB"]
+    api = {key: _api_data(rank=rank) for key, rank in zip(teams, ranks, strict=True)}
+    assert list(DistrictHelper._break_ties_with_first_rank(teams, api)) == list(teams)
 
 
 def test_nonmember_at_event_does_not_veto_district_members_tie(ndb_context) -> None:
@@ -557,6 +663,31 @@ def test_break_ties_event_code_mismatch_leaves_order() -> None:
     }
     result = DistrictHelper._break_ties_with_first_rank(team_totals, api_team_data)
     assert list(result.keys()) == ["frcA", "frcB"]
+
+
+def test_district_event_cannot_fill_first_championship_slot() -> None:
+    totals = _tied_team_totals()["frcA"]
+    first = _api_data(
+        rank=1,
+        event2_code=None,
+        event2_points=0,
+        district_cmp_code="DEF",
+        district_cmp_points=25,
+    )
+    assert not DistrictHelper._team_agrees_with_first(totals, first)
+
+
+def test_named_zero_point_championship_must_match_exactly_once() -> None:
+    totals = _tied_team_totals()["frcA"]
+    championship = _mock_event("dcmp")
+    championship.event_type_enum = EventType.DISTRICT_CMP
+    entry = (championship, _points(qual=0, elim=0, alliance=0, award=0))
+    totals["event_points"].append(entry)
+    first = _api_data(rank=1, district_cmp_code="DCMP", district_cmp_points=0)
+    assert DistrictHelper._team_agrees_with_first(totals, first)
+    assert not DistrictHelper._team_agrees_with_first(totals, _api_data(rank=1))
+    totals["event_points"].append(entry)
+    assert not DistrictHelper._team_agrees_with_first(totals, first)
 
 
 def test_break_ties_team_age_points_disagree_leaves_order() -> None:
