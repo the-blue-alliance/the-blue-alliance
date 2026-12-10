@@ -704,6 +704,55 @@ def test_named_zero_point_championship_must_match_exactly_once() -> None:
     assert not DistrictHelper._team_agrees_with_first(totals, api_ranking)
 
 
+@pytest.mark.parametrize(
+    "event1_code, district_cmp_code",
+    [
+        ("SCCHA", None),  # 2026 FSC frc11311: listed at SCCHA, never played
+        (None, "ISCMP"),  # 2026 ISR frc6104: listed at ISCMP, never played
+    ],
+)
+def test_unplayed_zero_point_event_matches_missing_tba_row(
+    event1_code: str | None, district_cmp_code: str | None
+) -> None:
+    teams = {
+        team: _team_total(point_total=0, rookie_bonus=0, event_points=[])
+        for team in ("frcA", "frcB")
+    }
+
+    def scoreless(
+        rank: int, event1_code: str | None = None, district_cmp_code: str | None = None
+    ) -> ApiDistrictRankingTeamData:
+        return _api_ranking(
+            rank=rank,
+            total_points=0,
+            event1_code=event1_code,
+            event1_points=0,
+            event2_code=None,
+            event2_points=0,
+            district_cmp_code=district_cmp_code,
+            district_cmp_points=0,
+        )
+
+    api_district_rankings = {
+        "frcA": scoreless(2, event1_code, district_cmp_code),
+        "frcB": scoreless(1),
+    }
+    assert list(
+        DistrictHelper._break_ties_with_first_rank(teams, api_district_rankings)
+    ) == ["frcB", "frcA"]
+
+
+def test_unplayed_championship_cannot_hide_a_different_tba_championship() -> None:
+    totals = _tied_team_totals()["frcA"]
+    championship = _mock_event("dcmp")
+    championship.event_type_enum = EventType.DISTRICT_CMP
+    totals["event_points"].append(
+        (championship, _points(qual=0, elim=0, alliance=0, award=0))
+    )
+    api_ranking = _api_ranking(rank=1, district_cmp_code="OTHER", district_cmp_points=0)
+    assert not DistrictHelper._team_agrees_with_first(totals, api_ranking)
+
+
 def test_break_ties_team_age_points_disagree_leaves_order() -> None:
     team_totals = _tied_team_totals()
     api_district_rankings = {
@@ -727,7 +776,7 @@ def test_break_ties_missing_api_data_leaves_order() -> None:
 
 @pytest.mark.parametrize(
     "code, points",
-    [("DCMP", 0), (None, 5), ("ABC", 25), ("DCMP", None)],
+    [(None, 5), ("ABC", 25), ("DCMP", None)],
 )
 def test_break_ties_requires_exact_events_for_every_team(
     code: str | None, points: int | None

@@ -435,10 +435,27 @@ class DistrictHelper:
         if first_points is None:
             return False
 
-        tba_points = cls._tba_event_points(
-            totals["event_points"], api_ranking["district_cmp_code"]
-        )
-        return tba_points == first_points
+        # FIRST reporting 0 points at an event where TBA has no points row for the
+        # team counts as agreement: both sides credit it nothing there. The reverse,
+        # a TBA row at an event FIRST doesn't list, is still a disagreement.
+        tba_codes = {
+            event.first_api_code.upper() for event, _ in totals["event_points"]
+        }
+        zero_without_tba_row = {
+            code
+            for code, points in first_points.items()
+            if points == 0 and code not in tba_codes
+        }
+        first_cmp_code = api_ranking["district_cmp_code"]
+        if first_cmp_code and first_cmp_code.upper() in zero_without_tba_row:
+            first_cmp_code = None
+
+        tba_points = cls._tba_event_points(totals["event_points"], first_cmp_code)
+        return tba_points == {
+            code: points
+            for code, points in first_points.items()
+            if code not in zero_without_tba_row
+        }
 
     @staticmethod
     def _first_event_points(
