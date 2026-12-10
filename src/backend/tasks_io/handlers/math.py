@@ -280,11 +280,13 @@ def district_rankings_calc(district_key: DistrictKey) -> Response:
     for event in events:
         event.prep_details()
     events = EventHelper.sorted_events(events)
+
     team_totals = DistrictHelper.calculate_rankings(
         events,
         teams_future,
         district.year,
         adjustments=district.adjustments,
+        api_district_rankings=district.first_rankings,
     )
 
     rankings: List[DistrictRanking] = []
@@ -315,9 +317,15 @@ def district_rankings_calc(district_key: DistrictKey) -> Response:
     if rankings:
         district.rankings = rankings
         cutoffs = DistrictAdvancementHelper.calculate_for_district(district, events)
-        if cutoffs:
-            district.advancement_cutoffs = cutoffs
-        DistrictManipulator.createOrUpdate(district)
+        DistrictManipulator.createOrUpdate(
+            District(
+                key=district.key,
+                year=district.year,
+                abbreviation=district.abbreviation,
+                rankings=rankings,
+                advancement_cutoffs=cutoffs,
+            )
+        )
 
     if (
         "X-Appengine-Taskname" not in request.headers

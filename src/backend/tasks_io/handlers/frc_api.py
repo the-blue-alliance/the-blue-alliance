@@ -51,9 +51,6 @@ from backend.common.models.team import Team
 from backend.common.sitevars.apistatus import ApiStatus
 from backend.common.suggestions.suggestion_creator import SuggestionCreator
 from backend.tasks_io.datafeeds.datafeed_fms_api import DatafeedFMSAPI
-from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_district_rankings_parser import (
-    TParsedDistrictAdvancement,
-)
 from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_regional_rankings_parser import (
     TParsedRegionalAdvancement,
 )
@@ -996,11 +993,18 @@ def district_rankings(district_key: DistrictKey) -> Response:
         return make_response(f"No District for key: {Markup.escape(district_key)}", 404)
 
     df = DatafeedFMSAPI()
-    data: TParsedDistrictAdvancement = df.get_district_rankings(
-        district_key
-    ).get_result()
-    district.advancement = data.advancement
-    district = DistrictManipulator.createOrUpdate(district, update_manual_attrs=False)
+    data = df.get_district_rankings(district_key).get_result()
+    if data is None:
+        return make_response("No complete FIRST district rankings", 502)
+    district = DistrictManipulator.createOrUpdate(
+        District(
+            key=district.key,
+            year=district.year,
+            abbreviation=district.abbreviation,
+            advancement=data.advancement,
+        ),
+        update_manual_attrs=False,
+    )
 
     if (
         "X-Appengine-Taskname" not in request.headers
@@ -1026,21 +1030,31 @@ def district_adjustments(district_key: DistrictKey) -> Response:
         return make_response(f"No District for key: {Markup.escape(district_key)}", 404)
 
     df = DatafeedFMSAPI()
-    data: TParsedDistrictAdvancement = df.get_district_rankings(
-        district_key
-    ).get_result()
-    district.adjustments = data.adjustments
-    district = DistrictManipulator.createOrUpdate(district, update_manual_attrs=False)
+    data = df.get_district_rankings(district_key).get_result()
+    if data is not None:
+        district = DistrictManipulator.createOrUpdate(
+            District(
+                key=district.key,
+                year=district.year,
+                abbreviation=district.abbreviation,
+                adjustments=data.adjustments,
+                first_rankings=data.api_district_rankings,
+            ),
+            update_manual_attrs=False,
+        )
 
     if (
         "X-Appengine-Taskname" not in request.headers
     ):  # Only write out if not in taskqueue
+        if data is None:
+            return make_response("No complete FIRST district rankings", 502)
         return make_response(
             render_template(
                 "datafeeds/fms_district_adjustments_get.html", district=district
             )
         )
 
+    # Even if the refresh failed, recalculate local points with the last complete data.
     taskqueue.add(
         url=url_for("math.district_rankings_calc", district_key=district_key),
         method="GET",

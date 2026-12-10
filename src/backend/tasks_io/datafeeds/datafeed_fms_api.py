@@ -36,7 +36,10 @@ from backend.common.memcache_models.event_sync_status_memcache import (
 from backend.common.models.alliance import EventAlliance
 from backend.common.models.award import Award
 from backend.common.models.district import District
-from backend.common.models.district_advancement import DistrictAdvancement
+from backend.common.models.district_advancement import (
+    ApiDistrictRankingTeamData,
+    DistrictAdvancement,
+)
 from backend.common.models.district_team import DistrictTeam
 from backend.common.models.event import Event
 from backend.common.models.event_ranking import EventRanking
@@ -59,7 +62,7 @@ from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_district_list_parser imp
 )
 from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_district_rankings_parser import (
     FMSAPIDistrictRankingsParser,
-    TParsedDistrictAdvancement,
+    TParsedDistrictRankings,
 )
 from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_event_alliances_parser import (
     FMSAPIEventAlliancesParser,
@@ -474,11 +477,14 @@ class DatafeedFMSAPI:
     @typed_tasklet
     def get_district_rankings(
         self, district_key: DistrictKey
-    ) -> Generator[Any, Any, TParsedDistrictAdvancement]:
+    ) -> Generator[Any, Any, Optional[TParsedDistrictRankings]]:
         year = int(district_key[:4])
         district_short = district_key[4:]
         advancement: DistrictAdvancement = {}
         adjustments: Dict[TeamKey, int] = {}
+        api_district_rankings: Dict[TeamKey, ApiDistrictRankingTeamData] = {}
+        expected_teams: Optional[int] = None
+        expected_pages: Optional[int] = None
 
         more_pages = True
         page = 1
@@ -488,18 +494,67 @@ class DatafeedFMSAPI:
             api_result: TypedURLFetchResult[DistrictRankingListModelV2] = (
                 yield self.api.district_rankings(year, district_short, page)
             )
-            result = self._parse(api_result, parser)
-            if not result:
-                break
+            if api_result.content_was_truncated:
+                logging.warning(
+                    "Truncated district rankings for %s page %d", district_key, page
+                )
+                return None
+            try:
+                result = self._parse(api_result, parser)
+            except KeyError, TypeError, ValueError:
+                logging.exception(
+                    "Invalid district rankings response for %s page %d",
+                    district_key,
+                    page,
+                )
+                return None
+            if result is None:
+                logging.warning(
+                    "No district rankings for %s page %d", district_key, page
+                )
+                return None
 
-            advancement_page, more_pages = result
-            advancement.update(advancement_page.advancement)
-            adjustments.update(advancement_page.adjustments)
+            rankings_page, more_pages = result
+            if expected_teams is None:
+                expected_teams = rankings_page.total_teams
+                expected_pages = rankings_page.total_pages
+            # FIRST returns page 0 of 0 for an empty district.
+            empty_page = (
+                page,
+                rankings_page.page_number,
+                expected_teams,
+                more_pages,
+            ) == (1, 0, 0, False)
+            if (
+                (rankings_page.page_number != page and not empty_page)
+                or rankings_page.total_teams != expected_teams
+                or rankings_page.total_pages != expected_pages
+                or not api_district_rankings.keys().isdisjoint(
+                    rankings_page.api_district_rankings
+                )
+                or (more_pages and not rankings_page.api_district_rankings)
+            ):
+                logging.warning(
+                    "Inconsistent district rankings for %s page %d", district_key, page
+                )
+                return None
+            advancement.update(rankings_page.advancement)
+            adjustments.update(rankings_page.adjustments)
+            api_district_rankings.update(rankings_page.api_district_rankings)
             page = page + 1
 
-        return TParsedDistrictAdvancement(
+        if len(api_district_rankings) != expected_teams:
+            logging.warning(
+                "Incomplete district rankings for %s: got %d of %s teams",
+                district_key,
+                len(api_district_rankings),
+                expected_teams,
+            )
+            return None
+        return TParsedDistrictRankings(
             advancement=advancement,
             adjustments=adjustments,
+            api_district_rankings=api_district_rankings,
         )
 
     @typed_tasklet
