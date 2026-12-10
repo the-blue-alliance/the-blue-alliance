@@ -58,7 +58,7 @@ typecheck = [
     "types-jsonschema==4.26.0.20261006",
     "types-openpyxl==3.1.5.20261122",
     "types-python-dateutil==2.9.0.20261122",
-    "types-pytz==2026.6.0.20261122",
+    "types-pytz==2026.6.0.20261202",
     "types-pyyaml==6.0.12.20261122",
 ]
 webpack = [
