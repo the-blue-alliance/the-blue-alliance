@@ -7,7 +7,7 @@ from backend.common.models.district import District
 from backend.common.models.district_team import DistrictTeam
 from backend.common.models.event import Event
 from backend.common.models.event_team import EventTeam
-from backend.common.models.keys import DistrictKey, EventKey, TeamKey, TeamNumber, Year
+from backend.common.models.keys import DistrictKey, EventKey, TeamKey, Year
 from backend.common.models.regional_pool_team import RegionalPoolTeam
 from backend.common.models.team import Team
 from backend.common.queries.database_query import CachedDatabaseQuery
@@ -20,11 +20,6 @@ from backend.common.tasklets import typed_tasklet
 
 def get_team_page_num(team_key: str) -> int:
     return int(int(team_key[3:]) / TeamListQuery.PAGE_SIZE)
-
-
-def get_highest_team_number() -> TeamNumber | None:
-    team = Team.query().order(-Team.team_number).get(projection=[Team.team_number])
-    return team.team_number if team else None
 
 
 class TeamQuery(CachedDatabaseQuery[Optional[Team], Optional[TeamDict]]):

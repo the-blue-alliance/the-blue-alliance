@@ -2,23 +2,21 @@ import csv
 import itertools
 import secrets
 import string
-from collections.abc import Iterator
+from collections.abc import Iterable, Iterator
 from datetime import datetime
 from io import StringIO, TextIOWrapper
-from typing import List, Optional, TextIO
+from typing import Optional
 
 from flask import abort, redirect, request, Response, url_for
+from google.appengine.ext import ndb
 from pyre_extensions import none_throws
 from werkzeug.wrappers import Response as WerkzeugResponse
 
 from backend.common.helpers.deferred import defer_safe
-from backend.common.manipulators.team_admin_access_manipulator import (
-    put_team_admin_codes,
-)
 from backend.common.models.account import Account
 from backend.common.models.keys import TeamNumber, Year
+from backend.common.models.team import Team
 from backend.common.models.team_admin_access import TeamAdminAccess
-from backend.common.queries.team_query import get_highest_team_number
 from backend.web.profiled_render import render_template
 
 CSV_HEADER = ("team_number", "code")
@@ -79,44 +77,38 @@ def team_media_mod_add():
 
 
 def team_media_mod_generate() -> str:
+    team = Team.query().order(-Team.team_number).get(projection=[Team.team_number])
     return render_template(
         "admin/team_media_mod_generate.html",
         {
             "year": request.args.get("year", datetime.now().year, type=int),
-            "highest_team_number": get_highest_team_number(),
+            "highest_team_number": team.team_number if team else None,
         },
     )
 
 
-def _form_year() -> Year:
+def team_media_mod_generate_post() -> Response:
     year = request.form.get("year", type=int)
     if year is None or not datetime.min.year <= year <= datetime.max.year:
         abort(400, description="Enter a valid year.")
-    return year
-
-
-def _generate_mod_code_csv(max_team_number: TeamNumber) -> Iterator[str]:
-    output = StringIO(newline="")
-    writer = csv.writer(output)
-    writer.writerow(CSV_HEADER)
-    for team_numbers in itertools.batched(
-        range(1, max_team_number + 1), CSV_BATCH_SIZE
-    ):
-        for team_number in team_numbers:
-            code = "".join(secrets.choice(CODE_ALPHABET) for _ in range(15))
-            writer.writerow((team_number, code))
-        yield output.getvalue()
-        output.seek(0)
-        output.truncate()
-
-
-def team_media_mod_generate_post() -> Response:
-    year = _form_year()
     max_team_number = request.form.get("max_team_number", type=int)
     if max_team_number is None or not 1 <= max_team_number <= MAX_TEAM_NUMBER:
         abort(400, description="Enter a valid positive maximum team number.")
+
+    def csv_chunks(last_team: TeamNumber) -> Iterator[str]:
+        with StringIO(newline="") as output:
+            writer = csv.writer(output)
+            writer.writerow(CSV_HEADER)
+            for teams in itertools.batched(range(1, last_team + 1), CSV_BATCH_SIZE):
+                for team_number in teams:
+                    code = "".join(secrets.choice(CODE_ALPHABET) for _ in range(15))
+                    writer.writerow((team_number, code))
+                yield output.getvalue()
+                output.seek(0)
+                output.truncate()
+
     return Response(
-        _generate_mod_code_csv(max_team_number),
+        csv_chunks(max_team_number),
         mimetype="text/csv",
         headers={
             "Content-Disposition": f'attachment; filename="team-mod-codes-{year}.csv"',
@@ -125,40 +117,32 @@ def team_media_mod_generate_post() -> Response:
     )
 
 
-# Deferred tasks queued before bulk imports may still reference these functions.
-def team_media_add_single(year: Year, csv_row: List[str]) -> None:
+# Tasks queued by the previous importer may still call this directly.
+def team_media_add_single(year: Year, csv_row: list[str]) -> None:
     team_media_add_group(year, [csv_row])
 
 
-def team_media_add_group(year: Year, csv_rows: List[List[str]]) -> None:
-    put_team_admin_codes(year, {int(row[0]): row[1] for row in csv_rows}.items())
-
-
-def _read_mod_code_csv(csv_file: TextIO) -> Iterator[tuple[TeamNumber, str]]:
-    reader = csv.reader(csv_file, strict=True)
-    rows = (row for row in reader if row and any(value.strip() for value in row))
-    for index, row in enumerate(rows):
-        if index == 0 and tuple(value.strip().lower() for value in row) in (
-            CSV_HEADER,
-            ("team_number", "auth_code"),
-        ):
-            continue
-        if len(row) != 2:
-            raise ValueError(f"CSV line {reader.line_num} must have two columns.")
-        team, code = row
-        try:
-            team_number = int(team)
-        except ValueError:
-            team_number = 0
-        if not 1 <= team_number <= MAX_TEAM_NUMBER:
-            raise ValueError(f"CSV line {reader.line_num} has an invalid team number.")
-        if not code.strip() or len(code.encode("utf-8")) > 1500:
-            raise ValueError(f"CSV line {reader.line_num} has an invalid code.")
-        yield team_number, code
+def team_media_add_group(year: Year, csv_rows: Iterable[list[str]]) -> None:
+    expiration = datetime(year, 7, 1)
+    codes = {int(row[0]): row[1] for row in csv_rows}
+    ndb.put_multi(
+        [
+            TeamAdminAccess(
+                id=TeamAdminAccess.render_key_name(team_number, year),
+                team_number=team_number,
+                year=year,
+                access_code=code,
+                expiration=expiration,
+            )
+            for team_number, code in codes.items()
+        ]
+    )
 
 
 def team_media_mod_add_post() -> WerkzeugResponse:
-    year = _form_year()
+    year = request.form.get("year", type=int)
+    if year is None or not datetime.min.year <= year <= datetime.max.year:
+        abort(400, description="Enter a valid year.")
     upload = request.files.get("auth_codes_file")
     pasted_csv = request.form.get("auth_codes_csv", "").strip("\ufeff")
     if upload and pasted_csv.strip():
@@ -170,26 +154,50 @@ def team_media_mod_add_post() -> WerkzeugResponse:
     )
 
     with csv_file:
-        # Validate the whole file before queueing any writes. Re-read it in batches
-        # so only the team numbers and one batch of codes are held in memory.
+        # Validate before enqueueing writes, then re-read one batch at a time.
+        reader = csv.reader(csv_file, strict=True)
+        rows = (row for row in reader if any(value.strip() for value in row))
+        has_header = False
         seen_teams: set[TeamNumber] = set()
         try:
-            for team_number, _ in _read_mod_code_csv(csv_file):
+            for index, row in enumerate(rows):
+                if index == 0 and tuple(value.strip().lower() for value in row) in (
+                    CSV_HEADER,
+                    ("team_number", "auth_code"),
+                ):
+                    has_header = True
+                    continue
+                line = f"CSV line {reader.line_num}"
+                if len(row) != 2:
+                    abort(400, description=f"{line} must have two columns.")
+                team, code = row
+                try:
+                    team_number = int(team)
+                except ValueError:
+                    team_number = 0
+                if not 1 <= team_number <= MAX_TEAM_NUMBER:
+                    abort(400, description=f"{line} has an invalid team number.")
+                if not code.strip() or len(code.encode("utf-8")) > 1500:
+                    abort(400, description=f"{line} has an invalid code.")
                 if team_number in seen_teams:
-                    raise ValueError(f"Team {team_number} appears more than once.")
+                    abort(
+                        400, description=f"Team {team_number} appears more than once."
+                    )
                 seen_teams.add(team_number)
         except UnicodeError:
             abort(400, description="The CSV file must use UTF-8 encoding.")
         except csv.Error:
             abort(400, description="The CSV file could not be parsed.")
-        except ValueError as error:
-            abort(400, description=str(error))
         if not seen_teams:
             abort(400, description="Provide at least one team and code to import.")
 
         csv_file.seek(0)
-        for batch in itertools.batched(_read_mod_code_csv(csv_file), CSV_BATCH_SIZE):
-            defer_safe(put_team_admin_codes, year, batch, _queue="admin")
+        reader = csv.reader(csv_file, strict=True)
+        rows = (row for row in reader if any(value.strip() for value in row))
+        if has_header:
+            next(rows)
+        for batch in itertools.batched(rows, CSV_BATCH_SIZE):
+            defer_safe(team_media_add_group, year, batch, _queue="admin")
 
     return redirect(url_for("admin.team_media_mod_list", year=year))
 
