@@ -6,6 +6,11 @@
 
 <h1>{{ year }} Keys</h1>
 
+<p>
+    <a class="btn btn-default" href="{{ url_for('admin.team_media_mod_generate', year=year) }}">Generate Mod Keys</a>
+    <a class="btn btn-default" href="{{ url_for('admin.team_media_mod_add', year=year) }}">Import Mod Keys</a>
+</p>
+
 <form class="form-inline">
     <legend>Jump to Team</legend>
     <div class="input-group">
@@ -33,6 +38,7 @@ $("#go_button").click(function() {
     {% endfor %}
 </ul>
 
+<div class="table-responsive">
 <table class="table table-striped table-hover">
     <thead>
         <th>#</th>
@@ -50,5 +56,6 @@ $("#go_button").click(function() {
     </tr>
     {% endfor %}
 </table>
+</div>
 
 {% endblock %}

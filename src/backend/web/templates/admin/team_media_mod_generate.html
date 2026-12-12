@@ -1,0 +1,28 @@
+{% extends "admin/base.html" %}
+
+{% block title %}Generate Mod Keys{% endblock %}
+
+{% block content %}
+<h1>Generate Mod Keys</h1>
+
+<form action="{{ url_for('admin.team_media_mod_generate_post') }}" method="post">
+    <div class="form-group">
+        <label for="year">Year</label>
+        <input class="form-control" id="year" name="year" type="number" min="1" max="9999" value="{{ year }}" required>
+    </div>
+    <div class="form-group">
+        <label for="max_team_number">Maximum team number</label>
+        <input class="form-control" id="max_team_number" name="max_team_number" type="number" min="1" value="{{ highest_team_number if highest_team_number is not none else '' }}" aria-describedby="highest_team_number" required>
+        <p class="help-block" id="highest_team_number">
+            {% if highest_team_number is none %}
+            No teams are registered in the database.
+            {% else %}
+            Current highest team number is {{ highest_team_number }}.
+            {% endif %}
+        </p>
+    </div>
+
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+    <button type="submit" class="btn btn-primary">Download CSV</button>
+</form>
+{% endblock %}

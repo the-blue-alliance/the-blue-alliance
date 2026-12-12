@@ -119,6 +119,8 @@ from backend.web.handlers.admin.team_media_mod import (
     team_media_mod_add_post,
     team_media_mod_edit,
     team_media_mod_edit_post,
+    team_media_mod_generate,
+    team_media_mod_generate_post,
     team_media_mod_list,
 )
 from backend.web.handlers.admin.users import (
@@ -477,6 +479,10 @@ admin_routes.add_url_rule(
 admin_routes.add_url_rule("/media/modcodes/add", view_func=team_media_mod_add)
 admin_routes.add_url_rule(
     "/media/modcodes/add", view_func=team_media_mod_add_post, methods=["POST"]
+)
+admin_routes.add_url_rule("/media/modcodes/generate", view_func=team_media_mod_generate)
+admin_routes.add_url_rule(
+    "/media/modcodes/generate", view_func=team_media_mod_generate_post, methods=["POST"]
 )
 admin_routes.add_url_rule(
     "/media/modcodes/edit/<int:team_number>/<int:year>",
