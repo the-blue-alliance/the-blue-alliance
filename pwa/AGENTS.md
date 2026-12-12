@@ -168,7 +168,9 @@ Type-aware rules are enabled via `oxlint-tsgolint`.
 
 - **Vitest**: every request goes through MSW, and a request without a handler fails the test. Use `mockTbaApi(sdkFn, options, body)` or `mockTbaApiWith(sdkFn, options, resolver)` from `~/test/msw`, and `renderWithClient` / `renderHookWithClient` from `~/test/render`. Do not `vi.mock` the generated API modules.
 - **Playwright**: import `test` and `expect` from `./fixtures` and call `mockTba(sdkFn, options, body)` before `page.goto`. It mocks the request for both the SSR render and the browser. Requests you don't mock go to production.
-  - `/sponsors` and `/search_index` are mocked as empty for every test. Call `mockTba` again to override them; the last mock for a request wins.
+  - Every test gets `/status` from `tests/mocks/data/status.json`, which sets the current season (2027), and empty `/sponsors` and `/search_index`. Call `mockTba` again to override them; the last mock for a request wins.
+  - Make HTTP requests with `page.request`, not the `request` fixture, so the server applies the test's mocks.
+  - Pages listed in `staticRoutes` in `vite.config.ts` are prerendered at build time, so only their browser requests can be mocked.
   - Add `test.use({ tbaStrict: true })` to a spec once it mocks everything. Any request that reaches production then fails the test and is listed, from both the SSR render and the browser.
   - Run a spec with `TBA_RECORD=1` to save every request it didn't mock as an unmodified production response under `tests/mocks/data/`. Existing files are left alone. Then load them with `mockTba` as shown below.
   - To hold a request back, use `delayRequests` or `hangRequests` from `./helpers`. A delayed request still gets its mocked response.
