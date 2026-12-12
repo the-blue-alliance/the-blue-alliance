@@ -1,0 +1,43 @@
+{
+  "key": "2019cmptx",
+  "name": "Einstein Field (Houston)",
+  "short_name": "Einstein (Houston)",
+  "event_code": "cmptx",
+  "event_type": 4,
+  "event_type_string": "Championship Finals",
+  "parent_event_key": null,
+  "playoff_type": 4,
+  "playoff_type_string": "Round Robin (6 Alliances)",
+  "district": null,
+  "division_keys": [
+    "2019carv",
+    "2019gal",
+    "2019hop",
+    "2019new",
+    "2019roe",
+    "2019tur"
+  ],
+  "first_event_id": null,
+  "first_event_code": "cmptx",
+  "year": 2019,
+  "timezone": "America/Chicago",
+  "week": null,
+  "website": "https://www.firstchampionship.org/",
+  "remap_teams": null,
+  "city": "Houston",
+  "state_prov": "TX",
+  "country": "USA",
+  "postal_code": "77010",
+  "lat": null,
+  "lng": null,
+  "location_name": "George R. Brown Convention Center",
+  "address": "1001 Avenida De Las Americas, Houston, TX 77010, USA",
+  "gmaps_place_id": null,
+  "gmaps_url": null,
+  "start_date": "2019-04-20",
+  "end_date": "2019-04-20",
+  "webcasts": [
+    { "type": "twitch", "channel": "firstinspires" },
+    { "type": "twitch", "channel": "firstinspires1" }
+  ]
+}

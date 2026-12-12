@@ -1,0 +1,9 @@
+{
+  "rankings": [],
+  "sort_order_info": [
+    { "name": "Qual Score", "precision": 0 },
+    { "name": "Seeding Score", "precision": 2 },
+    { "name": "Match Points", "precision": 0 }
+  ],
+  "extra_stats_info": []
+}

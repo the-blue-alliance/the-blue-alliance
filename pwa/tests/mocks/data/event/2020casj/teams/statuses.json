@@ -1,0 +1,572 @@
+{
+  "frc1280": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1280 is waiting for the event to begin."
+  },
+  "frc1351": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1351 is waiting for the event to begin."
+  },
+  "frc1458": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1458 is waiting for the event to begin."
+  },
+  "frc1868": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1868 is waiting for the event to begin."
+  },
+  "frc192": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 192 is waiting for the event to begin."
+  },
+  "frc1967": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 1967 is waiting for the event to begin."
+  },
+  "frc2035": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2035 is waiting for the event to begin."
+  },
+  "frc2367": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2367 is waiting for the event to begin."
+  },
+  "frc2473": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2473 is waiting for the event to begin."
+  },
+  "frc2489": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2489 is waiting for the event to begin."
+  },
+  "frc254": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 254 is waiting for the event to begin."
+  },
+  "frc256": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 256 is waiting for the event to begin."
+  },
+  "frc2643": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2643 is waiting for the event to begin."
+  },
+  "frc2813": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2813 is waiting for the event to begin."
+  },
+  "frc2854": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 2854 is waiting for the event to begin."
+  },
+  "frc299": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 299 is waiting for the event to begin."
+  },
+  "frc3132": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3132 is waiting for the event to begin."
+  },
+  "frc3256": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3256 is waiting for the event to begin."
+  },
+  "frc3482": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 3482 is waiting for the event to begin."
+  },
+  "frc4159": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4159 is waiting for the event to begin."
+  },
+  "frc4171": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4171 is waiting for the event to begin."
+  },
+  "frc4186": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4186 is waiting for the event to begin."
+  },
+  "frc4255": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4255 is waiting for the event to begin."
+  },
+  "frc4669": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4669 is waiting for the event to begin."
+  },
+  "frc4707": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4707 is waiting for the event to begin."
+  },
+  "frc4973": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4973 is waiting for the event to begin."
+  },
+  "frc5027": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5027 is waiting for the event to begin."
+  },
+  "frc5171": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5171 is waiting for the event to begin."
+  },
+  "frc581": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 581 is waiting for the event to begin."
+  },
+  "frc5924": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 5924 is waiting for the event to begin."
+  },
+  "frc6036": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6036 is waiting for the event to begin."
+  },
+  "frc604": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 604 is waiting for the event to begin."
+  },
+  "frc6238": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6238 is waiting for the event to begin."
+  },
+  "frc6241": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6241 is waiting for the event to begin."
+  },
+  "frc6665": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 6665 is waiting for the event to begin."
+  },
+  "frc670": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 670 is waiting for the event to begin."
+  },
+  "frc7245": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7245 is waiting for the event to begin."
+  },
+  "frc7308": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7308 is waiting for the event to begin."
+  },
+  "frc7317": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7317 is waiting for the event to begin."
+  },
+  "frc7413": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7413 is waiting for the event to begin."
+  },
+  "frc7468": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7468 is waiting for the event to begin."
+  },
+  "frc7498": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7498 is waiting for the event to begin."
+  },
+  "frc751": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 751 is waiting for the event to begin."
+  },
+  "frc7636": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7636 is waiting for the event to begin."
+  },
+  "frc7667": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7667 is waiting for the event to begin."
+  },
+  "frc7840": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 7840 is waiting for the event to begin."
+  },
+  "frc8016": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8016 is waiting for the event to begin."
+  },
+  "frc8033": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8033 is waiting for the event to begin."
+  },
+  "frc8048": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8048 is waiting for the event to begin."
+  },
+  "frc8109": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8109 is waiting for the event to begin."
+  },
+  "frc8281": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 8281 is waiting for the event to begin."
+  },
+  "frc840": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 840 is waiting for the event to begin."
+  },
+  "frc841": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 841 is waiting for the event to begin."
+  },
+  "frc846": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 846 is waiting for the event to begin."
+  },
+  "frc852": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 852 is waiting for the event to begin."
+  },
+  "frc971": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 971 is waiting for the event to begin."
+  },
+  "frc972": {
+    "last_match_key": null,
+    "qual": null,
+    "playoff": null,
+    "alliance": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 972 is waiting for the event to begin."
+  }
+}

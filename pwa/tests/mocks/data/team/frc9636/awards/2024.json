@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Rookie All Star Award",
+    "award_type": 10,
+    "year": 2024,
+    "event_key": "2024nyny",
+    "recipient_list": [{ "awardee": null, "team_key": "frc9636" }]
+  },
+  {
+    "name": "Wildcard",
+    "award_type": 68,
+    "year": 2024,
+    "event_key": "2024nyny",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc369" },
+      { "awardee": null, "team_key": "frc9636" }
+    ]
+  }
+]

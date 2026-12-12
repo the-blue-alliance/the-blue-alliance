@@ -1,0 +1,54 @@
+[
+  {
+    "picks": ["frc5907", "frc503", "frc1189", "frc5926"],
+    "declines": [],
+    "name": "DTE Energy",
+    "status": {
+      "playoff_type": 11,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc51", "frc818", "frc226"],
+    "declines": [],
+    "name": "Consumers",
+    "status": {
+      "playoff_type": 11,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc6090", "frc1506", "frc217"],
+    "declines": [],
+    "name": "Ford",
+    "status": {
+      "playoff_type": 11,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 4, "losses": 1, "ties": 0 }
+    }
+  },
+  {
+    "picks": ["frc7769", "frc5166", "frc5901"],
+    "declines": [],
+    "name": "Aptiv",
+    "status": {
+      "playoff_type": 11,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    }
+  }
+]

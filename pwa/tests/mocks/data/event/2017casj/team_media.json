@@ -1,0 +1,1521 @@
+[
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44604",
+    "details": {
+      "image_partial": "907/9077e7578f1350590a715dcdf14aaa0d_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/907/9077e7578f1350590a715dcdf14aaa0d_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/907/9077e7578f1350590a715dcdf14aaa0d_m.jpg",
+    "team_keys": ["frc100"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "xrAUGWb",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/xrAUGWb",
+    "direct_url": "https://i.imgur.com/xrAUGWb.jpeg",
+    "team_keys": ["frc100"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "QWIYHvkKkNM",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/QWIYHvkKkNM",
+    "direct_url": "https://img.youtube.com/vi/QWIYHvkKkNM/hqdefault.jpg",
+    "team_keys": ["frc100"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "EFLm31m",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/EFLm31m",
+    "direct_url": "https://i.imgur.com/EFLm31m.jpeg",
+    "team_keys": ["frc114"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "Ml6xP5M",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/Ml6xP5M",
+    "direct_url": "https://i.imgur.com/Ml6xP5M.jpeg",
+    "team_keys": ["frc114"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT56qWdBYjS",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511497146984401106_1116937831",
+      "title": "FRC 114 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT56qWdBYjS/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 114 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T08:22:02+00:00\">May 10, 2017 at 1:22am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18443573_1700612046906404_7556498046775721984_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT56qWdBYjS",
+    "direct_url": "https://www.instagram.com/p/BT56qWdBYjS",
+    "team_keys": ["frc114"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "75RSk0-8hO0",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/75RSk0-8hO0",
+    "direct_url": "https://img.youtube.com/vi/75RSk0-8hO0/hqdefault.jpg",
+    "team_keys": ["frc114"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "G8Vz6172t1A",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/G8Vz6172t1A",
+    "direct_url": "https://img.youtube.com/vi/G8Vz6172t1A/hqdefault.jpg",
+    "team_keys": ["frc114"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "gOaUsWHZpF4",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/gOaUsWHZpF4",
+    "direct_url": "https://img.youtube.com/vi/gOaUsWHZpF4/hqdefault.jpg",
+    "team_keys": ["frc114"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "6rxYTEt",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/6rxYTEt",
+    "direct_url": "https://i.imgur.com/6rxYTEt.jpeg",
+    "team_keys": ["frc115"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "HpSUCJ7",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/HpSUCJ7",
+    "direct_url": "https://i.imgur.com/HpSUCJ7.jpeg",
+    "team_keys": ["frc115"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "q4wym9p",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/q4wym9p",
+    "direct_url": "https://i.imgur.com/q4wym9p.jpeg",
+    "team_keys": ["frc115"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT3SFzQBpuC",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1510755763470375810_1116937831",
+      "title": "FRC 115 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT3SFzQBpuC/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 115 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-09T07:49:02+00:00\">May 9, 2017 at 12:49am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18381738_1849168672001975_6369871034694238208_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT3SFzQBpuC",
+    "direct_url": "https://www.instagram.com/p/BT3SFzQBpuC",
+    "team_keys": ["frc115"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44915",
+    "details": {
+      "image_partial": "19a/19a0fb1292dfb3b5d170b1f577f79864_l.jpg"
+    },
+    "preferred": true,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/19a/19a0fb1292dfb3b5d170b1f577f79864_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/19a/19a0fb1292dfb3b5d170b1f577f79864_m.jpg",
+    "team_keys": ["frc1280"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "qPcsWLm",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/qPcsWLm",
+    "direct_url": "https://i.imgur.com/qPcsWLm.jpeg",
+    "team_keys": ["frc1351"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "NRLM5BG",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/NRLM5BG",
+    "direct_url": "https://i.imgur.com/NRLM5BG.jpeg",
+    "team_keys": ["frc1868"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT7BWrNhn2e",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511808056185748894_1116937831",
+      "title": "FRC 1868 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT7BWrNhn2e/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 1868 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T18:39:46+00:00\">May 10, 2017 at 11:39am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18382068_420057331712902_5129447787703828480_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT7BWrNhn2e",
+    "direct_url": "https://www.instagram.com/p/BT7BWrNhn2e",
+    "team_keys": ["frc1868"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "45013",
+    "details": {
+      "image_partial": "c10/c10d7e29c01c98f0de6f718d11c6f78d_l.jpg"
+    },
+    "preferred": true,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/c10/c10d7e29c01c98f0de6f718d11c6f78d_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/c10/c10d7e29c01c98f0de6f718d11c6f78d_m.jpg",
+    "team_keys": ["frc192"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BTwGEXzB5eo",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1508732563878287272_1116937831",
+      "title": "FRC 192 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BTwGEXzB5eo/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 192 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-06T12:49:18+00:00\">May 6, 2017 at 5:49am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18380103_451192998555827_9060758394570276864_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BTwGEXzB5eo",
+    "direct_url": "https://www.instagram.com/p/BTwGEXzB5eo",
+    "team_keys": ["frc192"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BSTx7qfjOXK",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1482748306689680842_3704377879",
+      "title": "Started the first day of competition in Qual match #2 with a win and high score! #bowsnbots #svr #ndrobotics #omgrobots",
+      "thumbnail_height": 637,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:49.76851851851852% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BSTx7qfjOXK/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">Started the first day of competition in Qual match #2 with a win and high score! #bowsnbots #svr #ndrobotics #omgrobots</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FRC Team 1967: The Janksters (@team1967) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-03-31T16:23:13+00:00\">Mar 31, 2017 at 9:23am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "team1967",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/team1967",
+      "author_id": 3704377879,
+      "thumbnail_url": "https://instagram.flux1-1.fna.fbcdn.net/t51.2885-15/s640x640/sh0.08/e35/17662487_779336438885859_880328060702818304_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BSTx7qfjOXK",
+    "direct_url": "https://www.instagram.com/p/BSTx7qfjOXK",
+    "team_keys": ["frc1967"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "MLNBzKm2Ps4",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/MLNBzKm2Ps4",
+    "direct_url": "https://img.youtube.com/vi/MLNBzKm2Ps4/hqdefault.jpg",
+    "team_keys": ["frc1967"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "tvpCBtIo5Go",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/tvpCBtIo5Go",
+    "direct_url": "https://img.youtube.com/vi/tvpCBtIo5Go/hqdefault.jpg",
+    "team_keys": ["frc1967"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "MVVlHt5",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/MVVlHt5",
+    "direct_url": "https://i.imgur.com/MVVlHt5.jpeg",
+    "team_keys": ["frc199"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "heYNfkI",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/heYNfkI",
+    "direct_url": "https://i.imgur.com/heYNfkI.jpeg",
+    "team_keys": ["frc199"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "wflhmwl",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/wflhmwl",
+    "direct_url": "https://i.imgur.com/wflhmwl.jpeg",
+    "team_keys": ["frc199"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BTwFjnHB6Nu",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1508730312577229678_1116937831",
+      "title": "FRC 199 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BTwFjnHB6Nu/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 199 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-06T12:44:50+00:00\">May 6, 2017 at 5:44am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18299701_1610331369039133_5430006072909758464_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BTwFjnHB6Nu",
+    "direct_url": "https://www.instagram.com/p/BTwFjnHB6Nu",
+    "team_keys": ["frc199"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "IBct3az",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/IBct3az",
+    "direct_url": "https://i.imgur.com/IBct3az.jpeg",
+    "team_keys": ["frc2035"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "z8It96s",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/z8It96s",
+    "direct_url": "https://i.imgur.com/z8It96s.jpeg",
+    "team_keys": ["frc2035"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "wgScgOsxaC0",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/wgScgOsxaC0",
+    "direct_url": "https://img.youtube.com/vi/wgScgOsxaC0/hqdefault.jpg",
+    "team_keys": ["frc2035"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "C0JGanS",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/C0JGanS",
+    "direct_url": "https://i.imgur.com/C0JGanS.jpeg",
+    "team_keys": ["frc2135"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "Lbu93A6",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/Lbu93A6",
+    "direct_url": "https://i.imgur.com/Lbu93A6.jpeg",
+    "team_keys": ["frc2135"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "ouZcEJb",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/ouZcEJb",
+    "direct_url": "https://i.imgur.com/ouZcEJb.jpeg",
+    "team_keys": ["frc2135"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BTwMkvXBfRu",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1508761176480543854_1116937831",
+      "title": "FRC 2135 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BTwMkvXBfRu/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 2135 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-06T13:46:09+00:00\">May 6, 2017 at 6:46am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18299613_239572416523548_1879589572627660800_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BTwMkvXBfRu",
+    "direct_url": "https://www.instagram.com/p/BTwMkvXBfRu",
+    "team_keys": ["frc2135"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44741",
+    "details": {
+      "image_partial": "521/521214ca9acdf8f8567e24f847fe8e35_l.jpg"
+    },
+    "preferred": true,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/521/521214ca9acdf8f8567e24f847fe8e35_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/521/521214ca9acdf8f8567e24f847fe8e35_m.jpg",
+    "team_keys": ["frc2367"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "RFKHeT0",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/RFKHeT0",
+    "direct_url": "https://i.imgur.com/RFKHeT0.jpeg",
+    "team_keys": ["frc2367"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "45023",
+    "details": {
+      "image_partial": "af5/af50e299bdc08fba6e78a349ae890ddb_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/af5/af50e299bdc08fba6e78a349ae890ddb_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/af5/af50e299bdc08fba6e78a349ae890ddb_m.jpg",
+    "team_keys": ["frc2468"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT5641WhFv8",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511498142233943036_1116937831",
+      "title": "FRC 2468 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT5641WhFv8/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 2468 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T08:24:01+00:00\">May 10, 2017 at 1:24am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18300113_1884459881879226_6081254085716082688_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT5641WhFv8",
+    "direct_url": "https://www.instagram.com/p/BT5641WhFv8",
+    "team_keys": ["frc2468"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "9JKR4Ya",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/9JKR4Ya",
+    "direct_url": "https://i.imgur.com/9JKR4Ya.jpeg",
+    "team_keys": ["frc2473"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "J8kJuJr",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/J8kJuJr",
+    "direct_url": "https://i.imgur.com/J8kJuJr.jpeg",
+    "team_keys": ["frc2473"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "jwXh7lw",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/jwXh7lw",
+    "direct_url": "https://i.imgur.com/jwXh7lw.jpeg",
+    "team_keys": ["frc2473"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT-BxgihcsB",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1512654325082868481_1116937831",
+      "title": "FRC 2473 @ 2017 FIRST Robotics World Championships-Houston-Turing Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT-BxgihcsB/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 2473 @ 2017 FIRST Robotics World Championships-Houston-Turing Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-11T22:41:09+00:00\">May 11, 2017 at 3:41pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18380923_263352837471390_4693055689973563392_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT-BxgihcsB",
+    "direct_url": "https://www.instagram.com/p/BT-BxgihcsB",
+    "team_keys": ["frc2473"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "BwplbeE",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/BwplbeE",
+    "direct_url": "https://i.imgur.com/BwplbeE.jpeg",
+    "team_keys": ["frc253"]
+  },
+  {
+    "type": "cd-thread",
+    "foreign_key": "160330",
+    "details": {
+      "thread_title": "Team 254 Presents: 2017 Misfire Technical Binder and Build Blogs",
+      "image_url": null
+    },
+    "preferred": false,
+    "view_url": "https://www.chiefdelphi.com/t/160330",
+    "direct_url": "https://www.chiefdelphi.com/t/160330",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "SseBmrh",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/SseBmrh",
+    "direct_url": "https://i.imgur.com/SseBmrh.jpeg",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BRrLQHslcc8",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1471319189554054972_1538948524",
+      "title": "Presenting our 2017 robot, Misfire!",
+      "thumbnail_height": 426,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-permalink=\"https://www.instagram.com/p/BRrLQHslcc8/\" data-instgrm-version=\"8\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:33.33333333333333% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BRrLQHslcc8/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">Presenting our 2017 robot, Misfire!</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by <a href=\"https://www.instagram.com/team254/\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px;\" target=\"_blank\"> Team 254: The Cheesy Poofs</a> (@team254) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-03-15T21:55:37+00:00\">Mar 15, 2017 at 2:55pm PDT</time></p></div></blockquote>\n<script async defer src=\"//www.instagram.com/embed.js\"></script>",
+      "author_name": "team254",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/team254",
+      "author_id": 1538948524,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/vp/469b2f9e641978348b3bdcfdf2d1dee9/5B658781/t51.2885-15/s640x640/sh0.08/e35/17268165_1801357946556425_7814199005113483264_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": false,
+    "view_url": "https://www.instagram.com/p/BRrLQHslcc8",
+    "direct_url": "https://www.instagram.com/p/BRrLQHslcc8",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BULAyzVhamO",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1516309190636054926_1116937831",
+      "title": "FRC 254 @ 2017 FIRST Robotics World Championships-St. Louis-Daly Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BULAyzVhamO/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 254 @ 2017 FIRST Robotics World Championships-St. Louis-Daly Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-16T23:42:43+00:00\">May 16, 2017 at 4:42pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18512685_1300210330047706_6513531725035864064_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BULAyzVhamO",
+    "direct_url": "https://www.instagram.com/p/BULAyzVhamO",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BWrOrlily3m",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1561406263711444454_1538948524",
+      "title": "Our programmers have been working hard to improve our autonomous mode for Festival of Champions!",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-permalink=\"https://www.instagram.com/p/BWrOrlily3m/\" data-instgrm-version=\"8\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BWrOrlily3m/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">Our programmers have been working hard to improve our autonomous mode for Festival of Champions!</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by <a href=\"https://www.instagram.com/team254/\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px;\" target=\"_blank\"> Team 254: The Cheesy Poofs</a> (@team254) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-07-18T05:02:33+00:00\">Jul 17, 2017 at 10:02pm PDT</time></p></div></blockquote>\n<script async defer src=\"//www.instagram.com/embed.js\"></script>",
+      "author_name": "team254",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/team254",
+      "author_id": 1538948524,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/vp/36799f7172c430865c1310b005603688/5B5FBDDD/t51.2885-15/s640x640/sh0.08/e35/20065668_447351842330048_1301289079672930304_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": false,
+    "view_url": "https://www.instagram.com/p/BWrOrlily3m",
+    "direct_url": "https://www.instagram.com/p/BWrOrlily3m",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BXOJnw-lK51",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1571235635066613365_1538948524",
+      "title": "What an awesome way to end our season! Thank you to our alliance partners 2767, 862, and 1676 for a great run all the way through the Festival of Champions, and to @first_official_ for giving us this great opportunity to play against the Houston champions! To @frc973, @crush1011, @team5499, and @frcteam4188, thank you for providing an intense five matches! Go Poofs!",
+      "thumbnail_height": 360,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-permalink=\"https://www.instagram.com/p/BXOJnw-lK51/\" data-instgrm-version=\"8\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:28.14814814814815% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BXOJnw-lK51/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">What an awesome way to end our season! Thank you to our alliance partners 2767, 862, and 1676 for a great run all the way through the Festival of Champions, and to @first_official_ for giving us this great opportunity to play against the Houston champions! To @frc973, @crush1011, @team5499, and @frcteam4188, thank you for providing an intense five matches! Go Poofs!</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by <a href=\"https://www.instagram.com/team254/\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px;\" target=\"_blank\"> Team 254: The Cheesy Poofs</a> (@team254) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-07-31T18:31:45+00:00\">Jul 31, 2017 at 11:31am PDT</time></p></div></blockquote>\n<script async defer src=\"//www.instagram.com/embed.js\"></script>",
+      "author_name": "team254",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/team254",
+      "author_id": 1538948524,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/vp/47ce62df9d7c70d9fe51587bc7360039/5B599EE1/t51.2885-15/s640x640/sh0.08/e35/20482356_1388573631180073_5806964988723593216_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": false,
+    "view_url": "https://www.instagram.com/p/BXOJnw-lK51",
+    "direct_url": "https://www.instagram.com/p/BXOJnw-lK51",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "ENPc5dEtzZ4",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/ENPc5dEtzZ4",
+    "direct_url": "https://img.youtube.com/vi/ENPc5dEtzZ4/hqdefault.jpg",
+    "team_keys": ["frc254"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "P1qkGXX",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/P1qkGXX",
+    "direct_url": "https://i.imgur.com/P1qkGXX.jpeg",
+    "team_keys": ["frc299"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44919",
+    "details": {
+      "image_partial": "e6b/e6b2e2e4517ddd988e3e004b69b46c37_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/e6b/e6b2e2e4517ddd988e3e004b69b46c37_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/e6b/e6b2e2e4517ddd988e3e004b69b46c37_m.jpg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "FaYUCBA",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/FaYUCBA",
+    "direct_url": "https://i.imgur.com/FaYUCBA.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "K3KwM4W",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/K3KwM4W",
+    "direct_url": "https://i.imgur.com/K3KwM4W.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "KwBtXLd",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/KwBtXLd",
+    "direct_url": "https://i.imgur.com/KwBtXLd.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "SdzVHqC",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/SdzVHqC",
+    "direct_url": "https://i.imgur.com/SdzVHqC.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "VRLSSwj",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/VRLSSwj",
+    "direct_url": "https://i.imgur.com/VRLSSwj.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "ZajSbt7",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/ZajSbt7",
+    "direct_url": "https://i.imgur.com/ZajSbt7.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "b7e1LVD",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/b7e1LVD",
+    "direct_url": "https://i.imgur.com/b7e1LVD.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "g4JX2bV",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/g4JX2bV",
+    "direct_url": "https://i.imgur.com/g4JX2bV.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "uJds6fE",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/uJds6fE",
+    "direct_url": "https://i.imgur.com/uJds6fE.jpeg",
+    "team_keys": ["frc3482"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44917",
+    "details": {
+      "image_partial": "e74/e74ce41d58da957bda3508053790781d_l.jpg"
+    },
+    "preferred": true,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/e74/e74ce41d58da957bda3508053790781d_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/e74/e74ce41d58da957bda3508053790781d_m.jpg",
+    "team_keys": ["frc4159"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "DbhpWjL",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/DbhpWjL",
+    "direct_url": "https://i.imgur.com/DbhpWjL.jpeg",
+    "team_keys": ["frc4255"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44916",
+    "details": {
+      "image_partial": "932/9326b31b23530962227c12c56cde16ff_l.jpg"
+    },
+    "preferred": true,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/932/9326b31b23530962227c12c56cde16ff_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/932/9326b31b23530962227c12c56cde16ff_m.jpg",
+    "team_keys": ["frc4904"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT539HphFZ7",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511485242618435195_1116937831",
+      "title": "FRC 4904 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT539HphFZ7/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 4904 @ 2017 FIRST Robotics World Championships-Houston-Galileo Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T07:58:23+00:00\">May 10, 2017 at 12:58am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18300111_1358128510969260_1440588492718473216_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT539HphFZ7",
+    "direct_url": "https://www.instagram.com/p/BT539HphFZ7",
+    "team_keys": ["frc4904"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "0vf1aSQYRAg",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/0vf1aSQYRAg",
+    "direct_url": "https://img.youtube.com/vi/0vf1aSQYRAg/hqdefault.jpg",
+    "team_keys": ["frc4904"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "16T3E7wXEPs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/16T3E7wXEPs",
+    "direct_url": "https://img.youtube.com/vi/16T3E7wXEPs/hqdefault.jpg",
+    "team_keys": ["frc4904"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "ieGtNAjQMaQ",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/ieGtNAjQMaQ",
+    "direct_url": "https://img.youtube.com/vi/ieGtNAjQMaQ/hqdefault.jpg",
+    "team_keys": ["frc4904"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT98G8vhtdk",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1512629410195756900_1116937831",
+      "title": "FRC 4990 @ 2017 FIRST Robotics World Championships-Houston-Carver Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT98G8vhtdk/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 4990 @ 2017 FIRST Robotics World Championships-Houston-Carver Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-11T21:51:39+00:00\">May 11, 2017 at 2:51pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18382073_1879546102263557_374108453393661952_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT98G8vhtdk",
+    "direct_url": "https://www.instagram.com/p/BT98G8vhtdk",
+    "team_keys": ["frc4990"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44941",
+    "details": {
+      "image_partial": "cd0/cd017e91ed75f41bbe0d426a1d17e119_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/cd0/cd017e91ed75f41bbe0d426a1d17e119_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/cd0/cd017e91ed75f41bbe0d426a1d17e119_m.jpg",
+    "team_keys": ["frc5026"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "GzTiBQr",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/GzTiBQr",
+    "direct_url": "https://i.imgur.com/GzTiBQr.jpeg",
+    "team_keys": ["frc5026"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "fTy05sd",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/fTy05sd",
+    "direct_url": "https://i.imgur.com/fTy05sd.jpeg",
+    "team_keys": ["frc5026"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT42uf2hKao",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511198364790990504_1116937831",
+      "title": "FRC 5026 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT42uf2hKao/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 5026 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-09T22:28:25+00:00\">May 9, 2017 at 3:28pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18299092_1504939139545714_7681537597167894528_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT42uf2hKao",
+    "direct_url": "https://www.instagram.com/p/BT42uf2hKao",
+    "team_keys": ["frc5026"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "F3VdYOc1uWs",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/F3VdYOc1uWs",
+    "direct_url": "https://img.youtube.com/vi/F3VdYOc1uWs/hqdefault.jpg",
+    "team_keys": ["frc5026"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "whz3LRKn1KI",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/whz3LRKn1KI",
+    "direct_url": "https://img.youtube.com/vi/whz3LRKn1KI/hqdefault.jpg",
+    "team_keys": ["frc5026"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "9hWt8zh",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/9hWt8zh",
+    "direct_url": "https://i.imgur.com/9hWt8zh.jpeg",
+    "team_keys": ["frc5104"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "gHaYPEh",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/gHaYPEh",
+    "direct_url": "https://i.imgur.com/gHaYPEh.jpeg",
+    "team_keys": ["frc5104"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT_C8IOBsAt",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1512940927906660397_1116937831",
+      "title": "FRC 5104 @ 2017 FIRST Robotics World Championships-Houston-Turing Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT_C8IOBsAt/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 5104 @ 2017 FIRST Robotics World Championships-Houston-Turing Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-12T08:10:34+00:00\">May 12, 2017 at 1:10am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18444599_449835522037455_9070112107491491840_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT_C8IOBsAt",
+    "direct_url": "https://www.instagram.com/p/BT_C8IOBsAt",
+    "team_keys": ["frc5104"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "O0pyciF",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/O0pyciF",
+    "direct_url": "https://i.imgur.com/O0pyciF.jpeg",
+    "team_keys": ["frc5171"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT-AMmfhNXX",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1512647390807774679_1116937831",
+      "title": "FRC 5677 @ 2017 FIRST Robotics World Championships-Houston-Turing Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT-AMmfhNXX/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 5677 @ 2017 FIRST Robotics World Championships-Houston-Turing Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-11T22:27:22+00:00\">May 11, 2017 at 3:27pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18380297_762167140618093_445448899562307584_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT-AMmfhNXX",
+    "direct_url": "https://www.instagram.com/p/BT-AMmfhNXX",
+    "team_keys": ["frc5677"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "IHjbFgQ",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/IHjbFgQ",
+    "direct_url": "https://i.imgur.com/IHjbFgQ.jpeg",
+    "team_keys": ["frc5737"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT7LJw-j1-w",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511851149489037232_1116937831",
+      "title": "FRC 5737 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT7LJw-j1-w/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 5737 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T20:05:23+00:00\">May 10, 2017 at 1:05pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18443393_2098780696837046_4139123668930265088_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT7LJw-j1-w",
+    "direct_url": "https://www.instagram.com/p/BT7LJw-j1-w",
+    "team_keys": ["frc5737"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "sI6QfpW",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/sI6QfpW",
+    "direct_url": "https://i.imgur.com/sI6QfpW.jpeg",
+    "team_keys": ["frc581"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44938",
+    "details": {
+      "image_partial": "7f7/7f7231d43037394fc2654262350e80df_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/7f7/7f7231d43037394fc2654262350e80df_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/7f7/7f7231d43037394fc2654262350e80df_m.jpg",
+    "team_keys": ["frc5924"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44384",
+    "details": {
+      "image_partial": "74b/74bc57d1057b3ac07b023cb9ab3dcaeb_l.jpg"
+    },
+    "preferred": true,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/74b/74bc57d1057b3ac07b023cb9ab3dcaeb_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/74b/74bc57d1057b3ac07b023cb9ab3dcaeb_m.jpg",
+    "team_keys": ["frc5940"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44935",
+    "details": {
+      "image_partial": "807/807a4d177ac31438cd3b8f3bcb61d02a_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/807/807a4d177ac31438cd3b8f3bcb61d02a_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/807/807a4d177ac31438cd3b8f3bcb61d02a_m.jpg",
+    "team_keys": ["frc5940"]
+  },
+  {
+    "type": "grabcad",
+    "foreign_key": "ciabatta-1",
+    "details": {
+      "model_description": "Team 5940's 2017 Robot",
+      "model_image": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/033733561dff3c7b76adce994ad73a5e/card.jpg",
+      "model_created": "2017-03-22T18:30:05Z",
+      "model_name": "Ciabatta"
+    },
+    "preferred": false,
+    "view_url": "https://grabcad.com/library/ciabatta-1",
+    "direct_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/033733561dff3c7b76adce994ad73a5e/large.png",
+    "team_keys": ["frc5940"]
+  },
+  {
+    "type": "cdphotothread",
+    "foreign_key": "44936",
+    "details": {
+      "image_partial": "833/833aa57eafc60c418783318aacb96cf4_l.jpg"
+    },
+    "preferred": false,
+    "view_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/833/833aa57eafc60c418783318aacb96cf4_l.jpg",
+    "direct_url": "https://web.archive.org/web/0im_/https://www.chiefdelphi.com/media/img/833/833aa57eafc60c418783318aacb96cf4_m.jpg",
+    "team_keys": ["frc6036"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "ZlBfb4M",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/ZlBfb4M",
+    "direct_url": "https://i.imgur.com/ZlBfb4M.jpeg",
+    "team_keys": ["frc6036"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "190Cwpu",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/190Cwpu",
+    "direct_url": "https://i.imgur.com/190Cwpu.jpeg",
+    "team_keys": ["frc604"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "3u5wRLl",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/3u5wRLl",
+    "direct_url": "https://i.imgur.com/3u5wRLl.jpeg",
+    "team_keys": ["frc604"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "EnF7NYk",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/EnF7NYk",
+    "direct_url": "https://i.imgur.com/EnF7NYk.jpeg",
+    "team_keys": ["frc604"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT56RTMhbE_",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511495425499443519_1116937831",
+      "title": "FRC 604 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT56RTMhbE_/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 604 @ 2017 FIRST Robotics World Championships-Houston-Hopper Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T08:18:37+00:00\">May 10, 2017 at 1:18am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18299729_264907843980994_7504856579779330048_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT56RTMhbE_",
+    "direct_url": "https://www.instagram.com/p/BT56RTMhbE_",
+    "team_keys": ["frc604"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "XZ-AispbS0M",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/XZ-AispbS0M",
+    "direct_url": "https://img.youtube.com/vi/XZ-AispbS0M/hqdefault.jpg",
+    "team_keys": ["frc604"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "c5FjquRgKno",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/c5FjquRgKno",
+    "direct_url": "https://img.youtube.com/vi/c5FjquRgKno/hqdefault.jpg",
+    "team_keys": ["frc604"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "3joDgo7",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/3joDgo7",
+    "direct_url": "https://i.imgur.com/3joDgo7.jpeg",
+    "team_keys": ["frc6059"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "5dKHvpS",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/5dKHvpS",
+    "direct_url": "https://i.imgur.com/5dKHvpS.jpeg",
+    "team_keys": ["frc6059"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "JR0o6pl",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/JR0o6pl",
+    "direct_url": "https://i.imgur.com/JR0o6pl.jpeg",
+    "team_keys": ["frc6059"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "dMoL26F",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/dMoL26F",
+    "direct_url": "https://i.imgur.com/dMoL26F.jpeg",
+    "team_keys": ["frc6059"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "xPVlfGN",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/xPVlfGN",
+    "direct_url": "https://i.imgur.com/xPVlfGN.jpeg",
+    "team_keys": ["frc6059"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "w-DCaJjTmkc",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/w-DCaJjTmkc",
+    "direct_url": "https://img.youtube.com/vi/w-DCaJjTmkc/hqdefault.jpg",
+    "team_keys": ["frc6380"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "eyVJyQc",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/eyVJyQc",
+    "direct_url": "https://i.imgur.com/eyVJyQc.jpeg",
+    "team_keys": ["frc6418"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT54aw9B0V4",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511487279834023288_1116937831",
+      "title": "FRC 6418 @ 2017 FIRST Robotics World Championships-Houston-Newton Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT54aw9B0V4/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 6418 @ 2017 FIRST Robotics World Championships-Houston-Newton Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-10T08:02:26+00:00\">May 10, 2017 at 1:02am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18443248_754835854687232_242155113756491776_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT54aw9B0V4",
+    "direct_url": "https://www.instagram.com/p/BT54aw9B0V4",
+    "team_keys": ["frc6418"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BW_mZMCBKpz",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1567140052021324403_3993152061",
+      "title": "Anchal, our Electrical Team lead, graduated this summer. He was a great team member and we miss him already!",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-permalink=\"https://www.instagram.com/p/BW_mZMCBKpz/\" data-instgrm-version=\"8\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BW_mZMCBKpz/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">Anchal, our Electrical Team lead, graduated this summer. He was a great team member and we miss him already!</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by <a href=\"https://www.instagram.com/gravitechx/\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px;\" target=\"_blank\"> GravitechX</a> (@gravitechx) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-07-26T02:54:33+00:00\">Jul 25, 2017 at 7:54pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "gravitechx",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/gravitechx",
+      "author_id": 3993152061,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/20346832_1848860342098118_6793227953925783552_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": false,
+    "view_url": "https://www.instagram.com/p/BW_mZMCBKpz",
+    "direct_url": "https://www.instagram.com/p/BW_mZMCBKpz",
+    "team_keys": ["frc6619"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BWyqcbUhdZm",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1563498692085143142_3993152061",
+      "title": "The Livermore Rotary Fund provided funding that went towards building a competitive robot. We can't thank them enough for their donation.",
+      "thumbnail_height": 475,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-permalink=\"https://www.instagram.com/p/BWyqcbUhdZm/\" data-instgrm-version=\"8\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:37.184661957618566% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BWyqcbUhdZm/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">The Livermore Rotary Fund provided funding that went towards building a competitive robot. We can&#39;t thank them enough for their donation.</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by <a href=\"https://www.instagram.com/gravitechx/\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px;\" target=\"_blank\"> GravitechX</a> (@gravitechx) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-07-21T02:19:50+00:00\">Jul 20, 2017 at 7:19pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "gravitechx",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/gravitechx",
+      "author_id": 3993152061,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/20180946_1963573503858569_8559085074568445952_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": false,
+    "view_url": "https://www.instagram.com/p/BWyqcbUhdZm",
+    "direct_url": "https://www.instagram.com/p/BWyqcbUhdZm",
+    "team_keys": ["frc6619"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "jDV3Ftl2DQo",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/jDV3Ftl2DQo",
+    "direct_url": "https://img.youtube.com/vi/jDV3Ftl2DQo/hqdefault.jpg",
+    "team_keys": ["frc6619"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "IV4Pk8-heVY",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/IV4Pk8-heVY",
+    "direct_url": "https://img.youtube.com/vi/IV4Pk8-heVY/hqdefault.jpg",
+    "team_keys": ["frc668"]
+  },
+  {
+    "type": "grabcad",
+    "foreign_key": "team-751-robotics-cad-2017-1",
+    "details": {
+      "model_description": "This is the cad files from our FRC robot that competed in the 2017 FIRST Steamworks.",
+      "model_image": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/c5d10e29e06089a324bceb18f0bf547f/card.jpg",
+      "model_created": "2017-03-17T03:26:28Z",
+      "model_name": "Team 751 Robotics Cad 2017"
+    },
+    "preferred": false,
+    "view_url": "https://grabcad.com/library/team-751-robotics-cad-2017-1",
+    "direct_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/c5d10e29e06089a324bceb18f0bf547f/large.png",
+    "team_keys": ["frc751"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "NY3Xc89",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/NY3Xc89",
+    "direct_url": "https://i.imgur.com/NY3Xc89.jpeg",
+    "team_keys": ["frc751"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "b1ehSzl",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/b1ehSzl",
+    "direct_url": "https://i.imgur.com/b1ehSzl.jpeg",
+    "team_keys": ["frc751"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "I45lDHg",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/I45lDHg",
+    "direct_url": "https://i.imgur.com/I45lDHg.jpeg",
+    "team_keys": ["frc8"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT3SWRwhbDr",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1510756895739457771_1116937831",
+      "title": "FRC 8 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT3SWRwhbDr/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 8 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-09T07:51:17+00:00\">May 9, 2017 at 12:51am PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18443764_910250829118058_4754660192606486528_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT3SWRwhbDr",
+    "direct_url": "https://www.instagram.com/p/BT3SWRwhbDr",
+    "team_keys": ["frc8"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "hg4vbH9MG4k",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/hg4vbH9MG4k",
+    "direct_url": "https://img.youtube.com/vi/hg4vbH9MG4k/hqdefault.jpg",
+    "team_keys": ["frc8"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "ABipWU4oOVA",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/ABipWU4oOVA",
+    "direct_url": "https://img.youtube.com/vi/ABipWU4oOVA/hqdefault.jpg",
+    "team_keys": ["frc846"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "0RRoDQO",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/0RRoDQO",
+    "direct_url": "https://i.imgur.com/0RRoDQO.jpeg",
+    "team_keys": ["frc971"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT2YbBJhYqJ",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1510502134805006985_1116937831",
+      "title": "FRC 971 @ FIRST Robotics World Championships-Houston-Carver Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT2YbBJhYqJ/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 971 @ FIRST Robotics World Championships-Houston-Carver Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-08T23:25:08+00:00\">May 8, 2017 at 4:25pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18380763_1348194695249100_4667683325291266048_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT2YbBJhYqJ",
+    "direct_url": "https://www.instagram.com/p/BT2YbBJhYqJ",
+    "team_keys": ["frc971"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "-LyTV-762Ws",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/-LyTV-762Ws",
+    "direct_url": "https://img.youtube.com/vi/-LyTV-762Ws/hqdefault.jpg",
+    "team_keys": ["frc971"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "4D2wDi8Lq-c",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/4D2wDi8Lq-c",
+    "direct_url": "https://img.youtube.com/vi/4D2wDi8Lq-c/hqdefault.jpg",
+    "team_keys": ["frc971"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "59zGltwCBnU",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/59zGltwCBnU",
+    "direct_url": "https://img.youtube.com/vi/59zGltwCBnU/hqdefault.jpg",
+    "team_keys": ["frc971"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "FiNg2TKJXgc",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/FiNg2TKJXgc",
+    "direct_url": "https://img.youtube.com/vi/FiNg2TKJXgc/hqdefault.jpg",
+    "team_keys": ["frc971"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "FwmqUFHQsiI",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/FwmqUFHQsiI",
+    "direct_url": "https://img.youtube.com/vi/FwmqUFHQsiI/hqdefault.jpg",
+    "team_keys": ["frc971"]
+  }
+]

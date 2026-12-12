@@ -1,0 +1,28 @@
+{
+  "key": "2026nysu_pm5",
+  "event_key": "2026nysu",
+  "comp_level": "pm",
+  "set_number": 1,
+  "match_number": 5,
+  "alliances": {
+    "red": {
+      "team_keys": ["frc2601", "frc4122", "frc369"],
+      "score": -1,
+      "surrogate_team_keys": [],
+      "dq_team_keys": []
+    },
+    "blue": {
+      "team_keys": ["frc10452", "frc10922", "frc5881"],
+      "score": -1,
+      "surrogate_team_keys": [],
+      "dq_team_keys": []
+    }
+  },
+  "winning_alliance": "",
+  "score_breakdown": null,
+  "videos": [],
+  "time": 1773938400,
+  "actual_time": null,
+  "predicted_time": null,
+  "post_result_time": null
+}

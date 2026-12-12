@@ -1,0 +1,175 @@
+[
+  {
+    "name": "Championship - Chairman's Award",
+    "award_type": 0,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc365" }]
+  },
+  {
+    "name": "Championship - Championship Winner",
+    "award_type": 1,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc190" },
+      { "awardee": null, "team_key": "frc987" },
+      { "awardee": null, "team_key": "frc177" }
+    ]
+  },
+  {
+    "name": "Championship - Rookie All Star Award",
+    "award_type": 10,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2283" }]
+  },
+  {
+    "name": "Championship - Judges Award",
+    "award_type": 13,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc922" },
+      { "awardee": null, "team_key": "frc71" },
+      { "awardee": null, "team_key": "frc1382" }
+    ]
+  },
+  {
+    "name": "Championship - Rookie Inspiration Award",
+    "award_type": 15,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc2194" }]
+  },
+  {
+    "name": "Championship - General Motors Industrial Design Award",
+    "award_type": 16,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc330" }]
+  },
+  {
+    "name": "Championship - Motorola Quality Award",
+    "award_type": 17,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc234" }]
+  },
+  {
+    "name": "Championship - Underwriters Laboratory Industrial Safety Award",
+    "award_type": 18,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc337" }]
+  },
+  {
+    "name": "Championship - Johnson & Johnson Sportsmanship Award",
+    "award_type": 19,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1026" }]
+  },
+  {
+    "name": "Championship - Championship Finalist",
+    "award_type": 2,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc233" },
+      { "awardee": null, "team_key": "frc71" },
+      { "awardee": null, "team_key": "frc179" }
+    ]
+  },
+  {
+    "name": "Championship - Xerox Creativity Award",
+    "award_type": 20,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc79" }]
+  },
+  {
+    "name": "Championship - Kleiner Perkins Caufield & Byers Entrepreneurship Award",
+    "award_type": 22,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc357" }]
+  },
+  {
+    "name": "Championship - Delphi \"Driving Tomorrow's Technology\" Award",
+    "award_type": 26,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc375" }]
+  },
+  {
+    "name": "Championship - Imagery Award",
+    "award_type": 27,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc34" }]
+  },
+  {
+    "name": "Championship - Rockwell Automation Innovation in Control Award",
+    "award_type": 29,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc386" }]
+  },
+  {
+    "name": "Championship - Woodie Flowers Award",
+    "award_type": 3,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": "Dan Green", "team_key": null }]
+  },
+  {
+    "name": "Championship - DaimlerChrysler Team Spirit Award",
+    "award_type": 30,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1266" }]
+  },
+  {
+    "name": "Championship - Website Award",
+    "award_type": 31,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc368" }]
+  },
+  {
+    "name": "Championship - Autodesk Visualization Award",
+    "award_type": 32,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1625" }]
+  },
+  {
+    "name": "Championship - Autodesk Inventor Award",
+    "award_type": 33,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc103" }]
+  },
+  {
+    "name": "Championship - FRC Outstanding Volunteer Award",
+    "award_type": 5,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": "Mark Koors", "team_key": null }]
+  },
+  {
+    "name": "Championship - Founders Award",
+    "award_type": 6,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": "General Motors", "team_key": null }]
+  },
+  {
+    "name": "Championship - Engineering Inspiration Award",
+    "award_type": 9,
+    "year": 2007,
+    "event_key": "2007cmp",
+    "recipient_list": [{ "awardee": null, "team_key": "frc178" }]
+  }
+]
