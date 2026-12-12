@@ -1,0 +1,47 @@
+[
+  {
+    "type": "facebook-profile",
+    "foreign_key": "melroserobotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.facebook.com/melroserobotics",
+    "direct_url": "https://www.facebook.com/melroserobotics",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "github-profile",
+    "foreign_key": "frc2713",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/frc2713",
+    "direct_url": "https://github.com/frc2713",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "github-profile",
+    "foreign_key": "iraiders",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/iraiders",
+    "direct_url": "https://github.com/iraiders",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "melroserobotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/melroserobotics",
+    "direct_url": "https://www.instagram.com/melroserobotics",
+    "team_keys": ["frc2713"]
+  },
+  {
+    "type": "youtube-channel",
+    "foreign_key": "melrosefirstrobotics",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.youtube.com/melrosefirstrobotics",
+    "direct_url": "https://www.youtube.com/melrosefirstrobotics",
+    "team_keys": ["frc2713"]
+  }
+]

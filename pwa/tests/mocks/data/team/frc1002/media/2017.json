@@ -1,0 +1,95 @@
+[
+  {
+    "type": "grabcad",
+    "foreign_key": "frc1002-2017-robot-1",
+    "details": {
+      "model_description": "Team 1002 Wheeler HS CircuitRunners robot for the 2017 FIRST Robotics Competition game, Steamworks.",
+      "model_image": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/df964c036e3b1648d3d14676464e9bc4/card.jpg",
+      "model_created": "2017-08-21T08:54:05Z",
+      "model_name": "FRC1002 2017 Robot"
+    },
+    "preferred": false,
+    "view_url": "https://grabcad.com/library/frc1002-2017-robot-1",
+    "direct_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/df964c036e3b1648d3d14676464e9bc4/large.png",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "9AZwJKN",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/9AZwJKN",
+    "direct_url": "https://i.imgur.com/9AZwJKN.jpeg",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "Jo11HAs",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/Jo11HAs",
+    "direct_url": "https://i.imgur.com/Jo11HAs.jpeg",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "KTXtznl",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/KTXtznl",
+    "direct_url": "https://i.imgur.com/KTXtznl.jpeg",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "PBegbxm",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/PBegbxm",
+    "direct_url": "https://i.imgur.com/PBegbxm.jpeg",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "instagram-image",
+    "foreign_key": "BT49SCDhGPi",
+    "details": {
+      "provider_url": "https://www.instagram.com",
+      "media_id": "1511227194977051618_1116937831",
+      "title": "FRC 1002 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division",
+      "thumbnail_height": 640,
+      "html": "<blockquote class=\"instagram-media\" data-instgrm-captioned data-instgrm-version=\"7\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:658px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:8px;\"> <div style=\" background:#F8F8F8; line-height:0; margin-top:40px; padding:50.0% 0; text-align:center; width:100%;\"> <div style=\" background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAMUExURczMzPf399fX1+bm5mzY9AMAAADiSURBVDjLvZXbEsMgCES5/P8/t9FuRVCRmU73JWlzosgSIIZURCjo/ad+EQJJB4Hv8BFt+IDpQoCx1wjOSBFhh2XssxEIYn3ulI/6MNReE07UIWJEv8UEOWDS88LY97kqyTliJKKtuYBbruAyVh5wOHiXmpi5we58Ek028czwyuQdLKPG1Bkb4NnM+VeAnfHqn1k4+GPT6uGQcvu2h2OVuIf/gWUFyy8OWEpdyZSa3aVCqpVoVvzZZ2VTnn2wU8qzVjDDetO90GSy9mVLqtgYSy231MxrY6I2gGqjrTY0L8fxCxfCBbhWrsYYAAAAAElFTkSuQmCC); display:block; height:44px; margin:0 auto -44px; position:relative; top:-22px; width:44px;\"></div></div> <p style=\" margin:8px 0 0 0; padding:0 4px;\"> <a href=\"https://www.instagram.com/p/BT49SCDhGPi/\" style=\" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;\" target=\"_blank\">FRC 1002 @ 2017 FIRST Robotics World Championships-Houston-Roebling Division</a></p> <p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\">A post shared by FIRSTroboticsRocks (@1stroboticsrocks) on <time style=\" font-family:Arial,sans-serif; font-size:14px; line-height:17px;\" datetime=\"2017-05-09T23:25:41+00:00\">May 9, 2017 at 4:25pm PDT</time></p></div></blockquote>\n<script async defer src=\"//platform.instagram.com/en_US/embeds.js\"></script>",
+      "author_name": "1stroboticsrocks",
+      "height": null,
+      "thumbnail_width": 640,
+      "width": 658,
+      "version": "1.0",
+      "author_url": "https://www.instagram.com/1stroboticsrocks",
+      "author_id": 1116937831,
+      "thumbnail_url": "https://scontent-ort2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/18382294_701036573354902_2489074285520355328_n.jpg",
+      "type": "rich",
+      "provider_name": "Instagram"
+    },
+    "preferred": true,
+    "view_url": "https://www.instagram.com/p/BT49SCDhGPi",
+    "direct_url": "https://www.instagram.com/p/BT49SCDhGPi",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "6dLbN5bqmGQ",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/6dLbN5bqmGQ",
+    "direct_url": "https://img.youtube.com/vi/6dLbN5bqmGQ/hqdefault.jpg",
+    "team_keys": ["frc1002"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "E-CL1RpRito",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/E-CL1RpRito",
+    "direct_url": "https://img.youtube.com/vi/E-CL1RpRito/hqdefault.jpg",
+    "team_keys": ["frc1002"]
+  }
+]

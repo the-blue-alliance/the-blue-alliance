@@ -1,0 +1,265 @@
+{
+  "2024cabe": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc254",
+        "record": { "wins": 9, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 9,
+        "dq": 0,
+        "sort_orders": [3.89, 0.78, 112.11, 32.22, 13.78, 0]
+      },
+      "num_teams": 60,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024cabe_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 1/60</b> with a record of <b>9-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "2024cada": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 3,
+        "team_key": "frc254",
+        "record": { "wins": 9, "losses": 2, "ties": 1 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [3.08, 0.58, 80.33, 33.67, 9.92, 0]
+      },
+      "num_teams": 38,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024cada_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 3/38</b> with a record of <b>9-2-1</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "2024cc": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 13,
+        "team_key": "frc254",
+        "record": { "wins": 6, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.3, 0, 105.8, 30.1, 12]
+      },
+      "num_teams": 43,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 2",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 0, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024cc_sf6m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 13/43</b> with a record of <b>6-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 2)</b> with a playoff record of <b>0-2-0</b>."
+  },
+  "2024cmptx": {
+    "qual": null,
+    "alliance": { "pick": 0, "name": "Newton", "number": 8, "backup": null },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+      "record": { "wins": 3, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024cmptx_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Newton</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>3-2-0</b>",
+    "overall_status_str": "Team 254 competed in the playoffs as the <b>Captain</b> of <b>Newton</b> and was eliminated in the <b>Finals</b> with a playoff record of <b>3-2-0</b>."
+  },
+  "2024mttd": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 9,
+        "team_key": "frc254",
+        "record": { "wins": 7, "losses": 3, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2, 0, 75.9, 23.2, 2.5]
+      },
+      "num_teams": 48,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 6",
+      "number": 6,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 4",
+      "current_level_record": { "wins": 2, "losses": 2, "ties": 0 },
+      "record": { "wins": 2, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2024mttd_sf12m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 6</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 9/48</b> with a record of <b>7-3-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 6</b>, and was eliminated in the <b>Double Elimination Bracket (Round 4)</b> with a playoff record of <b>2-2-0</b>."
+  },
+  "2024new": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc254",
+        "record": { "wins": 9, "losses": 1, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [3.4, 0.9, 107.7, 35.7, 11.5, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024new_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 1/75</b> with a record of <b>9-1-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  },
+  "2024sunshow": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc254",
+        "record": { "wins": 10, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.9, 0.7, 70.9, 27.6, 8.4]
+      },
+      "num_teams": 40,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Coop", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto", "precision": 2 },
+        { "name": "Avg Stage", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2024sunshow_f1m2",
+    "next_match_key": "2024sunshow_f1m3",
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 254 was <b>Rank 2/40</b> with a record of <b>10-0-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>."
+  }
+}

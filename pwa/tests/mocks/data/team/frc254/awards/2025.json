@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025cabe",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc4270" },
+      { "awardee": null, "team_key": "frc2204" }
+    ]
+  },
+  {
+    "name": "Volunteer of the Year",
+    "award_type": 5,
+    "year": 2025,
+    "event_key": "2025cabe",
+    "recipient_list": [{ "awardee": "Pat Fairbank", "team_key": "frc254" }]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2025,
+    "event_key": "2025cabe",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "Regional Winners",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025cada",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1678" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc7137" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2025,
+    "event_key": "2025cada",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2025,
+    "event_key": "2025cc",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc254" },
+      { "awardee": "", "team_key": "frc2910" },
+      { "awardee": "", "team_key": "frc8033" },
+      { "awardee": "", "team_key": "frc972" }
+    ]
+  },
+  {
+    "name": "Championship Division Finalist",
+    "award_type": 2,
+    "year": 2025,
+    "event_key": "2025mil",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc5940" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc1318" },
+      { "awardee": null, "team_key": "frc1477" }
+    ]
+  },
+  {
+    "name": "Autonomous Award",
+    "award_type": 71,
+    "year": 2025,
+    "event_key": "2025mil",
+    "recipient_list": [{ "awardee": null, "team_key": "frc254" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2025,
+    "event_key": "2025mttd",
+    "recipient_list": [
+      { "awardee": "", "team_key": "frc1323" },
+      { "awardee": "", "team_key": "frc254" },
+      { "awardee": "", "team_key": "frc6619" },
+      { "awardee": "", "team_key": "frc5026" }
+    ]
+  }
+]

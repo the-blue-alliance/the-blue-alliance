@@ -1,0 +1,36 @@
+{
+  "qual": {
+    "status": "completed",
+    "ranking": {
+      "rank": 3,
+      "team_key": "frc3467B",
+      "record": { "wins": 5, "losses": 1, "ties": 0 },
+      "qual_average": null,
+      "matches_played": 6,
+      "dq": 0,
+      "sort_orders": [3.5, 247.5, 38, 0, 0, 0]
+    },
+    "num_teams": 18,
+    "sort_order_info": [
+      { "name": "Ranking Score", "precision": 2 },
+      { "name": "Avg Match", "precision": 2 },
+      { "name": "Avg Auto Fuel", "precision": 2 },
+      { "name": "Avg Tower", "precision": 2 }
+    ]
+  },
+  "alliance": { "pick": 0, "name": "Alliance 2", "number": 2, "backup": null },
+  "playoff": {
+    "playoff_type": 4,
+    "status": "eliminated",
+    "level": "f",
+    "current_level_record": { "wins": 0, "losses": 2, "ties": 0 },
+    "record": { "wins": 4, "losses": 3, "ties": 0 },
+    "round_robin_rank": 2,
+    "advanced_to_round_robin_finals": true
+  },
+  "last_match_key": "2026nhmm_f1m2",
+  "next_match_key": null,
+  "alliance_status_str": "<b>Captain</b> of <b>Alliance 2</b>",
+  "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>4-3-0</b>",
+  "overall_status_str": "Team 3467B was <b>Rank 3/18</b> with a record of <b>5-1-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 2</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>4-3-0</b>."
+}

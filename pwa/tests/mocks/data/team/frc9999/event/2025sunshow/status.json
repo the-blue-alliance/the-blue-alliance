@@ -1,0 +1,36 @@
+{
+  "qual": {
+    "status": "completed",
+    "ranking": {
+      "rank": 8,
+      "team_key": "frc604B",
+      "record": { "wins": 7, "losses": 4, "ties": 0 },
+      "qual_average": null,
+      "matches_played": 11,
+      "dq": 0,
+      "sort_orders": [3.5454545, 0, 137.90909, 32, 9.272727]
+    },
+    "num_teams": 29,
+    "sort_order_info": [
+      { "name": "Ranking Score", "precision": 2 },
+      { "name": "Avg Coop", "precision": 2 },
+      { "name": "Avg Match", "precision": 2 },
+      { "name": "Avg Auto", "precision": 2 },
+      { "name": "Avg Barge", "precision": 2 }
+    ]
+  },
+  "alliance": { "pick": 1, "name": "Alliance 3", "number": 3, "backup": null },
+  "playoff": {
+    "playoff_type": 10,
+    "status": "eliminated",
+    "level": "sf",
+    "double_elim_round": "Round 5",
+    "current_level_record": { "wins": 3, "losses": 2, "ties": 0 },
+    "record": { "wins": 3, "losses": 2, "ties": 0 }
+  },
+  "last_match_key": "2025sunshow_sf13m1",
+  "next_match_key": null,
+  "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+  "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>",
+  "overall_status_str": "Team 604B was <b>Rank 8/29</b> with a record of <b>7-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 5)</b> with a playoff record of <b>3-2-0</b>."
+}

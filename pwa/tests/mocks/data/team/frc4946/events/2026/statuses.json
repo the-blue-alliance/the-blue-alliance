@@ -1,0 +1,234 @@
+{
+  "2026cmptx": {
+    "qual": null,
+    "alliance": { "pick": 1, "name": "Johnson", "number": 6, "backup": null },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026cmptx_sf9m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Johnson</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 4946 competed in the playoffs as the <b>1st Pick</b> of <b>Johnson</b> and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>.",
+    "pit_location": "J2"
+  },
+  "2026joh": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 21,
+        "team_key": "frc4946",
+        "record": { "wins": 6, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 10,
+        "dq": 0,
+        "sort_orders": [2.8, 466.1, 112, 6.5, 0, 0]
+      },
+      "num_teams": 75,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 0, "ties": 0 }
+    },
+    "last_match_key": "2026joh_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-0-0</b>",
+    "overall_status_str": "Team 4946 was <b>Rank 21/75</b> with a record of <b>6-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and <b>won the event</b> with a playoff record of <b>5-0-0</b>.",
+    "pit_location": "C2"
+  },
+  "2026oncmp2": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 2,
+        "team_key": "frc4946",
+        "record": { "wins": 11, "losses": 1, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.42, 439.67, 97.58, 0, 0, 0]
+      },
+      "num_teams": 49,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 5, "losses": 3, "ties": 0 }
+    },
+    "last_match_key": "2026oncmp2_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Eliminated in the Finals</b> with a playoff record of <b>5-3-0</b>",
+    "overall_status_str": "Team 4946 was <b>Rank 2/49</b> with a record of <b>11-1-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 1</b>, and was eliminated in the <b>Finals</b> with a playoff record of <b>5-3-0</b>.",
+    "pit_location": "D4"
+  },
+  "2026oncmp": {
+    "qual": null,
+    "alliance": null,
+    "playoff": null,
+    "last_match_key": null,
+    "next_match_key": null,
+    "alliance_status_str": "--",
+    "playoff_status_str": "--",
+    "overall_status_str": "Team 4946 is waiting for the event to begin."
+  },
+  "2026onham1": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 11,
+        "team_key": "frc4946",
+        "record": { "wins": 3, "losses": 4, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 7,
+        "dq": 0,
+        "sort_orders": [2.57, 360.29, 88.43, 8.57, 0, 0]
+      },
+      "num_teams": 27,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 1,
+      "name": "Alliance 3",
+      "number": 3,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "eliminated",
+      "level": "sf",
+      "double_elim_round": "Round 3",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 1, "losses": 2, "ties": 0 }
+    },
+    "last_match_key": "2026onham1_sf10m1",
+    "next_match_key": null,
+    "alliance_status_str": "<b>1st Pick</b> of <b>Alliance 3</b>",
+    "playoff_status_str": "<b>Eliminated in the Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>",
+    "overall_status_str": "Team 4946 was <b>Rank 11/27</b> with a record of <b>3-4-0</b> in quals, competed in the playoffs as the <b>1st Pick</b> of <b>Alliance 3</b>, and was eliminated in the <b>Double Elimination Bracket (Round 3)</b> with a playoff record of <b>1-2-0</b>."
+  },
+  "2026onosh": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc4946",
+        "record": { "wins": 12, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.58, 382, 85.92, 0, 0, 0]
+      },
+      "num_teams": 28,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 0, "ties": 0 },
+      "record": { "wins": 5, "losses": 1, "ties": 0 }
+    },
+    "last_match_key": "2026onosh_f1m2",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-1-0</b>",
+    "overall_status_str": "Team 4946 was <b>Rank 1/28</b> with a record of <b>12-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-1-0</b>.",
+    "pit_location": "B2"
+  },
+  "2026onwat": {
+    "qual": {
+      "status": "completed",
+      "ranking": {
+        "rank": 1,
+        "team_key": "frc4946",
+        "record": { "wins": 12, "losses": 0, "ties": 0 },
+        "qual_average": null,
+        "matches_played": 12,
+        "dq": 0,
+        "sort_orders": [4.67, 384.42, 72, 1.25, 0, 0]
+      },
+      "num_teams": 31,
+      "sort_order_info": [
+        { "name": "Ranking Score", "precision": 2 },
+        { "name": "Avg Match", "precision": 2 },
+        { "name": "Avg Auto Fuel", "precision": 2 },
+        { "name": "Avg Tower", "precision": 2 }
+      ]
+    },
+    "alliance": {
+      "pick": 0,
+      "name": "Alliance 1",
+      "number": 1,
+      "backup": null
+    },
+    "playoff": {
+      "playoff_type": 10,
+      "status": "won",
+      "level": "f",
+      "double_elim_round": "Finals",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 5, "losses": 1, "ties": 0 }
+    },
+    "last_match_key": "2026onwat_f1m3",
+    "next_match_key": null,
+    "alliance_status_str": "<b>Captain</b> of <b>Alliance 1</b>",
+    "playoff_status_str": "<b>Won the event</b> with a playoff record of <b>5-1-0</b>",
+    "overall_status_str": "Team 4946 was <b>Rank 1/31</b> with a record of <b>12-0-0</b> in quals, competed in the playoffs as the <b>Captain</b> of <b>Alliance 1</b>, and <b>won the event</b> with a playoff record of <b>5-1-0</b>.",
+    "pit_location": "A14"
+  }
+}

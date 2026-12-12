@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Regional Chairman's Award",
+    "award_type": 0,
+    "year": 2015,
+    "event_key": "2015cama",
+    "recipient_list": [{ "awardee": null, "team_key": "frc604" }]
+  },
+  {
+    "name": "Finalist",
+    "award_type": 2,
+    "year": 2015,
+    "event_key": "2015cc",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc604" },
+      { "awardee": null, "team_key": "frc254" },
+      { "awardee": null, "team_key": "frc973" }
+    ]
+  }
+]
