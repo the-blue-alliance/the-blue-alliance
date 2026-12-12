@@ -1,12 +1,30 @@
+import type { JsonBodyType } from 'msw';
 import { existsSync } from 'node:fs';
-import { mkdir, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { format, resolveConfig } from 'prettier';
 
 import { client } from '~/api/tba/read/client.gen';
 import type { TbaRequestKey } from '~/test/tbaRequest';
 
-const dataDir = join(import.meta.dirname, 'data');
+function mockDataFile(path: string): string {
+  return join(import.meta.dirname, 'data', `${path}.json`);
+}
+
+export async function readRecordedResponse(
+  path: string,
+): Promise<JsonBodyType | undefined> {
+  const file = mockDataFile(path);
+  if (existsSync(file)) {
+    return JSON.parse(await readFile(file, 'utf8'));
+  }
+  if (!process.env.TBA_RECORD) {
+    throw new Error(
+      `No recorded response for ${path}. Save one with TBA_RECORD=1.`,
+    );
+  }
+  return undefined;
+}
 
 export async function recordTbaResponses(
   requests: TbaRequestKey[],
@@ -16,7 +34,7 @@ export async function recordTbaResponses(
   }
   const messages: string[] = [];
   for (const { method, path } of requests) {
-    const file = join(dataDir, `${path}.json`);
+    const file = mockDataFile(path);
     if (method !== 'GET' || existsSync(file)) {
       continue;
     }
@@ -25,7 +43,7 @@ export async function recordTbaResponses(
     });
     if (!response.ok) {
       messages.push(
-        `Skipped GET ${path}: production returned ${response.status}`,
+        `Skipped GET ${path}: production returned ${response.status}. Mock it with new TbaStatus(${response.status}).`,
       );
       continue;
     }
