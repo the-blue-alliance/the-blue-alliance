@@ -7,6 +7,8 @@ import { text } from 'node:stream/consumers';
 
 import type { SsrTestSetup, TbaRequestKey } from '~/test/tbaRequest';
 
+import { readRecordedResponse } from './recorded.ts';
+
 globalThis.__TBA_E2E_MOCKS__ = true;
 
 const testIds = new AsyncLocalStorage<string | undefined>();
@@ -36,12 +38,17 @@ subscribe('http.server.request.start', (message) => {
 });
 
 setupServer(
-  http.all('*/api/v3/*', ({ request }) => {
+  http.all('*/api/v3/*', async ({ request }) => {
     const testId = testIds.getStore() ?? '';
+    const setup = setupByTest.get(testId);
     const path = new URL(request.url).pathname.replace(/^\/api\/v3/, '');
-    const mock = setupByTest
-      .get(testId)
-      ?.mocks.findLast((m) => m.method === request.method && m.path === path);
+    const mock =
+      setup?.mocks.findLast(
+        (m) => m.method === request.method && m.path === path,
+      ) ??
+      (setup && request.method === 'GET'
+        ? await readRecordedResponse(path)
+        : undefined);
     if (mock) {
       return Response.json(mock.body, { status: mock.status });
     }

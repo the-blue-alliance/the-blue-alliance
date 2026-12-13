@@ -1,5 +1,6 @@
 import type { Client } from '~/api/tba/read/client';
 import { client } from '~/api/tba/read/client.gen';
+import * as sdk from '~/api/tba/read/sdk.gen';
 
 export type SdkFn = (options: never) => Promise<{ data?: unknown }>;
 export type SdkOptions<F extends SdkFn> = Omit<
@@ -34,19 +35,23 @@ export interface SsrTestSetup {
   mocks: SsrMock[];
 }
 
-export function describeTbaRequest<F extends SdkFn>(
-  sdkFn: F,
-  options: SdkOptions<F>,
-): TbaRequest {
-  const described: TbaRequest[] = [];
+type SdkRequest = Parameters<Client['get']>[0];
+
+interface CapturedRequest {
+  method: (typeof methods)[number];
+  request: SdkRequest;
+  validateResponse: (data: unknown) => Promise<unknown>;
+}
+
+function captureRequest(sdkFn: SdkFn, options: object): CapturedRequest {
+  const captured: CapturedRequest[] = [];
   const recorder = Object.fromEntries(
     methods.map((method) => [
       method,
-      (request: Parameters<Client['get']>[0]) => {
-        const path = client.buildUrl({ ...request, baseUrl: '', query: {} });
-        described.push({
+      (request: SdkRequest) => {
+        captured.push({
           method,
-          path,
+          request,
           validateResponse:
             request.responseValidator ?? ((data) => Promise.resolve(data)),
         });
@@ -54,8 +59,40 @@ export function describeTbaRequest<F extends SdkFn>(
       },
     ]),
   );
-  void sdkFn(
-    Object.assign({}, options, { client: recorder }) as Parameters<F>[0],
-  );
-  return described[0];
+  void sdkFn(Object.assign({}, options, { client: recorder }) as never);
+  return captured[0];
+}
+
+export function describeTbaRequest<F extends SdkFn>(
+  sdkFn: F,
+  options: SdkOptions<F>,
+): TbaRequest {
+  const { method, request, validateResponse } = captureRequest(sdkFn, options);
+  return {
+    method,
+    path: client.buildUrl({ ...request, baseUrl: '', query: {} }),
+    validateResponse,
+  };
+}
+
+export interface TbaEndpoint {
+  url: string;
+  validateResponse: (data: unknown) => Promise<unknown>;
+}
+
+// Fewest parameters first, so /team/{team_key}/events/simple wins over
+// /team/{team_key}/events/{year} for /team/frc604/events/simple.
+const getEndpoints = Object.values(sdk)
+  .map((sdkFn) => captureRequest(sdkFn, {}))
+  .filter(({ method }) => method === 'get')
+  .map(({ request: { url }, validateResponse }) => ({
+    url,
+    validateResponse,
+    pattern: new RegExp(`^${url.replaceAll(/\{[^}]+\}/g, '[^/]+')}$`),
+    paramCount: url.split('{').length - 1,
+  }))
+  .toSorted((a, b) => a.paramCount - b.paramCount);
+
+export function findTbaGetEndpoint(path: string): TbaEndpoint | undefined {
+  return getEndpoints.find(({ pattern }) => pattern.test(path));
 }

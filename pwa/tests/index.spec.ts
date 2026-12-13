@@ -1,15 +1,13 @@
 import type { Page } from '@playwright/test';
 
-import { type Sponsor, getEventsByYear, getSponsors } from '~/api/tba/read';
+import { type Sponsor, getSponsors } from '~/api/tba/read';
 
 import { type MockTba, expect, test } from './fixtures';
 import { gotoHydrated, recordRequests } from './helpers';
 
 test.use({ tbaStrict: true });
 
-test.beforeEach(async ({ page, mockTba }) => {
-  await mockTba(getEventsByYear, { path: { year: 2026 } });
-  await mockTba(getEventsByYear, { path: { year: 2027 } });
+test.beforeEach(async ({ page }) => {
   await gotoHydrated(page, '/');
 });
 

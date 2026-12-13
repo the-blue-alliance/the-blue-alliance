@@ -1,12 +1,10 @@
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
-import { mockPage } from './mocks/pages';
 
 test.use({ tbaStrict: true });
 
 test.describe('/suggest/match/video', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/suggest/match/video?match_key=2024mil_f1m2');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/suggest/match/video?match_key=2024mil_f1m2');
   });
 

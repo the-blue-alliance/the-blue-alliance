@@ -4,7 +4,6 @@ import { getTeam } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated, hangRequests, recordRequests } from './helpers';
-import { mockPage } from './mocks/pages';
 
 test.use({ tbaStrict: true });
 
@@ -12,7 +11,6 @@ test('shows the team name while event alliances are still loading', async ({
   page,
   mockTba,
 }) => {
-  await mockPage(mockTba, '/team/604/2024');
   await mockTba(
     getTeam,
     { path: { team_key: 'frc604' } },
@@ -46,9 +44,7 @@ test('shows the team name while event alliances are still loading', async ({
 
 test('shows a social media placeholder while team social media is loading', async ({
   page,
-  mockTba,
 }) => {
-  await mockPage(mockTba, '/team/604/2024');
   await hangRequests(page, /\/api\/v3\/team\/frc604\/social_media/);
 
   await page.goto('/team/604/2024');
@@ -65,9 +61,7 @@ test('shows a social media placeholder while team social media is loading', asyn
 ].forEach(([pageName, path, currentYearLabel]) => {
   test(`keeps the year selector the same size on the ${pageName} page`, async ({
     page,
-    mockTba,
   }) => {
-    await mockPage(mockTba, path);
     await gotoHydrated(page, path);
 
     const boundingBox = await page
@@ -82,11 +76,7 @@ test('shows a social media placeholder while team social media is loading', asyn
 });
 
 test.describe('/team/1768/2026', () => {
-  test('links Onshape models from the media gallery', async ({
-    page,
-    mockTba,
-  }) => {
-    await mockPage(mockTba, '/team/1768/2026');
+  test('links Onshape models from the media gallery', async ({ page }) => {
     await gotoHydrated(page, '/team/1768/2026');
 
     await expect(
@@ -98,11 +88,7 @@ test.describe('/team/1768/2026', () => {
 });
 
 test.describe('/team/604/2015', () => {
-  test('shows the team avatar from a recent year', async ({
-    page,
-    mockTba,
-  }) => {
-    await mockPage(mockTba, '/team/604/2015');
+  test('shows the team avatar from a recent year', async ({ page }) => {
     await gotoHydrated(page, '/team/604/2015');
 
     await expect(
@@ -112,8 +98,7 @@ test.describe('/team/604/2015', () => {
 });
 
 test.describe('/team/604/2024', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/604/2024');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/team/604/2024');
   });
 
@@ -349,8 +334,7 @@ test.describe('/team/604/2024', () => {
 });
 
 test.describe('/team/2713/2024', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/2713/2024');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/team/2713/2024');
   });
 
@@ -370,8 +354,7 @@ test.describe('/team/2713/2024', () => {
 });
 
 test.describe('/team/4946/2026', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/4946/2026');
+  test.beforeEach(async ({ page }) => {
     await page.setViewportSize({ width: 1600, height: 900 });
     await gotoHydrated(page, '/team/4946/2026');
   });
@@ -394,8 +377,7 @@ test.describe('/team/4946/2026', () => {
 test.describe('/team/3467/2026', () => {
   const mayhemSection = (page: Page) => page.locator('section[id="2026nhmm"]');
 
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/3467/2026');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/team/3467/2026');
   });
 
@@ -425,8 +407,7 @@ test.describe('/team/3467/2026', () => {
 });
 
 test.describe('/team/11175/2026', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/11175/2026');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/team/11175/2026');
   });
 
@@ -443,8 +424,7 @@ test.describe('/team/11175/2026', () => {
 });
 
 test.describe('/team/6324/history', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/6324/history');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/team/6324/history');
   });
 
@@ -492,8 +472,7 @@ function isImgurOriginal(url: string): boolean {
 }
 
 test.describe('/team/254/2026', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/team/254/2026');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/team/254/2026');
   });
 
@@ -667,9 +646,7 @@ test.describe('/team/254/2026', () => {
 test.describe('/team/604/2025', () => {
   test('links the regional pool ranking to the regional rankings page', async ({
     page,
-    mockTba,
   }) => {
-    await mockPage(mockTba, '/team/604/2025');
     await gotoHydrated(page, '/team/604/2025');
 
     await expect(
@@ -682,11 +659,7 @@ test.describe('/team/604/2025', () => {
   ['shows', '/team/254/2024', 1],
   ['hides', '/team/1002/2017', 0],
 ].forEach(([verb, path, count]) => {
-  test(`${verb} the blue banners section on ${path}`, async ({
-    page,
-    mockTba,
-  }) => {
-    await mockPage(mockTba, String(path));
+  test(`${verb} the blue banners section on ${path}`, async ({ page }) => {
     await gotoHydrated(page, String(path));
 
     await expect(page.getByTestId('blue-banners')).toHaveCount(Number(count));

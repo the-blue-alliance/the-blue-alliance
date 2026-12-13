@@ -12,6 +12,7 @@
     "target": "ESNext",
     "strict": true,
     "allowJs": true,
+    "allowImportingTsExtensions": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "paths": {

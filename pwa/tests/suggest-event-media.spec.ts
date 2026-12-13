@@ -1,12 +1,10 @@
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
-import { mockPage } from './mocks/pages';
 
 test.use({ tbaStrict: true });
 
 test.describe('/suggest/event/media', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/suggest/event/media?event_key=2026necmp');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/suggest/event/media?event_key=2026necmp');
   });
 

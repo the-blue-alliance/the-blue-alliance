@@ -3,7 +3,7 @@ import { test as base } from '@playwright/test';
 import { HttpResponse, http, passthrough } from 'msw';
 import { Temporal } from 'temporal-polyfill';
 
-import { getSearchIndex, getSponsors, getStatus } from '~/api/tba/read';
+import { getSearchIndex, getSponsors } from '~/api/tba/read';
 import {
   type SdkData,
   type SdkFn,
@@ -14,16 +14,13 @@ import {
   describeTbaRequest,
 } from '~/test/tbaRequest';
 
-import { readRecordedResponse, recordTbaResponses } from './mocks/record';
-
-export class TbaStatus {
-  constructor(readonly status: number) {}
-}
+import { recordTbaResponses } from './mocks/record';
+import { readRecordedResponse } from './mocks/recorded';
 
 export type MockTba = <F extends SdkFn>(
   sdkFn: F,
   options: SdkOptions<F>,
-  body?: SdkData<F> | TbaStatus,
+  body: SdkData<F>,
 ) => Promise<void>;
 
 export const test = base.extend<{
@@ -60,12 +57,28 @@ export const test = base.extend<{
           path: '/',
         },
       ]);
+      const publishSsrSetup = () =>
+        fetch(controlUrl, {
+          method: 'PUT',
+          body: JSON.stringify({
+            epochMilliseconds,
+            mocks: ssrMocks,
+          } satisfies SsrTestSetup),
+        });
+      await publishSsrSetup();
       network.use(
-        http.all('*/api/v3/*', ({ request }) => {
-          browserUnmocked.push({
-            method: request.method,
-            path: new URL(request.url).pathname.replace(/^\/api\/v3/, ''),
-          });
+        http.all('*/api/v3/*', async ({ request }) => {
+          const path = new URL(request.url).pathname.replace(/^\/api\/v3/, '');
+          const recorded =
+            request.method === 'GET'
+              ? await readRecordedResponse(path)
+              : undefined;
+          if (recorded) {
+            return HttpResponse.json(recorded.body, {
+              status: recorded.status,
+            });
+          }
+          browserUnmocked.push({ method: request.method, path });
           return passthrough();
         }),
       );
@@ -74,37 +87,18 @@ export const test = base.extend<{
           sdkFn,
           options,
         );
-        const status = body instanceof TbaStatus ? body.status : 200;
-        const data =
-          body instanceof TbaStatus
-            ? {}
-            : (body ?? (await readRecordedResponse(path)));
-        if (data === undefined) {
-          return;
-        }
-        if (status === 200) {
-          await validateResponse(data);
-        }
+        await validateResponse(body);
         ssrMocks.push({
           method: method.toUpperCase(),
           path,
-          status,
-          body: data,
+          status: 200,
+          body,
         });
-        await fetch(controlUrl, {
-          method: 'PUT',
-          body: JSON.stringify({
-            epochMilliseconds,
-            mocks: ssrMocks,
-          } satisfies SsrTestSetup),
-        });
+        await publishSsrSetup();
         network.use(
-          http[method](`*/api/v3${path}`, () =>
-            HttpResponse.json(data, { status }),
-          ),
+          http[method](`*/api/v3${path}`, () => HttpResponse.json(body)),
         );
       };
-      await mockTba(getStatus, {});
       await mockTba(getSponsors, {}, { sponsors: [] });
       await mockTba(getSearchIndex, {}, { teams: [], events: [] });
 
@@ -136,7 +130,7 @@ export const test = base.extend<{
       } else if (tbaStrict && unmocked.length > 0) {
         throw new Error(
           [
-            'Unmocked TBA API requests. Mock them with mockTba, or save production responses with TBA_RECORD=1:',
+            'Unmocked TBA API requests. Save production responses with TBA_RECORD=1, or mock them with mockTba:',
             ...unmocked.map(({ method, path }) => `  ${method} ${path}`),
           ].join('\n'),
         );

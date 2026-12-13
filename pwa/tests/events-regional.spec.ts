@@ -1,12 +1,10 @@
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
-import { mockPage } from './mocks/pages';
 
 test.use({ tbaStrict: true });
 
 test.describe('/events/regional/2025', () => {
-  test.beforeEach(async ({ page, mockTba }) => {
-    await mockPage(mockTba, '/events/regional/2025');
+  test.beforeEach(async ({ page }) => {
     await gotoHydrated(page, '/events/regional/2025');
   });
 
@@ -59,9 +57,7 @@ test.describe('/events/regional/2025', () => {
 
 test('/events/regional stays on the regional rankings page', async ({
   page,
-  mockTba,
 }) => {
-  await mockPage(mockTba, '/events/regional');
   await gotoHydrated(page, '/events/regional');
 
   await expect(
@@ -69,11 +65,7 @@ test('/events/regional stays on the regional rankings page', async ({
   ).toBeVisible();
 });
 
-test('/events/regional/2024 shows the not found page', async ({
-  page,
-  mockTba,
-}) => {
-  await mockPage(mockTba, '/events/regional/2024');
+test('/events/regional/2024 shows the not found page', async ({ page }) => {
   await gotoHydrated(page, '/events/regional/2024');
 
   await expect(page.getByText('Error 404 - Page Not Found')).toBeVisible();
