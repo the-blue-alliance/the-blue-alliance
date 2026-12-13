@@ -1286,6 +1286,7 @@ export const zNexusEventInfo = z.object({
   now_queueing: zNexusNowQueueing.nullable(),
   matches: z.record(z.string(), zNexusMatchInfo),
   pit_map: zNexusPitMap.nullable(),
+  nexus_event_key: z.string().nullish(),
 });
 
 export const zNotablesInsight = z.object({

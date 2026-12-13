@@ -8,7 +8,9 @@ NexusInfoDict = NewType("NexusInfoDict", Dict)
 
 
 def nexus_info_to_api(
-    queue_status: Optional[EventQueueStatus], pit_map: Optional[PitMap]
+    queue_status: Optional[EventQueueStatus],
+    pit_map: Optional[PitMap],
+    nexus_event_key: Optional[str] = None,
 ) -> Optional[NexusInfoDict]:
     if not queue_status and not pit_map:
         return None
@@ -19,6 +21,7 @@ def nexus_info_to_api(
         else NexusInfoDict({"data_as_of_ms": None, "now_queueing": None, "matches": {}})
     )
     info["pit_map"] = _pit_map_to_api(pit_map) if pit_map else None
+    info["nexus_event_key"] = nexus_event_key
     return info
 
 

@@ -9,31 +9,38 @@
     'linked': 'Offseason linked successfully. Event details fetch has been queued.',
     'unlinked': 'Offseason unlinked successfully.',
     'deleted': 'Offseason event deleted successfully.',
+    'nexus_linked': 'Nexus event linked successfully. Pit map and locations fetch has been queued.',
+    'nexus_unlinked': 'Nexus event unlinked successfully.',
     'invalid_event_key': 'Event key is invalid.',
     'invalid_event_type': 'Only offseason events can be linked here.',
     'invalid_first_code': 'Please enter a valid FIRST event code or frc-events URL for this season.',
     'already_linked': 'This event is already linked to a FIRST event code.',
     'not_linked': 'This event is not currently linked to a FIRST event code.',
+    'invalid_nexus_code': 'Please enter a valid Nexus event code or frc.nexus URL.',
+    'nexus_already_linked': 'This event is already linked to a Nexus event code.',
+    'nexus_not_linked': 'This event is not currently linked to a Nexus event code.',
     'delete_not_allowed': 'Only offseason events that have not started yet can be deleted.'
   } %}
   {% if status and status_messages.get(status) %}
-  <div class="alert alert-{% if status in ['linked', 'unlinked', 'deleted'] %}success{% else %}danger{% endif %}" id="offseason-status-message">
+  <div class="alert alert-{% if status in ['linked', 'unlinked', 'deleted', 'nexus_linked', 'nexus_unlinked'] %}success{% else %}danger{% endif %}" id="offseason-status-message">
     {{ status_messages.get(status) }}
   </div>
   {% endif %}
 
   <div class="page-header">
     <h1>Offseason Moderator</h1>
-    <p class="text-muted">Link {{ years|join(' and ') }} offseason events to FIRST API event codes.</p>
+    <p class="text-muted">Link {{ years|join(' and ') }} offseason events to FIRST API and FRC Nexus event codes.</p>
   </div>
 
   {% if events %}
+  <div class="table-responsive">
   <table class="table table-striped table-hover" id="offseason-events">
     <thead>
       <tr>
         <th>Event</th>
         <th>Dates</th>
         <th>FIRST API Code</th>
+        <th>Nexus Event Code</th>
         <th>Actions</th>
       </tr>
     </thead>
@@ -73,6 +80,36 @@
           </form>
         </td>
         <td>
+          {% if event.nexus_code %}
+          <form action="/mod/offseason/{{ event.key_name }}/nexus/unlink" method="post" class="form-inline">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+            <input
+              class="form-control input-sm"
+              type="text"
+              name="nexus_code"
+              id="nexus-code-{{ event.key_name }}"
+              value="{{ event.nexus_code }}"
+              disabled
+            />
+            <span class="label label-success">Linked</span>
+            <button class="btn btn-warning btn-sm" id="unlink-nexus-{{ event.key_name }}" type="submit">Unlink</button>
+          </form>
+          {% else %}
+          <form action="/mod/offseason/{{ event.key_name }}/nexus/link" method="post" class="form-inline">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+            <input
+              class="form-control input-sm"
+              type="text"
+              name="nexus_code"
+              id="nexus-code-{{ event.key_name }}"
+              placeholder="{{ event.key_name }} or frc.nexus URL"
+              value=""
+            />
+            <button class="btn btn-primary btn-sm" id="link-nexus-{{ event.key_name }}" type="submit">Link</button>
+          </form>
+          {% endif %}
+        </td>
+        <td>
           {% if event.first_code %}
           <form action="/mod/offseason/{{ event.key_name }}/unlink" method="post" style="display:inline-block; margin-right: 8px;">
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
@@ -88,6 +125,7 @@
       {% endfor %}
     </tbody>
   </table>
+  </div>
   {% else %}
   <div class="alert alert-info">No offseason events found for {{ years|join(' or ') }}.</div>
   {% endif %}

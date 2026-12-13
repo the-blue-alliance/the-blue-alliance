@@ -278,6 +278,37 @@ describe('EventTeamsTab', () => {
     );
   });
 
+  test('links offseason pits using nexusEventKey when first_event_code is null', () => {
+    renderTeams({
+      event: { ...event, first_event_code: null },
+      nexusEventKey: '2026ohnew',
+      statuses: { frc254: { pit_location: 'B4' } },
+    });
+    expect(screen.getByRole('link', { name: 'B4' }).getAttribute('href')).toBe(
+      'https://frc.nexus/en/event/2026ohnew/team/254/map',
+    );
+  });
+
+  test('prefers nexusEventKey over first_event_code for pit links', () => {
+    renderTeams({
+      nexusEventKey: 'demo0755',
+      statuses: { frc254: { pit_location: 'C2' } },
+    });
+    expect(screen.getByRole('link', { name: 'C2' }).getAttribute('href')).toBe(
+      'https://frc.nexus/en/event/demo0755/team/254/map',
+    );
+  });
+
+  test('renders plain-text pit when both first_event_code and nexusEventKey are missing', () => {
+    renderTeams({
+      event: { ...event, first_event_code: null },
+      nexusEventKey: null,
+      statuses: { frc254: { pit_location: 'D1' } },
+    });
+    expect(screen.getByText('Pit D1')).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'D1' })).toBeNull();
+  });
+
   test('shows unknown pits when the event has pit data', () => {
     renderTeams({ statuses: { frc254: { pit_location: 'A12' } } });
     expect(screen.getByText('Pit —')).toBeTruthy();
@@ -483,6 +514,32 @@ describe('EventTeamsTab', () => {
           .getByRole('link', { name: 'Pit map data from frc.nexus' })
           .getAttribute('href'),
       ).toBe('https://frc.nexus/en/event/2024casj/map');
+    });
+
+    test('links to the offseason event map on Nexus using nexusEventKey', async () => {
+      renderTeams({
+        event: { ...event, first_event_code: null },
+        pitMap,
+        nexusEventKey: '2026ohnew',
+      });
+      await openPitMap();
+      expect(
+        screen
+          .getByRole('link', { name: 'Pit map data from frc.nexus' })
+          .getAttribute('href'),
+      ).toBe('https://frc.nexus/en/event/2026ohnew/map');
+    });
+
+    test('omits the Nexus link when both first_event_code and nexusEventKey are null', async () => {
+      renderTeams({
+        event: { ...event, first_event_code: null },
+        pitMap,
+        nexusEventKey: null,
+      });
+      await openPitMap();
+      expect(
+        screen.queryByRole('link', { name: 'Pit map data from frc.nexus' }),
+      ).toBeNull();
     });
   });
 

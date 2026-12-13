@@ -564,10 +564,13 @@
 {% endblock %}
 
 {% block footer_content %}
+{% set show_first_api = event.official and event.year >= 2006 %}
 {% set show_pit_locations = (event.official or event.nexus_code) and (event.future or event.within_a_day) and nexus_pit_locations %}
-{% if event.official and event.year >= 2006 %}
+{% if show_first_api or show_pit_locations %}
 <div class="text-left col-xs-12" style="margin-bottom: 2rem;">
-  <p><span class="glyphicon glyphicon-info-sign"></span> Data provided by the <a href="https://frc-events.firstinspires.org/services/API" target="_blank" rel="noopener noreferrer"><em>FIRST</em><sup>®</sup> Events API</a></p>
+  {% if show_first_api %}
+    <p><span class="glyphicon glyphicon-info-sign"></span> Data provided by the <a href="https://frc-events.firstinspires.org/services/API" target="_blank" rel="noopener noreferrer"><em>FIRST</em><sup>®</sup> Events API</a></p>
+  {% endif %}
   {% if show_pit_locations %}
     <p><img style="width:12px; height:12px; vertical-align: baseline;" src="/images/nexus_logo.png" alt="nexus logo"> Pit Locations provided by the <a href="https://frc.nexus/en/api" target="_blank" rel="noopener noreferrer">Nexus API</a></p>
   {% endif %}

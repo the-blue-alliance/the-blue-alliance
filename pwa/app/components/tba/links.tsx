@@ -184,18 +184,16 @@ MatchLink.displayName = 'MatchLink';
 
 const PitLocationLink = ({
   teamNumber,
-  year,
-  firstEventCode,
+  nexusEventKey,
   pitLocation,
 }: {
   teamNumber: number;
-  year: number;
-  firstEventCode: string;
+  nexusEventKey: string;
   pitLocation: string;
 }) => {
   return (
     <a
-      href={`https://frc.nexus/en/event/${year}${firstEventCode}/team/${teamNumber}/map`}
+      href={`https://frc.nexus/en/event/${nexusEventKey}/team/${teamNumber}/map`}
       target="_blank"
       rel="noopener noreferrer"
       className="text-blue-600 underline dark:text-blue-400"
