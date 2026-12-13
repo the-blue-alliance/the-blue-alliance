@@ -211,15 +211,17 @@ def webcast_detail(event_key: EventKey) -> str:
 @require_permission(AccountPermission.REVIEW_OFFSEASON_EVENTS)
 def offseason_list() -> str:
     now = datetime.now()
-    year = now.year
-    events = (
+    years = (now.year, now.year + 1)
+    event_futures = [
         Event.query(Event.year == year, Event.event_type_enum == EventType.OFFSEASON)
         .order(Event.start_date, Event.key)
-        .fetch()
-    )
+        .fetch_async()
+        for year in years
+    ]
+    events = [event for future in event_futures for event in future.get_result()]
     return render_template(
         "mod/offseason_list.html",
-        {"events": events, "year": year, "now": now},
+        {"events": events, "years": years, "now": now},
     )
 
 
