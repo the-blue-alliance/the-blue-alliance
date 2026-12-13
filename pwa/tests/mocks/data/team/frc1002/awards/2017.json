@@ -1,0 +1,39 @@
+[
+  {
+    "name": "District Championship Finalist",
+    "award_type": 2,
+    "year": 2017,
+    "event_key": "2017gacmp",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1002" },
+      { "awardee": null, "team_key": "frc4188" },
+      { "awardee": null, "team_key": "frc4112" }
+    ]
+  },
+  {
+    "name": "Judges' Award",
+    "award_type": 13,
+    "year": 2017,
+    "event_key": "2017gacol",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1002" }]
+  },
+  {
+    "name": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "award_type": 22,
+    "year": 2017,
+    "event_key": "2017gagai",
+    "recipient_list": [{ "awardee": null, "team_key": "frc1002" }]
+  },
+  {
+    "name": "Winner",
+    "award_type": 1,
+    "year": 2017,
+    "event_key": "2017gagr",
+    "recipient_list": [
+      { "awardee": null, "team_key": "frc1002" },
+      { "awardee": null, "team_key": "frc1746" },
+      { "awardee": null, "team_key": "frc6705" },
+      { "awardee": null, "team_key": "frc2415" }
+    ]
+  }
+]
