@@ -1,13 +1,71 @@
-import { type Page, expect, test } from '@playwright/test';
+import type { Page } from '@playwright/test';
 
+import {
+  getEvent,
+  getEventAlliances,
+  getEventAwards,
+  getEventCoprs,
+  getEventMatches,
+  getEventRankings,
+  getEventTeamMedia,
+  getEventTeams,
+} from '~/api/tba/read';
+
+import { type MockTba, expect, test } from './fixtures';
 import {
   delayRequests,
   gotoHydrated,
   hangRequests,
   recordRequests,
 } from './helpers';
+import mil2024 from './mocks/data/event/2024mil.json' with { type: 'json' };
+import mil2024Alliances from './mocks/data/event/2024mil/alliances.json' with { type: 'json' };
+import mil2024Awards from './mocks/data/event/2024mil/awards.json' with { type: 'json' };
+import mil2024Coprs from './mocks/data/event/2024mil/coprs.json' with { type: 'json' };
+import mil2024Matches from './mocks/data/event/2024mil/matches.json' with { type: 'json' };
+import mil2024Rankings from './mocks/data/event/2024mil/rankings.json' with { type: 'json' };
+import mil2024TeamMedia from './mocks/data/event/2024mil/team_media.json' with { type: 'json' };
+import mil2024Teams from './mocks/data/event/2024mil/teams.json' with { type: 'json' };
 
-test('fetches Nexus event data in the browser', async ({ page }) => {
+async function stubMilEvent(mockTba: MockTba) {
+  await mockTba(getEvent, { path: { event_key: '2024mil' } }, mil2024);
+}
+
+async function stubMilMatches(mockTba: MockTba) {
+  await stubMilEvent(mockTba);
+  await mockTba(
+    getEventMatches,
+    { path: { event_key: '2024mil' } },
+    mil2024Matches,
+  );
+}
+
+async function stubMilAlliances(mockTba: MockTba) {
+  await mockTba(
+    getEventAlliances,
+    { path: { event_key: '2024mil' } },
+    mil2024Alliances,
+  );
+}
+
+async function stubMilRankings(mockTba: MockTba) {
+  await mockTba(
+    getEventRankings,
+    { path: { event_key: '2024mil' } },
+    mil2024Rankings,
+  );
+}
+
+async function stubMilCoprs(mockTba: MockTba) {
+  await mockTba(
+    getEventCoprs,
+    { path: { event_key: '2024mil' } },
+    mil2024Coprs,
+  );
+}
+
+test('fetches Nexus event data in the browser', async ({ page, mockTba }) => {
+  await stubMilEvent(mockTba);
   const nexusRequests = recordRequests(page, '/nexus_info');
 
   await gotoHydrated(page, '/event/2024mil');
@@ -17,7 +75,9 @@ test('fetches Nexus event data in the browser', async ({ page }) => {
 
 test('shows the qualification matches while event teams are still loading', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilMatches(mockTba);
   await hangRequests(page, /\/api\/v3\/event\/2024mil\/teams(\?|$)/);
 
   await page.goto('/event/2024mil');
@@ -29,7 +89,9 @@ test('shows the qualification matches while event teams are still loading', asyn
 
 test('shows a team count placeholder while event teams are loading', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilEvent(mockTba);
   await hangRequests(page, /\/api\/v3\/event\/2024mil\/teams(\?|$)/);
 
   await gotoHydrated(page, '/event/2024mil');
@@ -46,7 +108,8 @@ test('shows a team count placeholder while event teams are loading', async ({
   ['team statuses', '/teams/statuses'],
   ['team colors', 'api.frc-colors.com'],
 ].forEach(([name, path]) => {
-  test(`does not request ${name} on page load`, async ({ page }) => {
+  test(`does not request ${name} on page load`, async ({ page, mockTba }) => {
+    await stubMilMatches(mockTba);
     const requestUrls = recordRequests(page);
 
     await gotoHydrated(page, '/event/2024mil');
@@ -58,7 +121,9 @@ test('shows a team count placeholder while event teams are loading', async ({
 
 test('requests insights success rates when the pointer reaches the Insights tab', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilMatches(mockTba);
   await gotoHydrated(page, '/event/2024mil');
   const gameStatsRequest = page.waitForRequest((request) =>
     request.url().includes('/game_stats'),
@@ -69,7 +134,11 @@ test('requests insights success rates when the pointer reaches the Insights tab'
   expect((await gameStatsRequest).url()).toContain('/game_stats');
 });
 
-test('requests team media when the Teams tab opens', async ({ page }) => {
+test('requests team media when the Teams tab opens', async ({
+  page,
+  mockTba,
+}) => {
+  await stubMilMatches(mockTba);
   await gotoHydrated(page, '/event/2024mil');
   const teamMediaRequest = page.waitForRequest((request) =>
     request.url().includes('/team_media'),
@@ -105,7 +174,9 @@ test('does not request district points for a regional', async ({ page }) => {
 
 test('shows the event name while awards are still loading', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilEvent(mockTba);
   await hangRequests(page, /\/api\/v3\/event\/[^/]+\/awards/);
 
   await page.goto('/event/2024mil');
@@ -114,7 +185,11 @@ test('shows the event name while awards are still loading', async ({
 });
 
 test.describe('/event/2024mil', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await stubMilMatches(mockTba);
+    await stubMilAlliances(mockTba);
+    await stubMilRankings(mockTba);
+    await stubMilCoprs(mockTba);
     await gotoHydrated(page, '/event/2024mil');
   });
 
@@ -338,7 +413,9 @@ test('shows the closest team when hovering overlapping insights chart dots', asy
 
 test('defers the animated tab indicator until a tab changes', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilEvent(mockTba);
   const scriptUrls: string[] = [];
   page.on('request', (request) => {
     if (request.resourceType() === 'script') {
@@ -355,7 +432,10 @@ test('defers the animated tab indicator until a tab changes', async ({
 
 test('loads the animated tab indicator when a tab changes', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilEvent(mockTba);
+  await stubMilRankings(mockTba);
   await gotoHydrated(page, '/event/2024mil');
 
   const indicatorRequest = page.waitForRequest((request) =>
@@ -472,7 +552,10 @@ test('shows no table of contents for an event without results mobile', async ({
 
 test('lists the playoff bracket in the table of contents mobile', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilMatches(mockTba);
+  await stubMilAlliances(mockTba);
   await gotoHydrated(page, '/event/2024mil');
   await page
     .getByRole('button', { name: 'Qualification Matches', exact: true })
@@ -533,7 +616,10 @@ test.describe('/event/2015rismi', () => {
 
 test('hides average-score advancement for a non-2015-format event', async ({
   page,
+  mockTba,
 }) => {
+  await stubMilMatches(mockTba);
+  await stubMilAlliances(mockTba);
   await gotoHydrated(page, '/event/2024mil');
 
   await expect(
@@ -581,7 +667,18 @@ async function openQuixilverDialog(page: Page) {
 }
 
 test.describe('event teams directory', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await stubMilMatches(mockTba);
+    await mockTba(
+      getEventTeams,
+      { path: { event_key: '2024mil' } },
+      mil2024Teams,
+    );
+    await mockTba(
+      getEventTeamMedia,
+      { path: { event_key: '2024mil' } },
+      mil2024TeamMedia,
+    );
     await gotoHydrated(page, '/event/2024mil');
     await page.getByRole('tab', { name: /^Teams/ }).click();
     await page.getByRole('searchbox', { name: 'Search teams' }).waitFor();
@@ -746,6 +843,17 @@ test('shows historical teams without avatars', async ({ page }) => {
 });
 
 test.describe('/event/2024mil tabs and the URL hash', () => {
+  test.beforeEach(async ({ mockTba }) => {
+    await stubMilMatches(mockTba);
+    await stubMilRankings(mockTba);
+    await stubMilCoprs(mockTba);
+    await mockTba(
+      getEventAwards,
+      { path: { event_key: '2024mil' } },
+      mil2024Awards,
+    );
+  });
+
   test('clicking a tab puts it in the hash without a new history entry', async ({
     page,
   }) => {
@@ -822,7 +930,9 @@ test.describe('/event/2023micmp playoff matches', () => {
 test.describe('/event/2024mil hash', () => {
   test('opens the default tab when the hash has a stray percent sign', async ({
     page,
+    mockTba,
   }) => {
+    await stubMilMatches(mockTba);
     await gotoHydrated(page, '/event/2024mil#100%');
 
     await expect(page.getByRole('tab', { name: 'Results' })).toHaveAttribute(
