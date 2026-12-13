@@ -1,9 +1,30 @@
-import { expect, test } from '@playwright/test';
+import {
+  getEventsByYear,
+  getRegionalAdvancement,
+  getRegionalRankings,
+  getStatus,
+} from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import events2025 from './mocks/data/events/2025.json' with { type: 'json' };
+import regionalAdvancement2025 from './mocks/data/regional_advancement/2025.json' with { type: 'json' };
+import regionalRankings2025 from './mocks/data/regional_advancement/2025/rankings.json' with { type: 'json' };
+import status from './mocks/data/status.json' with { type: 'json' };
 
 test.describe('/events/regional/2025', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(
+      getRegionalRankings,
+      { path: { year: 2025 } },
+      regionalRankings2025,
+    );
+    await mockTba(
+      getRegionalAdvancement,
+      { path: { year: 2025 } },
+      regionalAdvancement2025,
+    );
+    await mockTba(getEventsByYear, { path: { year: 2025 } }, events2025);
     await gotoHydrated(page, '/events/regional/2025');
   });
 
@@ -56,7 +77,9 @@ test.describe('/events/regional/2025', () => {
 
 test('/events/regional stays on the regional rankings page', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getRegionalRankings, { path: { year: 2026 } }, []);
   await gotoHydrated(page, '/events/regional');
 
   await expect(
@@ -64,7 +87,11 @@ test('/events/regional stays on the regional rankings page', async ({
   ).toBeVisible();
 });
 
-test('/events/regional/2024 shows the not found page', async ({ page }) => {
+test('/events/regional/2024 shows the not found page', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getStatus, {}, status);
   await gotoHydrated(page, '/events/regional/2024');
 
   await expect(page.getByText('Error 404 - Page Not Found')).toBeVisible();
