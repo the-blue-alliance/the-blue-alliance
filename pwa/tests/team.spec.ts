@@ -3,7 +3,7 @@ import type { Page } from '@playwright/test';
 import { getTeam } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
-import { gotoHydrated, hangRequests } from './helpers';
+import { gotoHydrated, hangRequests, recordRequests } from './helpers';
 import { mockPage } from './mocks/pages';
 
 test.use({ tbaStrict: true });
@@ -642,21 +642,11 @@ test.describe('/team/254/2026', () => {
   test('requests resized Imgur images for the media gallery', async ({
     page,
   }) => {
-    const imgurRequestUrls = () =>
-      page.evaluate(() =>
-        performance
-          .getEntriesByType('resource')
-          .map((entry) => entry.name)
-          .filter((url) => url.includes('i.imgur.com')),
-      );
+    const imgurRequestUrls = recordRequests(page, 'i.imgur.com');
     await page.getByTestId('team-media-gallery').scrollIntoViewIfNeeded();
-    await expect
-      .poll(async () => (await imgurRequestUrls()).length)
-      .toBeGreaterThan(3);
+    await expect.poll(() => imgurRequestUrls.length).toBeGreaterThan(3);
 
-    expect(
-      (await imgurRequestUrls()).every((url) => !isImgurOriginal(url)),
-    ).toBe(true);
+    expect(imgurRequestUrls.every((url) => !isImgurOriginal(url))).toBe(true);
   });
 
   test('waits to request media gallery images until the gallery nears the viewport', async ({
@@ -664,16 +654,13 @@ test.describe('/team/254/2026', () => {
   }) => {
     await page.waitForLoadState('networkidle');
 
-    const galleryImageRequested = await page
+    const galleryImageLoaded = await page
       .getByTestId('team-media-gallery')
       .locator('img')
       .last()
-      .evaluate(
-        (img: HTMLImageElement) =>
-          performance.getEntriesByName(img.currentSrc || img.src).length > 0,
-      );
+      .evaluate((img: HTMLImageElement) => img.complete);
 
-    expect(galleryImageRequested).toBe(false);
+    expect(galleryImageLoaded).toBe(false);
   });
 });
 

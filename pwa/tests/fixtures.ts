@@ -1,6 +1,7 @@
 import { type NetworkFixture, defineNetworkFixture } from '@msw/playwright';
 import { test as base } from '@playwright/test';
 import { HttpResponse, http, passthrough } from 'msw';
+import { Temporal } from 'temporal-polyfill';
 
 import { getSearchIndex, getSponsors, getStatus } from '~/api/tba/read';
 import {
@@ -8,6 +9,7 @@ import {
   type SdkFn,
   type SdkOptions,
   type SsrMock,
+  type SsrTestSetup,
   type TbaRequestKey,
   describeTbaRequest,
 } from '~/test/tbaRequest';
@@ -25,10 +27,12 @@ export type MockTba = <F extends SdkFn>(
 ) => Promise<void>;
 
 export const test = base.extend<{
+  now: string;
   tbaStrict: boolean;
   network: NetworkFixture;
   mockTba: MockTba;
 }>({
+  now: ['2026-12-13T17:00:00Z', { option: true }],
   tbaStrict: [false, { option: true }],
   network: async ({ context }, use) => {
     const network = defineNetworkFixture({
@@ -41,8 +45,10 @@ export const test = base.extend<{
     await network.disable();
   },
   mockTba: [
-    async ({ context, network, page, tbaStrict }, use) => {
+    async ({ context, network, now, page, tbaStrict }, use) => {
       const mockId = crypto.randomUUID();
+      const { epochMilliseconds } = Temporal.Instant.from(now);
+      await page.clock.setFixedTime(epochMilliseconds);
       const controlUrl = `http://localhost:3001/${mockId}`;
       const ssrMocks: SsrMock[] = [];
       const browserUnmocked: TbaRequestKey[] = [];
@@ -87,7 +93,10 @@ export const test = base.extend<{
         });
         await fetch(controlUrl, {
           method: 'PUT',
-          body: JSON.stringify(ssrMocks),
+          body: JSON.stringify({
+            epochMilliseconds,
+            mocks: ssrMocks,
+          } satisfies SsrTestSetup),
         });
         network.use(
           http[method](`*/api/v3${path}`, () =>

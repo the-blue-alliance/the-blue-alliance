@@ -1,5 +1,4 @@
 import type { Page } from '@playwright/test';
-import { Temporal } from 'temporal-polyfill';
 
 import { type Sponsor, getEventsByYear, getSponsors } from '~/api/tba/read';
 
@@ -9,12 +8,7 @@ import { gotoHydrated, recordRequests } from './helpers';
 test.use({ tbaStrict: true });
 
 test.beforeEach(async ({ page, mockTba }) => {
-  // The homepage also loads the server's calendar year, which tests can't pin.
-  await mockTba(
-    getEventsByYear,
-    { path: { year: Temporal.Now.plainDateISO().year } },
-    [],
-  );
+  await mockTba(getEventsByYear, { path: { year: 2026 } });
   await mockTba(getEventsByYear, { path: { year: 2027 } });
   await gotoHydrated(page, '/');
 });
@@ -477,4 +471,19 @@ test('production build does not render TanStack devtools', async ({ page }) => {
     0,
   );
   await expect(page.locator('.tsqd-open-btn-container')).toHaveCount(0);
+});
+
+test.describe('an hour after kickoff', () => {
+  test.use({ now: '2027-01-09T18:00:00Z' });
+
+  test('server-rendered page says kickoff is happening now', async ({
+    page,
+  }) => {
+    await page.route('**/*.js', (route) => route.abort());
+    await page.reload();
+
+    await expect(
+      page.getByText('Kickoff 2027 is happening now!'),
+    ).toBeVisible();
+  });
 });

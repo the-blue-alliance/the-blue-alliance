@@ -29,6 +29,11 @@ export interface SsrMock extends TbaRequestKey {
   body: unknown;
 }
 
+export interface SsrTestSetup {
+  epochMilliseconds: number;
+  mocks: SsrMock[];
+}
+
 export function describeTbaRequest<F extends SdkFn>(
   sdkFn: F,
   options: SdkOptions<F>,

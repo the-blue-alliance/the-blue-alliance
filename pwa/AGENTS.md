@@ -169,6 +169,7 @@ Type-aware rules are enabled via `oxlint-tsgolint`.
 - **Vitest**: every request goes through MSW, and a request without a handler fails the test. Use `mockTbaApi(sdkFn, options, body)` or `mockTbaApiWith(sdkFn, options, resolver)` from `~/test/msw`, and `renderWithClient` / `renderHookWithClient` from `~/test/render`. Do not `vi.mock` the generated API modules.
 - **Playwright**: import `test` and `expect` from `./fixtures` and call `mockTba(sdkFn, options, body?)` before `page.goto`. It mocks the request for both the SSR render and the browser. Requests you don't mock go to production.
   - Every test gets `/status` from `tests/mocks/data/status.json`, which sets the current season (2027), and empty `/sponsors` and `/search_index`. Call `mockTba` again to override them; the last mock for a request wins.
+  - Every test runs at a fixed time, `2026-12-13T17:00:00Z`, in both the browser and the server render, so pages match the recorded data. Set another with `test.use({ now: '2027-01-09T18:00:00Z' })`.
   - Make HTTP requests with `page.request`, not the `request` fixture, so the server applies the test's mocks.
   - Pages listed in `staticRoutes` in `vite.config.ts` are prerendered at build time, so only their browser requests can be mocked.
   - Add `test.use({ tbaStrict: true })` to a spec once it mocks everything. Any request that reaches production then fails the test and is listed, from both the SSR render and the browser.
