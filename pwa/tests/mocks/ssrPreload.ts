@@ -23,13 +23,17 @@ subscribe('http.server.request.start', (message) => {
 
 setupServer(
   http.all('*/api/v3/*', ({ request }) => {
+    const mocks = mocksByTest.get(testIds.getStore() ?? '');
+    if (!mocks) {
+      return passthrough();
+    }
     const { pathname } = new URL(request.url);
-    const mock = mocksByTest
-      .get(testIds.getStore() ?? '')
-      ?.find(
-        (m) => m.method === request.method && pathname === `/api/v3${m.path}`,
-      );
-    return mock ? Response.json(mock.body) : passthrough();
+    const mock = mocks.findLast(
+      (m) => m.method === request.method && pathname === `/api/v3${m.path}`,
+    );
+    return mock
+      ? Response.json(mock.body)
+      : new Response(null, { status: 404 });
   }),
 ).listen({ onUnhandledFrame: 'bypass' });
 

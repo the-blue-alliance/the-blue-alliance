@@ -1,9 +1,10 @@
 import type { Page } from '@playwright/test';
 
-import { getTeam } from '~/api/tba/read';
+import { getTeam, getTeamEventsByYear } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated, hangRequests } from './helpers';
+import frc604Events2024 from './mocks/data/team/frc604/events/2024.json' with { type: 'json' };
 
 test('shows the team name while event alliances are still loading', async ({
   page,
@@ -32,6 +33,11 @@ test('shows the team name while event alliances are still loading', async ({
       rookie_year: 2001,
       motto: null,
     },
+  );
+  await mockTba(
+    getTeamEventsByYear,
+    { path: { team_key: 'frc604', year: 2024 } },
+    frc604Events2024,
   );
   await hangRequests(page, /\/api\/v3\/event\/[^/]+\/alliances/);
 
