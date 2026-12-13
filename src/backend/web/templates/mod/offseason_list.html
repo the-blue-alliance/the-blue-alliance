@@ -24,7 +24,7 @@
 
   <div class="page-header">
     <h1>Offseason Moderator</h1>
-    <p class="text-muted">Link {{ year }} offseason events to FIRST API event codes.</p>
+    <p class="text-muted">Link {{ years|join(' and ') }} offseason events to FIRST API event codes.</p>
   </div>
 
   {% if events %}
@@ -89,7 +89,7 @@
     </tbody>
   </table>
   {% else %}
-  <div class="alert alert-info">No offseason events found for {{ year }}.</div>
+  <div class="alert alert-info">No offseason events found for {{ years|join(' or ') }}.</div>
   {% endif %}
 </div>
 {% endblock %}

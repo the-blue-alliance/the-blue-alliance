@@ -176,6 +176,44 @@ def create_events(ndb_stub) -> None:
     )
     offseason_old_year.put()
 
+    offseason_next_year = Event(
+        id=f"{now.year + 1}nextoff",
+        name="Next Year Offseason",
+        event_short="nextoff",
+        short_name="NEXTOFF",
+        year=now.year + 1,
+        start_date=now + timedelta(days=375),
+        end_date=now + timedelta(days=377),
+        timezone_id="America/New_York",
+        city="Boston",
+        state_prov="MA",
+        country="USA",
+        venue="Venue",
+        venue_address="505 Main St",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+    )
+    offseason_next_year.put()
+
+    offseason_two_years_out = Event(
+        id=f"{now.year + 2}futoff",
+        name="Two Years Out Offseason",
+        event_short="futoff",
+        short_name="FUTOFF",
+        year=now.year + 2,
+        start_date=now + timedelta(days=740),
+        end_date=now + timedelta(days=742),
+        timezone_id="America/New_York",
+        city="Boston",
+        state_prov="MA",
+        country="USA",
+        venue="Venue",
+        venue_address="606 Main St",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+    )
+    offseason_two_years_out.put()
+
     webcast_status = Webcast(
         type=WebcastType.TWITCH,
         channel="frc0",
@@ -496,35 +534,115 @@ def test_offseason_list_requires_permission(login_user, web_client: Client) -> N
     assert response.status_code == 401
 
 
-def test_offseason_list_shows_current_year_events(
+def test_offseason_list_shows_current_and_next_year_events(
     login_user_with_offseason_permission, web_client: Client
 ) -> None:
+    now = datetime.now()
     response = web_client.get("/mod/offseasons")
 
     assert response.status_code == 200
     soup = BeautifulSoup(response.data, "html.parser")
+    assert f"Link {now.year} and {now.year + 1} offseason events" in soup.get_text()
     events_table = soup.find(id="offseason-events")
     assert events_table is not None
+    row_ids = [row.get("id") for row in events_table.select("tbody tr")]
+    assert row_ids == [
+        f"event-{now.year}pastoff",
+        f"event-{now.year}caoff",
+        f"event-{now.year}ohnew",
+        f"event-{now.year + 1}nextoff",
+    ]
     assert "Ohio Offseason" in events_table.get_text()
     assert "California Offseason" in events_table.get_text()
+    assert "Next Year Offseason" in events_table.get_text()
     assert "Old Year Offseason" not in events_table.get_text()
+    assert "Two Years Out Offseason" not in events_table.get_text()
 
-    linked_input = soup.find("input", id=f"first-code-{datetime.now().year}caoff")
+    linked_input = soup.find("input", id=f"first-code-{now.year}caoff")
     assert linked_input is not None
     assert linked_input.get("disabled") is not None
-    assert soup.find("button", id=f"unlink-{datetime.now().year}caoff") is not None
+    assert soup.find("button", id=f"unlink-{now.year}caoff") is not None
 
-    unlinked_input = soup.find("input", id=f"first-code-{datetime.now().year}ohnew")
+    unlinked_input = soup.find("input", id=f"first-code-{now.year}ohnew")
     assert unlinked_input is not None
     assert unlinked_input.get("disabled") is None
-    assert soup.find("button", id=f"unlink-{datetime.now().year}ohnew") is None
-    future_delete = soup.find("button", id=f"delete-{datetime.now().year}ohnew")
+    assert soup.find("button", id=f"unlink-{now.year}ohnew") is None
+    future_delete = soup.find("button", id=f"delete-{now.year}ohnew")
     assert future_delete is not None
     assert future_delete.get("disabled") is None
 
-    started_delete = soup.find("button", id=f"delete-{datetime.now().year}pastoff")
+    next_year_input = soup.find("input", id=f"first-code-{now.year + 1}nextoff")
+    assert next_year_input is not None
+    assert next_year_input.get("disabled") is None
+    next_year_delete = soup.find("button", id=f"delete-{now.year + 1}nextoff")
+    assert next_year_delete is not None
+    assert next_year_delete.get("disabled") is None
+
+    started_delete = soup.find("button", id=f"delete-{now.year}pastoff")
     assert started_delete is not None
     assert started_delete.get("disabled") is not None
+
+
+def test_offseason_list_empty_state(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    now = datetime.now()
+    for event in Event.query(Event.event_type_enum == EventType.OFFSEASON).fetch():
+        event.key.delete()
+
+    response = web_client.get("/mod/offseasons")
+
+    assert response.status_code == 200
+    soup = BeautifulSoup(response.data, "html.parser")
+    assert soup.find(id="offseason-events") is None
+    assert (
+        f"No offseason events found for {now.year} or {now.year + 1}."
+        in soup.get_text()
+    )
+
+
+def test_offseason_link_next_year_with_frc_events_url(
+    login_user_with_offseason_permission, web_client: Client, taskqueue_stub
+) -> None:
+    next_year = datetime.now().year + 1
+    event_key = f"{next_year}nextoff"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/link",
+        data={
+            "first_code": f"https://frc-events.firstinspires.org/{next_year}/NEXTOFF",
+            "csrf_token": "ignore-me",
+        },
+    )
+
+    assert response.status_code == 302
+    event = Event.get_by_id(event_key)
+    assert event is not None
+    assert event.official is True
+    assert event.first_code == "NEXTOFF"
+
+    tasks = taskqueue_stub.get_filtered_tasks(queue_names="datafeed")
+    assert any(
+        t.url == f"/backend-tasks/enqueue/event_details/{event_key}" for t in tasks
+    )
+
+
+def test_offseason_link_next_year_rejects_mismatched_year_url(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    now = datetime.now()
+    event_key = f"{now.year + 1}nextoff"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/link",
+        data={
+            "first_code": f"https://frc-events.firstinspires.org/{now.year}/NEXTOFF",
+            "csrf_token": "ignore-me",
+        },
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["invalid_first_code"]
 
 
 def test_offseason_link_with_code(
