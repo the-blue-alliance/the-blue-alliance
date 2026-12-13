@@ -6,9 +6,16 @@ import {
   getEventAwards,
   getEventCoprs,
   getEventMatches,
+  getEventMedia,
+  getEventNexusInfo,
+  getEventPlayoffAdvancement,
+  getEventPracticeMatches,
   getEventRankings,
+  getEventSimple,
   getEventTeamMedia,
   getEventTeams,
+  getEventTeamsStatuses,
+  getRegionalChampsPoolPoints,
 } from '~/api/tba/read';
 
 import { type MockTba, expect, test } from './fixtures';
@@ -18,6 +25,34 @@ import {
   hangRequests,
   recordRequests,
 } from './helpers';
+import cmp2007 from './mocks/data/event/2007cmp.json' with { type: 'json' };
+import cmp2007Alliances from './mocks/data/event/2007cmp/alliances.json' with { type: 'json' };
+import cmp2007Matches from './mocks/data/event/2007cmp/matches.json' with { type: 'json' };
+import rismi2015 from './mocks/data/event/2015rismi.json' with { type: 'json' };
+import rismi2015Alliances from './mocks/data/event/2015rismi/alliances.json' with { type: 'json' };
+import rismi2015Matches from './mocks/data/event/2015rismi/matches.json' with { type: 'json' };
+import rismi2015PlayoffAdvancement from './mocks/data/event/2015rismi/playoff_advancement.json' with { type: 'json' };
+import casd2016 from './mocks/data/event/2016casd.json' with { type: 'json' };
+import casj2017 from './mocks/data/event/2017casj.json' with { type: 'json' };
+import casj2017Matches from './mocks/data/event/2017casj/matches.json' with { type: 'json' };
+import casj2017TeamMedia from './mocks/data/event/2017casj/team_media.json' with { type: 'json' };
+import casj2017Teams from './mocks/data/event/2017casj/teams.json' with { type: 'json' };
+import nhmm2018 from './mocks/data/event/2018nhmm.json' with { type: 'json' };
+import nhmm2018Matches from './mocks/data/event/2018nhmm/matches.json' with { type: 'json' };
+import cmptx2019 from './mocks/data/event/2019cmptx.json' with { type: 'json' };
+import cmptx2019Alliances from './mocks/data/event/2019cmptx/alliances.json' with { type: 'json' };
+import cmptx2019Matches from './mocks/data/event/2019cmptx/matches.json' with { type: 'json' };
+import cmptx2019PlayoffAdvancement from './mocks/data/event/2019cmptx/playoff_advancement.json' with { type: 'json' };
+import casj2020 from './mocks/data/event/2020casj.json' with { type: 'json' };
+import cmptx2023 from './mocks/data/event/2023cmptx.json' with { type: 'json' };
+import cmptx2023Alliances from './mocks/data/event/2023cmptx/alliances.json' with { type: 'json' };
+import cmptx2023Matches from './mocks/data/event/2023cmptx/matches.json' with { type: 'json' };
+import micmp2023 from './mocks/data/event/2023micmp.json' with { type: 'json' };
+import micmp2023Alliances from './mocks/data/event/2023micmp/alliances.json' with { type: 'json' };
+import micmp2023Matches from './mocks/data/event/2023micmp/matches.json' with { type: 'json' };
+import casj2024 from './mocks/data/event/2024casj.json' with { type: 'json' };
+import cc2024 from './mocks/data/event/2024cc.json' with { type: 'json' };
+import mawor2024 from './mocks/data/event/2024mawor.json' with { type: 'json' };
 import mil2024 from './mocks/data/event/2024mil.json' with { type: 'json' };
 import mil2024Alliances from './mocks/data/event/2024mil/alliances.json' with { type: 'json' };
 import mil2024Awards from './mocks/data/event/2024mil/awards.json' with { type: 'json' };
@@ -26,6 +61,29 @@ import mil2024Matches from './mocks/data/event/2024mil/matches.json' with { type
 import mil2024Rankings from './mocks/data/event/2024mil/rankings.json' with { type: 'json' };
 import mil2024TeamMedia from './mocks/data/event/2024mil/team_media.json' with { type: 'json' };
 import mil2024Teams from './mocks/data/event/2024mil/teams.json' with { type: 'json' };
+import camb2025 from './mocks/data/event/2025camb.json' with { type: 'json' };
+import camb2025PoolPoints from './mocks/data/event/2025camb/regional_champs_pool_points.json' with { type: 'json' };
+import miliv2026 from './mocks/data/event/2026miliv.json' with { type: 'json' };
+import miliv2026NexusInfo from './mocks/data/event/2026miliv/nexus_info.json' with { type: 'json' };
+import miliv2026TeamMedia from './mocks/data/event/2026miliv/team_media.json' with { type: 'json' };
+import miliv2026Teams from './mocks/data/event/2026miliv/teams.json' with { type: 'json' };
+import miliv2026TeamsStatuses from './mocks/data/event/2026miliv/teams/statuses.json' with { type: 'json' };
+import necmp12026 from './mocks/data/event/2026necmp1.json' with { type: 'json' };
+import necmp12026Matches from './mocks/data/event/2026necmp1/matches.json' with { type: 'json' };
+import necmp12026NexusInfo from './mocks/data/event/2026necmp1/nexus_info.json' with { type: 'json' };
+import necmp12026TeamMedia from './mocks/data/event/2026necmp1/team_media.json' with { type: 'json' };
+import necmp12026Teams from './mocks/data/event/2026necmp1/teams.json' with { type: 'json' };
+import necmp12026TeamsStatuses from './mocks/data/event/2026necmp1/teams/statuses.json' with { type: 'json' };
+import necmp22026NexusInfo from './mocks/data/event/2026necmp2/nexus_info.json' with { type: 'json' };
+import necmp22026Simple from './mocks/data/event/2026necmp2/simple.json' with { type: 'json' };
+import necmp22026TeamsStatuses from './mocks/data/event/2026necmp2/teams/statuses.json' with { type: 'json' };
+import necmp2026 from './mocks/data/event/2026necmp.json' with { type: 'json' };
+import necmp2026Media from './mocks/data/event/2026necmp/media.json' with { type: 'json' };
+import new2026 from './mocks/data/event/2026new.json' with { type: 'json' };
+import new2026Coprs from './mocks/data/event/2026new/coprs.json' with { type: 'json' };
+import new2026Matches from './mocks/data/event/2026new/matches.json' with { type: 'json' };
+import nysu2026 from './mocks/data/event/2026nysu.json' with { type: 'json' };
+import nysu2026PracticeMatches from './mocks/data/event/2026nysu/matches/practice.json' with { type: 'json' };
 
 async function stubMilEvent(mockTba: MockTba) {
   await mockTba(getEvent, { path: { event_key: '2024mil' } }, mil2024);
@@ -151,7 +209,9 @@ test('requests team media when the Teams tab opens', async ({
 
 test('does not request regional pool points for a district event', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2024mawor' } }, mawor2024);
   const poolPointsRequests = recordRequests(
     page,
     '/regional_champs_pool_points',
@@ -163,7 +223,11 @@ test('does not request regional pool points for a district event', async ({
   expect(poolPointsRequests).toEqual([]);
 });
 
-test('does not request district points for a regional', async ({ page }) => {
+test('does not request district points for a regional', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getEvent, { path: { event_key: '2024casj' } }, casj2024);
   const districtPointsRequests = recordRequests(page, '/district_points');
 
   await gotoHydrated(page, '/event/2024casj');
@@ -404,7 +468,19 @@ test.describe('/event/2024mil', () => {
 
 test('shows the closest team when hovering overlapping insights chart dots', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2026new' } }, new2026);
+  await mockTba(
+    getEventMatches,
+    { path: { event_key: '2026new' } },
+    new2026Matches,
+  );
+  await mockTba(
+    getEventCoprs,
+    { path: { event_key: '2026new' } },
+    new2026Coprs,
+  );
   await gotoHydrated(page, '/event/2026new#insights');
   await page.getByTestId('dot-frc4206').hover({ force: true });
 
@@ -446,8 +522,17 @@ test('loads the animated tab indicator when a tab changes', async ({
   expect((await indicatorRequest).url()).toContain('animatedTabIndicator');
 });
 
-test('shows the District Points tab while its data loads', async ({ page }) => {
-  await delayRequests(page, /\/district_points/, 3000);
+test('shows the District Points tab while its data loads', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getEvent, { path: { event_key: '2026necmp1' } }, necmp12026);
+  await mockTba(
+    getEventMatches,
+    { path: { event_key: '2026necmp1' } },
+    necmp12026Matches,
+  );
+  await hangRequests(page, /\/district_points/);
   await gotoHydrated(page, '/event/2026necmp1');
 
   await expect(page.getByRole('tab', { name: 'District Points' })).toBeVisible({
@@ -456,7 +541,13 @@ test('shows the District Points tab while its data loads', async ({ page }) => {
 });
 
 test.describe('/event/2026necmp Media tab', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2026necmp' } }, necmp2026);
+    await mockTba(
+      getEventMedia,
+      { path: { event_key: '2026necmp' } },
+      necmp2026Media,
+    );
     await gotoHydrated(page, '/event/2026necmp');
     await page.getByRole('tab', { name: 'Media' }).click();
   });
@@ -492,7 +583,23 @@ test.describe('/event/2026necmp Media tab', () => {
 });
 
 test.describe('/event/2019cmptx', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2019cmptx' } }, cmptx2019);
+    await mockTba(
+      getEventMatches,
+      { path: { event_key: '2019cmptx' } },
+      cmptx2019Matches,
+    );
+    await mockTba(
+      getEventAlliances,
+      { path: { event_key: '2019cmptx' } },
+      cmptx2019Alliances,
+    );
+    await mockTba(
+      getEventPlayoffAdvancement,
+      { path: { event_key: '2019cmptx' } },
+      cmptx2019PlayoffAdvancement,
+    );
     await gotoHydrated(page, '/event/2019cmptx');
   });
 
@@ -524,7 +631,18 @@ test.describe('/event/2019cmptx', () => {
 });
 
 test.describe('/event/2007cmp table of contents', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2007cmp' } }, cmp2007);
+    await mockTba(
+      getEventMatches,
+      { path: { event_key: '2007cmp' } },
+      cmp2007Matches,
+    );
+    await mockTba(
+      getEventAlliances,
+      { path: { event_key: '2007cmp' } },
+      cmp2007Alliances,
+    );
     await gotoHydrated(page, '/event/2007cmp');
     await page
       .getByRole('button', { name: 'Playoff Matches', exact: true })
@@ -544,7 +662,9 @@ test.describe('/event/2007cmp table of contents', () => {
 
 test('shows no table of contents for an event without results mobile', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2020casj' } }, casj2020);
   await gotoHydrated(page, '/event/2020casj');
 
   await expect(page.locator('[data-toc-bar]')).toHaveCount(0);
@@ -568,7 +688,19 @@ test('lists the playoff bracket in the table of contents mobile', async ({
 
 test('hides round robin standings for a non-round-robin event', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2023cmptx' } }, cmptx2023);
+  await mockTba(
+    getEventMatches,
+    { path: { event_key: '2023cmptx' } },
+    cmptx2023Matches,
+  );
+  await mockTba(
+    getEventAlliances,
+    { path: { event_key: '2023cmptx' } },
+    cmptx2023Alliances,
+  );
   await gotoHydrated(page, '/event/2023cmptx');
 
   await expect(
@@ -578,7 +710,14 @@ test('hides round robin standings for a non-round-robin event', async ({
 
 test('shows finished qualification matches before elims are posted mobile', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2018nhmm' } }, nhmm2018);
+  await mockTba(
+    getEventMatches,
+    { path: { event_key: '2018nhmm' } },
+    nhmm2018Matches,
+  );
   await gotoHydrated(page, '/event/2018nhmm');
 
   await expect(
@@ -587,7 +726,23 @@ test('shows finished qualification matches before elims are posted mobile', asyn
 });
 
 test.describe('/event/2015rismi', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2015rismi' } }, rismi2015);
+    await mockTba(
+      getEventMatches,
+      { path: { event_key: '2015rismi' } },
+      rismi2015Matches,
+    );
+    await mockTba(
+      getEventAlliances,
+      { path: { event_key: '2015rismi' } },
+      rismi2015Alliances,
+    );
+    await mockTba(
+      getEventPlayoffAdvancement,
+      { path: { event_key: '2015rismi' } },
+      rismi2015PlayoffAdvancement,
+    );
     await gotoHydrated(page, '/event/2015rismi');
   });
 
@@ -627,7 +782,16 @@ test('hides average-score advancement for a non-2015-format event', async ({
   ).toHaveCount(0);
 });
 
-test('shows practice matches on the Practice tab', async ({ page }) => {
+test('shows practice matches on the Practice tab', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getEvent, { path: { event_key: '2026nysu' } }, nysu2026);
+  await mockTba(
+    getEventPracticeMatches,
+    { path: { event_key: '2026nysu' } },
+    nysu2026PracticeMatches,
+  );
   await gotoHydrated(page, '/event/2026nysu');
 
   await page.getByRole('tab', { name: 'Practice' }).click();
@@ -639,7 +803,9 @@ test('shows practice matches on the Practice tab', async ({ page }) => {
 
 test('skips the practice matches request for an offseason event', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2024cc' } }, cc2024);
   const practiceRequests = recordRequests(page, '/matches/practice');
 
   await gotoHydrated(page, '/event/2024cc');
@@ -647,13 +813,18 @@ test('skips the practice matches request for an offseason event', async ({
   expect(practiceRequests).toEqual([]);
 });
 
-test('hides the practice tab for an offseason event', async ({ page }) => {
+test('hides the practice tab for an offseason event', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getEvent, { path: { event_key: '2024cc' } }, cc2024);
   await gotoHydrated(page, '/event/2024cc');
 
   await expect(page.getByRole('tab', { name: 'Practice' })).toHaveCount(0);
 });
 
-test('shows the favorite button for an event', async ({ page }) => {
+test('shows the favorite button for an event', async ({ page, mockTba }) => {
+  await mockTba(getEvent, { path: { event_key: '2024casj' } }, casj2024);
   await page.goto('/event/2024casj');
 
   await expect(
@@ -778,7 +949,28 @@ test.describe('event teams directory', () => {
 });
 
 test.describe('/event/2026miliv pit map', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2026miliv' } }, miliv2026);
+    await mockTba(
+      getEventTeams,
+      { path: { event_key: '2026miliv' } },
+      miliv2026Teams,
+    );
+    await mockTba(
+      getEventTeamMedia,
+      { path: { event_key: '2026miliv' } },
+      miliv2026TeamMedia,
+    );
+    await mockTba(
+      getEventNexusInfo,
+      { path: { event_key: '2026miliv' } },
+      miliv2026NexusInfo,
+    );
+    await mockTba(
+      getEventTeamsStatuses,
+      { path: { event_key: '2026miliv' } },
+      miliv2026TeamsStatuses,
+    );
     await gotoHydrated(page, '/event/2026miliv#teams');
   });
 
@@ -815,7 +1007,45 @@ test.describe('/event/2026miliv pit map', () => {
 
 test('labels the pit map with teams from the sibling division', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEvent, { path: { event_key: '2026necmp1' } }, necmp12026);
+  await mockTba(
+    getEventTeams,
+    { path: { event_key: '2026necmp1' } },
+    necmp12026Teams,
+  );
+  await mockTba(
+    getEventTeamMedia,
+    { path: { event_key: '2026necmp1' } },
+    necmp12026TeamMedia,
+  );
+  await mockTba(
+    getEventNexusInfo,
+    { path: { event_key: '2026necmp1' } },
+    necmp12026NexusInfo,
+  );
+  await mockTba(
+    getEventTeamsStatuses,
+    { path: { event_key: '2026necmp1' } },
+    necmp12026TeamsStatuses,
+  );
+  await mockTba(getEvent, { path: { event_key: '2026necmp' } }, necmp2026);
+  await mockTba(
+    getEventSimple,
+    { path: { event_key: '2026necmp2' } },
+    necmp22026Simple,
+  );
+  await mockTba(
+    getEventNexusInfo,
+    { path: { event_key: '2026necmp2' } },
+    necmp22026NexusInfo,
+  );
+  await mockTba(
+    getEventTeamsStatuses,
+    { path: { event_key: '2026necmp2' } },
+    necmp22026TeamsStatuses,
+  );
   await gotoHydrated(page, '/event/2026necmp1#teams');
 
   await page.getByRole('button', { name: 'Pit map' }).click();
@@ -827,7 +1057,23 @@ test('labels the pit map with teams from the sibling division', async ({
   ).toBeVisible();
 });
 
-test('shows historical teams without avatars', async ({ page }) => {
+test('shows historical teams without avatars', async ({ page, mockTba }) => {
+  await mockTba(getEvent, { path: { event_key: '2017casj' } }, casj2017);
+  await mockTba(
+    getEventMatches,
+    { path: { event_key: '2017casj' } },
+    casj2017Matches,
+  );
+  await mockTba(
+    getEventTeams,
+    { path: { event_key: '2017casj' } },
+    casj2017Teams,
+  );
+  await mockTba(
+    getEventTeamMedia,
+    { path: { event_key: '2017casj' } },
+    casj2017TeamMedia,
+  );
   await gotoHydrated(page, '/event/2017casj');
   await page.getByRole('tab', { name: /^Teams/ }).click();
   await page.getByRole('searchbox', { name: 'Search teams' }).fill('254');
@@ -893,7 +1139,16 @@ test.describe('/event/2024mil tabs and the URL hash', () => {
 });
 
 test.describe('/event/2025camb Champs Qual Points tab', () => {
-  test('links to the full regional pool rankings', async ({ page }) => {
+  test('links to the full regional pool rankings', async ({
+    page,
+    mockTba,
+  }) => {
+    await mockTba(getEvent, { path: { event_key: '2025camb' } }, camb2025);
+    await mockTba(
+      getRegionalChampsPoolPoints,
+      { path: { event_key: '2025camb' } },
+      camb2025PoolPoints,
+    );
     await gotoHydrated(page, '/event/2025camb');
     await page.getByRole('tab', { name: 'Champs Qual Points' }).click();
 
@@ -904,7 +1159,8 @@ test.describe('/event/2025camb Champs Qual Points tab', () => {
 });
 
 test.describe('/event/2016casd', () => {
-  test('labels the event with its 2016 week', async ({ page }) => {
+  test('labels the event with its 2016 week', async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2016casd' } }, casd2016);
     await gotoHydrated(page, '/event/2016casd');
 
     await expect(page.getByText('Week 1', { exact: true })).toBeVisible();
@@ -912,7 +1168,18 @@ test.describe('/event/2016casd', () => {
 });
 
 test.describe('/event/2023micmp playoff matches', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2023micmp' } }, micmp2023);
+    await mockTba(
+      getEventMatches,
+      { path: { event_key: '2023micmp' } },
+      micmp2023Matches,
+    );
+    await mockTba(
+      getEventAlliances,
+      { path: { event_key: '2023micmp' } },
+      micmp2023Alliances,
+    );
     await gotoHydrated(page, '/event/2023micmp');
   });
 
