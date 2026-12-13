@@ -32,6 +32,7 @@ from backend.common.consts.notification_type import (
 )
 from backend.common.environment import Environment
 from backend.common.helpers.account_deletion import AccountDeletionHelper
+from backend.common.helpers.dev_host_helper import dev_request_hostname
 from backend.common.helpers.event_helper import EventHelper
 from backend.common.helpers.match_helper import MatchHelper
 from backend.common.helpers.mytba_helper import MyTBAHelper
@@ -230,12 +231,13 @@ def login() -> Response:
             return redirect(url_for("account.overview"))
 
         # The backend uses a Docker-internal hostname (e.g. firebase:9099)
-        # but the browser needs localhost since it runs on the host machine.
+        # but the browser needs the hostname it used to reach this server
+        # (localhost locally, or the VM/LAN IP when accessed remotely).
         # In prod, auth_emulator_host() returns None and this is a no-op.
         backend_host = Environment.auth_emulator_host()
         if backend_host:
             port = backend_host.split(":")[-1]
-            auth_emulator_host = f"localhost:{port}"
+            auth_emulator_host = f"{dev_request_hostname()}:{port}"
         else:
             auth_emulator_host = None
         return make_response(

@@ -808,6 +808,23 @@ def test_login_rewrites_auth_emulator_host_for_browser(
     assert context["auth_emulator_host"] == "localhost:9099"
 
 
+def test_login_rewrites_auth_emulator_host_using_request_hostname(
+    captured_templates: List[CapturedTemplate], web_client: FlaskClient
+) -> None:
+    with patch.object(
+        backend.web.handlers.account.Environment,
+        "auth_emulator_host",
+        return_value="firebase:9099",
+    ):
+        response = web_client.get("/account/login", base_url="http://192.0.2.10:8080")
+
+    assert response.status_code == 200
+    assert len(captured_templates) == 1
+    template, context = captured_templates[0]
+    assert template.name == "account_login_required.html"
+    assert context["auth_emulator_host"] == "192.0.2.10:9099"
+
+
 # ---------------------------------------------------------------------------
 # myTBA team / event / eventteam preference pages
 # ---------------------------------------------------------------------------
