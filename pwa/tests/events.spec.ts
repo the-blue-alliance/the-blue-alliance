@@ -1,18 +1,16 @@
-import { type Event, getEventsByYear } from '~/api/tba/read';
+import { getDistrictsByYear, getEventsByYear } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import districts2025 from './mocks/data/districts/2025.json' with { type: 'json' };
 import events2025 from './mocks/data/events/2025.json' with { type: 'json' };
 
 test('/events/2025 drops the parent event name from division rows', async ({
   page,
   mockTba,
 }) => {
-  await mockTba(
-    getEventsByYear,
-    { path: { year: 2025 } },
-    events2025 as Event[],
-  );
+  await mockTba(getEventsByYear, { path: { year: 2025 } }, events2025);
+  await mockTba(getDistrictsByYear, { path: { year: 2025 } }, districts2025);
 
   await page.goto('/events/2025');
 
