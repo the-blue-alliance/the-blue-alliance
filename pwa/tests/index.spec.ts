@@ -1,8 +1,18 @@
-import { Page, expect, test } from '@playwright/test';
+import type { Page } from '@playwright/test';
 
+import { getEventsByYear } from '~/api/tba/read';
+
+import { expect, test } from './fixtures';
 import { gotoHydrated, recordRequests } from './helpers';
 
-test.beforeEach(async ({ page }) => {
+test.beforeEach(async ({ page, mockTba }) => {
+  await mockTba(getEventsByYear, { path: { year: 2027 } }, []);
+  // The server also loads the events of its own clock's year
+  await mockTba(
+    getEventsByYear,
+    { path: { year: new Date().getFullYear() } },
+    [],
+  );
   await gotoHydrated(page, '/');
 });
 
