@@ -1,10 +1,24 @@
 import type { Page } from '@playwright/test';
 
-import { getTeam, getTeamEventsByYear } from '~/api/tba/read';
+import {
+  getEventAlliances,
+  getTeam,
+  getTeamAwardsByYear,
+  getTeamEventsByYear,
+  getTeamEventsStatusesByYear,
+  getTeamMatchesByYear,
+  getTeamSocialMedia,
+} from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated, hangRequests } from './helpers';
+import casj2024Alliances from './mocks/data/event/2024casj/alliances.json' with { type: 'json' };
+import frc604 from './mocks/data/team/frc604.json' with { type: 'json' };
+import frc604Awards2024 from './mocks/data/team/frc604/awards/2024.json' with { type: 'json' };
 import frc604Events2024 from './mocks/data/team/frc604/events/2024.json' with { type: 'json' };
+import frc604EventStatuses2024 from './mocks/data/team/frc604/events/2024/statuses.json' with { type: 'json' };
+import frc604Matches2024 from './mocks/data/team/frc604/matches/2024.json' with { type: 'json' };
+import frc604SocialMedia from './mocks/data/team/frc604/social_media.json' with { type: 'json' };
 
 test('shows the team name while event alliances are still loading', async ({
   page,
@@ -102,7 +116,38 @@ test.describe('/team/604/2015', () => {
 });
 
 test.describe('/team/604/2024', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604Events2024,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604Matches2024,
+    );
+    await mockTba(
+      getTeamAwardsByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604Awards2024,
+    );
+    await mockTba(
+      getTeamSocialMedia,
+      { path: { team_key: 'frc604' } },
+      frc604SocialMedia,
+    );
+    await mockTba(
+      getTeamEventsStatusesByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604EventStatuses2024,
+    );
+    await mockTba(
+      getEventAlliances,
+      { path: { event_key: '2024casj' } },
+      casj2024Alliances,
+    );
     await gotoHydrated(page, '/team/604/2024');
   });
 
