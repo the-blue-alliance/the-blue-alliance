@@ -1,9 +1,12 @@
-import { expect, test } from '@playwright/test';
+import { getStatus } from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import status from './mocks/data/status.json' with { type: 'json' };
 
 test.describe('/request/apiwrite', () => {
-  test('prompts a signed-out user to sign in', async ({ page }) => {
+  test('prompts a signed-out user to sign in', async ({ page, mockTba }) => {
+    await mockTba(getStatus, {}, status);
     await gotoHydrated(page, '/request/apiwrite');
 
     await expect(
