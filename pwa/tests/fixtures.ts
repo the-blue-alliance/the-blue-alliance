@@ -25,7 +25,7 @@ type Widen<T> = T extends string
           : { [K in keyof T]: Widen<T[K]> }
         : T;
 
-type MockTba = <F extends SdkFn>(
+export type MockTba = <F extends SdkFn>(
   sdkFn: F,
   options: SdkOptions<F>,
   body: Widen<SdkData<F>>,
