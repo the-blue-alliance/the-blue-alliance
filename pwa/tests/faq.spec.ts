@@ -1,10 +1,6 @@
-import { getStatus } from '~/api/tba/read';
-
 import { expect, test } from './fixtures';
-import status from './mocks/data/status.json' with { type: 'json' };
 
-test.beforeEach(async ({ page, mockTba }) => {
-  await mockTba(getStatus, {}, status);
+test.beforeEach(async ({ page }) => {
   await page.goto('/faq');
   await expect(page.locator('body[data-hydrated]')).toBeVisible();
 });

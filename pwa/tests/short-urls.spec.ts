@@ -1,11 +1,4 @@
-import { getStatus } from '~/api/tba/read';
-
 import { expect, test } from './fixtures';
-import status from './mocks/data/status.json' with { type: 'json' };
-
-test.beforeEach(async ({ mockTba }) => {
-  await mockTba(getStatus, {}, status);
-});
 
 test.describe('short URLs', () => {
   [

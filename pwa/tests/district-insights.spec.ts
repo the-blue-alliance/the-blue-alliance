@@ -1,14 +1,9 @@
-import {
-  getDistrictHistory,
-  getDistrictInsights,
-  getStatus,
-} from '~/api/tba/read';
+import { getDistrictHistory, getDistrictInsights } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
 import fimHistory from './mocks/data/district/fim/history.json' with { type: 'json' };
 import fimInsights from './mocks/data/district/fim/insights.json' with { type: 'json' };
-import status from './mocks/data/status.json' with { type: 'json' };
 
 test.describe('/district/fim/insights', () => {
   test.beforeEach(async ({ page, mockTba }) => {
@@ -40,8 +35,7 @@ test.describe('/district/fim/insights', () => {
   });
 });
 
-test('retired district stats URL is not found', async ({ page, mockTba }) => {
-  await mockTba(getStatus, {}, status);
+test('retired district stats URL is not found', async ({ page }) => {
   await gotoHydrated(page, '/district/fim/stats');
 
   await expect(

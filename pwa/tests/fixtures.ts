@@ -42,44 +42,43 @@ export const test = base.extend<{ network: NetworkFixture; mockTba: MockTba }>({
     await use(network);
     await network.disable();
   },
-  mockTba: async ({ context, network }, use) => {
-    const mockId = crypto.randomUUID();
-    const controlUrl = `http://localhost:3001/${mockId}`;
-    const ssrMocks: SsrMock[] = [];
-    await context.addCookies([
-      {
-        name: 'e2e-test-id',
-        value: mockId,
-        domain: 'localhost',
-        path: '/',
-      },
-    ]);
-    const register: MockTba = async (sdkFn, options, body) => {
-      const { method, path, validateResponse } = describeTbaRequest(
-        sdkFn,
-        options,
-      );
-      await validateResponse(body);
-      ssrMocks.push({ method: method.toUpperCase(), path, body });
-      await fetch(controlUrl, {
-        method: 'PUT',
-        body: JSON.stringify(ssrMocks),
-      });
+  mockTba: [
+    async ({ context, network }, use) => {
+      const mockId = crypto.randomUUID();
+      const controlUrl = `http://localhost:3001/${mockId}`;
+      const ssrMocks: SsrMock[] = [];
+      await context.addCookies([
+        {
+          name: 'e2e-test-id',
+          value: mockId,
+          domain: 'localhost',
+          path: '/',
+        },
+      ]);
       network.use(
-        http[method](`*/api/v3${path}`, () => HttpResponse.json(body)),
+        http.all('*/api/v3/*', () => new HttpResponse(null, { status: 404 })),
       );
-    };
-    await use(async (sdkFn, options, body) => {
-      if (ssrMocks.length === 0) {
-        network.use(
-          http.all('*/api/v3/*', () => new HttpResponse(null, { status: 404 })),
+      const register: MockTba = async (sdkFn, options, body) => {
+        const { method, path, validateResponse } = describeTbaRequest(
+          sdkFn,
+          options,
         );
-        await register(getStatus, {}, status);
-      }
-      await register(sdkFn, options, body);
-    });
-    await fetch(controlUrl, { method: 'DELETE' });
-  },
+        await validateResponse(body);
+        ssrMocks.push({ method: method.toUpperCase(), path, body });
+        await fetch(controlUrl, {
+          method: 'PUT',
+          body: JSON.stringify(ssrMocks),
+        });
+        network.use(
+          http[method](`*/api/v3${path}`, () => HttpResponse.json(body)),
+        );
+      };
+      await register(getStatus, {}, status);
+      await use(register);
+      await fetch(controlUrl, { method: 'DELETE' });
+    },
+    { auto: true },
+  ],
 });
 
 export { expect } from '@playwright/test';

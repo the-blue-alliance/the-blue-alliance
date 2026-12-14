@@ -1,4 +1,4 @@
-import { http, passthrough } from 'msw';
+import { http } from 'msw';
 import { setupServer } from 'msw/node';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { subscribe } from 'node:diagnostics_channel';
@@ -23,10 +23,7 @@ subscribe('http.server.request.start', (message) => {
 
 setupServer(
   http.all('*/api/v3/*', ({ request }) => {
-    const mocks = mocksByTest.get(testIds.getStore() ?? '');
-    if (!mocks) {
-      return passthrough();
-    }
+    const mocks = mocksByTest.get(testIds.getStore() ?? '') ?? [];
     const { pathname } = new URL(request.url);
     const mock = mocks.findLast(
       (m) => m.method === request.method && pathname === `/api/v3${m.path}`,
