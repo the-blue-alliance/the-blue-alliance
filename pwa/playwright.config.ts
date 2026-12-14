@@ -41,6 +41,7 @@ export default defineConfig({
   webServer: {
     command:
       'cross-env NODE_ENV=production node --import ./tests/mocks/ssrPreload.ts ./server.js',
+    // A static file, so the readiness check never renders a page or calls the TBA API
     url: 'http://localhost:3000/robots.txt',
     reuseExistingServer: !process.env.CI,
     stderr: 'pipe',
