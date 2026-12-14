@@ -2,7 +2,6 @@ import {
   getEventsByYear,
   getRegionalAdvancement,
   getRegionalRankings,
-  getStatus,
 } from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
@@ -10,7 +9,6 @@ import { gotoHydrated } from './helpers';
 import events2025 from './mocks/data/events/2025.json' with { type: 'json' };
 import regionalAdvancement2025 from './mocks/data/regional_advancement/2025.json' with { type: 'json' };
 import regionalRankings2025 from './mocks/data/regional_advancement/2025/rankings.json' with { type: 'json' };
-import status from './mocks/data/status.json' with { type: 'json' };
 
 test.describe('/events/regional/2025', () => {
   test.beforeEach(async ({ page, mockTba }) => {
@@ -87,11 +85,7 @@ test('/events/regional stays on the regional rankings page', async ({
   ).toBeVisible();
 });
 
-test('/events/regional/2024 shows the not found page', async ({
-  page,
-  mockTba,
-}) => {
-  await mockTba(getStatus, {}, status);
+test('/events/regional/2024 shows the not found page', async ({ page }) => {
   await gotoHydrated(page, '/events/regional/2024');
 
   await expect(page.getByText('Error 404 - Page Not Found')).toBeVisible();

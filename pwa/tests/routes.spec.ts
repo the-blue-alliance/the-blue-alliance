@@ -9,7 +9,6 @@ import {
   getMatch,
   getRegionalRankings,
   getSearchIndex,
-  getStatus,
   getTeam,
   getTeamEvents,
   getTeamHistory,
@@ -27,7 +26,6 @@ import insightsAllTime from './mocks/data/insights/0.json' with { type: 'json' }
 import insights2024 from './mocks/data/insights/2024.json' with { type: 'json' };
 import notables from './mocks/data/insights/notables/0.json' with { type: 'json' };
 import match2024milF1m2 from './mocks/data/match/2024mil_f1m2.json' with { type: 'json' };
-import status from './mocks/data/status.json' with { type: 'json' };
 import frc254 from './mocks/data/team/frc254.json' with { type: 'json' };
 import frc604 from './mocks/data/team/frc604.json' with { type: 'json' };
 import frc604Events from './mocks/data/team/frc604/events.json' with { type: 'json' };
@@ -134,9 +132,7 @@ interface RouteTestCase {
   stub: Stub;
 }
 
-const stubStatus: Stub = async (mockTba) => {
-  await mockTba(getStatus, {}, status);
-};
+const noStubs: Stub = async () => {};
 
 const stubFimHistory: Stub = async (mockTba) => {
   await mockTba(
@@ -279,7 +275,7 @@ function generateRouteTestCases(): RouteTestCase[] {
             path.replace(parameter, combination[index] ?? ''),
           route,
         );
-        return { path, stub: routeStubs[path] ?? stubStatus };
+        return { path, stub: routeStubs[path] ?? noStubs };
       });
     });
 }
