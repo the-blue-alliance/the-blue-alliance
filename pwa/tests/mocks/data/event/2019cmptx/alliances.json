@@ -1,0 +1,92 @@
+[
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Carver",
+    "picks": ["frc1678", "frc7179", "frc3132", "frc1939"],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 2, "losses": 3, "ties": 0 },
+      "record": { "wins": 2, "losses": 3, "ties": 0 },
+      "round_robin_rank": 3,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Turing",
+    "picks": ["frc254", "frc3310", "frc6986", "frc948"],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "f",
+      "current_level_record": { "wins": 1, "losses": 2, "ties": 0 },
+      "record": { "wins": 6, "losses": 2, "ties": 0 },
+      "round_robin_rank": 1,
+      "advanced_to_round_robin_finals": true
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Galileo",
+    "picks": ["frc971", "frc179", "frc3646", "frc498"],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 2, "losses": 3, "ties": 0 },
+      "record": { "wins": 2, "losses": 3, "ties": 0 },
+      "round_robin_rank": 4,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Roebling",
+    "picks": ["frc148", "frc3847", "frc6829", "frc2907"],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 4, "ties": 0 },
+      "record": { "wins": 1, "losses": 4, "ties": 0 },
+      "round_robin_rank": 6,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Hopper",
+    "picks": ["frc2122", "frc2046", "frc6485", "frc4192"],
+    "status": {
+      "playoff_type": 4,
+      "status": "eliminated",
+      "level": "sf",
+      "current_level_record": { "wins": 1, "losses": 4, "ties": 0 },
+      "record": { "wins": 1, "losses": 4, "ties": 0 },
+      "round_robin_rank": 5,
+      "advanced_to_round_robin_finals": false
+    }
+  },
+  {
+    "declines": [],
+    "backup": null,
+    "name": "Newton",
+    "picks": ["frc973", "frc1323", "frc5026", "frc4201"],
+    "status": {
+      "playoff_type": 4,
+      "status": "won",
+      "level": "f",
+      "current_level_record": { "wins": 2, "losses": 1, "ties": 0 },
+      "record": { "wins": 6, "losses": 2, "ties": 0 },
+      "round_robin_rank": 2,
+      "advanced_to_round_robin_finals": true
+    }
+  }
+]
