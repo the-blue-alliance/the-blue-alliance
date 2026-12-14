@@ -635,7 +635,7 @@ export const zMatchScoreBreakdown2015 = z.object({
   blue: zMatchScoreBreakdown2015Alliance,
   red: zMatchScoreBreakdown2015Alliance,
   coopertition: z.enum(['None', 'Unknown', 'Set', 'Stack']),
-  coopertition_points: z.int(),
+  coopertition_points: z.int().optional(),
 });
 
 export const zMatchScoreBreakdown2018Alliance = z.object({

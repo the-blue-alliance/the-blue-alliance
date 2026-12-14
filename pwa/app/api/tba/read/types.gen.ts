@@ -1969,7 +1969,10 @@ export type MatchScoreBreakdown2015 = {
   blue: MatchScoreBreakdown2015Alliance;
   red: MatchScoreBreakdown2015Alliance;
   coopertition: 'None' | 'Unknown' | 'Set' | 'Stack';
-  coopertition_points: number;
+  /**
+   * Coopertition points. Omitted when the alliances scored no coopertition, where `coopertition` is `None` or `Unknown`.
+   */
+  coopertition_points?: number;
 };
 
 export type MatchScoreBreakdown2015Alliance = {
