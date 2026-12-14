@@ -1,6 +1,10 @@
-import { expect, test } from '@playwright/test';
+import { getStatus } from '~/api/tba/read';
 
-test.beforeEach(async ({ page }) => {
+import { expect, test } from './fixtures';
+import status from './mocks/data/status.json' with { type: 'json' };
+
+test.beforeEach(async ({ page, mockTba }) => {
+  await mockTba(getStatus, {}, status);
   await page.goto('/faq');
   await expect(page.locator('body[data-hydrated]')).toBeVisible();
 });
