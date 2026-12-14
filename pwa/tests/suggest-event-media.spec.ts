@@ -1,9 +1,22 @@
-import { expect, test } from '@playwright/test';
+import { getEvent, getEventMedia } from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import event2026necmp from './mocks/data/event/2026necmp.json' with { type: 'json' };
+import event2026necmpMedia from './mocks/data/event/2026necmp/media.json' with { type: 'json' };
 
 test.describe('/suggest/event/media', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(
+      getEvent,
+      { path: { event_key: '2026necmp' } },
+      event2026necmp,
+    );
+    await mockTba(
+      getEventMedia,
+      { path: { event_key: '2026necmp' } },
+      event2026necmpMedia,
+    );
     await gotoHydrated(page, '/suggest/event/media?event_key=2026necmp');
   });
 

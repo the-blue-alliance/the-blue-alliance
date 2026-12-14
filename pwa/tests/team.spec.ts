@@ -1,9 +1,115 @@
 import type { Page } from '@playwright/test';
 
-import { getTeam } from '~/api/tba/read';
+import {
+  getDistrictRankings,
+  getEventAlliances,
+  getEventMatches,
+  getRegionalRankings,
+  getTeam,
+  getTeamAwardsByYear,
+  getTeamDistricts,
+  getTeamEvents,
+  getTeamEventsByYear,
+  getTeamEventsStatusesByYear,
+  getTeamHistory,
+  getTeamMatchesByYear,
+  getTeamMediaByYear,
+  getTeamSocialMedia,
+  getTeamYearsParticipated,
+} from '~/api/tba/read';
 
-import { expect, test } from './fixtures';
+import { type MockTba, expect, test } from './fixtures';
 import { gotoHydrated, hangRequests } from './helpers';
+import ne2024Rankings from './mocks/data/district/2024ne/rankings.json' with { type: 'json' };
+import casj2024Alliances from './mocks/data/event/2024casj/alliances.json' with { type: 'json' };
+import nhmm2026Matches from './mocks/data/event/2026nhmm/matches.json' with { type: 'json' };
+import regionalRankings2025 from './mocks/data/regional_advancement/2025/rankings.json' with { type: 'json' };
+import frc254 from './mocks/data/team/frc254.json' with { type: 'json' };
+import frc254Awards2024 from './mocks/data/team/frc254/awards/2024.json' with { type: 'json' };
+import frc254Events2024 from './mocks/data/team/frc254/events/2024.json' with { type: 'json' };
+import frc254Events2026 from './mocks/data/team/frc254/events/2026.json' with { type: 'json' };
+import frc254Matches2026 from './mocks/data/team/frc254/matches/2026.json' with { type: 'json' };
+import frc254Media2025 from './mocks/data/team/frc254/media/2025.json' with { type: 'json' };
+import frc254Media2026 from './mocks/data/team/frc254/media/2026.json' with { type: 'json' };
+import frc254YearsParticipated from './mocks/data/team/frc254/years_participated.json' with { type: 'json' };
+import frc604 from './mocks/data/team/frc604.json' with { type: 'json' };
+import frc604Awards2024 from './mocks/data/team/frc604/awards/2024.json' with { type: 'json' };
+import frc604Events from './mocks/data/team/frc604/events.json' with { type: 'json' };
+import frc604Events2024 from './mocks/data/team/frc604/events/2024.json' with { type: 'json' };
+import frc604EventStatuses2024 from './mocks/data/team/frc604/events/2024/statuses.json' with { type: 'json' };
+import frc604Events2025 from './mocks/data/team/frc604/events/2025.json' with { type: 'json' };
+import frc604History from './mocks/data/team/frc604/history.json' with { type: 'json' };
+import frc604Matches2024 from './mocks/data/team/frc604/matches/2024.json' with { type: 'json' };
+import frc604Matches2025 from './mocks/data/team/frc604/matches/2025.json' with { type: 'json' };
+import frc604Media2027 from './mocks/data/team/frc604/media/2027.json' with { type: 'json' };
+import frc604SocialMedia from './mocks/data/team/frc604/social_media.json' with { type: 'json' };
+import frc604YearsParticipated from './mocks/data/team/frc604/years_participated.json' with { type: 'json' };
+import frc1002 from './mocks/data/team/frc1002.json' with { type: 'json' };
+import frc1002Awards2017 from './mocks/data/team/frc1002/awards/2017.json' with { type: 'json' };
+import frc1002Events2017 from './mocks/data/team/frc1002/events/2017.json' with { type: 'json' };
+import frc1768 from './mocks/data/team/frc1768.json' with { type: 'json' };
+import frc1768Media2026 from './mocks/data/team/frc1768/media/2026.json' with { type: 'json' };
+import frc2713 from './mocks/data/team/frc2713.json' with { type: 'json' };
+import frc2713Districts from './mocks/data/team/frc2713/districts.json' with { type: 'json' };
+import frc2713Events2024 from './mocks/data/team/frc2713/events/2024.json' with { type: 'json' };
+import frc2713Matches2024 from './mocks/data/team/frc2713/matches/2024.json' with { type: 'json' };
+import frc3467 from './mocks/data/team/frc3467.json' with { type: 'json' };
+import frc3467Events2026 from './mocks/data/team/frc3467/events/2026.json' with { type: 'json' };
+import frc3467Matches2026 from './mocks/data/team/frc3467/matches/2026.json' with { type: 'json' };
+import frc4946 from './mocks/data/team/frc4946.json' with { type: 'json' };
+import frc4946Awards2026 from './mocks/data/team/frc4946/awards/2026.json' with { type: 'json' };
+import frc4946Events2026 from './mocks/data/team/frc4946/events/2026.json' with { type: 'json' };
+import frc6324 from './mocks/data/team/frc6324.json' with { type: 'json' };
+import frc6324History from './mocks/data/team/frc6324/history.json' with { type: 'json' };
+import frc11175 from './mocks/data/team/frc11175.json' with { type: 'json' };
+import frc11175Events2026 from './mocks/data/team/frc11175/events/2026.json' with { type: 'json' };
+import frc11175Matches2026 from './mocks/data/team/frc11175/matches/2026.json' with { type: 'json' };
+
+async function stubFrc604History(mockTba: MockTba) {
+  await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+  await mockTba(
+    getTeamHistory,
+    { path: { team_key: 'frc604' } },
+    frc604History,
+  );
+}
+
+async function stubFrc604Stats(mockTba: MockTba) {
+  await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+  await mockTba(getTeamEvents, { path: { team_key: 'frc604' } }, frc604Events);
+}
+
+async function stubFrc604(mockTba: MockTba) {
+  await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+}
+
+async function stubFrc254Awards2024(mockTba: MockTba) {
+  await mockTba(getTeam, { path: { team_key: 'frc254' } }, frc254);
+  await mockTba(
+    getTeamEventsByYear,
+    { path: { team_key: 'frc254', year: 2024 } },
+    frc254Events2024,
+  );
+  await mockTba(
+    getTeamAwardsByYear,
+    { path: { team_key: 'frc254', year: 2024 } },
+    frc254Awards2024,
+  );
+}
+
+async function stubFrc1002Awards2017(mockTba: MockTba) {
+  await mockTba(getTeam, { path: { team_key: 'frc1002' } }, frc1002);
+  await mockTba(
+    getTeamEventsByYear,
+    { path: { team_key: 'frc1002', year: 2017 } },
+    frc1002Events2017,
+  );
+  await mockTba(
+    getTeamAwardsByYear,
+    { path: { team_key: 'frc1002', year: 2017 } },
+    frc1002Awards2017,
+  );
+}
 
 test('shows the team name while event alliances are still loading', async ({
   page,
@@ -33,6 +139,11 @@ test('shows the team name while event alliances are still loading', async ({
       motto: null,
     },
   );
+  await mockTba(
+    getTeamEventsByYear,
+    { path: { team_key: 'frc604', year: 2024 } },
+    frc604Events2024,
+  );
   await hangRequests(page, /\/api\/v3\/event\/[^/]+\/alliances/);
 
   await page.goto('/team/604/2024');
@@ -42,7 +153,9 @@ test('shows the team name while event alliances are still loading', async ({
 
 test('shows a social media placeholder while team social media is loading', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
   await hangRequests(page, /\/api\/v3\/team\/frc604\/social_media/);
 
   await page.goto('/team/604/2024');
@@ -52,14 +165,18 @@ test('shows a social media placeholder while team social media is loading', asyn
   ).toBeVisible();
 });
 
-[
-  ['history', '/team/604/history', 'History'],
-  ['stats', '/team/604/stats', 'Stats'],
-  ['specific year', '/team/604/2024', '2024'],
-].forEach(([pageName, path, currentYearLabel]) => {
+(
+  [
+    ['history', '/team/604/history', 'History', stubFrc604History],
+    ['stats', '/team/604/stats', 'Stats', stubFrc604Stats],
+    ['specific year', '/team/604/2024', '2024', stubFrc604],
+  ] as const
+).forEach(([pageName, path, currentYearLabel, stub]) => {
   test(`keeps the year selector the same size on the ${pageName} page`, async ({
     page,
+    mockTba,
   }) => {
+    await stub(mockTba);
     await gotoHydrated(page, path);
 
     const boundingBox = await page
@@ -74,7 +191,16 @@ test('shows a social media placeholder while team social media is loading', asyn
 });
 
 test.describe('/team/1768/2026', () => {
-  test('links Onshape models from the media gallery', async ({ page }) => {
+  test('links Onshape models from the media gallery', async ({
+    page,
+    mockTba,
+  }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc1768' } }, frc1768);
+    await mockTba(
+      getTeamMediaByYear,
+      { path: { team_key: 'frc1768', year: 2026 } },
+      frc1768Media2026,
+    );
     await gotoHydrated(page, '/team/1768/2026');
 
     await expect(
@@ -86,7 +212,21 @@ test.describe('/team/1768/2026', () => {
 });
 
 test.describe('/team/604/2015', () => {
-  test('shows the team avatar from a recent year', async ({ page }) => {
+  test('shows the team avatar from a recent year', async ({
+    page,
+    mockTba,
+  }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+    await mockTba(
+      getTeamYearsParticipated,
+      { path: { team_key: 'frc604' } },
+      frc604YearsParticipated,
+    );
+    await mockTba(
+      getTeamMediaByYear,
+      { path: { team_key: 'frc604', year: 2027 } },
+      frc604Media2027,
+    );
     await gotoHydrated(page, '/team/604/2015');
 
     await expect(
@@ -96,7 +236,38 @@ test.describe('/team/604/2015', () => {
 });
 
 test.describe('/team/604/2024', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604Events2024,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604Matches2024,
+    );
+    await mockTba(
+      getTeamAwardsByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604Awards2024,
+    );
+    await mockTba(
+      getTeamSocialMedia,
+      { path: { team_key: 'frc604' } },
+      frc604SocialMedia,
+    );
+    await mockTba(
+      getTeamEventsStatusesByYear,
+      { path: { team_key: 'frc604', year: 2024 } },
+      frc604EventStatuses2024,
+    );
+    await mockTba(
+      getEventAlliances,
+      { path: { event_key: '2024casj' } },
+      casj2024Alliances,
+    );
     await gotoHydrated(page, '/team/604/2024');
   });
 
@@ -332,7 +503,28 @@ test.describe('/team/604/2024', () => {
 });
 
 test.describe('/team/2713/2024', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc2713' } }, frc2713);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc2713', year: 2024 } },
+      frc2713Events2024,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc2713', year: 2024 } },
+      frc2713Matches2024,
+    );
+    await mockTba(
+      getTeamDistricts,
+      { path: { team_key: 'frc2713' } },
+      frc2713Districts,
+    );
+    await mockTba(
+      getDistrictRankings,
+      { path: { district_key: '2024ne' } },
+      ne2024Rankings,
+    );
     await gotoHydrated(page, '/team/2713/2024');
   });
 
@@ -352,7 +544,18 @@ test.describe('/team/2713/2024', () => {
 });
 
 test.describe('/team/4946/2026', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc4946' } }, frc4946);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc4946', year: 2026 } },
+      frc4946Events2026,
+    );
+    await mockTba(
+      getTeamAwardsByYear,
+      { path: { team_key: 'frc4946', year: 2026 } },
+      frc4946Awards2026,
+    );
     await page.setViewportSize({ width: 1600, height: 900 });
     await gotoHydrated(page, '/team/4946/2026');
   });
@@ -375,7 +578,23 @@ test.describe('/team/4946/2026', () => {
 test.describe('/team/3467/2026', () => {
   const mayhemSection = (page: Page) => page.locator('section[id="2026nhmm"]');
 
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc3467' } }, frc3467);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc3467', year: 2026 } },
+      frc3467Events2026,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc3467', year: 2026 } },
+      frc3467Matches2026,
+    );
+    await mockTba(
+      getEventMatches,
+      { path: { event_key: '2026nhmm' } },
+      nhmm2026Matches,
+    );
     await gotoHydrated(page, '/team/3467/2026');
   });
 
@@ -405,7 +624,18 @@ test.describe('/team/3467/2026', () => {
 });
 
 test.describe('/team/11175/2026', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc11175' } }, frc11175);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc11175', year: 2026 } },
+      frc11175Events2026,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc11175', year: 2026 } },
+      frc11175Matches2026,
+    );
     await gotoHydrated(page, '/team/11175/2026');
   });
 
@@ -422,7 +652,13 @@ test.describe('/team/11175/2026', () => {
 });
 
 test.describe('/team/6324/history', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc6324' } }, frc6324);
+    await mockTba(
+      getTeamHistory,
+      { path: { team_key: 'frc6324' } },
+      frc6324History,
+    );
     await gotoHydrated(page, '/team/6324/history');
   });
 
@@ -470,7 +706,33 @@ function isImgurOriginal(url: string): boolean {
 }
 
 test.describe('/team/254/2026', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc254' } }, frc254);
+    await mockTba(
+      getTeamYearsParticipated,
+      { path: { team_key: 'frc254' } },
+      frc254YearsParticipated,
+    );
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc254', year: 2026 } },
+      frc254Events2026,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc254', year: 2026 } },
+      frc254Matches2026,
+    );
+    await mockTba(
+      getTeamMediaByYear,
+      { path: { team_key: 'frc254', year: 2026 } },
+      frc254Media2026,
+    );
+    await mockTba(
+      getTeamMediaByYear,
+      { path: { team_key: 'frc254', year: 2025 } },
+      frc254Media2025,
+    );
     await gotoHydrated(page, '/team/254/2026');
   });
 
@@ -657,7 +919,24 @@ test.describe('/team/254/2026', () => {
 test.describe('/team/604/2025', () => {
   test('links the regional pool ranking to the regional rankings page', async ({
     page,
+    mockTba,
   }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc604' } }, frc604);
+    await mockTba(
+      getTeamEventsByYear,
+      { path: { team_key: 'frc604', year: 2025 } },
+      frc604Events2025,
+    );
+    await mockTba(
+      getTeamMatchesByYear,
+      { path: { team_key: 'frc604', year: 2025 } },
+      frc604Matches2025,
+    );
+    await mockTba(
+      getRegionalRankings,
+      { path: { year: 2025 } },
+      regionalRankings2025,
+    );
     await gotoHydrated(page, '/team/604/2025');
 
     await expect(
@@ -666,11 +945,17 @@ test.describe('/team/604/2025', () => {
   });
 });
 
-[
-  ['shows', '/team/254/2024', 1],
-  ['hides', '/team/1002/2017', 0],
-].forEach(([verb, path, count]) => {
-  test(`${verb} the blue banners section on ${path}`, async ({ page }) => {
+(
+  [
+    ['shows', '/team/254/2024', 1, stubFrc254Awards2024],
+    ['hides', '/team/1002/2017', 0, stubFrc1002Awards2017],
+  ] as const
+).forEach(([verb, path, count, stub]) => {
+  test(`${verb} the blue banners section on ${path}`, async ({
+    page,
+    mockTba,
+  }) => {
+    await stub(mockTba);
     await gotoHydrated(page, String(path));
 
     await expect(page.getByTestId('blue-banners')).toHaveCount(Number(count));

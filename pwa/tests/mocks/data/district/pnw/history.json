@@ -1,0 +1,100 @@
+[
+  {
+    "key": "2014pnw",
+    "year": 2014,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 63, "cmp": 24 }
+  },
+  {
+    "key": "2015pnw",
+    "year": 2015,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 31 }
+  },
+  {
+    "key": "2016pnw",
+    "year": 2016,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 30 }
+  },
+  {
+    "key": "2017pnw",
+    "year": 2017,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 39 }
+  },
+  {
+    "key": "2018pnw",
+    "year": 2018,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 32 }
+  },
+  {
+    "key": "2019pnw",
+    "year": 2019,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 31 }
+  },
+  {
+    "key": "2020pnw",
+    "year": 2020,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 28 }
+  },
+  {
+    "key": "2021pnw",
+    "year": 2021,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2022pnw",
+    "year": 2022,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 18 }
+  },
+  {
+    "key": "2023pnw",
+    "year": 2023,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 22 }
+  },
+  {
+    "key": "2024pnw",
+    "year": 2024,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 22 }
+  },
+  {
+    "key": "2025pnw",
+    "year": 2025,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 22 }
+  },
+  {
+    "key": "2026pnw",
+    "year": 2026,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 21 }
+  },
+  {
+    "key": "2027pnw",
+    "year": 2027,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  }
+]

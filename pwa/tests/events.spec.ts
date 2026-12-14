@@ -1,29 +1,27 @@
-import { type Event, getEventsByYear } from '~/api/tba/read';
+import {
+  getDistrictHistory,
+  getDistrictsByYear,
+  getEventsByYear,
+} from '~/api/tba/read';
 
 import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import pnwHistory from './mocks/data/district/pnw/history.json' with { type: 'json' };
+import districts2024 from './mocks/data/districts/2024.json' with { type: 'json' };
+import districts2025 from './mocks/data/districts/2025.json' with { type: 'json' };
 import events2025 from './mocks/data/events/2025.json' with { type: 'json' };
 
-test('/events/2025 drops the parent event name from division rows', async ({
-  page,
-  mockTba,
-}) => {
-  await mockTba(
-    getEventsByYear,
-    { path: { year: 2025 } },
-    events2025 as Event[],
-  );
-
-  await page.goto('/events/2025');
-
-  await expect(
-    page.getByRole('link', { name: 'Mercury Division', exact: true }),
-  ).toBeVisible();
-});
-
 test.describe('/events/2025', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEventsByYear, { path: { year: 2025 } }, events2025);
+    await mockTba(getDistrictsByYear, { path: { year: 2025 } }, districts2025);
     await gotoHydrated(page, '/events/2025');
+  });
+
+  test('drops the parent event name from division rows', async ({ page }) => {
+    await expect(
+      page.getByRole('link', { name: 'Mercury Division', exact: true }),
+    ).toBeVisible();
   });
 
   test('lists championship divisions immediately after Einstein Field', async ({
@@ -83,7 +81,10 @@ test.describe('/events/2025', () => {
 
 test('/events/2024 leaves Regional Events out of the district selector', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEventsByYear, { path: { year: 2024 } }, []);
+  await mockTba(getDistrictsByYear, { path: { year: 2024 } }, districts2024);
   await gotoHydrated(page, '/events/2024');
   await page.getByRole('combobox').filter({ hasText: 'All Events' }).click();
 
@@ -93,7 +94,9 @@ test('/events/2024 leaves Regional Events out of the district selector', async (
 });
 
 test.describe('/events', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEventsByYear, { path: { year: 2027 } }, []);
+    await mockTba(getDistrictsByYear, { path: { year: 2027 } }, []);
     await gotoHydrated(page, '/events');
   });
 
@@ -106,7 +109,14 @@ test.describe('/events', () => {
 
 test('/events/pnw redirects to the current-season district page', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(
+    getDistrictHistory,
+    { path: { district_abbreviation: 'pnw' } },
+    pnwHistory,
+  );
+
   await page.goto('/events/pnw');
 
   await expect(page).toHaveURL('/district/pnw');
@@ -114,7 +124,14 @@ test('/events/pnw redirects to the current-season district page', async ({
 
 test('/events/pnw/2024 redirects to that year of the district page', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(
+    getDistrictHistory,
+    { path: { district_abbreviation: 'pnw' } },
+    pnwHistory,
+  );
+
   await page.goto('/events/pnw/2024');
 
   await expect(page).toHaveURL('/district/pnw/2024');
@@ -122,7 +139,10 @@ test('/events/pnw/2024 redirects to that year of the district page', async ({
 
 test('opens the current season from the mobile menu on a past year mobile', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getEventsByYear, { path: { year: 2024 } }, []);
+  await mockTba(getDistrictsByYear, { path: { year: 2024 } }, districts2024);
   await gotoHydrated(page, '/events/2024');
   await page.getByRole('button', { name: 'Toggle Menu' }).click();
   await page.getByRole('link', { name: 'Events', exact: true }).click();

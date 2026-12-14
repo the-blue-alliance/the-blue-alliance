@@ -1,9 +1,12 @@
-import { expect, test } from '@playwright/test';
+import { getTeamsSimple } from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
 
 test.describe('/teams/2', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeamsSimple, { path: { page_num: 2 } }, []);
+    await mockTba(getTeamsSimple, { path: { page_num: 3 } }, []);
     await gotoHydrated(page, '/teams/2');
   });
 
@@ -19,7 +22,9 @@ test.describe('/teams/2', () => {
 });
 
 test.describe('/teams', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeamsSimple, { path: { page_num: 0 } }, []);
+    await mockTba(getTeamsSimple, { path: { page_num: 1 } }, []);
     await gotoHydrated(page, '/teams');
   });
 

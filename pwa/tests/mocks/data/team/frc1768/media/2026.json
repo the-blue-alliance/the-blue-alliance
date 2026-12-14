@@ -1,0 +1,89 @@
+[
+  {
+    "type": "avatar",
+    "foreign_key": "avatar_2026_frc1768",
+    "details": {
+      "base64Image": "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"
+    },
+    "preferred": false,
+    "view_url": "",
+    "direct_url": "",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "cd-thread",
+    "foreign_key": "525192",
+    "details": {
+      "thread_title": "Team 1768 2026 CAD Release",
+      "image_url": "https://www.chiefdelphi.com/uploads/default/optimized/4X/2/6/5/2656104285ffe30fe147abc3efee60e05ddee283_2_1023x791.png"
+    },
+    "preferred": false,
+    "view_url": "https://www.chiefdelphi.com/t/525192",
+    "direct_url": "https://www.chiefdelphi.com/t/525192",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "cvLxvaG",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/cvLxvaG",
+    "direct_url": "https://i.imgur.com/cvLxvaG.jpeg",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "gmXMlYe",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://imgur.com/gmXMlYe",
+    "direct_url": "https://i.imgur.com/gmXMlYe.jpeg",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "imgur",
+    "foreign_key": "hiXHvG1",
+    "details": {},
+    "preferred": true,
+    "view_url": "https://imgur.com/hiXHvG1",
+    "direct_url": "https://i.imgur.com/hiXHvG1.jpeg",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "onshape",
+    "foreign_key": "1d7aacb3a29f34b87ae45925/w/a8253a3979c6079645b4adc6",
+    "details": {
+      "model_name": "Nightshade 2026",
+      "model_description": null,
+      "model_image": "https://cad.onshape.com/api/thumbnails/d/1d7aacb3a29f34b87ae45925/w/a8253a3979c6079645b4adc6/s/300x300",
+      "model_created": "2026-09-18T22:32:51.530+00:00"
+    },
+    "preferred": false,
+    "view_url": "https://cad.onshape.com/documents/1d7aacb3a29f34b87ae45925/w/a8253a3979c6079645b4adc6",
+    "direct_url": "https://cad.onshape.com/api/thumbnails/d/1d7aacb3a29f34b87ae45925/w/a8253a3979c6079645b4adc6/s/600x340",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "onshape",
+    "foreign_key": "e69560710e95d0bc44da43f0/w/71df5c3fa572bfe86d193027",
+    "details": {
+      "model_name": "Nightshift 2026",
+      "model_description": null,
+      "model_image": "https://cad.onshape.com/api/thumbnails/d/e69560710e95d0bc44da43f0/w/71df5c3fa572bfe86d193027/s/300x300",
+      "model_created": "2026-09-18T22:22:51.522+00:00"
+    },
+    "preferred": false,
+    "view_url": "https://cad.onshape.com/documents/e69560710e95d0bc44da43f0/w/71df5c3fa572bfe86d193027",
+    "direct_url": "https://cad.onshape.com/api/thumbnails/d/e69560710e95d0bc44da43f0/w/71df5c3fa572bfe86d193027/s/600x340",
+    "team_keys": ["frc1768"]
+  },
+  {
+    "type": "youtube",
+    "foreign_key": "zxBvVSZtS3E",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://youtu.be/zxBvVSZtS3E",
+    "direct_url": "https://img.youtube.com/vi/zxBvVSZtS3E/hqdefault.jpg",
+    "team_keys": ["frc1768"]
+  }
+]

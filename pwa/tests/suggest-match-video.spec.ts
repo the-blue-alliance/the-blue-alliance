@@ -1,9 +1,18 @@
-import { expect, test } from '@playwright/test';
+import { getEvent, getMatch } from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import event2024mil from './mocks/data/event/2024mil.json' with { type: 'json' };
+import match2024milF1m2 from './mocks/data/match/2024mil_f1m2.json' with { type: 'json' };
 
 test.describe('/suggest/match/video', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2024mil' } }, event2024mil);
+    await mockTba(
+      getMatch,
+      { path: { match_key: '2024mil_f1m2' } },
+      match2024milF1m2,
+    );
     await gotoHydrated(page, '/suggest/match/video?match_key=2024mil_f1m2');
   });
 

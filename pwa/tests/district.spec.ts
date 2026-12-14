@@ -1,8 +1,38 @@
-import { expect, test } from '@playwright/test';
+import {
+  getDistrictAdvancement,
+  getDistrictEvents,
+  getDistrictHistory,
+  getDistrictRankings,
+  getDistrictTeams,
+  getDistrictTeamsKeys,
+  getEventsByYear,
+  getInsightsV2YearDistrict,
+} from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated, hangRequests, recordRequests } from './helpers';
+import fim2016Events from './mocks/data/district/2016fim/events.json' with { type: 'json' };
+import fim2024Advancement from './mocks/data/district/2024fim/advancement.json' with { type: 'json' };
+import fim2024Events from './mocks/data/district/2024fim/events.json' with { type: 'json' };
+import fim2024Rankings from './mocks/data/district/2024fim/rankings.json' with { type: 'json' };
+import fim2024Teams from './mocks/data/district/2024fim/teams.json' with { type: 'json' };
+import fim2024TeamKeys from './mocks/data/district/2024fim/teams/keys.json' with { type: 'json' };
+import fimHistory from './mocks/data/district/fim/history.json' with { type: 'json' };
+import fim2024Insights from './mocks/data/insights/2024/district/fim.json' with { type: 'json' };
 
-test('past-year district championship tab stops polling', async ({ page }) => {
+test.beforeEach(async ({ mockTba }) => {
+  await mockTba(
+    getDistrictHistory,
+    { path: { district_abbreviation: 'fim' } },
+    fimHistory,
+  );
+});
+
+test('past-year district championship tab stops polling', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getEventsByYear, { path: { year: 2019 } }, []);
   await page.clock.install();
 
   const requestUrls = recordRequests(page);
@@ -26,7 +56,22 @@ test('past-year district championship tab stops polling', async ({ page }) => {
 });
 
 test.describe('/district/fim/2024 header', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(
+      getDistrictEvents,
+      { path: { district_key: '2024fim' } },
+      fim2024Events,
+    );
+    await mockTba(
+      getDistrictTeamsKeys,
+      { path: { district_key: '2024fim' } },
+      fim2024TeamKeys,
+    );
+    await mockTba(
+      getDistrictRankings,
+      { path: { district_key: '2024fim' } },
+      fim2024Rankings,
+    );
     await gotoHydrated(page, '/district/fim/2024');
   });
 
@@ -70,7 +115,17 @@ test.describe('/district/fim/2024 header', () => {
 });
 
 test.describe('/district/fim/2024 rankings', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(
+      getDistrictRankings,
+      { path: { district_key: '2024fim' } },
+      fim2024Rankings,
+    );
+    await mockTba(
+      getDistrictAdvancement,
+      { path: { district_key: '2024fim' } },
+      fim2024Advancement,
+    );
     await gotoHydrated(page, '/district/fim/2024');
   });
 
@@ -124,7 +179,17 @@ test.describe('/district/fim/2024 teams tab', () => {
     ).toBeVisible();
   });
 
-  test('lists district teams once they load', async ({ page }) => {
+  test('lists district teams once they load', async ({ page, mockTba }) => {
+    await mockTba(
+      getDistrictTeamsKeys,
+      { path: { district_key: '2024fim' } },
+      fim2024TeamKeys,
+    );
+    await mockTba(
+      getDistrictTeams,
+      { path: { district_key: '2024fim' } },
+      fim2024Teams,
+    );
     await gotoHydrated(page, '/district/fim/2024#teams');
 
     await expect(page.getByRole('link', { name: /^33 - / })).toBeVisible();
@@ -147,7 +212,12 @@ test.describe('district page tabs and the URL hash', () => {
   });
 });
 
-test('insights tab shows district leaderboards', async ({ page }) => {
+test('insights tab shows district leaderboards', async ({ page, mockTba }) => {
+  await mockTba(
+    getInsightsV2YearDistrict,
+    { path: { year: 2024, district_abbreviation: 'fim' } },
+    fim2024Insights,
+  );
   await gotoHydrated(page, '/district/fim/2024#insights');
   await expect(
     page.getByRole('heading', { name: 'Leaderboards' }),
@@ -156,7 +226,13 @@ test('insights tab shows district leaderboards', async ({ page }) => {
 
 test('events tab labels 2016 weeks the way the events list does', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(
+    getDistrictEvents,
+    { path: { district_key: '2016fim' } },
+    fim2016Events,
+  );
   await gotoHydrated(page, '/district/fim/2016#events');
 
   await expect(
@@ -164,7 +240,15 @@ test('events tab labels 2016 weeks the way the events list does', async ({
   ).toContainText('Week 1');
 });
 
-test('events tab total leaves out championship divisions', async ({ page }) => {
+test('events tab total leaves out championship divisions', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(
+    getDistrictEvents,
+    { path: { district_key: '2024fim' } },
+    fim2024Events,
+  );
   await gotoHydrated(page, '/district/fim/2024#events');
 
   await expect(

@@ -1,0 +1,6434 @@
+[
+  {
+    "name": "blue_banners",
+    "display_name": "Total Blue Banners",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        { "keys": ["frc27", "frc3604", "frc5712"], "value": 4 },
+        {
+          "keys": [
+            "frc51",
+            "frc201",
+            "frc226",
+            "frc2054",
+            "frc5114",
+            "frc7660"
+          ],
+          "value": 3
+        },
+        {
+          "keys": [
+            "frc67",
+            "frc245",
+            "frc503",
+            "frc548",
+            "frc862",
+            "frc3538",
+            "frc3655",
+            "frc4362",
+            "frc4391",
+            "frc4405",
+            "frc5166",
+            "frc5907",
+            "frc6081",
+            "frc7166",
+            "frc7769",
+            "frc8280",
+            "frc9215"
+          ],
+          "value": 2
+        }
+      ],
+      "key_type": "team",
+      "context_type": "none"
+    }
+  },
+  {
+    "name": "highest_auto_score",
+    "display_name": "Highest Auto Score",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": [
+            "2024micmp2_sf12m1",
+            "2024micmp2_sf13m1",
+            "2024micmp3_qm28",
+            "2024micmp_f1m2"
+          ],
+          "value": 51,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf12m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp3_qm28",
+              "alliance": ["frc1506", "frc3539", "frc8517"]
+            },
+            {
+              "match_key": "2024micmp_f1m2",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024miwmi_sf3m1"],
+          "value": 49,
+          "contexts": [
+            {
+              "match_key": "2024miwmi_sf3m1",
+              "alliance": ["frc3572", "frc85", "frc141"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm19",
+            "2024micmp2_qm14",
+            "2024micmp2_qm57",
+            "2024micmp2_qm79",
+            "2024micmp2_sf1m1",
+            "2024micmp2_sf3m1",
+            "2024micmp2_sf6m1",
+            "2024micmp2_sf9m1",
+            "2024micmp3_qm69",
+            "2024micmp4_qm58",
+            "2024micmp4_qm70",
+            "2024micmp_sf3m1",
+            "2024micmp_sf5m1",
+            "2024milan_qm34",
+            "2024mitr2_f1m1",
+            "2024mitry_sf1m1"
+          ],
+          "value": 46,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm19",
+              "alliance": ["frc3641", "frc5114", "frc2771"]
+            },
+            {
+              "match_key": "2024micmp2_qm14",
+              "alliance": ["frc548", "frc5712", "frc5561"]
+            },
+            {
+              "match_key": "2024micmp2_qm57",
+              "alliance": ["frc910", "frc2851", "frc3620"]
+            },
+            {
+              "match_key": "2024micmp2_qm79",
+              "alliance": ["frc4405", "frc5505", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp2_sf1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            },
+            {
+              "match_key": "2024micmp2_sf3m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            },
+            {
+              "match_key": "2024micmp2_sf6m1",
+              "alliance": ["frc4391", "frc5152", "frc3175"]
+            },
+            {
+              "match_key": "2024micmp2_sf9m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp3_qm69",
+              "alliance": ["frc9176", "frc1481", "frc1701"]
+            },
+            {
+              "match_key": "2024micmp4_qm58",
+              "alliance": ["frc6090", "frc9312", "frc3603"]
+            },
+            {
+              "match_key": "2024micmp4_qm70",
+              "alliance": ["frc9312", "frc5166", "frc1718"]
+            },
+            {
+              "match_key": "2024micmp_sf3m1",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp_sf5m1",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            },
+            {
+              "match_key": "2024milan_qm34",
+              "alliance": ["frc5676", "frc7056", "frc3707"]
+            },
+            {
+              "match_key": "2024mitr2_f1m1",
+              "alliance": ["frc7769", "frc9242", "frc494"]
+            },
+            {
+              "match_key": "2024mitry_sf1m1",
+              "alliance": ["frc2960", "frc910", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm71",
+            "2024micmp3_qm75",
+            "2024micmp4_qm45",
+            "2024micmp4_qm60",
+            "2024micmp4_qm8",
+            "2024mimcc_sf3m1",
+            "2024mimil_sf7m1",
+            "2024mimus_sf13m1"
+          ],
+          "value": 44,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm71",
+              "alliance": ["frc5460", "frc6615", "frc8608"]
+            },
+            {
+              "match_key": "2024micmp3_qm75",
+              "alliance": ["frc6570", "frc8517", "frc1701"]
+            },
+            {
+              "match_key": "2024micmp4_qm45",
+              "alliance": ["frc9312", "frc9208", "frc1189"]
+            },
+            {
+              "match_key": "2024micmp4_qm60",
+              "alliance": ["frc2767", "frc7166", "frc226"]
+            },
+            {
+              "match_key": "2024micmp4_qm8",
+              "alliance": ["frc226", "frc8352", "frc67"]
+            },
+            {
+              "match_key": "2024mimcc_sf3m1",
+              "alliance": ["frc1189", "frc3539", "frc9212"]
+            },
+            {
+              "match_key": "2024mimil_sf7m1",
+              "alliance": ["frc4961", "frc3175", "frc4362"]
+            },
+            {
+              "match_key": "2024mimus_sf13m1",
+              "alliance": ["frc85", "frc3572", "frc6100"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_sf11m1",
+            "2024miann_sf7m1",
+            "2024miber_qm33",
+            "2024micmp1_qm37",
+            "2024micmp1_qm49",
+            "2024micmp1_qm59",
+            "2024micmp1_qm66",
+            "2024micmp2_qm36",
+            "2024micmp3_qm37",
+            "2024micmp3_qm50",
+            "2024micmp3_qm53",
+            "2024micmp3_qm68",
+            "2024micmp3_qm72",
+            "2024micmp4_qm30",
+            "2024micmp4_qm36",
+            "2024micmp4_qm39",
+            "2024micmp4_qm50",
+            "2024micmp4_qm51",
+            "2024micmp4_qm71",
+            "2024micmp4_qm75",
+            "2024micmp4_qm77",
+            "2024micmp4_sf1m1",
+            "2024midtr_f1m2",
+            "2024mike2_qm29",
+            "2024miken_sf7m1",
+            "2024milan_f1m2",
+            "2024milan_sf4m1",
+            "2024miliv_f1m1",
+            "2024miliv_qm61",
+            "2024milsu_f1m2",
+            "2024milsu_sf11m1",
+            "2024milsu_sf7m1",
+            "2024mimcc_f1m3",
+            "2024mimcc_qm39",
+            "2024mimcc_qm62",
+            "2024mimcc_qm67",
+            "2024mimcc_sf8m1",
+            "2024mimid_sf11m1",
+            "2024mimus_f1m1",
+            "2024mimus_f1m2",
+            "2024mimus_sf7m1",
+            "2024mitr2_qm25",
+            "2024miwmi_qm2",
+            "2024miwmi_qm49",
+            "2024miwmi_sf10m1",
+            "2024miwmi_sf1m1",
+            "2024miwmi_sf9m1"
+          ],
+          "value": 39,
+          "contexts": [
+            {
+              "match_key": "2024miann_sf11m1",
+              "alliance": ["frc67", "frc7660", "frc4362"]
+            },
+            {
+              "match_key": "2024miann_sf7m1",
+              "alliance": ["frc67", "frc7660", "frc4362"]
+            },
+            {
+              "match_key": "2024miber_qm33",
+              "alliance": ["frc2075", "frc4325", "frc5086"]
+            },
+            {
+              "match_key": "2024micmp1_qm37",
+              "alliance": ["frc5460", "frc3618", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_qm49",
+              "alliance": ["frc244", "frc818", "frc5114"]
+            },
+            {
+              "match_key": "2024micmp1_qm59",
+              "alliance": ["frc1076", "frc7226", "frc244"]
+            },
+            {
+              "match_key": "2024micmp1_qm66",
+              "alliance": ["frc8608", "frc4362", "frc3618"]
+            },
+            {
+              "match_key": "2024micmp2_qm36",
+              "alliance": ["frc503", "frc5612", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp3_qm37",
+              "alliance": ["frc3546", "frc9176", "frc3572"]
+            },
+            {
+              "match_key": "2024micmp3_qm50",
+              "alliance": ["frc3688", "frc8517", "frc2586"]
+            },
+            {
+              "match_key": "2024micmp3_qm53",
+              "alliance": ["frc4130", "frc7501", "frc3546"]
+            },
+            {
+              "match_key": "2024micmp3_qm68",
+              "alliance": ["frc8427", "frc2611", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp3_qm72",
+              "alliance": ["frc2586", "frc280", "frc7154"]
+            },
+            {
+              "match_key": "2024micmp4_qm30",
+              "alliance": ["frc2075", "frc5641", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm36",
+              "alliance": ["frc226", "frc9572", "frc4779"]
+            },
+            {
+              "match_key": "2024micmp4_qm39",
+              "alliance": ["frc894", "frc2767", "frc3357"]
+            },
+            {
+              "match_key": "2024micmp4_qm50",
+              "alliance": ["frc9572", "frc2767", "frc9312"]
+            },
+            {
+              "match_key": "2024micmp4_qm51",
+              "alliance": ["frc2075", "frc6090", "frc3767"]
+            },
+            {
+              "match_key": "2024micmp4_qm71",
+              "alliance": ["frc7660", "frc107", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm75",
+              "alliance": ["frc1025", "frc2767", "frc3604"]
+            },
+            {
+              "match_key": "2024micmp4_qm77",
+              "alliance": ["frc1189", "frc5166", "frc9572"]
+            },
+            {
+              "match_key": "2024micmp4_sf1m1",
+              "alliance": ["frc67", "frc2137", "frc2767"]
+            },
+            {
+              "match_key": "2024midtr_f1m2",
+              "alliance": ["frc9618", "frc1701", "frc7769"]
+            },
+            {
+              "match_key": "2024mike2_qm29",
+              "alliance": ["frc5907", "frc7195", "frc5114"]
+            },
+            {
+              "match_key": "2024miken_sf7m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024milan_f1m2",
+              "alliance": ["frc3655", "frc5641", "frc8608"]
+            },
+            {
+              "match_key": "2024milan_sf4m1",
+              "alliance": ["frc3655", "frc5641", "frc8608"]
+            },
+            {
+              "match_key": "2024miliv_f1m1",
+              "alliance": ["frc33", "frc8774", "frc1250"]
+            },
+            {
+              "match_key": "2024miliv_qm61",
+              "alliance": ["frc5843", "frc9226", "frc3604"]
+            },
+            {
+              "match_key": "2024milsu_f1m2",
+              "alliance": ["frc4391", "frc5878", "frc4967"]
+            },
+            {
+              "match_key": "2024milsu_sf11m1",
+              "alliance": ["frc4391", "frc5878", "frc4967"]
+            },
+            {
+              "match_key": "2024milsu_sf7m1",
+              "alliance": ["frc4391", "frc5878", "frc4967"]
+            },
+            {
+              "match_key": "2024mimcc_f1m3",
+              "alliance": ["frc5460", "frc6098", "frc3175"]
+            },
+            {
+              "match_key": "2024mimcc_qm39",
+              "alliance": ["frc1189", "frc5555", "frc3539"]
+            },
+            {
+              "match_key": "2024mimcc_qm62",
+              "alliance": ["frc9312", "frc1189", "frc7813"]
+            },
+            {
+              "match_key": "2024mimcc_qm67",
+              "alliance": ["frc6566", "frc5460", "frc9312"]
+            },
+            {
+              "match_key": "2024mimcc_sf8m1",
+              "alliance": ["frc1189", "frc3539", "frc9212"]
+            },
+            {
+              "match_key": "2024mimid_sf11m1",
+              "alliance": ["frc5114", "frc5712", "frc5229"]
+            },
+            {
+              "match_key": "2024mimus_f1m1",
+              "alliance": ["frc6100", "frc3572", "frc85"]
+            },
+            {
+              "match_key": "2024mimus_f1m2",
+              "alliance": ["frc6100", "frc3572", "frc85"]
+            },
+            {
+              "match_key": "2024mimus_sf7m1",
+              "alliance": ["frc85", "frc3572", "frc6100"]
+            },
+            {
+              "match_key": "2024mitr2_qm25",
+              "alliance": ["frc1684", "frc3534", "frc70"]
+            },
+            {
+              "match_key": "2024miwmi_qm2",
+              "alliance": ["frc2767", "frc5675", "frc5610"]
+            },
+            {
+              "match_key": "2024miwmi_qm49",
+              "alliance": ["frc2767", "frc9721", "frc141"]
+            },
+            {
+              "match_key": "2024miwmi_sf10m1",
+              "alliance": ["frc3572", "frc85", "frc141"]
+            },
+            {
+              "match_key": "2024miwmi_sf1m1",
+              "alliance": ["frc3357", "frc5610", "frc2767"]
+            },
+            {
+              "match_key": "2024miwmi_sf9m1",
+              "alliance": ["frc4855", "frc5927", "frc74"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024mimid_qm58"],
+          "value": 38,
+          "contexts": [
+            {
+              "match_key": "2024mimid_qm58",
+              "alliance": ["frc4377", "frc5712", "frc5084"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024mimid_f1m3", "2024miwmi_qm40"],
+          "value": 37,
+          "contexts": [
+            {
+              "match_key": "2024mimid_f1m3",
+              "alliance": ["frc5229", "frc5712", "frc5114"]
+            },
+            {
+              "match_key": "2024miwmi_qm40",
+              "alliance": ["frc244", "frc3572", "frc6114"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm46",
+            "2024micmp1_qm58",
+            "2024micmp1_qm73",
+            "2024mimcc_qm38",
+            "2024mimcc_qm8",
+            "2024mimus_sf3m1",
+            "2024mimus_sf8m1"
+          ],
+          "value": 33,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm46",
+              "alliance": ["frc5907", "frc9558", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp1_qm58",
+              "alliance": ["frc2771", "frc6081", "frc4998"]
+            },
+            {
+              "match_key": "2024micmp1_qm73",
+              "alliance": ["frc7762", "frc2959", "frc4998"]
+            },
+            {
+              "match_key": "2024mimcc_qm38",
+              "alliance": ["frc3175", "frc9558", "frc1023"]
+            },
+            {
+              "match_key": "2024mimcc_qm8",
+              "alliance": ["frc5860", "frc1189", "frc9558"]
+            },
+            {
+              "match_key": "2024mimus_sf3m1",
+              "alliance": ["frc3538", "frc1025", "frc7256"]
+            },
+            {
+              "match_key": "2024mimus_sf8m1",
+              "alliance": ["frc3538", "frc1025", "frc7256"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm53",
+            "2024miann_qm64",
+            "2024micmp2_qm37",
+            "2024midet_qm73",
+            "2024midet_qm77",
+            "2024miken_sf2m1",
+            "2024milan_sf9m1",
+            "2024miliv_qm41",
+            "2024miliv_qm74",
+            "2024mimcc_qm53",
+            "2024mimtp_qm67",
+            "2024misjo_qm65",
+            "2024mitry_qm24",
+            "2024mitvc_qm17",
+            "2024mitvc_qm78",
+            "2024mitvc_sf12m1",
+            "2024miwmi_qm56",
+            "2024miwmi_qm63",
+            "2024miwmi_qm69"
+          ],
+          "value": 32,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm53",
+              "alliance": ["frc67", "frc5227", "frc7660"]
+            },
+            {
+              "match_key": "2024miann_qm64",
+              "alliance": ["frc4395", "frc6101", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp2_qm37",
+              "alliance": ["frc8286", "frc6085", "frc5533"]
+            },
+            {
+              "match_key": "2024midet_qm73",
+              "alliance": ["frc4130", "frc8280", "frc5901"]
+            },
+            {
+              "match_key": "2024midet_qm77",
+              "alliance": ["frc5901", "frc4405", "frc7196"]
+            },
+            {
+              "match_key": "2024miken_sf2m1",
+              "alliance": ["frc858", "frc3658", "frc6081"]
+            },
+            {
+              "match_key": "2024milan_sf9m1",
+              "alliance": ["frc9237", "frc7195", "frc3620"]
+            },
+            {
+              "match_key": "2024miliv_qm41",
+              "alliance": ["frc5843", "frc8774", "frc7191"]
+            },
+            {
+              "match_key": "2024miliv_qm74",
+              "alliance": ["frc7174", "frc548", "frc5053"]
+            },
+            {
+              "match_key": "2024mimcc_qm53",
+              "alliance": ["frc7197", "frc8423", "frc6099"]
+            },
+            {
+              "match_key": "2024mimtp_qm67",
+              "alliance": ["frc6100", "frc9215", "frc7768"]
+            },
+            {
+              "match_key": "2024misjo_qm65",
+              "alliance": ["frc5610", "frc4237", "frc894"]
+            },
+            {
+              "match_key": "2024mitry_qm24",
+              "alliance": ["frc7597", "frc1", "frc27"]
+            },
+            {
+              "match_key": "2024mitvc_qm17",
+              "alliance": ["frc5110", "frc3603", "frc6122"]
+            },
+            {
+              "match_key": "2024mitvc_qm78",
+              "alliance": ["frc4779", "frc6097", "frc1711"]
+            },
+            {
+              "match_key": "2024mitvc_sf12m1",
+              "alliance": ["frc7790", "frc6087", "frc8286"]
+            },
+            {
+              "match_key": "2024miwmi_qm56",
+              "alliance": ["frc9721", "frc107", "frc5980"]
+            },
+            {
+              "match_key": "2024miwmi_qm63",
+              "alliance": ["frc2145", "frc4855", "frc3572"]
+            },
+            {
+              "match_key": "2024miwmi_qm69",
+              "alliance": ["frc5248", "frc141", "frc3572"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miken_qm55",
+            "2024mimcc_qm42",
+            "2024mimcc_sf12m1",
+            "2024mimid_sf5m1",
+            "2024miwmi_qm29"
+          ],
+          "value": 28,
+          "contexts": [
+            {
+              "match_key": "2024miken_qm55",
+              "alliance": ["frc2054", "frc2771", "frc9566"]
+            },
+            {
+              "match_key": "2024mimcc_qm42",
+              "alliance": ["frc5460", "frc8826", "frc9558"]
+            },
+            {
+              "match_key": "2024mimcc_sf12m1",
+              "alliance": ["frc3667", "frc6120", "frc9558"]
+            },
+            {
+              "match_key": "2024mimid_sf5m1",
+              "alliance": ["frc4377", "frc5603", "frc7491"]
+            },
+            {
+              "match_key": "2024miwmi_qm29",
+              "alliance": ["frc107", "frc2767", "frc6877"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024mitry_qm12"],
+          "value": 25,
+          "contexts": [
+            {
+              "match_key": "2024mitry_qm12",
+              "alliance": ["frc4998", "frc247", "frc818"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miken_qm44",
+            "2024mimcc_sf10m1",
+            "2024mimcc_sf5m1",
+            "2024mimid_qm62"
+          ],
+          "value": 23,
+          "contexts": [
+            {
+              "match_key": "2024miken_qm44",
+              "alliance": ["frc9566", "frc3234", "frc858"]
+            },
+            {
+              "match_key": "2024mimcc_sf10m1",
+              "alliance": ["frc9558", "frc6120", "frc3667"]
+            },
+            {
+              "match_key": "2024mimcc_sf5m1",
+              "alliance": ["frc9558", "frc6120", "frc3667"]
+            },
+            {
+              "match_key": "2024mimid_qm62",
+              "alliance": ["frc6753", "frc6097", "frc4377"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024mibat_qm15", "2024mibat_sf4m1", "2024midet_sf4m1"],
+          "value": 20,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm15",
+              "alliance": ["frc7203", "frc6002", "frc8126"]
+            },
+            {
+              "match_key": "2024mibat_sf4m1",
+              "alliance": ["frc9207", "frc8608", "frc4327"]
+            },
+            {
+              "match_key": "2024midet_sf4m1",
+              "alliance": ["frc3302", "frc8352", "frc7196"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024miann_qm26", "2024miken_qm9"],
+          "value": 18,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm26",
+              "alliance": ["frc9204", "frc8300", "frc5227"]
+            },
+            {
+              "match_key": "2024miken_qm9",
+              "alliance": ["frc5567", "frc9566", "frc1940"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibat_qm27",
+            "2024miber_sf4m1",
+            "2024midet_qm52",
+            "2024mike2_qm28",
+            "2024milan_qm60",
+            "2024mitry_qm63"
+          ],
+          "value": 15,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm27",
+              "alliance": ["frc8608", "frc7203", "frc9207"]
+            },
+            {
+              "match_key": "2024miber_sf4m1",
+              "alliance": ["frc3875", "frc1741", "frc8612"]
+            },
+            {
+              "match_key": "2024midet_qm52",
+              "alliance": ["frc5642", "frc7196", "frc8352"]
+            },
+            {
+              "match_key": "2024mike2_qm28",
+              "alliance": ["frc9237", "frc6071", "frc5533"]
+            },
+            {
+              "match_key": "2024milan_qm60",
+              "alliance": ["frc7818", "frc9703", "frc1504"]
+            },
+            {
+              "match_key": "2024mitry_qm63",
+              "alliance": ["frc245", "frc9679", "frc7716"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024mimcc_qm66"],
+          "value": 13,
+          "contexts": [
+            {
+              "match_key": "2024mimcc_qm66",
+              "alliance": ["frc7813", "frc3539", "frc9558"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm49",
+            "2024miann_qm69",
+            "2024miann_qm75",
+            "2024mibat_qm16",
+            "2024mibat_qm52",
+            "2024mibat_qm66",
+            "2024miber_qm18",
+            "2024miber_qm24",
+            "2024miber_qm8",
+            "2024mibkn_qm43",
+            "2024midet_qm74",
+            "2024midtr_qm17",
+            "2024midtr_qm49",
+            "2024midtr_sf4m1",
+            "2024miesc_qm14",
+            "2024miesc_qm46",
+            "2024miesc_qm51",
+            "2024mike2_qm19",
+            "2024mike2_qm60",
+            "2024mike2_qm61",
+            "2024miken_qm28",
+            "2024miket_qm11",
+            "2024miket_qm35",
+            "2024miket_qm38",
+            "2024milac_f1m2",
+            "2024miliv_qm49",
+            "2024milsu_qm6",
+            "2024mimcc_qm23",
+            "2024mimcc_qm33",
+            "2024mimid_qm18",
+            "2024mimil_qm16",
+            "2024mimil_qm19",
+            "2024mimil_qm37",
+            "2024mimil_qm63",
+            "2024mimtp_qm76",
+            "2024misjo_qm5",
+            "2024misjo_qm76",
+            "2024mitvc_qm26",
+            "2024miwmi_qm61"
+          ],
+          "value": 11,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm49",
+              "alliance": ["frc1502", "frc5530", "frc9204"]
+            },
+            {
+              "match_key": "2024miann_qm69",
+              "alliance": ["frc4327", "frc6615", "frc8300"]
+            },
+            {
+              "match_key": "2024miann_qm75",
+              "alliance": ["frc862", "frc8895", "frc8297"]
+            },
+            {
+              "match_key": "2024mibat_qm16",
+              "alliance": ["frc7658", "frc1528", "frc3658"]
+            },
+            {
+              "match_key": "2024mibat_qm52",
+              "alliance": ["frc9703", "frc9106", "frc5256"]
+            },
+            {
+              "match_key": "2024mibat_qm66",
+              "alliance": ["frc6073", "frc1528", "frc7256"]
+            },
+            {
+              "match_key": "2024miber_qm18",
+              "alliance": ["frc9228", "frc6588", "frc3452"]
+            },
+            {
+              "match_key": "2024miber_qm24",
+              "alliance": ["frc7602", "frc6588", "frc6538"]
+            },
+            {
+              "match_key": "2024miber_qm8",
+              "alliance": ["frc4983", "frc4956", "frc7814"]
+            },
+            {
+              "match_key": "2024mibkn_qm43",
+              "alliance": ["frc6570", "frc9210", "frc8300"]
+            },
+            {
+              "match_key": "2024midet_qm74",
+              "alliance": ["frc6152", "frc3632", "frc5756"]
+            },
+            {
+              "match_key": "2024midtr_qm17",
+              "alliance": ["frc2673", "frc3096", "frc8280"]
+            },
+            {
+              "match_key": "2024midtr_qm49",
+              "alliance": ["frc6029", "frc3632", "frc5756"]
+            },
+            {
+              "match_key": "2024midtr_sf4m1",
+              "alliance": ["frc3632", "frc3539", "frc2620"]
+            },
+            {
+              "match_key": "2024miesc_qm14",
+              "alliance": ["frc4988", "frc5878", "frc3602"]
+            },
+            {
+              "match_key": "2024miesc_qm46",
+              "alliance": ["frc9755", "frc5534", "frc6088"]
+            },
+            {
+              "match_key": "2024miesc_qm51",
+              "alliance": ["frc9722", "frc6113", "frc9188"]
+            },
+            {
+              "match_key": "2024mike2_qm19",
+              "alliance": ["frc453", "frc9251", "frc8193"]
+            },
+            {
+              "match_key": "2024mike2_qm60",
+              "alliance": ["frc9207", "frc5603", "frc453"]
+            },
+            {
+              "match_key": "2024mike2_qm61",
+              "alliance": ["frc314", "frc6091", "frc2604"]
+            },
+            {
+              "match_key": "2024miken_qm28",
+              "alliance": ["frc9638", "frc7203", "frc9542"]
+            },
+            {
+              "match_key": "2024miket_qm11",
+              "alliance": ["frc7202", "frc5260", "frc7491"]
+            },
+            {
+              "match_key": "2024miket_qm35",
+              "alliance": ["frc7166", "frc894", "frc3668"]
+            },
+            {
+              "match_key": "2024miket_qm38",
+              "alliance": ["frc6067", "frc1", "frc9648"]
+            },
+            {
+              "match_key": "2024milac_f1m2",
+              "alliance": ["frc8517", "frc3618", "frc8873"]
+            },
+            {
+              "match_key": "2024miliv_qm49",
+              "alliance": ["frc6861", "frc9148", "frc240"]
+            },
+            {
+              "match_key": "2024milsu_qm6",
+              "alliance": ["frc4967", "frc6098", "frc9249"]
+            },
+            {
+              "match_key": "2024mimcc_qm23",
+              "alliance": ["frc5239", "frc4810", "frc7809"]
+            },
+            {
+              "match_key": "2024mimcc_qm33",
+              "alliance": ["frc6567", "frc8115", "frc9775"]
+            },
+            {
+              "match_key": "2024mimid_qm18",
+              "alliance": ["frc6097", "frc9661", "frc9227"]
+            },
+            {
+              "match_key": "2024mimil_qm16",
+              "alliance": ["frc7553", "frc8774", "frc7220"]
+            },
+            {
+              "match_key": "2024mimil_qm19",
+              "alliance": ["frc9735", "frc1701", "frc5167"]
+            },
+            {
+              "match_key": "2024mimil_qm37",
+              "alliance": ["frc308", "frc2832", "frc8364"]
+            },
+            {
+              "match_key": "2024mimil_qm63",
+              "alliance": ["frc8364", "frc8519", "frc5424"]
+            },
+            {
+              "match_key": "2024mimtp_qm76",
+              "alliance": ["frc6642", "frc9661", "frc9594"]
+            },
+            {
+              "match_key": "2024misjo_qm5",
+              "alliance": ["frc9228", "frc7814", "frc4216"]
+            },
+            {
+              "match_key": "2024misjo_qm76",
+              "alliance": ["frc5926", "frc9758", "frc9771"]
+            },
+            {
+              "match_key": "2024mitvc_qm26",
+              "alliance": ["frc6963", "frc9673", "frc5183"]
+            },
+            {
+              "match_key": "2024miwmi_qm61",
+              "alliance": ["frc3458", "frc8397", "frc7211"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibat_qm13",
+            "2024mibat_qm55",
+            "2024mibkn_qm37",
+            "2024mibro_qm10",
+            "2024miket_qm1"
+          ],
+          "value": 10,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm13",
+              "alliance": ["frc8608", "frc6078", "frc7256"]
+            },
+            {
+              "match_key": "2024mibat_qm55",
+              "alliance": ["frc9215", "frc8608", "frc9759"]
+            },
+            {
+              "match_key": "2024mibkn_qm37",
+              "alliance": ["frc7501", "frc6570", "frc7656"]
+            },
+            {
+              "match_key": "2024mibro_qm10",
+              "alliance": ["frc247", "frc7191", "frc9736"]
+            },
+            {
+              "match_key": "2024miket_qm1",
+              "alliance": ["frc5697", "frc70", "frc9242"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm4",
+            "2024miann_qm7",
+            "2024mibat_qm10",
+            "2024mibat_qm11",
+            "2024mibat_qm71",
+            "2024mibel_qm18",
+            "2024mibel_qm43",
+            "2024mibel_qm46",
+            "2024mibel_qm67",
+            "2024miber_qm27",
+            "2024miber_qm3",
+            "2024mibkn_qm11",
+            "2024mibkn_qm3",
+            "2024mibro_qm2",
+            "2024midet_qm43",
+            "2024midet_qm69",
+            "2024midtr_qm29",
+            "2024midtr_qm42",
+            "2024midtr_qm46",
+            "2024midtr_qm64",
+            "2024midtr_qm72",
+            "2024miesc_qm18",
+            "2024mike2_qm36",
+            "2024miket_qm13",
+            "2024miket_qm17",
+            "2024miket_qm18",
+            "2024milac_qm39",
+            "2024mimid_qm28",
+            "2024mimil_qm35",
+            "2024mimil_qm59",
+            "2024mimus_qm28",
+            "2024mimus_qm55",
+            "2024misjo_qm30",
+            "2024mitvc_qm8"
+          ],
+          "value": 7,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm4",
+              "alliance": ["frc9212", "frc8728", "frc9210"]
+            },
+            {
+              "match_key": "2024miann_qm7",
+              "alliance": ["frc3668", "frc6528", "frc5282"]
+            },
+            {
+              "match_key": "2024mibat_qm10",
+              "alliance": ["frc4453", "frc5152", "frc4381"]
+            },
+            {
+              "match_key": "2024mibat_qm11",
+              "alliance": ["frc9106", "frc5623", "frc4422"]
+            },
+            {
+              "match_key": "2024mibat_qm71",
+              "alliance": ["frc4810", "frc4327", "frc7811"]
+            },
+            {
+              "match_key": "2024mibel_qm18",
+              "alliance": ["frc217", "frc8179", "frc4395"]
+            },
+            {
+              "match_key": "2024mibel_qm43",
+              "alliance": ["frc226", "frc8179", "frc6538"]
+            },
+            {
+              "match_key": "2024mibel_qm46",
+              "alliance": ["frc6570", "frc6057", "frc8899"]
+            },
+            {
+              "match_key": "2024mibel_qm67",
+              "alliance": ["frc8899", "frc240", "frc1250"]
+            },
+            {
+              "match_key": "2024miber_qm27",
+              "alliance": ["frc9208", "frc573", "frc5086"]
+            },
+            {
+              "match_key": "2024miber_qm3",
+              "alliance": ["frc3875", "frc9758", "frc573"]
+            },
+            {
+              "match_key": "2024mibkn_qm11",
+              "alliance": ["frc7790", "frc8300", "frc5144"]
+            },
+            {
+              "match_key": "2024mibkn_qm3",
+              "alliance": ["frc7656", "frc5066", "frc5205"]
+            },
+            {
+              "match_key": "2024mibro_qm2",
+              "alliance": ["frc5050", "frc8427", "frc9736"]
+            },
+            {
+              "match_key": "2024midet_qm43",
+              "alliance": ["frc5695", "frc8352", "frc7856"]
+            },
+            {
+              "match_key": "2024midet_qm69",
+              "alliance": ["frc4390", "frc4758", "frc862"]
+            },
+            {
+              "match_key": "2024midtr_qm29",
+              "alliance": ["frc4680", "frc4851", "frc4390"]
+            },
+            {
+              "match_key": "2024midtr_qm42",
+              "alliance": ["frc5065", "frc7196", "frc3539"]
+            },
+            {
+              "match_key": "2024midtr_qm46",
+              "alliance": ["frc7856", "frc8352", "frc5901"]
+            },
+            {
+              "match_key": "2024midtr_qm64",
+              "alliance": ["frc5197", "frc8280", "frc5532"]
+            },
+            {
+              "match_key": "2024midtr_qm72",
+              "alliance": ["frc4758", "frc8352", "frc4680"]
+            },
+            {
+              "match_key": "2024miesc_qm18",
+              "alliance": ["frc7713", "frc5702", "frc6079"]
+            },
+            {
+              "match_key": "2024mike2_qm36",
+              "alliance": ["frc5527", "frc6753", "frc7195"]
+            },
+            {
+              "match_key": "2024miket_qm13",
+              "alliance": ["frc70", "frc9245", "frc6610"]
+            },
+            {
+              "match_key": "2024miket_qm17",
+              "alliance": ["frc9662", "frc5538", "frc7491"]
+            },
+            {
+              "match_key": "2024miket_qm18",
+              "alliance": ["frc5260", "frc9757", "frc7818"]
+            },
+            {
+              "match_key": "2024milac_qm39",
+              "alliance": ["frc7794", "frc8517", "frc3641"]
+            },
+            {
+              "match_key": "2024mimid_qm28",
+              "alliance": ["frc9227", "frc9245", "frc7772"]
+            },
+            {
+              "match_key": "2024mimil_qm35",
+              "alliance": ["frc7660", "frc7220", "frc67"]
+            },
+            {
+              "match_key": "2024mimil_qm59",
+              "alliance": ["frc7220", "frc7813", "frc548"]
+            },
+            {
+              "match_key": "2024mimus_qm28",
+              "alliance": ["frc7501", "frc9225", "frc4337"]
+            },
+            {
+              "match_key": "2024mimus_qm55",
+              "alliance": ["frc2405", "frc9223", "frc9754"]
+            },
+            {
+              "match_key": "2024misjo_qm30",
+              "alliance": ["frc9239", "frc5927", "frc5675"]
+            },
+            {
+              "match_key": "2024mitvc_qm8",
+              "alliance": ["frc9541", "frc9568", "frc9771"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibkn_qm24",
+            "2024mibkn_qm63",
+            "2024miesc_qm20",
+            "2024miesc_qm25",
+            "2024miket_qm61",
+            "2024milsu_qm65",
+            "2024mimcc_qm74",
+            "2024misjo_qm31"
+          ],
+          "value": 6,
+          "contexts": [
+            {
+              "match_key": "2024mibkn_qm24",
+              "alliance": ["frc4377", "frc7221", "frc6570"]
+            },
+            {
+              "match_key": "2024mibkn_qm63",
+              "alliance": ["frc9210", "frc7197", "frc8522"]
+            },
+            {
+              "match_key": "2024miesc_qm20",
+              "alliance": ["frc1322", "frc5486", "frc5878"]
+            },
+            {
+              "match_key": "2024miesc_qm25",
+              "alliance": ["frc9249", "frc6113", "frc4827"]
+            },
+            {
+              "match_key": "2024miket_qm61",
+              "alliance": ["frc7202", "frc6631", "frc5282"]
+            },
+            {
+              "match_key": "2024milsu_qm65",
+              "alliance": ["frc9722", "frc7713", "frc6088"]
+            },
+            {
+              "match_key": "2024mimcc_qm74",
+              "alliance": ["frc9148", "frc8423", "frc9528"]
+            },
+            {
+              "match_key": "2024misjo_qm31",
+              "alliance": ["frc6588", "frc9549", "frc5843"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm9",
+            "2024mibat_qm5",
+            "2024miber_qm55",
+            "2024mibkn_qm60",
+            "2024midtr_qm1",
+            "2024midtr_qm35",
+            "2024midtr_qm36",
+            "2024mike2_qm45",
+            "2024miket_qm6",
+            "2024mitry_qm70"
+          ],
+          "value": 5,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm9",
+              "alliance": ["frc9210", "frc3098", "frc5498"]
+            },
+            {
+              "match_key": "2024mibat_qm5",
+              "alliance": ["frc7811", "frc7203", "frc7658"]
+            },
+            {
+              "match_key": "2024miber_qm55",
+              "alliance": ["frc4956", "frc7109", "frc8297"]
+            },
+            {
+              "match_key": "2024mibkn_qm60",
+              "alliance": ["frc4568", "frc8728", "frc9183"]
+            },
+            {
+              "match_key": "2024midtr_qm1",
+              "alliance": ["frc4680", "frc5065", "frc3619"]
+            },
+            {
+              "match_key": "2024midtr_qm35",
+              "alliance": ["frc7196", "frc6096", "frc9751"]
+            },
+            {
+              "match_key": "2024midtr_qm36",
+              "alliance": ["frc7856", "frc4851", "frc6099"]
+            },
+            {
+              "match_key": "2024mike2_qm45",
+              "alliance": ["frc8193", "frc9207", "frc1684"]
+            },
+            {
+              "match_key": "2024miket_qm6",
+              "alliance": ["frc5660", "frc9757", "frc9245"]
+            },
+            {
+              "match_key": "2024mitry_qm70",
+              "alliance": ["frc2960", "frc7597", "frc9679"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibat_qm26",
+            "2024miber_qm17",
+            "2024mibro_qm35",
+            "2024miesc_qm22",
+            "2024miesc_qm8",
+            "2024mimcc_qm35",
+            "2024mitr2_qm24",
+            "2024mitry_qm2",
+            "2024mitry_qm52",
+            "2024mitvc_qm13"
+          ],
+          "value": 4,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm26",
+              "alliance": ["frc9239", "frc9703", "frc9743"]
+            },
+            {
+              "match_key": "2024miber_qm17",
+              "alliance": ["frc5086", "frc9566", "frc7810"]
+            },
+            {
+              "match_key": "2024mibro_qm35",
+              "alliance": ["frc7191", "frc9747", "frc9744"]
+            },
+            {
+              "match_key": "2024miesc_qm22",
+              "alliance": ["frc5702", "frc4835", "frc9773"]
+            },
+            {
+              "match_key": "2024miesc_qm8",
+              "alliance": ["frc6113", "frc1596", "frc4988"]
+            },
+            {
+              "match_key": "2024mimcc_qm35",
+              "alliance": ["frc7597", "frc2604", "frc453"]
+            },
+            {
+              "match_key": "2024mitr2_qm24",
+              "alliance": ["frc4568", "frc5527", "frc9776"]
+            },
+            {
+              "match_key": "2024mitry_qm2",
+              "alliance": ["frc6616", "frc6566", "frc217"]
+            },
+            {
+              "match_key": "2024mitry_qm52",
+              "alliance": ["frc818", "frc573", "frc7145"]
+            },
+            {
+              "match_key": "2024mitvc_qm13",
+              "alliance": ["frc9773", "frc2246", "frc7808"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibat_qm38",
+            "2024mibro_qm15",
+            "2024midtr_qm54",
+            "2024miket_qm59",
+            "2024mitvc_qm27"
+          ],
+          "value": 2,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm38",
+              "alliance": ["frc9238", "frc5256", "frc4810"]
+            },
+            {
+              "match_key": "2024mibro_qm15",
+              "alliance": ["frc5263", "frc5498", "frc6914"]
+            },
+            {
+              "match_key": "2024midtr_qm54",
+              "alliance": ["frc9651", "frc4838", "frc7865"]
+            },
+            {
+              "match_key": "2024miket_qm59",
+              "alliance": ["frc7784", "frc5213", "frc6067"]
+            },
+            {
+              "match_key": "2024mitvc_qm27",
+              "alliance": ["frc5110", "frc9176", "frc5560"]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "highest_endgame_score",
+    "display_name": "Highest Endgame Score",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": [
+            "2024micmp3_f1m2",
+            "2024micmp3_qm42",
+            "2024micmp3_sf12m1",
+            "2024micmp4_qm62"
+          ],
+          "value": 20,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_f1m2",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_qm42",
+              "alliance": ["frc3538", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_sf12m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp4_qm62",
+              "alliance": ["frc6090", "frc1025", "frc2137"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm75",
+            "2024micmp2_qm36",
+            "2024micmp3_qm24",
+            "2024micmp3_qm32",
+            "2024micmp3_sf1m1",
+            "2024micmp3_sf9m1",
+            "2024micmp4_qm36",
+            "2024micmp_sf4m1"
+          ],
+          "value": 19,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm75",
+              "alliance": ["frc4362", "frc1023", "frc7769"]
+            },
+            {
+              "match_key": "2024micmp2_qm36",
+              "alliance": ["frc503", "frc5612", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp3_qm24",
+              "alliance": ["frc1506", "frc280", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp3_qm32",
+              "alliance": ["frc494", "frc3546", "frc5676"]
+            },
+            {
+              "match_key": "2024micmp3_sf1m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp3_sf9m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp4_qm36",
+              "alliance": ["frc7660", "frc2137", "frc6121"]
+            },
+            {
+              "match_key": "2024micmp_sf4m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024miann_qm6"],
+          "value": 18,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm6",
+              "alliance": ["frc6615", "frc1076", "frc302"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm9",
+            "2024micmp1_sf2m1",
+            "2024micmp2_qm45",
+            "2024micmp2_qm52",
+            "2024micmp2_qm61",
+            "2024micmp2_qm74",
+            "2024micmp2_qm80",
+            "2024micmp2_sf13m1",
+            "2024micmp3_qm6",
+            "2024micmp3_qm73",
+            "2024micmp3_qm80",
+            "2024micmp_f1m1",
+            "2024miken_f1m3",
+            "2024mitry_qm7"
+          ],
+          "value": 17,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm9",
+              "alliance": ["frc4362", "frc3534", "frc5460"]
+            },
+            {
+              "match_key": "2024micmp1_sf2m1",
+              "alliance": ["frc5114", "frc1023", "frc8608"]
+            },
+            {
+              "match_key": "2024micmp2_qm45",
+              "alliance": ["frc2960", "frc245", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp2_qm52",
+              "alliance": ["frc70", "frc2960", "frc910"]
+            },
+            {
+              "match_key": "2024micmp2_qm61",
+              "alliance": ["frc3322", "frc3707", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp2_qm74",
+              "alliance": ["frc4391", "frc70", "frc5612"]
+            },
+            {
+              "match_key": "2024micmp2_qm80",
+              "alliance": ["frc503", "frc548", "frc7197"]
+            },
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": ["frc51", "frc5712", "frc27"]
+            },
+            {
+              "match_key": "2024micmp3_qm6",
+              "alliance": ["frc3538", "frc4381", "frc8517"]
+            },
+            {
+              "match_key": "2024micmp3_qm73",
+              "alliance": ["frc5530", "frc5675", "frc3546"]
+            },
+            {
+              "match_key": "2024micmp3_qm80",
+              "alliance": ["frc3688", "frc3546", "frc8373"]
+            },
+            {
+              "match_key": "2024micmp_f1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            },
+            {
+              "match_key": "2024miken_f1m3",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024mitry_qm7",
+              "alliance": ["frc2960", "frc2851", "frc818"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_f1m1",
+            "2024micmp1_qm37",
+            "2024micmp1_qm46",
+            "2024micmp1_qm57",
+            "2024micmp1_qm70",
+            "2024micmp1_sf3m1",
+            "2024micmp2_qm39",
+            "2024micmp2_qm47",
+            "2024micmp3_qm18",
+            "2024micmp3_qm22",
+            "2024micmp3_qm36",
+            "2024micmp3_qm60",
+            "2024micmp4_qm26",
+            "2024micmp4_qm75",
+            "2024micmp4_sf3m1",
+            "2024micmp4_sf7m1",
+            "2024mimil_qm35",
+            "2024mimil_qm58",
+            "2024mitr2_f1m1",
+            "2024mitr2_f1m3",
+            "2024mitr2_qm2",
+            "2024mitr2_qm56",
+            "2024miwmi_qm42",
+            "2024miwmi_sf12m1"
+          ],
+          "value": 16,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_f1m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_qm37",
+              "alliance": ["frc5460", "frc3618", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_qm46",
+              "alliance": ["frc5907", "frc9558", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp1_qm57",
+              "alliance": ["frc2337", "frc1250", "frc7769"]
+            },
+            {
+              "match_key": "2024micmp1_qm70",
+              "alliance": ["frc1023", "frc1250", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_sf3m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp2_qm39",
+              "alliance": ["frc3175", "frc4237", "frc2960"]
+            },
+            {
+              "match_key": "2024micmp2_qm47",
+              "alliance": ["frc27", "frc70", "frc8286"]
+            },
+            {
+              "match_key": "2024micmp3_qm18",
+              "alliance": ["frc7501", "frc6570", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp3_qm22",
+              "alliance": ["frc8873", "frc3875", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_qm36",
+              "alliance": ["frc4967", "frc1506", "frc3875"]
+            },
+            {
+              "match_key": "2024micmp3_qm60",
+              "alliance": ["frc8873", "frc68", "frc1506"]
+            },
+            {
+              "match_key": "2024micmp4_qm26",
+              "alliance": ["frc1025", "frc3357", "frc7660"]
+            },
+            {
+              "match_key": "2024micmp4_qm75",
+              "alliance": ["frc1025", "frc2767", "frc3604"]
+            },
+            {
+              "match_key": "2024micmp4_sf3m1",
+              "alliance": ["frc3357", "frc107", "frc2075"]
+            },
+            {
+              "match_key": "2024micmp4_sf7m1",
+              "alliance": ["frc67", "frc2137", "frc2767"]
+            },
+            {
+              "match_key": "2024mimil_qm35",
+              "alliance": ["frc7660", "frc7220", "frc67"]
+            },
+            {
+              "match_key": "2024mimil_qm58",
+              "alliance": ["frc7553", "frc67", "frc4961"]
+            },
+            {
+              "match_key": "2024mitr2_f1m1",
+              "alliance": ["frc7769", "frc9242", "frc494"]
+            },
+            {
+              "match_key": "2024mitr2_f1m3",
+              "alliance": ["frc7769", "frc9242", "frc494"]
+            },
+            {
+              "match_key": "2024mitr2_qm2",
+              "alliance": ["frc3568", "frc5612", "frc494"]
+            },
+            {
+              "match_key": "2024mitr2_qm56",
+              "alliance": ["frc494", "frc8385", "frc1506"]
+            },
+            {
+              "match_key": "2024miwmi_qm42",
+              "alliance": ["frc4855", "frc6121", "frc2767"]
+            },
+            {
+              "match_key": "2024miwmi_sf12m1",
+              "alliance": ["frc2767", "frc5610", "frc3357"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm43",
+            "2024micmp1_sf10m1",
+            "2024micmp2_qm9",
+            "2024micmp3_qm16",
+            "2024micmp3_qm45",
+            "2024micmp3_qm59",
+            "2024micmp4_qm47",
+            "2024micmp4_qm60",
+            "2024miken_sf11m1",
+            "2024miliv_qm78",
+            "2024mitr2_qm67",
+            "2024mitry_qm26",
+            "2024miwmi_qm46"
+          ],
+          "value": 15,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm43",
+              "alliance": ["frc6081", "frc8608", "frc244"]
+            },
+            {
+              "match_key": "2024micmp1_sf10m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp2_qm9",
+              "alliance": ["frc70", "frc4004", "frc5152"]
+            },
+            {
+              "match_key": "2024micmp3_qm16",
+              "alliance": ["frc3538", "frc5530", "frc3572"]
+            },
+            {
+              "match_key": "2024micmp3_qm45",
+              "alliance": ["frc3656", "frc2054", "frc4130"]
+            },
+            {
+              "match_key": "2024micmp3_qm59",
+              "alliance": ["frc1481", "frc5676", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp4_qm47",
+              "alliance": ["frc3604", "frc226", "frc2137"]
+            },
+            {
+              "match_key": "2024micmp4_qm60",
+              "alliance": ["frc2767", "frc7166", "frc226"]
+            },
+            {
+              "match_key": "2024miken_sf11m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024miliv_qm78",
+              "alliance": ["frc5066", "frc6861", "frc66"]
+            },
+            {
+              "match_key": "2024mitr2_qm67",
+              "alliance": ["frc5527", "frc1506", "frc1684"]
+            },
+            {
+              "match_key": "2024mitry_qm26",
+              "alliance": ["frc573", "frc469", "frc4998"]
+            },
+            {
+              "match_key": "2024miwmi_qm46",
+              "alliance": ["frc6002", "frc7211", "frc1918"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_f1m2",
+            "2024miann_qm15",
+            "2024miann_qm37",
+            "2024miann_qm53",
+            "2024miann_qm65",
+            "2024mibat_qm12",
+            "2024mibat_sf11m1",
+            "2024mibel_qm31",
+            "2024mibkn_qm17",
+            "2024micmp1_qm1",
+            "2024micmp1_qm21",
+            "2024micmp1_qm36",
+            "2024micmp1_qm52",
+            "2024micmp1_qm53",
+            "2024micmp1_qm59",
+            "2024micmp1_qm77",
+            "2024micmp2_qm29",
+            "2024micmp2_qm40",
+            "2024micmp2_qm41",
+            "2024micmp3_f1m1",
+            "2024micmp3_qm15",
+            "2024micmp3_qm28",
+            "2024micmp3_qm35",
+            "2024micmp3_qm41",
+            "2024micmp3_qm52",
+            "2024micmp3_qm53",
+            "2024micmp3_qm58",
+            "2024micmp3_qm63",
+            "2024micmp3_qm76",
+            "2024micmp4_qm19",
+            "2024micmp4_qm23",
+            "2024micmp4_qm25",
+            "2024micmp4_qm33",
+            "2024micmp4_qm4",
+            "2024micmp4_qm50",
+            "2024micmp4_qm51",
+            "2024micmp4_qm71",
+            "2024micmp4_qm73",
+            "2024micmp4_qm76",
+            "2024miken_qm14",
+            "2024miken_sf1m1",
+            "2024miken_sf7m1",
+            "2024milan_qm3",
+            "2024misjo_qm33",
+            "2024mitr2_sf11m1",
+            "2024mitr2_sf13m1",
+            "2024mitr2_sf1m1",
+            "2024miwmi_qm24",
+            "2024miwmi_qm38",
+            "2024miwmi_qm9"
+          ],
+          "value": 14,
+          "contexts": [
+            {
+              "match_key": "2024miann_f1m2",
+              "alliance": ["frc67", "frc7660", "frc4362"]
+            },
+            {
+              "match_key": "2024miann_qm15",
+              "alliance": ["frc7660", "frc4395", "frc2960"]
+            },
+            {
+              "match_key": "2024miann_qm37",
+              "alliance": ["frc6344", "frc302", "frc3322"]
+            },
+            {
+              "match_key": "2024miann_qm53",
+              "alliance": ["frc67", "frc5227", "frc7660"]
+            },
+            {
+              "match_key": "2024miann_qm65",
+              "alliance": ["frc5067", "frc3668", "frc67"]
+            },
+            {
+              "match_key": "2024mibat_qm12",
+              "alliance": ["frc4810", "frc6618", "frc6002"]
+            },
+            {
+              "match_key": "2024mibat_sf11m1",
+              "alliance": ["frc3357", "frc9215", "frc6002"]
+            },
+            {
+              "match_key": "2024mibel_qm31",
+              "alliance": ["frc6057", "frc66", "frc469"]
+            },
+            {
+              "match_key": "2024mibkn_qm17",
+              "alliance": ["frc4216", "frc1076", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_qm1",
+              "alliance": ["frc3618", "frc3534", "frc1023"]
+            },
+            {
+              "match_key": "2024micmp1_qm21",
+              "alliance": ["frc5460", "frc9558", "frc7226"]
+            },
+            {
+              "match_key": "2024micmp1_qm36",
+              "alliance": ["frc1023", "frc7226", "frc6078"]
+            },
+            {
+              "match_key": "2024micmp1_qm52",
+              "alliance": ["frc4362", "frc6120", "frc6078"]
+            },
+            {
+              "match_key": "2024micmp1_qm53",
+              "alliance": ["frc2771", "frc2337", "frc5460"]
+            },
+            {
+              "match_key": "2024micmp1_qm59",
+              "alliance": ["frc8280", "frc818", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp1_qm77",
+              "alliance": ["frc5114", "frc5460", "frc8612"]
+            },
+            {
+              "match_key": "2024micmp2_qm29",
+              "alliance": ["frc3452", "frc503", "frc6528"]
+            },
+            {
+              "match_key": "2024micmp2_qm40",
+              "alliance": ["frc3322", "frc70", "frc6569"]
+            },
+            {
+              "match_key": "2024micmp2_qm41",
+              "alliance": ["frc5712", "frc3655", "frc8286"]
+            },
+            {
+              "match_key": "2024micmp3_f1m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_qm15",
+              "alliance": ["frc6113", "frc1701", "frc3546"]
+            },
+            {
+              "match_key": "2024micmp3_qm28",
+              "alliance": ["frc1506", "frc3539", "frc8517"]
+            },
+            {
+              "match_key": "2024micmp3_qm35",
+              "alliance": ["frc1684", "frc3538", "frc8427"]
+            },
+            {
+              "match_key": "2024micmp3_qm41",
+              "alliance": ["frc494", "frc1684", "frc302"]
+            },
+            {
+              "match_key": "2024micmp3_qm52",
+              "alliance": ["frc123", "frc1506", "frc6113"]
+            },
+            {
+              "match_key": "2024micmp3_qm53",
+              "alliance": ["frc4130", "frc7501", "frc3546"]
+            },
+            {
+              "match_key": "2024micmp3_qm58",
+              "alliance": ["frc5436", "frc494", "frc3539"]
+            },
+            {
+              "match_key": "2024micmp3_qm63",
+              "alliance": ["frc2611", "frc3875", "frc494"]
+            },
+            {
+              "match_key": "2024micmp3_qm76",
+              "alliance": ["frc9215", "frc3536", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp4_qm19",
+              "alliance": ["frc2137", "frc1189", "frc6002"]
+            },
+            {
+              "match_key": "2024micmp4_qm23",
+              "alliance": ["frc6548", "frc3767", "frc67"]
+            },
+            {
+              "match_key": "2024micmp4_qm25",
+              "alliance": ["frc1189", "frc1502", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm33",
+              "alliance": ["frc9312", "frc6002", "frc3604"]
+            },
+            {
+              "match_key": "2024micmp4_qm4",
+              "alliance": ["frc201", "frc67", "frc2620"]
+            },
+            {
+              "match_key": "2024micmp4_qm50",
+              "alliance": ["frc9572", "frc2767", "frc9312"]
+            },
+            {
+              "match_key": "2024micmp4_qm51",
+              "alliance": ["frc2075", "frc6090", "frc3767"]
+            },
+            {
+              "match_key": "2024micmp4_qm71",
+              "alliance": ["frc7660", "frc107", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm73",
+              "alliance": ["frc5534", "frc6002", "frc3767"]
+            },
+            {
+              "match_key": "2024micmp4_qm76",
+              "alliance": ["frc6090", "frc67", "frc9208"]
+            },
+            {
+              "match_key": "2024miken_qm14",
+              "alliance": ["frc9566", "frc9756", "frc2075"]
+            },
+            {
+              "match_key": "2024miken_sf1m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024miken_sf7m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024milan_qm3",
+              "alliance": ["frc8522", "frc9203", "frc6078"]
+            },
+            {
+              "match_key": "2024misjo_qm33",
+              "alliance": ["frc2054", "frc74", "frc9763"]
+            },
+            {
+              "match_key": "2024mitr2_sf11m1",
+              "alliance": ["frc494", "frc9242", "frc7769"]
+            },
+            {
+              "match_key": "2024mitr2_sf13m1",
+              "alliance": ["frc494", "frc9242", "frc7769"]
+            },
+            {
+              "match_key": "2024mitr2_sf1m1",
+              "alliance": ["frc494", "frc9242", "frc7769"]
+            },
+            {
+              "match_key": "2024miwmi_qm24",
+              "alliance": ["frc4003", "frc1918", "frc288"]
+            },
+            {
+              "match_key": "2024miwmi_qm38",
+              "alliance": ["frc6002", "frc6877", "frc3546"]
+            },
+            {
+              "match_key": "2024miwmi_qm9",
+              "alliance": ["frc3458", "frc85", "frc2767"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibel_qm2",
+            "2024miber_qm50",
+            "2024mibkn_qm60",
+            "2024mibro_qm10",
+            "2024mibro_qm41",
+            "2024micmp3_sf5m1",
+            "2024midet_qm57",
+            "2024midtr_qm1",
+            "2024midtr_qm11",
+            "2024midtr_qm22",
+            "2024midtr_qm42",
+            "2024midtr_qm47",
+            "2024midtr_qm54",
+            "2024midtr_qm6",
+            "2024miesc_qm10",
+            "2024miket_qm7",
+            "2024milan_qm19",
+            "2024mimid_qm18",
+            "2024mimil_qm12",
+            "2024mimil_qm64",
+            "2024mimus_qm4",
+            "2024mimus_qm7",
+            "2024mitry_qm78"
+          ],
+          "value": 1,
+          "contexts": [
+            {
+              "match_key": "2024mibel_qm2",
+              "alliance": ["frc9211", "frc1188", "frc7598"]
+            },
+            {
+              "match_key": "2024miber_qm50",
+              "alliance": ["frc4983", "frc4325", "frc8612"]
+            },
+            {
+              "match_key": "2024mibkn_qm60",
+              "alliance": ["frc6556", "frc9210", "frc5205"]
+            },
+            {
+              "match_key": "2024mibro_qm10",
+              "alliance": ["frc247", "frc7191", "frc9736"]
+            },
+            {
+              "match_key": "2024mibro_qm41",
+              "alliance": ["frc8124", "frc9226", "frc8426"]
+            },
+            {
+              "match_key": "2024micmp3_sf5m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024midet_qm57",
+              "alliance": ["frc9727", "frc4854", "frc2591"]
+            },
+            {
+              "match_key": "2024midtr_qm1",
+              "alliance": ["frc7856", "frc9751", "frc7145"]
+            },
+            {
+              "match_key": "2024midtr_qm11",
+              "alliance": ["frc5065", "frc7769", "frc4838"]
+            },
+            {
+              "match_key": "2024midtr_qm22",
+              "alliance": ["frc7769", "frc7856", "frc815"]
+            },
+            {
+              "match_key": "2024midtr_qm42",
+              "alliance": ["frc5467", "frc7145", "frc6096"]
+            },
+            {
+              "match_key": "2024midtr_qm47",
+              "alliance": ["frc7865", "frc1701", "frc7224"]
+            },
+            {
+              "match_key": "2024midtr_qm54",
+              "alliance": ["frc2048", "frc5065", "frc5532"]
+            },
+            {
+              "match_key": "2024midtr_qm6",
+              "alliance": ["frc3539", "frc5197", "frc8352"]
+            },
+            {
+              "match_key": "2024miesc_qm10",
+              "alliance": ["frc2586", "frc9722", "frc5706"]
+            },
+            {
+              "match_key": "2024miket_qm7",
+              "alliance": ["frc4994", "frc6610", "frc5282"]
+            },
+            {
+              "match_key": "2024milan_qm19",
+              "alliance": ["frc9753", "frc6610", "frc5623"]
+            },
+            {
+              "match_key": "2024mimid_qm18",
+              "alliance": ["frc6073", "frc9731", "frc9759"]
+            },
+            {
+              "match_key": "2024mimil_qm12",
+              "alliance": ["frc9204", "frc5478", "frc9685"]
+            },
+            {
+              "match_key": "2024mimil_qm64",
+              "alliance": ["frc9765", "frc67", "frc9204"]
+            },
+            {
+              "match_key": "2024mimus_qm4",
+              "alliance": ["frc6090", "frc3458", "frc7501"]
+            },
+            {
+              "match_key": "2024mimus_qm7",
+              "alliance": ["frc5162", "frc4004", "frc7256"]
+            },
+            {
+              "match_key": "2024mitry_qm78",
+              "alliance": ["frc6532", "frc68", "frc9252"]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "highest_losing_score",
+    "display_name": "Highest Losing Score",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": ["2024micmp_f1m1"],
+          "value": 130,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m1",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_f1m2"],
+          "value": 128,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m2",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_f1m2"],
+          "value": 125,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_f1m2",
+              "alliance": ["frc910", "frc3655", "frc7197"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf11m1"],
+          "value": 119,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf11m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_sf13m1"],
+          "value": 116,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_sf4m1"],
+          "value": 115,
+          "contexts": [
+            {
+              "match_key": "2024micmp_sf4m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm61"],
+          "value": 114,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm61",
+              "alliance": ["frc3322", "frc3707", "frc4391"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_f1m1"],
+          "value": 110,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_f1m1",
+              "alliance": ["frc1701", "frc4967", "frc3656"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_f1m1", "2024miwmi_sf7m1"],
+          "value": 109,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_f1m1",
+              "alliance": ["frc818", "frc857", "frc33"]
+            },
+            {
+              "match_key": "2024miwmi_sf7m1",
+              "alliance": ["frc3357", "frc6114", "frc2767"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm34", "2024micmp4_sf8m1"],
+          "value": 108,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm34",
+              "alliance": ["frc8873", "frc2611", "frc5530"]
+            },
+            {
+              "match_key": "2024micmp4_sf8m1",
+              "alliance": ["frc2075", "frc107", "frc3357"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp4_sf11m1"],
+          "value": 107,
+          "contexts": [
+            {
+              "match_key": "2024micmp4_sf11m1",
+              "alliance": ["frc5166", "frc2145", "frc3767"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_f1m2", "2024micmp3_sf12m1"],
+          "value": 106,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_f1m2",
+              "alliance": ["frc1701", "frc4967", "frc3656"]
+            },
+            {
+              "match_key": "2024micmp3_sf12m1",
+              "alliance": ["frc2611", "frc3546", "frc5675"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024miann_sf7m1", "2024micmp4_sf2m1", "2024micmp4_sf7m1"],
+          "value": 105,
+          "contexts": [
+            {
+              "match_key": "2024miann_sf7m1",
+              "alliance": ["frc3322", "frc302", "frc5144"]
+            },
+            {
+              "match_key": "2024micmp4_sf2m1",
+              "alliance": ["frc7166", "frc1189", "frc9312"]
+            },
+            {
+              "match_key": "2024micmp4_sf7m1",
+              "alliance": ["frc67", "frc2137", "frc2767"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf7m1", "2024micmp3_qm75", "2024micmp4_qm51"],
+          "value": 104,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf7m1",
+              "alliance": ["frc7769", "frc5907", "frc244"]
+            },
+            {
+              "match_key": "2024micmp3_qm75",
+              "alliance": ["frc2611", "frc9176", "frc1506"]
+            },
+            {
+              "match_key": "2024micmp4_qm51",
+              "alliance": ["frc2075", "frc6090", "frc3767"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024miken_f1m3"],
+          "value": 103,
+          "contexts": [
+            {
+              "match_key": "2024miken_f1m3",
+              "alliance": ["frc6081", "frc3658", "frc858"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_sf12m1",
+            "2024micmp2_qm14",
+            "2024micmp3_qm27",
+            "2024micmp3_sf2m1",
+            "2024micmp4_sf10m1"
+          ],
+          "value": 102,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf12m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp2_qm14",
+              "alliance": ["frc548", "frc5712", "frc5561"]
+            },
+            {
+              "match_key": "2024micmp3_qm27",
+              "alliance": ["frc1701", "frc7154", "frc5530"]
+            },
+            {
+              "match_key": "2024micmp3_sf2m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp4_sf10m1",
+              "alliance": ["frc9312", "frc1189", "frc7166"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_qm53", "2024micmp1_qm57"],
+          "value": 101,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm53",
+              "alliance": ["frc1076", "frc2959", "frc3534"]
+            },
+            {
+              "match_key": "2024micmp1_qm57",
+              "alliance": ["frc6078", "frc5460", "frc815"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm73"],
+          "value": 100,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm73",
+              "alliance": ["frc3539", "frc3770", "frc4130"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_sf3m1", "2024micmp_sf3m1"],
+          "value": 99,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf3m1",
+              "alliance": ["frc4391", "frc5152", "frc3175"]
+            },
+            {
+              "match_key": "2024micmp_sf3m1",
+              "alliance": ["frc226", "frc7660", "frc3604"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm20",
+            "2024micmp2_qm47",
+            "2024micmp2_qm58",
+            "2024micmp2_sf11m1",
+            "2024micmp4_sf4m1",
+            "2024mimcc_sf7m1"
+          ],
+          "value": 98,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm20",
+              "alliance": ["frc7762", "frc8424", "frc7769"]
+            },
+            {
+              "match_key": "2024micmp2_qm47",
+              "alliance": ["frc4004", "frc5216", "frc548"]
+            },
+            {
+              "match_key": "2024micmp2_qm58",
+              "alliance": ["frc51", "frc7211", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp2_sf11m1",
+              "alliance": ["frc5712", "frc4405", "frc27"]
+            },
+            {
+              "match_key": "2024micmp4_sf4m1",
+              "alliance": ["frc862", "frc5534", "frc1718"]
+            },
+            {
+              "match_key": "2024mimcc_sf7m1",
+              "alliance": ["frc3175", "frc6098", "frc5460"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_sf1m1",
+            "2024micmp1_sf6m1",
+            "2024micmp3_qm32",
+            "2024micmp3_qm78",
+            "2024micmp3_sf11m1",
+            "2024micmp4_qm60"
+          ],
+          "value": 97,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf1m1",
+              "alliance": ["frc1076", "frc3414", "frc2337"]
+            },
+            {
+              "match_key": "2024micmp1_sf6m1",
+              "alliance": ["frc7226", "frc2959", "frc1250"]
+            },
+            {
+              "match_key": "2024micmp3_qm32",
+              "alliance": ["frc7154", "frc4381", "frc7501"]
+            },
+            {
+              "match_key": "2024micmp3_qm78",
+              "alliance": ["frc5675", "frc3538", "frc3770"]
+            },
+            {
+              "match_key": "2024micmp3_sf11m1",
+              "alliance": ["frc8873", "frc3572", "frc8517"]
+            },
+            {
+              "match_key": "2024micmp4_qm60",
+              "alliance": ["frc3357", "frc7178", "frc9208"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp3_qm66",
+            "2024micmp4_qm68",
+            "2024micmp4_sf12m1",
+            "2024mimcc_f1m2"
+          ],
+          "value": 96,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm66",
+              "alliance": ["frc1506", "frc7154", "frc5676"]
+            },
+            {
+              "match_key": "2024micmp4_qm68",
+              "alliance": ["frc2145", "frc1025", "frc7782"]
+            },
+            {
+              "match_key": "2024micmp4_sf12m1",
+              "alliance": ["frc3357", "frc107", "frc2075"]
+            },
+            {
+              "match_key": "2024mimcc_f1m2",
+              "alliance": ["frc5460", "frc6098", "frc3175"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm66",
+            "2024micmp2_qm72",
+            "2024micmp2_sf9m1",
+            "2024micmp3_sf9m1",
+            "2024micmp4_qm76"
+          ],
+          "value": 95,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm66",
+              "alliance": ["frc8608", "frc4362", "frc3618"]
+            },
+            {
+              "match_key": "2024micmp2_qm72",
+              "alliance": ["frc6085", "frc245", "frc3655"]
+            },
+            {
+              "match_key": "2024micmp2_sf9m1",
+              "alliance": ["frc4237", "frc7174", "frc245"]
+            },
+            {
+              "match_key": "2024micmp3_sf9m1",
+              "alliance": ["frc3539", "frc1481", "frc1506"]
+            },
+            {
+              "match_key": "2024micmp4_qm76",
+              "alliance": ["frc6090", "frc67", "frc9208"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf10m1", "2024micmp2_qm31"],
+          "value": 94,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf10m1",
+              "alliance": ["frc1076", "frc3414", "frc2337"]
+            },
+            {
+              "match_key": "2024micmp2_qm31",
+              "alliance": ["frc5084", "frc6569", "frc5152"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm62", "2024micmp_sf2m1", "2024miken_f1m1"],
+          "value": 93,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm62",
+              "alliance": ["frc3656", "frc3536", "frc7501"]
+            },
+            {
+              "match_key": "2024micmp_sf2m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024miken_f1m1",
+              "alliance": ["frc6081", "frc3658", "frc858"]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "highest_match_clean_combined_score",
+    "display_name": "Highest Combined Clean Score",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": ["2024micmp_f1m1"],
+          "value": 265,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m1",
+              "alliance": [
+                "frc5712",
+                "frc51",
+                "frc27",
+                "frc6081",
+                "frc6615",
+                "frc4362"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_f1m2"],
+          "value": 256,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m2",
+              "alliance": [
+                "frc5712",
+                "frc51",
+                "frc27",
+                "frc6081",
+                "frc6615",
+                "frc4362"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_f1m2"],
+          "value": 248,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_f1m2",
+              "alliance": [
+                "frc910",
+                "frc3655",
+                "frc7197",
+                "frc27",
+                "frc51",
+                "frc5712"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf11m1"],
+          "value": 244,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf11m1",
+              "alliance": [
+                "frc33",
+                "frc857",
+                "frc818",
+                "frc6081",
+                "frc6615",
+                "frc4362"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_f1m1"],
+          "value": 236,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_f1m1",
+              "alliance": [
+                "frc1701",
+                "frc4967",
+                "frc3656",
+                "frc2054",
+                "frc1684",
+                "frc3538"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_sf13m1"],
+          "value": 233,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": [
+                "frc51",
+                "frc5712",
+                "frc27",
+                "frc3175",
+                "frc5152",
+                "frc4391"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp4_sf8m1"],
+          "value": 232,
+          "contexts": [
+            {
+              "match_key": "2024micmp4_sf8m1",
+              "alliance": [
+                "frc2075",
+                "frc107",
+                "frc3357",
+                "frc5166",
+                "frc2145",
+                "frc3767"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_f1m1"],
+          "value": 228,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_f1m1",
+              "alliance": [
+                "frc4362",
+                "frc6615",
+                "frc6081",
+                "frc818",
+                "frc857",
+                "frc33"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm61", "2024micmp2_sf9m1"],
+          "value": 226,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm61",
+              "alliance": [
+                "frc5612",
+                "frc27",
+                "frc7174",
+                "frc3322",
+                "frc3707",
+                "frc4391"
+              ]
+            },
+            {
+              "match_key": "2024micmp2_sf9m1",
+              "alliance": [
+                "frc4237",
+                "frc7174",
+                "frc245",
+                "frc3175",
+                "frc5152",
+                "frc4391"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp4_sf10m1"],
+          "value": 225,
+          "contexts": [
+            {
+              "match_key": "2024micmp4_sf10m1",
+              "alliance": [
+                "frc2075",
+                "frc107",
+                "frc3357",
+                "frc9312",
+                "frc1189",
+                "frc7166"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf7m1", "2024micmp_sf2m1"],
+          "value": 222,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf7m1",
+              "alliance": [
+                "frc33",
+                "frc857",
+                "frc818",
+                "frc7769",
+                "frc5907",
+                "frc244"
+              ]
+            },
+            {
+              "match_key": "2024micmp_sf2m1",
+              "alliance": [
+                "frc5712",
+                "frc51",
+                "frc27",
+                "frc2054",
+                "frc1684",
+                "frc3538"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm4", "2024micmp3_qm34"],
+          "value": 221,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm4",
+              "alliance": [
+                "frc3175",
+                "frc2851",
+                "frc85",
+                "frc6528",
+                "frc27",
+                "frc5505"
+              ]
+            },
+            {
+              "match_key": "2024micmp3_qm34",
+              "alliance": [
+                "frc68",
+                "frc2586",
+                "frc3539",
+                "frc8873",
+                "frc2611",
+                "frc5530"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_sf3m1", "2024micmp_sf4m1"],
+          "value": 220,
+          "contexts": [
+            {
+              "match_key": "2024micmp_sf3m1",
+              "alliance": [
+                "frc226",
+                "frc7660",
+                "frc3604",
+                "frc27",
+                "frc51",
+                "frc5712"
+              ]
+            },
+            {
+              "match_key": "2024micmp_sf4m1",
+              "alliance": [
+                "frc4362",
+                "frc6615",
+                "frc6081",
+                "frc2054",
+                "frc1684",
+                "frc3538"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_sf2m1"],
+          "value": 219,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_sf2m1",
+              "alliance": [
+                "frc1701",
+                "frc4967",
+                "frc3656",
+                "frc5675",
+                "frc3546",
+                "frc2611"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_sf11m1", "2024micmp4_sf11m1"],
+          "value": 218,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf11m1",
+              "alliance": [
+                "frc5712",
+                "frc4405",
+                "frc27",
+                "frc7197",
+                "frc3655",
+                "frc910"
+              ]
+            },
+            {
+              "match_key": "2024micmp4_sf11m1",
+              "alliance": [
+                "frc6090",
+                "frc3603",
+                "frc4779",
+                "frc5166",
+                "frc2145",
+                "frc3767"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_sf12m1"],
+          "value": 217,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_sf12m1",
+              "alliance": [
+                "frc2611",
+                "frc3546",
+                "frc5675",
+                "frc2054",
+                "frc1684",
+                "frc3538"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf4m1", "2024micmp3_f1m2"],
+          "value": 215,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf4m1",
+              "alliance": [
+                "frc5460",
+                "frc4998",
+                "frc3641",
+                "frc3534",
+                "frc7056",
+                "frc7762"
+              ]
+            },
+            {
+              "match_key": "2024micmp3_f1m2",
+              "alliance": [
+                "frc1701",
+                "frc4967",
+                "frc3656",
+                "frc2054",
+                "frc1684",
+                "frc3538"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_qm66", "2024micmp2_sf3m1", "2024micmp2_sf8m1"],
+          "value": 214,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm66",
+              "alliance": [
+                "frc2959",
+                "frc5460",
+                "frc818",
+                "frc8608",
+                "frc4362",
+                "frc3618"
+              ]
+            },
+            {
+              "match_key": "2024micmp2_sf3m1",
+              "alliance": [
+                "frc4391",
+                "frc5152",
+                "frc3175",
+                "frc7197",
+                "frc3655",
+                "frc910"
+              ]
+            },
+            {
+              "match_key": "2024micmp2_sf8m1",
+              "alliance": [
+                "frc910",
+                "frc3655",
+                "frc7197",
+                "frc548",
+                "frc6569",
+                "frc3322"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf3m1"],
+          "value": 212,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf3m1",
+              "alliance": [
+                "frc4362",
+                "frc6615",
+                "frc6081",
+                "frc1250",
+                "frc2959",
+                "frc7226"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm27"],
+          "value": 211,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm27",
+              "alliance": [
+                "frc1701",
+                "frc7154",
+                "frc5530",
+                "frc3536",
+                "frc3572",
+                "frc2611"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm75", "2024miwmi_sf7m1"],
+          "value": 210,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm75",
+              "alliance": [
+                "frc6570",
+                "frc8517",
+                "frc1701",
+                "frc2611",
+                "frc9176",
+                "frc1506"
+              ]
+            },
+            {
+              "match_key": "2024miwmi_sf7m1",
+              "alliance": [
+                "frc3357",
+                "frc6114",
+                "frc2767",
+                "frc6090",
+                "frc5675",
+                "frc244"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm62"],
+          "value": 209,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm62",
+              "alliance": [
+                "frc910",
+                "frc5712",
+                "frc245",
+                "frc3452",
+                "frc548",
+                "frc3175"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_sf9m1", "2024micmp4_sf4m1", "2024miken_sf11m1"],
+          "value": 208,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_sf9m1",
+              "alliance": [
+                "frc3538",
+                "frc1684",
+                "frc2054",
+                "frc3539",
+                "frc1481",
+                "frc1506"
+              ]
+            },
+            {
+              "match_key": "2024micmp4_sf4m1",
+              "alliance": [
+                "frc862",
+                "frc5534",
+                "frc1718",
+                "frc5166",
+                "frc2145",
+                "frc3767"
+              ]
+            },
+            {
+              "match_key": "2024miken_sf11m1",
+              "alliance": [
+                "frc2054",
+                "frc8285",
+                "frc2075",
+                "frc4004",
+                "frc5056",
+                "frc5256"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm57",
+            "2024micmp1_sf8m1",
+            "2024micmp4_qm30",
+            "2024micmp4_qm51",
+            "2024micmp4_sf12m1",
+            "2024miken_f1m3"
+          ],
+          "value": 207,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm57",
+              "alliance": [
+                "frc6078",
+                "frc5460",
+                "frc815",
+                "frc2337",
+                "frc1250",
+                "frc7769"
+              ]
+            },
+            {
+              "match_key": "2024micmp1_sf8m1",
+              "alliance": [
+                "frc4362",
+                "frc6615",
+                "frc6081",
+                "frc3641",
+                "frc4998",
+                "frc5460"
+              ]
+            },
+            {
+              "match_key": "2024micmp4_qm30",
+              "alliance": [
+                "frc2075",
+                "frc5641",
+                "frc2767",
+                "frc1718",
+                "frc6121",
+                "frc6548"
+              ]
+            },
+            {
+              "match_key": "2024micmp4_qm51",
+              "alliance": [
+                "frc2075",
+                "frc6090",
+                "frc3767",
+                "frc3357",
+                "frc5534",
+                "frc1189"
+              ]
+            },
+            {
+              "match_key": "2024micmp4_sf12m1",
+              "alliance": [
+                "frc3357",
+                "frc107",
+                "frc2075",
+                "frc3604",
+                "frc7660",
+                "frc226"
+              ]
+            },
+            {
+              "match_key": "2024miken_f1m3",
+              "alliance": [
+                "frc2054",
+                "frc8285",
+                "frc2075",
+                "frc6081",
+                "frc3658",
+                "frc858"
+              ]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf1m1", "2024mitr2_f1m1"],
+          "value": 206,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf1m1",
+              "alliance": [
+                "frc33",
+                "frc857",
+                "frc818",
+                "frc1076",
+                "frc3414",
+                "frc2337"
+              ]
+            },
+            {
+              "match_key": "2024mitr2_f1m1",
+              "alliance": [
+                "frc1506",
+                "frc7247",
+                "frc3656",
+                "frc7769",
+                "frc9242",
+                "frc494"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "highest_match_clean_score",
+    "display_name": "Highest Clean Score",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": ["2024micmp_f1m2"],
+          "value": 138,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m2",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_f1m1"],
+          "value": 135,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf8m1"],
+          "value": 133,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf8m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_sf9m1"],
+          "value": 131,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf9m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_sf2m1"],
+          "value": 129,
+          "contexts": [
+            {
+              "match_key": "2024micmp_sf2m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_f1m2", "2024micmp3_sf1m1"],
+          "value": 128,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_f1m2",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp3_sf1m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_f1m1"],
+          "value": 126,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_f1m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm47",
+            "2024micmp1_sf11m1",
+            "2024micmp2_sf1m1",
+            "2024micmp3_qm29"
+          ],
+          "value": 125,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm47",
+              "alliance": ["frc6615", "frc1076", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_sf11m1",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp2_sf1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            },
+            {
+              "match_key": "2024micmp3_qm29",
+              "alliance": ["frc2054", "frc5436", "frc3538"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf4m1", "2024micmp4_sf8m1", "2024miken_sf1m1"],
+          "value": 124,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf4m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp4_sf8m1",
+              "alliance": ["frc5166", "frc2145", "frc3767"]
+            },
+            {
+              "match_key": "2024miken_sf1m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf7m1", "2024micmp4_sf10m1"],
+          "value": 123,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf7m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            },
+            {
+              "match_key": "2024micmp4_sf10m1",
+              "alliance": ["frc2075", "frc107", "frc3357"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_sf3m1",
+            "2024micmp2_qm62",
+            "2024micmp2_sf3m1",
+            "2024mitr2_f1m1"
+          ],
+          "value": 122,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf3m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp2_qm62",
+              "alliance": ["frc910", "frc5712", "frc245"]
+            },
+            {
+              "match_key": "2024micmp2_sf3m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            },
+            {
+              "match_key": "2024mitr2_f1m1",
+              "alliance": ["frc7769", "frc9242", "frc494"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_qm66", "2024micmp_sf3m1"],
+          "value": 121,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm66",
+              "alliance": ["frc2959", "frc5460", "frc818"]
+            },
+            {
+              "match_key": "2024micmp_sf3m1",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_f1m1", "2024micmp2_sf11m1", "2024micmp2_sf6m1"],
+          "value": 120,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_f1m1",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp2_sf11m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            },
+            {
+              "match_key": "2024micmp2_sf6m1",
+              "alliance": ["frc4391", "frc5152", "frc3175"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_sf7m1",
+            "2024micmp1_f1m1",
+            "2024micmp1_qm32",
+            "2024miwmi_qm53"
+          ],
+          "value": 119,
+          "contexts": [
+            {
+              "match_key": "2024miann_sf7m1",
+              "alliance": ["frc67", "frc7660", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp1_f1m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_qm32",
+              "alliance": ["frc1250", "frc4362", "frc7762"]
+            },
+            {
+              "match_key": "2024miwmi_qm53",
+              "alliance": ["frc2145", "frc3357", "frc2959"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf2m1", "2024miken_sf11m1"],
+          "value": 118,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf2m1",
+              "alliance": ["frc7769", "frc5907", "frc244"]
+            },
+            {
+              "match_key": "2024miken_sf11m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp2_qm61",
+            "2024micmp2_qm8",
+            "2024micmp2_sf13m1",
+            "2024micmp3_sf2m1",
+            "2024micmp4_qm34",
+            "2024mitry_f1m1"
+          ],
+          "value": 117,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm61",
+              "alliance": ["frc5612", "frc27", "frc7174"]
+            },
+            {
+              "match_key": "2024micmp2_qm8",
+              "alliance": ["frc5712", "frc6528", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": ["frc51", "frc5712", "frc27"]
+            },
+            {
+              "match_key": "2024micmp3_sf2m1",
+              "alliance": ["frc1701", "frc4967", "frc3656"]
+            },
+            {
+              "match_key": "2024micmp4_qm34",
+              "alliance": ["frc3357", "frc2075", "frc7166"]
+            },
+            {
+              "match_key": "2024mitry_f1m1",
+              "alliance": ["frc2960", "frc910", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm9",
+            "2024micmp2_qm56",
+            "2024micmp4_qm30",
+            "2024micmp4_qm70",
+            "2024micmp4_sf11m1"
+          ],
+          "value": 116,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm9",
+              "alliance": ["frc4362", "frc3534", "frc5460"]
+            },
+            {
+              "match_key": "2024micmp2_qm56",
+              "alliance": ["frc3322", "frc245", "frc27"]
+            },
+            {
+              "match_key": "2024micmp4_qm30",
+              "alliance": ["frc2075", "frc5641", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm70",
+              "alliance": ["frc9312", "frc5166", "frc1718"]
+            },
+            {
+              "match_key": "2024micmp4_sf11m1",
+              "alliance": ["frc6090", "frc3603", "frc4779"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp4_qm45"],
+          "value": 115,
+          "contexts": [
+            {
+              "match_key": "2024micmp4_qm45",
+              "alliance": ["frc9312", "frc9208", "frc1189"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_qm25", "2024micmp2_qm4", "2024micmp3_qm42"],
+          "value": 114,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm25",
+              "alliance": ["frc4422", "frc6081", "frc818"]
+            },
+            {
+              "match_key": "2024micmp2_qm4",
+              "alliance": ["frc3175", "frc2851", "frc85"]
+            },
+            {
+              "match_key": "2024micmp3_qm42",
+              "alliance": ["frc3538", "frc3546", "frc2611"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm48",
+            "2024micmp2_qm40",
+            "2024micmp3_qm34",
+            "2024micmp3_sf10m1",
+            "2024micmp3_sf12m1",
+            "2024micmp3_sf9m1",
+            "2024micmp4_qm74",
+            "2024micmp4_sf7m1",
+            "2024miwmi_sf1m1"
+          ],
+          "value": 113,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm48",
+              "alliance": ["frc7769", "frc33", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp2_qm40",
+              "alliance": ["frc2851", "frc7197", "frc245"]
+            },
+            {
+              "match_key": "2024micmp3_qm34",
+              "alliance": ["frc68", "frc2586", "frc3539"]
+            },
+            {
+              "match_key": "2024micmp3_sf10m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_sf12m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_sf9m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp4_qm74",
+              "alliance": ["frc6121", "frc3357", "frc2620"]
+            },
+            {
+              "match_key": "2024micmp4_sf7m1",
+              "alliance": ["frc4779", "frc3603", "frc6090"]
+            },
+            {
+              "match_key": "2024miwmi_sf1m1",
+              "alliance": ["frc3357", "frc5610", "frc2767"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp2_sf8m1",
+            "2024micmp4_qm46",
+            "2024micmp_sf4m1",
+            "2024mitry_qm17"
+          ],
+          "value": 112,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf8m1",
+              "alliance": ["frc548", "frc6569", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp4_qm46",
+              "alliance": ["frc107", "frc3357", "frc6090"]
+            },
+            {
+              "match_key": "2024micmp_sf4m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024mitry_qm17",
+              "alliance": ["frc27", "frc4998", "frc1188"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm37",
+            "2024micmp1_qm57",
+            "2024micmp2_qm22",
+            "2024micmp2_sf2m1",
+            "2024micmp4_sf12m1",
+            "2024miliv_f1m3",
+            "2024miliv_sf7m1"
+          ],
+          "value": 111,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm37",
+              "alliance": ["frc5460", "frc3618", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_qm57",
+              "alliance": ["frc2337", "frc1250", "frc7769"]
+            },
+            {
+              "match_key": "2024micmp2_qm22",
+              "alliance": ["frc3620", "frc5152", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp2_sf2m1",
+              "alliance": ["frc4237", "frc7174", "frc245"]
+            },
+            {
+              "match_key": "2024micmp4_sf12m1",
+              "alliance": ["frc3604", "frc7660", "frc226"]
+            },
+            {
+              "match_key": "2024miliv_f1m3",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024miliv_sf7m1",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm44",
+            "2024micmp1_qm71",
+            "2024micmp3_qm6",
+            "2024micmp4_sf4m1",
+            "2024miken_sf7m1",
+            "2024milan_sf4m1",
+            "2024miliv_sf11m1",
+            "2024miwmi_sf11m1"
+          ],
+          "value": 110,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm44",
+              "alliance": ["frc818", "frc7762", "frc6120"]
+            },
+            {
+              "match_key": "2024micmp1_qm71",
+              "alliance": ["frc5460", "frc6615", "frc8608"]
+            },
+            {
+              "match_key": "2024micmp3_qm6",
+              "alliance": ["frc3538", "frc4381", "frc8517"]
+            },
+            {
+              "match_key": "2024micmp4_sf4m1",
+              "alliance": ["frc5166", "frc2145", "frc3767"]
+            },
+            {
+              "match_key": "2024miken_sf7m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024milan_sf4m1",
+              "alliance": ["frc3655", "frc5641", "frc8608"]
+            },
+            {
+              "match_key": "2024miliv_sf11m1",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024miwmi_sf11m1",
+              "alliance": ["frc7211", "frc6121", "frc3546"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_sf10m1",
+            "2024micmp1_sf1m1",
+            "2024micmp2_qm74",
+            "2024micmp3_f1m2",
+            "2024micmp3_qm27",
+            "2024micmp3_sf5m1",
+            "2024micmp4_qm14",
+            "2024micmp4_qm33",
+            "2024mimcc_sf7m1",
+            "2024miwmi_sf7m1"
+          ],
+          "value": 109,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf10m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_sf1m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            },
+            {
+              "match_key": "2024micmp2_qm74",
+              "alliance": ["frc4391", "frc70", "frc5612"]
+            },
+            {
+              "match_key": "2024micmp3_f1m2",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_qm27",
+              "alliance": ["frc3536", "frc3572", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_sf5m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp4_qm14",
+              "alliance": ["frc2767", "frc7782", "frc67"]
+            },
+            {
+              "match_key": "2024micmp4_qm33",
+              "alliance": ["frc9312", "frc6002", "frc3604"]
+            },
+            {
+              "match_key": "2024mimcc_sf7m1",
+              "alliance": ["frc818", "frc1023", "frc7762"]
+            },
+            {
+              "match_key": "2024miwmi_sf7m1",
+              "alliance": ["frc3357", "frc6114", "frc2767"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm62",
+            "2024micmp1_sf13m1",
+            "2024micmp2_qm31",
+            "2024micmp2_qm76",
+            "2024micmp3_qm25",
+            "2024micmp3_sf13m1",
+            "2024micmp4_qm51",
+            "2024mimcc_sf11m1"
+          ],
+          "value": 108,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm62",
+              "alliance": ["frc815", "frc3414", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_sf13m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            },
+            {
+              "match_key": "2024micmp2_qm31",
+              "alliance": ["frc4391", "frc910", "frc5216"]
+            },
+            {
+              "match_key": "2024micmp2_qm76",
+              "alliance": ["frc910", "frc3322", "frc3655"]
+            },
+            {
+              "match_key": "2024micmp3_qm25",
+              "alliance": ["frc3688", "frc5436", "frc1684"]
+            },
+            {
+              "match_key": "2024micmp3_sf13m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp4_qm51",
+              "alliance": ["frc3357", "frc5534", "frc1189"]
+            },
+            {
+              "match_key": "2024mimcc_sf11m1",
+              "alliance": ["frc7762", "frc1023", "frc818"]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "highest_teleop_score",
+    "display_name": "Highest Teleop Score",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": ["2024micmp3_sf1m1"],
+          "value": 102,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_sf1m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_f1m1"],
+          "value": 99,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf4m1"],
+          "value": 98,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf4m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf8m1"],
+          "value": 97,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf8m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_sf2m1"],
+          "value": 96,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_sf2m1",
+              "alliance": ["frc1701", "frc4967", "frc3656"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf2m1", "2024micmp2_f1m1", "2024micmp3_qm29"],
+          "value": 94,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf2m1",
+              "alliance": ["frc7769", "frc5907", "frc244"]
+            },
+            {
+              "match_key": "2024micmp2_f1m1",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp3_qm29",
+              "alliance": ["frc2054", "frc5436", "frc3538"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm61", "2024micmp_sf2m1"],
+          "value": 93,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm61",
+              "alliance": ["frc5612", "frc27", "frc7174"]
+            },
+            {
+              "match_key": "2024micmp_sf2m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp4_sf10m1"],
+          "value": 92,
+          "contexts": [
+            {
+              "match_key": "2024micmp4_sf10m1",
+              "alliance": ["frc2075", "frc107", "frc3357"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf3m1", "2024micmp2_sf13m1", "2024mitry_f1m1"],
+          "value": 91,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf3m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": ["frc51", "frc5712", "frc27"]
+            },
+            {
+              "match_key": "2024mitry_f1m1",
+              "alliance": ["frc2960", "frc910", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_qm66", "2024micmp1_qm9"],
+          "value": 90,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm66",
+              "alliance": ["frc2959", "frc5460", "frc818"]
+            },
+            {
+              "match_key": "2024micmp1_qm9",
+              "alliance": ["frc4362", "frc3534", "frc5460"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_qm47", "2024micmp1_sf11m1"],
+          "value": 89,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm47",
+              "alliance": ["frc6615", "frc1076", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_sf11m1",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm42", "2024micmp4_qm34", "2024micmp4_qm5"],
+          "value": 88,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm42",
+              "alliance": ["frc3538", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp4_qm34",
+              "alliance": ["frc3357", "frc2075", "frc7166"]
+            },
+            {
+              "match_key": "2024micmp4_qm5",
+              "alliance": ["frc9312", "frc3767", "frc2145"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm62",
+            "2024micmp2_f1m2",
+            "2024micmp4_sf7m1",
+            "2024micmp_f1m2"
+          ],
+          "value": 87,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm62",
+              "alliance": ["frc815", "frc3414", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp2_f1m2",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp4_sf7m1",
+              "alliance": ["frc4779", "frc3603", "frc6090"]
+            },
+            {
+              "match_key": "2024micmp_f1m2",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm62"],
+          "value": 86,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm62",
+              "alliance": ["frc910", "frc5712", "frc245"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp2_qm56",
+            "2024micmp2_sf9m1",
+            "2024micmp3_f1m1",
+            "2024micmp4_sf11m1",
+            "2024miwmi_qm53"
+          ],
+          "value": 85,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm56",
+              "alliance": ["frc3322", "frc245", "frc27"]
+            },
+            {
+              "match_key": "2024micmp2_sf9m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp3_f1m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp4_sf11m1",
+              "alliance": ["frc6090", "frc3603", "frc4779"]
+            },
+            {
+              "match_key": "2024miwmi_qm53",
+              "alliance": ["frc2145", "frc3357", "frc2959"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_qm47", "2024micmp2_sf11m1"],
+          "value": 84,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_qm47",
+              "alliance": ["frc4004", "frc5216", "frc548"]
+            },
+            {
+              "match_key": "2024micmp2_sf11m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_f1m1",
+            "2024micmp1_qm25",
+            "2024micmp1_qm32",
+            "2024micmp1_sf10m1",
+            "2024micmp1_sf1m1",
+            "2024micmp3_sf5m1",
+            "2024micmp4_sf8m1",
+            "2024miken_sf1m1"
+          ],
+          "value": 83,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_f1m1",
+              "alliance": ["frc818", "frc857", "frc33"]
+            },
+            {
+              "match_key": "2024micmp1_qm25",
+              "alliance": ["frc4422", "frc6081", "frc818"]
+            },
+            {
+              "match_key": "2024micmp1_qm32",
+              "alliance": ["frc1250", "frc4362", "frc7762"]
+            },
+            {
+              "match_key": "2024micmp1_sf10m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_sf1m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            },
+            {
+              "match_key": "2024micmp3_sf5m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp4_sf8m1",
+              "alliance": ["frc5166", "frc2145", "frc3767"]
+            },
+            {
+              "match_key": "2024miken_sf1m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_sf7m1",
+            "2024micmp2_qm76",
+            "2024micmp3_sf10m1",
+            "2024micmp3_sf12m1",
+            "2024micmp_sf4m1",
+            "2024miken_sf11m1",
+            "2024miliv_f1m1",
+            "2024mitry_qm71"
+          ],
+          "value": 82,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf7m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            },
+            {
+              "match_key": "2024micmp2_qm76",
+              "alliance": ["frc910", "frc3322", "frc3655"]
+            },
+            {
+              "match_key": "2024micmp3_sf10m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_sf12m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp_sf4m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024miken_sf11m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024miliv_f1m1",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024mitry_qm71",
+              "alliance": ["frc5436", "frc9618", "frc7762"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm63",
+            "2024micmp1_sf12m1",
+            "2024micmp3_qm6",
+            "2024micmp4_qm46"
+          ],
+          "value": 81,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm63",
+              "alliance": ["frc244", "frc3641", "frc1250"]
+            },
+            {
+              "match_key": "2024micmp1_sf12m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp3_qm6",
+              "alliance": ["frc3538", "frc4381", "frc8517"]
+            },
+            {
+              "match_key": "2024micmp4_qm46",
+              "alliance": ["frc107", "frc3357", "frc6090"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_sf7m1",
+            "2024micmp2_sf2m1",
+            "2024micmp2_sf4m1",
+            "2024micmp3_qm38",
+            "2024mimcc_sf7m1"
+          ],
+          "value": 80,
+          "contexts": [
+            {
+              "match_key": "2024miann_sf7m1",
+              "alliance": ["frc67", "frc7660", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp2_sf2m1",
+              "alliance": ["frc4237", "frc7174", "frc245"]
+            },
+            {
+              "match_key": "2024micmp2_sf4m1",
+              "alliance": ["frc548", "frc6569", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp3_qm38",
+              "alliance": ["frc5675", "frc1701", "frc4130"]
+            },
+            {
+              "match_key": "2024mimcc_sf7m1",
+              "alliance": ["frc818", "frc1023", "frc7762"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm44",
+            "2024micmp2_qm31",
+            "2024micmp2_sf1m1",
+            "2024micmp3_qm25",
+            "2024micmp3_qm34",
+            "2024micmp4_qm68",
+            "2024miwmi_sf11m1"
+          ],
+          "value": 79,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm44",
+              "alliance": ["frc818", "frc7762", "frc6120"]
+            },
+            {
+              "match_key": "2024micmp2_qm31",
+              "alliance": ["frc4391", "frc910", "frc5216"]
+            },
+            {
+              "match_key": "2024micmp2_sf1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            },
+            {
+              "match_key": "2024micmp3_qm25",
+              "alliance": ["frc3688", "frc5436", "frc1684"]
+            },
+            {
+              "match_key": "2024micmp3_qm34",
+              "alliance": ["frc68", "frc2586", "frc3539"]
+            },
+            {
+              "match_key": "2024micmp4_qm68",
+              "alliance": ["frc67", "frc2137", "frc3357"]
+            },
+            {
+              "match_key": "2024miwmi_sf11m1",
+              "alliance": ["frc7211", "frc6121", "frc3546"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp3_qm45", "2024micmp4_qm33"],
+          "value": 78,
+          "contexts": [
+            {
+              "match_key": "2024micmp3_qm45",
+              "alliance": ["frc3656", "frc2054", "frc4130"]
+            },
+            {
+              "match_key": "2024micmp4_qm33",
+              "alliance": ["frc9312", "frc6002", "frc3604"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm21",
+            "2024micmp1_qm48",
+            "2024micmp2_qm40",
+            "2024micmp3_qm32",
+            "2024micmp3_sf13m1",
+            "2024micmp3_sf9m1",
+            "2024micmp4_qm30",
+            "2024micmp4_qm74",
+            "2024micmp4_sf5m1",
+            "2024miken_f1m1",
+            "2024mimcc_f1m2"
+          ],
+          "value": 77,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm21",
+              "alliance": ["frc5460", "frc9558", "frc7226"]
+            },
+            {
+              "match_key": "2024micmp1_qm48",
+              "alliance": ["frc7769", "frc33", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp2_qm40",
+              "alliance": ["frc2851", "frc7197", "frc245"]
+            },
+            {
+              "match_key": "2024micmp3_qm32",
+              "alliance": ["frc494", "frc3546", "frc5676"]
+            },
+            {
+              "match_key": "2024micmp3_sf13m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_sf9m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp4_qm30",
+              "alliance": ["frc2075", "frc5641", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm74",
+              "alliance": ["frc6121", "frc3357", "frc2620"]
+            },
+            {
+              "match_key": "2024micmp4_sf5m1",
+              "alliance": ["frc9312", "frc1189", "frc7166"]
+            },
+            {
+              "match_key": "2024miken_f1m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024mimcc_f1m2",
+              "alliance": ["frc7762", "frc1023", "frc818"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm3",
+            "2024micmp1_qm80",
+            "2024micmp2_qm8",
+            "2024micmp2_sf3m1",
+            "2024micmp2_sf8m1",
+            "2024micmp4_qm62",
+            "2024mitr2_f1m1"
+          ],
+          "value": 76,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm3",
+              "alliance": ["frc7769", "frc857", "frc2959"]
+            },
+            {
+              "match_key": "2024micmp1_qm80",
+              "alliance": ["frc33", "frc7056", "frc2959"]
+            },
+            {
+              "match_key": "2024micmp2_qm8",
+              "alliance": ["frc5712", "frc6528", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp2_sf3m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            },
+            {
+              "match_key": "2024micmp2_sf8m1",
+              "alliance": ["frc548", "frc6569", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp4_qm62",
+              "alliance": ["frc5534", "frc1718", "frc2145"]
+            },
+            {
+              "match_key": "2024mitr2_f1m1",
+              "alliance": ["frc7769", "frc9242", "frc494"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm57",
+            "2024micmp4_qm14",
+            "2024micmp_sf3m1",
+            "2024miliv_f1m3",
+            "2024miliv_sf7m1",
+            "2024mimid_sf7m1",
+            "2024mitry_sf8m1",
+            "2024miwmi_sf7m1"
+          ],
+          "value": 75,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm57",
+              "alliance": ["frc6078", "frc5460", "frc815"]
+            },
+            {
+              "match_key": "2024micmp4_qm14",
+              "alliance": ["frc2767", "frc7782", "frc67"]
+            },
+            {
+              "match_key": "2024micmp_sf3m1",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024miliv_f1m3",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024miliv_sf7m1",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024mimid_sf7m1",
+              "alliance": ["frc5114", "frc5712", "frc5229"]
+            },
+            {
+              "match_key": "2024mitry_sf8m1",
+              "alliance": ["frc2851", "frc4998", "frc9618"]
+            },
+            {
+              "match_key": "2024miwmi_sf7m1",
+              "alliance": ["frc3357", "frc6114", "frc2767"]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "most_awards_won",
+    "display_name": "Most Awards Won",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        { "keys": ["frc27"], "value": 11 },
+        { "keys": ["frc6081"], "value": 10 },
+        { "keys": ["frc7174"], "value": 8 },
+        { "keys": ["frc67", "frc910", "frc1701", "frc4967"], "value": 7 },
+        {
+          "keys": [
+            "frc51",
+            "frc226",
+            "frc302",
+            "frc1506",
+            "frc2054",
+            "frc3538",
+            "frc3539",
+            "frc3655",
+            "frc5460",
+            "frc7660",
+            "frc7769"
+          ],
+          "value": 6
+        },
+        {
+          "keys": [
+            "frc201",
+            "frc1023",
+            "frc1188",
+            "frc3604",
+            "frc3656",
+            "frc4362",
+            "frc5577",
+            "frc5712",
+            "frc6090",
+            "frc7197",
+            "frc9312"
+          ],
+          "value": 5
+        },
+        {
+          "keys": [
+            "frc85",
+            "frc503",
+            "frc548",
+            "frc818",
+            "frc862",
+            "frc1076",
+            "frc1189",
+            "frc2075",
+            "frc2337",
+            "frc2619",
+            "frc2767",
+            "frc2851",
+            "frc3175",
+            "frc3357",
+            "frc3414",
+            "frc3452",
+            "frc3572",
+            "frc3618",
+            "frc3620",
+            "frc3641",
+            "frc3707",
+            "frc3767",
+            "frc4237",
+            "frc4391",
+            "frc5114",
+            "frc5166",
+            "frc5436",
+            "frc6615",
+            "frc7166",
+            "frc8608",
+            "frc8728",
+            "frc9455",
+            "frc9572",
+            "frc9618",
+            "frc9758"
+          ],
+          "value": 4
+        },
+        {
+          "keys": [
+            "frc33",
+            "frc70",
+            "frc245",
+            "frc494",
+            "frc857",
+            "frc894",
+            "frc1025",
+            "frc1250",
+            "frc1502",
+            "frc1718",
+            "frc2834",
+            "frc3534",
+            "frc3537",
+            "frc3602",
+            "frc3603",
+            "frc3770",
+            "frc4003",
+            "frc4130",
+            "frc4392",
+            "frc4405",
+            "frc4422",
+            "frc5084",
+            "frc5216",
+            "frc5505",
+            "frc5534",
+            "frc5675",
+            "frc5907",
+            "frc6002",
+            "frc6618",
+            "frc7056",
+            "frc7501",
+            "frc7692",
+            "frc7782",
+            "frc8179",
+            "frc8280",
+            "frc8424",
+            "frc8517",
+            "frc9743"
+          ],
+          "value": 3
+        }
+      ],
+      "key_type": "team",
+      "context_type": "none"
+    }
+  },
+  {
+    "name": "most_events_won",
+    "display_name": "Most Events Won",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        { "keys": ["frc27"], "value": 4 },
+        { "keys": ["frc51", "frc2054", "frc5712", "frc7660"], "value": 3 },
+        {
+          "keys": [
+            "frc67",
+            "frc3538",
+            "frc3604",
+            "frc4362",
+            "frc4391",
+            "frc4405",
+            "frc5114",
+            "frc5907",
+            "frc6081",
+            "frc7769",
+            "frc9215"
+          ],
+          "value": 2
+        }
+      ],
+      "key_type": "team",
+      "context_type": "none"
+    }
+  },
+  {
+    "name": "most_events_won_together",
+    "display_name": "Most Events Won Together",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": [
+            ["frc27", "frc51"],
+            ["frc27", "frc4405"],
+            ["frc27", "frc5712"],
+            ["frc51", "frc4405"],
+            ["frc51", "frc5712"],
+            ["frc67", "frc7660"],
+            ["frc4405", "frc5712"]
+          ],
+          "value": 2,
+          "contexts": [
+            { "event_keys": ["2024micmp2", "2024micmp"] },
+            { "event_keys": ["2024micmp2", "2024micmp"] },
+            { "event_keys": ["2024micmp2", "2024micmp"] },
+            { "event_keys": ["2024micmp2", "2024micmp"] },
+            { "event_keys": ["2024micmp2", "2024micmp"] },
+            { "event_keys": ["2024mimil", "2024miann"] },
+            { "event_keys": ["2024micmp2", "2024micmp"] }
+          ]
+        }
+      ],
+      "key_type": "team_pair",
+      "context_type": "event_list"
+    }
+  },
+  {
+    "name": "most_game_pieces_scored",
+    "display_name": "Most Notes Scored",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": ["2024micmp2_sf11m1"],
+          "value": 36,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf11m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp2_sf3m1", "2024micmp2_sf9m1"],
+          "value": 35,
+          "contexts": [
+            {
+              "match_key": "2024micmp2_sf3m1",
+              "alliance": ["frc7197", "frc3655", "frc910"]
+            },
+            {
+              "match_key": "2024micmp2_sf9m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp_f1m1", "2024micmp_f1m2"],
+          "value": 34,
+          "contexts": [
+            {
+              "match_key": "2024micmp_f1m1",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp_f1m2",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024micmp1_sf8m1", "2024miwmi_qm53"],
+          "value": 33,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf8m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024miwmi_qm53",
+              "alliance": ["frc2145", "frc3357", "frc2959"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_sf2m1",
+            "2024micmp2_f1m2",
+            "2024micmp2_qm61",
+            "2024micmp4_sf10m1",
+            "2024micmp4_sf7m1",
+            "2024milan_sf4m1"
+          ],
+          "value": 32,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_sf2m1",
+              "alliance": ["frc7769", "frc5907", "frc244"]
+            },
+            {
+              "match_key": "2024micmp2_f1m2",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp2_qm61",
+              "alliance": ["frc5612", "frc27", "frc7174"]
+            },
+            {
+              "match_key": "2024micmp4_sf10m1",
+              "alliance": ["frc2075", "frc107", "frc3357"]
+            },
+            {
+              "match_key": "2024micmp4_sf7m1",
+              "alliance": ["frc4779", "frc3603", "frc6090"]
+            },
+            {
+              "match_key": "2024milan_sf4m1",
+              "alliance": ["frc3655", "frc5641", "frc8608"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm32",
+            "2024micmp1_qm47",
+            "2024micmp1_qm66",
+            "2024micmp1_sf11m1",
+            "2024micmp2_qm62",
+            "2024micmp2_sf6m1",
+            "2024micmp2_sf8m1",
+            "2024micmp3_qm75",
+            "2024micmp3_sf10m1",
+            "2024micmp3_sf5m1",
+            "2024micmp_sf2m1",
+            "2024miken_sf1m1",
+            "2024miwmi_sf1m1"
+          ],
+          "value": 31,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm32",
+              "alliance": ["frc1250", "frc4362", "frc7762"]
+            },
+            {
+              "match_key": "2024micmp1_qm47",
+              "alliance": ["frc6615", "frc1076", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_qm66",
+              "alliance": ["frc2959", "frc5460", "frc818"]
+            },
+            {
+              "match_key": "2024micmp1_sf11m1",
+              "alliance": ["frc6081", "frc6615", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp2_qm62",
+              "alliance": ["frc910", "frc5712", "frc245"]
+            },
+            {
+              "match_key": "2024micmp2_sf6m1",
+              "alliance": ["frc4391", "frc5152", "frc3175"]
+            },
+            {
+              "match_key": "2024micmp2_sf8m1",
+              "alliance": ["frc910", "frc3655", "frc7197"]
+            },
+            {
+              "match_key": "2024micmp3_qm75",
+              "alliance": ["frc6570", "frc8517", "frc1701"]
+            },
+            {
+              "match_key": "2024micmp3_sf10m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_sf5m1",
+              "alliance": ["frc5675", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp_sf2m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            },
+            {
+              "match_key": "2024miken_sf1m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024miwmi_sf1m1",
+              "alliance": ["frc3357", "frc5610", "frc2767"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm1",
+            "2024micmp2_qm20",
+            "2024micmp2_qm31",
+            "2024micmp2_qm76",
+            "2024micmp2_qm8",
+            "2024micmp2_sf1m1",
+            "2024micmp3_f1m1",
+            "2024micmp3_qm27",
+            "2024micmp3_sf1m1",
+            "2024micmp4_qm34",
+            "2024micmp4_qm70",
+            "2024micmp4_sf11m1",
+            "2024micmp4_sf8m1",
+            "2024milan_qm34",
+            "2024miliv_f1m1",
+            "2024mimcc_sf11m1",
+            "2024mimid_sf1m1",
+            "2024mimid_sf7m1",
+            "2024mitry_f1m1",
+            "2024miwmi_sf11m1",
+            "2024miwmi_sf7m1"
+          ],
+          "value": 30,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm1",
+              "alliance": ["frc815", "frc818", "frc33"]
+            },
+            {
+              "match_key": "2024micmp2_qm20",
+              "alliance": ["frc8286", "frc548", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp2_qm31",
+              "alliance": ["frc4391", "frc910", "frc5216"]
+            },
+            {
+              "match_key": "2024micmp2_qm76",
+              "alliance": ["frc910", "frc3322", "frc3655"]
+            },
+            {
+              "match_key": "2024micmp2_qm8",
+              "alliance": ["frc5712", "frc6528", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp2_sf1m1",
+              "alliance": ["frc5712", "frc51", "frc27"]
+            },
+            {
+              "match_key": "2024micmp3_f1m1",
+              "alliance": ["frc2054", "frc1684", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_qm27",
+              "alliance": ["frc3536", "frc3572", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_sf1m1",
+              "alliance": ["frc3538", "frc1684", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp4_qm34",
+              "alliance": ["frc3357", "frc2075", "frc7166"]
+            },
+            {
+              "match_key": "2024micmp4_qm70",
+              "alliance": ["frc9312", "frc5166", "frc1718"]
+            },
+            {
+              "match_key": "2024micmp4_sf11m1",
+              "alliance": ["frc6090", "frc3603", "frc4779"]
+            },
+            {
+              "match_key": "2024micmp4_sf8m1",
+              "alliance": ["frc5166", "frc2145", "frc3767"]
+            },
+            {
+              "match_key": "2024milan_qm34",
+              "alliance": ["frc5676", "frc7056", "frc3707"]
+            },
+            {
+              "match_key": "2024miliv_f1m1",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024mimcc_sf11m1",
+              "alliance": ["frc7762", "frc1023", "frc818"]
+            },
+            {
+              "match_key": "2024mimid_sf1m1",
+              "alliance": ["frc5114", "frc5712", "frc5229"]
+            },
+            {
+              "match_key": "2024mimid_sf7m1",
+              "alliance": ["frc5114", "frc5712", "frc5229"]
+            },
+            {
+              "match_key": "2024mitry_f1m1",
+              "alliance": ["frc2960", "frc910", "frc27"]
+            },
+            {
+              "match_key": "2024miwmi_sf11m1",
+              "alliance": ["frc7211", "frc6121", "frc3546"]
+            },
+            {
+              "match_key": "2024miwmi_sf7m1",
+              "alliance": ["frc6090", "frc5675", "frc244"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_sf7m1",
+            "2024micmp1_f1m1",
+            "2024micmp1_qm25",
+            "2024micmp1_qm53",
+            "2024micmp1_qm75",
+            "2024micmp1_qm9",
+            "2024micmp1_sf12m1",
+            "2024micmp1_sf3m1",
+            "2024micmp1_sf4m1",
+            "2024micmp1_sf6m1",
+            "2024micmp1_sf9m1",
+            "2024micmp2_f1m1",
+            "2024micmp2_qm18",
+            "2024micmp2_qm40",
+            "2024micmp2_qm56",
+            "2024micmp2_sf13m1",
+            "2024micmp2_sf4m1",
+            "2024micmp3_qm29",
+            "2024micmp3_qm38",
+            "2024micmp3_qm43",
+            "2024micmp3_sf12m1",
+            "2024micmp3_sf2m1",
+            "2024micmp4_qm30",
+            "2024micmp4_qm45",
+            "2024micmp4_qm46",
+            "2024micmp4_qm51",
+            "2024micmp4_qm62",
+            "2024micmp4_qm74",
+            "2024micmp4_sf2m1",
+            "2024micmp4_sf4m1",
+            "2024micmp_sf4m1",
+            "2024miken_qm50",
+            "2024miken_sf11m1",
+            "2024miliv_f1m2",
+            "2024miliv_f1m3",
+            "2024mimcc_qm48",
+            "2024mimcc_sf3m1",
+            "2024mimid_qm46",
+            "2024mimid_qm58",
+            "2024mitry_qm17",
+            "2024mitvc_sf1m1",
+            "2024miwmi_qm43",
+            "2024miwmi_sf13m1",
+            "2024miwmi_sf2m1"
+          ],
+          "value": 29,
+          "contexts": [
+            {
+              "match_key": "2024miann_sf7m1",
+              "alliance": ["frc67", "frc7660", "frc4362"]
+            },
+            {
+              "match_key": "2024micmp1_f1m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_qm25",
+              "alliance": ["frc4422", "frc6081", "frc818"]
+            },
+            {
+              "match_key": "2024micmp1_qm53",
+              "alliance": ["frc1076", "frc2959", "frc3534"]
+            },
+            {
+              "match_key": "2024micmp1_qm75",
+              "alliance": ["frc857", "frc3534", "frc6615"]
+            },
+            {
+              "match_key": "2024micmp1_qm9",
+              "alliance": ["frc4362", "frc3534", "frc5460"]
+            },
+            {
+              "match_key": "2024micmp1_sf12m1",
+              "alliance": ["frc3534", "frc7056", "frc7762"]
+            },
+            {
+              "match_key": "2024micmp1_sf3m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024micmp1_sf4m1",
+              "alliance": ["frc5460", "frc4998", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_sf6m1",
+              "alliance": ["frc3534", "frc7056", "frc7762"]
+            },
+            {
+              "match_key": "2024micmp1_sf9m1",
+              "alliance": ["frc244", "frc2771", "frc7769"]
+            },
+            {
+              "match_key": "2024micmp2_f1m1",
+              "alliance": ["frc27", "frc51", "frc5712"]
+            },
+            {
+              "match_key": "2024micmp2_qm18",
+              "alliance": ["frc3175", "frc5152", "frc6528"]
+            },
+            {
+              "match_key": "2024micmp2_qm40",
+              "alliance": ["frc2851", "frc7197", "frc245"]
+            },
+            {
+              "match_key": "2024micmp2_qm56",
+              "alliance": ["frc3322", "frc245", "frc27"]
+            },
+            {
+              "match_key": "2024micmp2_sf13m1",
+              "alliance": ["frc3175", "frc5152", "frc4391"]
+            },
+            {
+              "match_key": "2024micmp2_sf4m1",
+              "alliance": ["frc548", "frc6569", "frc3322"]
+            },
+            {
+              "match_key": "2024micmp3_qm29",
+              "alliance": ["frc2054", "frc5436", "frc3538"]
+            },
+            {
+              "match_key": "2024micmp3_qm38",
+              "alliance": ["frc5675", "frc1701", "frc4130"]
+            },
+            {
+              "match_key": "2024micmp3_qm43",
+              "alliance": ["frc4967", "frc1701", "frc3536"]
+            },
+            {
+              "match_key": "2024micmp3_sf12m1",
+              "alliance": ["frc2611", "frc3546", "frc5675"]
+            },
+            {
+              "match_key": "2024micmp3_sf2m1",
+              "alliance": ["frc1701", "frc4967", "frc3656"]
+            },
+            {
+              "match_key": "2024micmp4_qm30",
+              "alliance": ["frc2075", "frc5641", "frc2767"]
+            },
+            {
+              "match_key": "2024micmp4_qm45",
+              "alliance": ["frc9312", "frc9208", "frc1189"]
+            },
+            {
+              "match_key": "2024micmp4_qm46",
+              "alliance": ["frc107", "frc3357", "frc6090"]
+            },
+            {
+              "match_key": "2024micmp4_qm51",
+              "alliance": ["frc3357", "frc5534", "frc1189"]
+            },
+            {
+              "match_key": "2024micmp4_qm62",
+              "alliance": ["frc5534", "frc1718", "frc2145"]
+            },
+            {
+              "match_key": "2024micmp4_qm74",
+              "alliance": ["frc6121", "frc3357", "frc2620"]
+            },
+            {
+              "match_key": "2024micmp4_sf2m1",
+              "alliance": ["frc4779", "frc3603", "frc6090"]
+            },
+            {
+              "match_key": "2024micmp4_sf4m1",
+              "alliance": ["frc5166", "frc2145", "frc3767"]
+            },
+            {
+              "match_key": "2024micmp_sf4m1",
+              "alliance": ["frc4362", "frc6615", "frc6081"]
+            },
+            {
+              "match_key": "2024miken_qm50",
+              "alliance": ["frc6081", "frc9671", "frc2075"]
+            },
+            {
+              "match_key": "2024miken_sf11m1",
+              "alliance": ["frc2054", "frc8285", "frc2075"]
+            },
+            {
+              "match_key": "2024miliv_f1m2",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024miliv_f1m3",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024mimcc_qm48",
+              "alliance": ["frc3539", "frc7762", "frc5460"]
+            },
+            {
+              "match_key": "2024mimcc_sf3m1",
+              "alliance": ["frc1189", "frc3539", "frc9212"]
+            },
+            {
+              "match_key": "2024mimid_qm46",
+              "alliance": ["frc5114", "frc5982", "frc8517"]
+            },
+            {
+              "match_key": "2024mimid_qm58",
+              "alliance": ["frc4377", "frc5712", "frc5084"]
+            },
+            {
+              "match_key": "2024mitry_qm17",
+              "alliance": ["frc27", "frc4998", "frc1188"]
+            },
+            {
+              "match_key": "2024mitvc_sf1m1",
+              "alliance": ["frc3603", "frc4779", "frc6122"]
+            },
+            {
+              "match_key": "2024miwmi_qm43",
+              "alliance": ["frc85", "frc3357", "frc288"]
+            },
+            {
+              "match_key": "2024miwmi_sf13m1",
+              "alliance": ["frc244", "frc5675", "frc6090"]
+            },
+            {
+              "match_key": "2024miwmi_sf2m1",
+              "alliance": ["frc244", "frc5675", "frc6090"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024micmp1_qm2",
+            "2024micmp1_qm21",
+            "2024micmp1_qm37",
+            "2024micmp1_qm48",
+            "2024micmp1_qm58",
+            "2024micmp1_qm63",
+            "2024micmp1_qm71",
+            "2024micmp1_sf7m1",
+            "2024micmp2_qm4",
+            "2024micmp2_qm72",
+            "2024micmp2_sf2m1",
+            "2024micmp3_qm25",
+            "2024micmp3_qm34",
+            "2024micmp3_qm42",
+            "2024micmp3_qm66",
+            "2024micmp3_qm68",
+            "2024micmp3_qm73",
+            "2024micmp3_qm78",
+            "2024micmp4_qm14",
+            "2024micmp4_qm22",
+            "2024micmp4_qm38",
+            "2024micmp4_qm40",
+            "2024micmp4_qm67",
+            "2024mike2_qm73",
+            "2024miken_sf4m1",
+            "2024miken_sf8m1",
+            "2024miliv_qm46",
+            "2024miliv_sf7m1",
+            "2024milsu_qm39",
+            "2024milsu_qm58",
+            "2024milsu_sf7m1",
+            "2024mimcc_qm38",
+            "2024mimcc_qm73",
+            "2024miwmi_qm71",
+            "2024miwmi_sf6m1",
+            "2024miwmi_sf8m1"
+          ],
+          "value": 28,
+          "contexts": [
+            {
+              "match_key": "2024micmp1_qm2",
+              "alliance": ["frc6081", "frc5114", "frc9558"]
+            },
+            {
+              "match_key": "2024micmp1_qm21",
+              "alliance": ["frc5460", "frc9558", "frc7226"]
+            },
+            {
+              "match_key": "2024micmp1_qm37",
+              "alliance": ["frc5460", "frc3618", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_qm48",
+              "alliance": ["frc7769", "frc33", "frc3641"]
+            },
+            {
+              "match_key": "2024micmp1_qm58",
+              "alliance": ["frc2771", "frc6081", "frc4998"]
+            },
+            {
+              "match_key": "2024micmp1_qm63",
+              "alliance": ["frc244", "frc3641", "frc1250"]
+            },
+            {
+              "match_key": "2024micmp1_qm71",
+              "alliance": ["frc5460", "frc6615", "frc8608"]
+            },
+            {
+              "match_key": "2024micmp1_sf7m1",
+              "alliance": ["frc33", "frc857", "frc818"]
+            },
+            {
+              "match_key": "2024micmp2_qm4",
+              "alliance": ["frc3175", "frc2851", "frc85"]
+            },
+            {
+              "match_key": "2024micmp2_qm72",
+              "alliance": ["frc5216", "frc85", "frc5424"]
+            },
+            {
+              "match_key": "2024micmp2_sf2m1",
+              "alliance": ["frc4237", "frc7174", "frc245"]
+            },
+            {
+              "match_key": "2024micmp3_qm25",
+              "alliance": ["frc3688", "frc5436", "frc1684"]
+            },
+            {
+              "match_key": "2024micmp3_qm34",
+              "alliance": ["frc68", "frc2586", "frc3539"]
+            },
+            {
+              "match_key": "2024micmp3_qm42",
+              "alliance": ["frc3538", "frc3546", "frc2611"]
+            },
+            {
+              "match_key": "2024micmp3_qm66",
+              "alliance": ["frc4967", "frc3539", "frc8873"]
+            },
+            {
+              "match_key": "2024micmp3_qm68",
+              "alliance": ["frc8427", "frc2611", "frc2054"]
+            },
+            {
+              "match_key": "2024micmp3_qm73",
+              "alliance": ["frc3539", "frc3770", "frc4130"]
+            },
+            {
+              "match_key": "2024micmp3_qm78",
+              "alliance": ["frc7501", "frc4967", "frc494"]
+            },
+            {
+              "match_key": "2024micmp4_qm14",
+              "alliance": ["frc2767", "frc7782", "frc67"]
+            },
+            {
+              "match_key": "2024micmp4_qm22",
+              "alliance": ["frc2075", "frc5534", "frc894"]
+            },
+            {
+              "match_key": "2024micmp4_qm38",
+              "alliance": ["frc5534", "frc67", "frc1711"]
+            },
+            {
+              "match_key": "2024micmp4_qm40",
+              "alliance": ["frc6090", "frc9237", "frc7782"]
+            },
+            {
+              "match_key": "2024micmp4_qm67",
+              "alliance": ["frc3767", "frc2767", "frc862"]
+            },
+            {
+              "match_key": "2024mike2_qm73",
+              "alliance": ["frc3534", "frc5114", "frc1718"]
+            },
+            {
+              "match_key": "2024miken_sf4m1",
+              "alliance": ["frc4004", "frc5056", "frc5256"]
+            },
+            {
+              "match_key": "2024miken_sf8m1",
+              "alliance": ["frc4004", "frc5056", "frc5256"]
+            },
+            {
+              "match_key": "2024miliv_qm46",
+              "alliance": ["frc1250", "frc3604", "frc548"]
+            },
+            {
+              "match_key": "2024miliv_sf7m1",
+              "alliance": ["frc6152", "frc7174", "frc5907"]
+            },
+            {
+              "match_key": "2024milsu_qm39",
+              "alliance": ["frc2586", "frc5501", "frc4391"]
+            },
+            {
+              "match_key": "2024milsu_qm58",
+              "alliance": ["frc4391", "frc857", "frc5547"]
+            },
+            {
+              "match_key": "2024milsu_sf7m1",
+              "alliance": ["frc4391", "frc5878", "frc4967"]
+            },
+            {
+              "match_key": "2024mimcc_qm38",
+              "alliance": ["frc3175", "frc9558", "frc1023"]
+            },
+            {
+              "match_key": "2024mimcc_qm73",
+              "alliance": ["frc3539", "frc9312", "frc7197"]
+            },
+            {
+              "match_key": "2024miwmi_qm71",
+              "alliance": ["frc216", "frc74", "frc7211"]
+            },
+            {
+              "match_key": "2024miwmi_sf6m1",
+              "alliance": ["frc74", "frc5927", "frc4855"]
+            },
+            {
+              "match_key": "2024miwmi_sf8m1",
+              "alliance": ["frc7211", "frc6121", "frc3546"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm4",
+            "2024mibat_qm51",
+            "2024mibel_qm2",
+            "2024mibel_qm30",
+            "2024mibel_qm56",
+            "2024mibel_qm63",
+            "2024miber_qm27",
+            "2024miber_qm39",
+            "2024miber_qm54",
+            "2024mibkn_qm72",
+            "2024midet_qm17",
+            "2024midet_qm5",
+            "2024midtr_qm5",
+            "2024midtr_qm80",
+            "2024miesc_qm25",
+            "2024miesc_qm28",
+            "2024miesc_qm36",
+            "2024miesc_qm46",
+            "2024mike2_qm15",
+            "2024mike2_qm5",
+            "2024miket_qm18",
+            "2024miket_qm37",
+            "2024milac_qm61",
+            "2024milsu_qm59",
+            "2024milsu_qm60",
+            "2024mimcc_qm16",
+            "2024mimcc_qm74",
+            "2024mimil_qm24",
+            "2024mimil_qm35",
+            "2024mimil_qm5",
+            "2024mimil_qm74",
+            "2024mimus_qm42",
+            "2024mimus_qm48",
+            "2024misjo_qm16",
+            "2024misjo_qm8",
+            "2024mitr2_qm24",
+            "2024mitr2_qm59",
+            "2024mitry_qm20"
+          ],
+          "value": 8,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm4",
+              "alliance": ["frc9212", "frc8728", "frc9210"]
+            },
+            {
+              "match_key": "2024mibat_qm51",
+              "alliance": ["frc3767", "frc7256", "frc7811"]
+            },
+            {
+              "match_key": "2024mibel_qm2",
+              "alliance": ["frc830", "frc8179", "frc8895"]
+            },
+            {
+              "match_key": "2024mibel_qm30",
+              "alliance": ["frc8899", "frc5531", "frc6615"]
+            },
+            {
+              "match_key": "2024mibel_qm56",
+              "alliance": ["frc51", "frc94", "frc9211"]
+            },
+            {
+              "match_key": "2024mibel_qm63",
+              "alliance": ["frc8179", "frc1528", "frc6101"]
+            },
+            {
+              "match_key": "2024miber_qm27",
+              "alliance": ["frc9208", "frc573", "frc5086"]
+            },
+            {
+              "match_key": "2024miber_qm39",
+              "alliance": ["frc2959", "frc1741", "frc3452"]
+            },
+            {
+              "match_key": "2024miber_qm54",
+              "alliance": ["frc4983", "frc573", "frc7809"]
+            },
+            {
+              "match_key": "2024mibkn_qm72",
+              "alliance": ["frc3414", "frc6591", "frc4377"]
+            },
+            {
+              "match_key": "2024midet_qm17",
+              "alliance": ["frc2224", "frc6096", "frc3302"]
+            },
+            {
+              "match_key": "2024midet_qm5",
+              "alliance": ["frc8362", "frc6152", "frc9744"]
+            },
+            {
+              "match_key": "2024midtr_qm5",
+              "alliance": ["frc8280", "frc2620", "frc9618"]
+            },
+            {
+              "match_key": "2024midtr_qm80",
+              "alliance": ["frc5901", "frc5467", "frc8280"]
+            },
+            {
+              "match_key": "2024miesc_qm25",
+              "alliance": ["frc4375", "frc6345", "frc3655"]
+            },
+            {
+              "match_key": "2024miesc_qm28",
+              "alliance": ["frc5706", "frc6637", "frc1596"]
+            },
+            {
+              "match_key": "2024miesc_qm36",
+              "alliance": ["frc6079", "frc7768", "frc9674"]
+            },
+            {
+              "match_key": "2024miesc_qm46",
+              "alliance": ["frc6345", "frc9188", "frc9674"]
+            },
+            {
+              "match_key": "2024mike2_qm15",
+              "alliance": ["frc2604", "frc5150", "frc9237"]
+            },
+            {
+              "match_key": "2024mike2_qm5",
+              "alliance": ["frc3667", "frc9237", "frc8193"]
+            },
+            {
+              "match_key": "2024miket_qm18",
+              "alliance": ["frc9648", "frc5213", "frc4998"]
+            },
+            {
+              "match_key": "2024miket_qm37",
+              "alliance": ["frc9757", "frc9697", "frc2145"]
+            },
+            {
+              "match_key": "2024milac_qm61",
+              "alliance": ["frc5547", "frc5216", "frc9227"]
+            },
+            {
+              "match_key": "2024milsu_qm59",
+              "alliance": ["frc4988", "frc6077", "frc1596"]
+            },
+            {
+              "match_key": "2024milsu_qm60",
+              "alliance": ["frc9249", "frc7154", "frc7713"]
+            },
+            {
+              "match_key": "2024mimcc_qm16",
+              "alliance": ["frc9736", "frc6120", "frc9212"]
+            },
+            {
+              "match_key": "2024mimcc_qm74",
+              "alliance": ["frc9148", "frc8423", "frc9528"]
+            },
+            {
+              "match_key": "2024mimil_qm24",
+              "alliance": ["frc7220", "frc9455", "frc5561"]
+            },
+            {
+              "match_key": "2024mimil_qm35",
+              "alliance": ["frc7660", "frc7220", "frc67"]
+            },
+            {
+              "match_key": "2024mimil_qm5",
+              "alliance": ["frc7056", "frc9204", "frc5561"]
+            },
+            {
+              "match_key": "2024mimil_qm74",
+              "alliance": ["frc4961", "frc5167", "frc9204"]
+            },
+            {
+              "match_key": "2024mimus_qm42",
+              "alliance": ["frc9106", "frc5162", "frc6100"]
+            },
+            {
+              "match_key": "2024mimus_qm48",
+              "alliance": ["frc7256", "frc9756", "frc5470"]
+            },
+            {
+              "match_key": "2024misjo_qm16",
+              "alliance": ["frc1940", "frc9758", "frc5056"]
+            },
+            {
+              "match_key": "2024misjo_qm8",
+              "alliance": ["frc5227", "frc5182", "frc5501"]
+            },
+            {
+              "match_key": "2024mitr2_qm24",
+              "alliance": ["frc4568", "frc5527", "frc9776"]
+            },
+            {
+              "match_key": "2024mitr2_qm59",
+              "alliance": ["frc9697", "frc3619", "frc5612"]
+            },
+            {
+              "match_key": "2024mitry_qm20",
+              "alliance": ["frc7188", "frc573", "frc2960"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024mibat_qm21",
+            "2024mibat_qm52",
+            "2024mibel_qm46",
+            "2024miber_qm17",
+            "2024mibkn_qm32",
+            "2024mibro_qm15",
+            "2024midet_qm49",
+            "2024midtr_qm35",
+            "2024midtr_qm49",
+            "2024midtr_sf5m1",
+            "2024miesc_qm1",
+            "2024miesc_qm4",
+            "2024miket_qm24",
+            "2024mimcc_qm2",
+            "2024mimcc_qm25",
+            "2024mimid_qm14",
+            "2024mimil_qm37",
+            "2024mimil_qm42",
+            "2024mimtp_qm31",
+            "2024mitr2_qm15",
+            "2024mitr2_qm6",
+            "2024mitvc_qm48",
+            "2024mitvc_qm8"
+          ],
+          "value": 7,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm21",
+              "alliance": ["frc4381", "frc4810", "frc1528"]
+            },
+            {
+              "match_key": "2024mibat_qm52",
+              "alliance": ["frc7203", "frc9542", "frc4381"]
+            },
+            {
+              "match_key": "2024mibel_qm46",
+              "alliance": ["frc6570", "frc6057", "frc8899"]
+            },
+            {
+              "match_key": "2024miber_qm17",
+              "alliance": ["frc5086", "frc9566", "frc7810"]
+            },
+            {
+              "match_key": "2024mibkn_qm32",
+              "alliance": ["frc3773", "frc8522", "frc7656"]
+            },
+            {
+              "match_key": "2024mibro_qm15",
+              "alliance": ["frc815", "frc5619", "frc280"]
+            },
+            {
+              "match_key": "2024midet_qm49",
+              "alliance": ["frc4390", "frc8899", "frc8280"]
+            },
+            {
+              "match_key": "2024midtr_qm35",
+              "alliance": ["frc7196", "frc6096", "frc9751"]
+            },
+            {
+              "match_key": "2024midtr_qm49",
+              "alliance": ["frc6029", "frc3632", "frc5756"]
+            },
+            {
+              "match_key": "2024midtr_sf5m1",
+              "alliance": ["frc6029", "frc2591", "frc5756"]
+            },
+            {
+              "match_key": "2024miesc_qm1",
+              "alliance": ["frc1322", "frc3537", "frc3655"]
+            },
+            {
+              "match_key": "2024miesc_qm4",
+              "alliance": ["frc9755", "frc7826", "frc5878"]
+            },
+            {
+              "match_key": "2024miket_qm24",
+              "alliance": ["frc1504", "frc1506", "frc6631"]
+            },
+            {
+              "match_key": "2024mimcc_qm2",
+              "alliance": ["frc818", "frc9736", "frc3539"]
+            },
+            {
+              "match_key": "2024mimcc_qm25",
+              "alliance": ["frc8115", "frc9212", "frc453"]
+            },
+            {
+              "match_key": "2024mimid_qm14",
+              "alliance": ["frc2619", "frc9685", "frc5982"]
+            },
+            {
+              "match_key": "2024mimil_qm37",
+              "alliance": ["frc308", "frc2832", "frc8364"]
+            },
+            {
+              "match_key": "2024mimil_qm42",
+              "alliance": ["frc4384", "frc4961", "frc5561"]
+            },
+            {
+              "match_key": "2024mimtp_qm31",
+              "alliance": ["frc9661", "frc904", "frc9754"]
+            },
+            {
+              "match_key": "2024mitr2_qm15",
+              "alliance": ["frc9252", "frc1506", "frc5050"]
+            },
+            {
+              "match_key": "2024mitr2_qm6",
+              "alliance": ["frc5531", "frc1506", "frc9697"]
+            },
+            {
+              "match_key": "2024mitvc_qm48",
+              "alliance": ["frc4983", "frc5183", "frc5504"]
+            },
+            {
+              "match_key": "2024mitvc_qm8",
+              "alliance": ["frc8041", "frc6122", "frc5504"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm49",
+            "2024mibat_qm11",
+            "2024mibat_qm26",
+            "2024mibat_qm34",
+            "2024mibel_qm11",
+            "2024mibel_qm23",
+            "2024mibel_qm3",
+            "2024mibel_qm62",
+            "2024mibkn_qm7",
+            "2024mibro_qm43",
+            "2024midet_qm1",
+            "2024midtr_qm25",
+            "2024midtr_qm36",
+            "2024miesc_qm27",
+            "2024miesc_qm65",
+            "2024miesc_qm8",
+            "2024miket_qm59",
+            "2024milan_qm25",
+            "2024mimtp_qm59",
+            "2024mimus_qm55",
+            "2024misjo_qm30",
+            "2024mitry_qm70",
+            "2024mitvc_qm13"
+          ],
+          "value": 6,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm49",
+              "alliance": ["frc1502", "frc5530", "frc9204"]
+            },
+            {
+              "match_key": "2024mibat_qm11",
+              "alliance": ["frc9106", "frc5623", "frc4422"]
+            },
+            {
+              "match_key": "2024mibat_qm26",
+              "alliance": ["frc6005", "frc4327", "frc1528"]
+            },
+            {
+              "match_key": "2024mibat_qm34",
+              "alliance": ["frc5248", "frc7658", "frc9542"]
+            },
+            {
+              "match_key": "2024mibel_qm11",
+              "alliance": ["frc7598", "frc7220", "frc6057"]
+            },
+            {
+              "match_key": "2024mibel_qm23",
+              "alliance": ["frc8899", "frc7147", "frc6538"]
+            },
+            {
+              "match_key": "2024mibel_qm3",
+              "alliance": ["frc240", "frc4405", "frc1528"]
+            },
+            {
+              "match_key": "2024mibel_qm62",
+              "alliance": ["frc8832", "frc4405", "frc6057"]
+            },
+            {
+              "match_key": "2024mibkn_qm7",
+              "alliance": ["frc6150", "frc8300", "frc6591"]
+            },
+            {
+              "match_key": "2024mibro_qm43",
+              "alliance": ["frc5567", "frc5695", "frc9736"]
+            },
+            {
+              "match_key": "2024midet_qm1",
+              "alliance": ["frc7196", "frc6096", "frc5532"]
+            },
+            {
+              "match_key": "2024midtr_qm25",
+              "alliance": ["frc4680", "frc5478", "frc7224"]
+            },
+            {
+              "match_key": "2024midtr_qm36",
+              "alliance": ["frc7856", "frc4851", "frc6099"]
+            },
+            {
+              "match_key": "2024miesc_qm27",
+              "alliance": ["frc5534", "frc9548", "frc5486"]
+            },
+            {
+              "match_key": "2024miesc_qm65",
+              "alliance": ["frc9755", "frc1596", "frc9733"]
+            },
+            {
+              "match_key": "2024miesc_qm8",
+              "alliance": ["frc3602", "frc1322", "frc9188"]
+            },
+            {
+              "match_key": "2024miket_qm59",
+              "alliance": ["frc7784", "frc5213", "frc6067"]
+            },
+            {
+              "match_key": "2024milan_qm25",
+              "alliance": ["frc7254", "frc6591", "frc1504"]
+            },
+            {
+              "match_key": "2024mimtp_qm59",
+              "alliance": ["frc1502", "frc6963", "frc4398"]
+            },
+            {
+              "match_key": "2024mimus_qm55",
+              "alliance": ["frc7810", "frc9106", "frc6094"]
+            },
+            {
+              "match_key": "2024misjo_qm30",
+              "alliance": ["frc9239", "frc5927", "frc5675"]
+            },
+            {
+              "match_key": "2024mitry_qm70",
+              "alliance": ["frc2960", "frc7597", "frc9679"]
+            },
+            {
+              "match_key": "2024mitvc_qm13",
+              "alliance": ["frc9773", "frc2246", "frc7808"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miann_qm8",
+            "2024mibat_qm16",
+            "2024mibat_qm47",
+            "2024mibkn_qm14",
+            "2024mibro_qm2",
+            "2024mibro_qm27",
+            "2024mibro_qm35",
+            "2024midtr_qm17",
+            "2024miesc_qm13",
+            "2024miesc_qm22",
+            "2024miesc_qm53",
+            "2024mike2_qm72",
+            "2024miliv_qm11",
+            "2024mimcc_qm29",
+            "2024mimus_sf6m1"
+          ],
+          "value": 5,
+          "contexts": [
+            {
+              "match_key": "2024miann_qm8",
+              "alliance": ["frc7147", "frc7660", "frc9211"]
+            },
+            {
+              "match_key": "2024mibat_qm16",
+              "alliance": ["frc7658", "frc1528", "frc3658"]
+            },
+            {
+              "match_key": "2024mibat_qm47",
+              "alliance": ["frc6005", "frc858", "frc6078"]
+            },
+            {
+              "match_key": "2024mibkn_qm14",
+              "alliance": ["frc5708", "frc7221", "frc9183"]
+            },
+            {
+              "match_key": "2024mibro_qm2",
+              "alliance": ["frc5263", "frc5695", "frc815"]
+            },
+            {
+              "match_key": "2024mibro_qm27",
+              "alliance": ["frc5263", "frc5050", "frc6029"]
+            },
+            {
+              "match_key": "2024mibro_qm35",
+              "alliance": ["frc1189", "frc5263", "frc8427"]
+            },
+            {
+              "match_key": "2024midtr_qm17",
+              "alliance": ["frc2673", "frc3096", "frc8280"]
+            },
+            {
+              "match_key": "2024miesc_qm13",
+              "alliance": ["frc9548", "frc9249", "frc4375"]
+            },
+            {
+              "match_key": "2024miesc_qm22",
+              "alliance": ["frc6637", "frc6558", "frc7713"]
+            },
+            {
+              "match_key": "2024miesc_qm53",
+              "alliance": ["frc6088", "frc6112", "frc7782"]
+            },
+            {
+              "match_key": "2024mike2_qm72",
+              "alliance": ["frc5235", "frc453", "frc5046"]
+            },
+            {
+              "match_key": "2024miliv_qm11",
+              "alliance": ["frc8774", "frc5197", "frc240"]
+            },
+            {
+              "match_key": "2024mimcc_qm29",
+              "alliance": ["frc7813", "frc9148", "frc5926"]
+            },
+            {
+              "match_key": "2024mimus_sf6m1",
+              "alliance": ["frc4453", "frc7501", "frc2771"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024miber_qm18",
+            "2024midtr_qm1",
+            "2024miesc_qm18",
+            "2024miesc_qm20",
+            "2024mimcc_qm35",
+            "2024mimtp_qm76"
+          ],
+          "value": 4,
+          "contexts": [
+            {
+              "match_key": "2024miber_qm18",
+              "alliance": ["frc9228", "frc6588", "frc3452"]
+            },
+            {
+              "match_key": "2024midtr_qm1",
+              "alliance": ["frc4680", "frc5065", "frc3619"]
+            },
+            {
+              "match_key": "2024miesc_qm18",
+              "alliance": ["frc7713", "frc5702", "frc6079"]
+            },
+            {
+              "match_key": "2024miesc_qm20",
+              "alliance": ["frc6112", "frc4988", "frc9755"]
+            },
+            {
+              "match_key": "2024mimcc_qm35",
+              "alliance": ["frc7597", "frc2604", "frc453"]
+            },
+            {
+              "match_key": "2024mimtp_qm76",
+              "alliance": ["frc6642", "frc9661", "frc9594"]
+            }
+          ]
+        },
+        {
+          "keys": [
+            "2024midet_qm14",
+            "2024midet_qm21",
+            "2024midtr_qm16",
+            "2024midtr_qm9",
+            "2024miesc_qm34",
+            "2024miesc_qm47",
+            "2024mike2_qm36",
+            "2024milan_qm29",
+            "2024misjo_qm5"
+          ],
+          "value": 3,
+          "contexts": [
+            {
+              "match_key": "2024midet_qm14",
+              "alliance": ["frc3632", "frc5642", "frc5214"]
+            },
+            {
+              "match_key": "2024midet_qm21",
+              "alliance": ["frc4854", "frc8362", "frc5642"]
+            },
+            {
+              "match_key": "2024midtr_qm16",
+              "alliance": ["frc7224", "frc4838", "frc9618"]
+            },
+            {
+              "match_key": "2024midtr_qm9",
+              "alliance": ["frc2048", "frc4680", "frc7865"]
+            },
+            {
+              "match_key": "2024miesc_qm34",
+              "alliance": ["frc1322", "frc6345", "frc9733"]
+            },
+            {
+              "match_key": "2024miesc_qm47",
+              "alliance": ["frc5486", "frc3602", "frc3537"]
+            },
+            {
+              "match_key": "2024mike2_qm36",
+              "alliance": ["frc5527", "frc6753", "frc7195"]
+            },
+            {
+              "match_key": "2024milan_qm29",
+              "alliance": ["frc5623", "frc5704", "frc6591"]
+            },
+            {
+              "match_key": "2024misjo_qm5",
+              "alliance": ["frc9228", "frc7814", "frc4216"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024midtr_qm72", "2024miesc_qm14", "2024mitvc_qm26"],
+          "value": 2,
+          "contexts": [
+            {
+              "match_key": "2024midtr_qm72",
+              "alliance": ["frc4758", "frc8352", "frc4680"]
+            },
+            {
+              "match_key": "2024miesc_qm14",
+              "alliance": ["frc4988", "frc5878", "frc3602"]
+            },
+            {
+              "match_key": "2024mitvc_qm26",
+              "alliance": ["frc6963", "frc9673", "frc5183"]
+            }
+          ]
+        },
+        {
+          "keys": ["2024mibat_qm5", "2024midtr_qm54", "2024midtr_qm7"],
+          "value": 1,
+          "contexts": [
+            {
+              "match_key": "2024mibat_qm5",
+              "alliance": ["frc7811", "frc7203", "frc7658"]
+            },
+            {
+              "match_key": "2024midtr_qm54",
+              "alliance": ["frc9651", "frc4838", "frc7865"]
+            },
+            {
+              "match_key": "2024midtr_qm7",
+              "alliance": ["frc3632", "frc4838", "frc2673"]
+            }
+          ]
+        }
+      ],
+      "key_type": "match",
+      "context_type": "match_alliance"
+    }
+  },
+  {
+    "name": "most_impact_award_wins",
+    "display_name": "Most Impact Award Wins",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": ["frc201", "frc548", "frc3604", "frc5166", "frc7166"],
+          "value": 2,
+          "contexts": [
+            { "event_keys": ["2024miber", "2024micmp"] },
+            { "event_keys": ["2024micmp", "2024mimil"] },
+            { "event_keys": ["2024mibro", "2024micmp"] },
+            { "event_keys": ["2024micmp", "2024milac"] },
+            { "event_keys": ["2024micmp", "2024miket"] }
+          ]
+        }
+      ],
+      "key_type": "team",
+      "context_type": "event_list"
+    }
+  },
+  {
+    "name": "most_matches_played",
+    "display_name": "Most Matches Played",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        { "keys": ["frc7174"], "value": 91 },
+        { "keys": ["frc4967"], "value": 87 },
+        { "keys": ["frc27"], "value": 84 },
+        { "keys": ["frc5460"], "value": 81 },
+        { "keys": ["frc244"], "value": 77 },
+        { "keys": ["frc6081"], "value": 76 },
+        { "keys": ["frc1701"], "value": 74 },
+        { "keys": ["frc3604"], "value": 73 },
+        { "keys": ["frc5712"], "value": 71 },
+        { "keys": ["frc4362"], "value": 70 },
+        { "keys": ["frc2054", "frc7769"], "value": 69 },
+        { "keys": ["frc33", "frc3175", "frc7660"], "value": 68 },
+        { "keys": ["frc1023"], "value": 66 },
+        { "keys": ["frc51"], "value": 65 },
+        {
+          "keys": [
+            "frc226",
+            "frc2075",
+            "frc3572",
+            "frc3656",
+            "frc4391",
+            "frc6615"
+          ],
+          "value": 64
+        },
+        {
+          "keys": [
+            "frc67",
+            "frc288",
+            "frc302",
+            "frc857",
+            "frc910",
+            "frc1684",
+            "frc3538",
+            "frc4237"
+          ],
+          "value": 63
+        },
+        {
+          "keys": [
+            "frc216",
+            "frc494",
+            "frc818",
+            "frc3357",
+            "frc3539",
+            "frc3767",
+            "frc5152",
+            "frc5436",
+            "frc6090"
+          ],
+          "value": 62
+        },
+        {
+          "keys": [
+            "frc2145",
+            "frc2337",
+            "frc3322",
+            "frc3641",
+            "frc6569",
+            "frc8517",
+            "frc8873"
+          ],
+          "value": 61
+        },
+        {
+          "keys": [
+            "frc245",
+            "frc1506",
+            "frc2137",
+            "frc2767",
+            "frc3414",
+            "frc3452",
+            "frc3546",
+            "frc3603",
+            "frc4779",
+            "frc5114",
+            "frc5166",
+            "frc7056"
+          ],
+          "value": 60
+        },
+        {
+          "keys": [
+            "frc85",
+            "frc1076",
+            "frc1189",
+            "frc3655",
+            "frc4130",
+            "frc5907",
+            "frc7226",
+            "frc7762",
+            "frc8608"
+          ],
+          "value": 59
+        },
+        { "keys": ["frc70", "frc201", "frc3707", "frc5534"], "value": 58 },
+        {
+          "keys": [
+            "frc68",
+            "frc1025",
+            "frc1250",
+            "frc2611",
+            "frc2851",
+            "frc3534",
+            "frc4381",
+            "frc4392",
+            "frc5216",
+            "frc7197",
+            "frc7501"
+          ],
+          "value": 57
+        },
+        { "keys": ["frc862", "frc2959", "frc6002", "frc9312"], "value": 56 },
+        { "keys": ["frc3620"], "value": 55 },
+        { "keys": ["frc503", "frc548", "frc7166"], "value": 54 }
+      ],
+      "key_type": "team",
+      "context_type": "none"
+    }
+  },
+  {
+    "name": "most_matches_played_together",
+    "display_name": "Most Matches Played Together",
+    "year": 2024,
+    "category": "leaderboard",
+    "district_abbreviation": "fim",
+    "data": {
+      "rankings": [
+        {
+          "keys": [
+            ["frc67", "frc7660"],
+            ["frc280", "frc3604"]
+          ],
+          "value": 14
+        },
+        { "keys": [["frc1", "frc245"]], "value": 13 },
+        {
+          "keys": [
+            ["frc3603", "frc4779"],
+            ["frc3604", "frc7660"]
+          ],
+          "value": 12
+        },
+        {
+          "keys": [
+            ["frc27", "frc51"],
+            ["frc27", "frc5712"],
+            ["frc85", "frc3572"],
+            ["frc226", "frc3604"],
+            ["frc226", "frc7660"],
+            ["frc4362", "frc6615"],
+            ["frc6081", "frc6615"]
+          ],
+          "value": 11
+        },
+        {
+          "keys": [
+            ["frc51", "frc5712"],
+            ["frc818", "frc7762"],
+            ["frc858", "frc3658"],
+            ["frc1684", "frc2054"],
+            ["frc1684", "frc3538"],
+            ["frc1711", "frc3767"],
+            ["frc2054", "frc3538"],
+            ["frc4362", "frc6081"],
+            ["frc8517", "frc8873"]
+          ],
+          "value": 10
+        },
+        {
+          "keys": [
+            ["frc27", "frc910"],
+            ["frc33", "frc1250"],
+            ["frc201", "frc4237"],
+            ["frc280", "frc5436"],
+            ["frc302", "frc4237"],
+            ["frc857", "frc6569"],
+            ["frc1711", "frc3770"],
+            ["frc1711", "frc5110"],
+            ["frc2337", "frc5505"],
+            ["frc2337", "frc9215"],
+            ["frc3452", "frc4237"],
+            ["frc3604", "frc5436"],
+            ["frc5460", "frc6098"],
+            ["frc5505", "frc9215"]
+          ],
+          "value": 9
+        },
+        {
+          "keys": [
+            ["frc51", "frc8373"],
+            ["frc74", "frc4855"],
+            ["frc201", "frc302"],
+            ["frc302", "frc3322"],
+            ["frc494", "frc7769"],
+            ["frc494", "frc9242"],
+            ["frc858", "frc6081"],
+            ["frc1023", "frc5577"],
+            ["frc1023", "frc6081"],
+            ["frc1711", "frc3641"],
+            ["frc1718", "frc9572"],
+            ["frc2224", "frc7692"],
+            ["frc3175", "frc4362"],
+            ["frc3175", "frc5460"],
+            ["frc3175", "frc6098"],
+            ["frc3602", "frc7154"],
+            ["frc3641", "frc5110"],
+            ["frc3658", "frc6081"],
+            ["frc3767", "frc3770"],
+            ["frc5114", "frc5229"],
+            ["frc5114", "frc5712"],
+            ["frc5152", "frc9203"],
+            ["frc5229", "frc5712"],
+            ["frc5901", "frc7692"],
+            ["frc6538", "frc7769"],
+            ["frc6538", "frc8373"],
+            ["frc6618", "frc9203"]
+          ],
+          "value": 8
+        }
+      ],
+      "key_type": "team_pair",
+      "context_type": "none"
+    }
+  },
+  {
+    "name": "high_score_over_time",
+    "display_name": "High Score Over Time",
+    "year": 2024,
+    "category": "timeseries",
+    "district_abbreviation": "fim",
+    "data": {
+      "series": [
+        {
+          "label": "District Record",
+          "points": [
+            {
+              "x": 2024,
+              "y": 28.0,
+              "context": {
+                "match_key": "2024miket_qm1",
+                "alliance": ["frc5697", "frc70", "frc9242"],
+                "post_result_time": 1709308279,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 53.0,
+              "context": {
+                "match_key": "2024miket_qm2",
+                "alliance": ["frc4779", "frc5460", "frc7247"],
+                "post_result_time": 1709308888,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 56.0,
+              "context": {
+                "match_key": "2024mimil_qm1",
+                "alliance": ["frc7225", "frc3175", "frc7660"],
+                "post_result_time": 1709310019,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 70.0,
+              "context": {
+                "match_key": "2024mimil_qm6",
+                "alliance": ["frc503", "frc6861", "frc5424"],
+                "post_result_time": 1709313069,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 72.0,
+              "context": {
+                "match_key": "2024mimil_qm7",
+                "alliance": ["frc6344", "frc3175", "frc7553"],
+                "post_result_time": 1709313620,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 76.0,
+              "context": {
+                "match_key": "2024mimil_qm17",
+                "alliance": ["frc3175", "frc3538", "frc5424"],
+                "post_result_time": 1709320707,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 82.0,
+              "context": {
+                "match_key": "2024mimil_qm25",
+                "alliance": ["frc4362", "frc7225", "frc67"],
+                "post_result_time": 1709324655,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 87.0,
+              "context": {
+                "match_key": "2024miket_qm39",
+                "alliance": ["frc1506", "frc4779", "frc5660"],
+                "post_result_time": 1709332398,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 90.0,
+              "context": {
+                "match_key": "2024mimil_qm71",
+                "alliance": ["frc8774", "frc503", "frc7056"],
+                "post_result_time": 1709398671,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 99.0,
+              "context": {
+                "match_key": "2024mimil_f1m3",
+                "alliance": ["frc7660", "frc67", "frc503"],
+                "post_result_time": 1709419362,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 100.0,
+              "context": {
+                "match_key": "2024mibkn_f1m1",
+                "alliance": ["frc6081", "frc8424", "frc1076"],
+                "post_result_time": 1709502180,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 119.0,
+              "context": {
+                "match_key": "2024miann_sf7m1",
+                "alliance": ["frc67", "frc7660", "frc4362"],
+                "post_result_time": 1710703137,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 124.0,
+              "context": {
+                "match_key": "2024miken_sf1m1",
+                "alliance": ["frc2054", "frc8285", "frc2075"],
+                "post_result_time": 1711822298,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 125.0,
+              "context": {
+                "match_key": "2024micmp3_qm29",
+                "alliance": ["frc2054", "frc5436", "frc3538"],
+                "post_result_time": 1712329205,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 128.0,
+              "context": {
+                "match_key": "2024micmp3_sf1m1",
+                "alliance": ["frc3538", "frc1684", "frc2054"],
+                "post_result_time": 1712410942,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 133.0,
+              "context": {
+                "match_key": "2024micmp1_sf8m1",
+                "alliance": ["frc4362", "frc6615", "frc6081"],
+                "post_result_time": 1712414790,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 135.0,
+              "context": {
+                "match_key": "2024micmp_f1m1",
+                "alliance": ["frc5712", "frc51", "frc27"],
+                "post_result_time": 1712438373,
+                "is_current": false
+              }
+            },
+            {
+              "x": 2024,
+              "y": 138.0,
+              "context": {
+                "match_key": "2024micmp_f1m2",
+                "alliance": ["frc5712", "frc51", "frc27"],
+                "post_result_time": 1712439684,
+                "is_current": true
+              }
+            }
+          ]
+        }
+      ],
+      "x_type": "year",
+      "x_label": "Year",
+      "y_label": "Score",
+      "point_context_type": "match_record"
+    }
+  }
+]

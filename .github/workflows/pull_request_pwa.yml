@@ -157,6 +157,8 @@ jobs:
 
   pwa-playwright:
     name: "[pwa] Playwright Tests"
+    env:
+      VITE_TBA_API_READ_KEY: playwright-no-production-access
     strategy:
       fail-fast: false
       matrix:

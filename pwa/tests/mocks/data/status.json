@@ -1,0 +1,10 @@
+{
+  "android": { "latest_app_version": 6000199, "min_app_version": 5000000 },
+  "ios": { "latest_app_version": -1, "min_app_version": -1 },
+  "max_season": 2027,
+  "current_season": 2027,
+  "max_team_page": 25,
+  "is_datafeed_down": false,
+  "down_events": [],
+  "kickoff_datetime": "2027-01-09T17:00:00+00:00"
+}
