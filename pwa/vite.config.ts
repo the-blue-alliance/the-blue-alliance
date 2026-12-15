@@ -63,7 +63,7 @@ export default defineConfig({
         routeFileIgnorePattern: '\\.test\\.tsx?$',
       },
       prerender: {
-        enabled: true,
+        enabled: process.env.PWA_SKIP_PRERENDER !== '1',
         filter: ({ path }) => staticRoutes.includes(path),
       },
     }),
