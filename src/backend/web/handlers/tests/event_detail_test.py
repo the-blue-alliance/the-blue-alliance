@@ -557,6 +557,60 @@ def test_render_short_cache_event_with_parent_within_7_days(
     assert "max-age=61" in resp.headers["Cache-Control"]
 
 
+def test_render_event_hides_division_dropdown_for_unimported_divisions(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event 2020",
+        event_type_enum=EventType.CMP_FINALS,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+        divisions=[ndb.Key(Event, "2020nynyd1"), ndb.Key(Event, "2020nynyd2")],
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+    soup = BeautifulSoup(resp.data, "html.parser")
+    assert soup.find(class_="division-button") is None
+    assert soup.select('a[href="/event/"]') == []
+
+
+def test_render_event_lists_only_imported_divisions(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2020nynyd1",
+        event_short="nynyd1",
+        year=2020,
+        name="Test Division 1",
+        short_name="Division 1",
+        event_type_enum=EventType.CMP_DIVISION,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+    ).put()
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event 2020",
+        event_type_enum=EventType.CMP_FINALS,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+        divisions=[ndb.Key(Event, "2020nynyd1"), ndb.Key(Event, "2020nynyd2")],
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+    soup = BeautifulSoup(resp.data, "html.parser")
+    links = soup.select(".division-button .dropdown-menu a")
+    assert [(a["href"], a.get_text(strip=True)) for a in links] == [
+        ("/event/2020nynyd1", "Division 1")
+    ]
+
+
 @freeze_time("2020-02-10")
 def test_render_long_cache_event_with_divisions_beyond_7_days(
     ndb_stub, web_client: Client

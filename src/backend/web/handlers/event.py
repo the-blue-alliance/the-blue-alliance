@@ -412,7 +412,12 @@ def event_detail(event_key: EventKey) -> Response:
     district = district_future.get_result() if district_future else None
     event_divisions = None
     if event_divisions_future:
-        event_divisions = [e.get_result() for e in event_divisions_future]
+        # Divisions that haven't been imported yet have no Event entity
+        event_divisions = [
+            division
+            for division in (f.get_result() for f in event_divisions_future)
+            if division is not None
+        ]
     elif event_codivisions_future:
         event_divisions = event_codivisions_future.get_result()
 
