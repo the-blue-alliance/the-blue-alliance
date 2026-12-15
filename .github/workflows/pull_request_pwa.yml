@@ -187,6 +187,8 @@ jobs:
 
       - name: Build application
         working-directory: pwa
+        env:
+          PWA_SKIP_PRERENDER: "1"
         run: pnpm run build
 
       - name: Run Playwright tests
