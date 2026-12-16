@@ -49,6 +49,7 @@ from backend.common.predictions.bpr.rulebook import (
     finite_num,
     game_for_season,
 )
+from backend.common.predictions.ranking_simulator import simulate_ranking_predictions
 from backend.common.predictions.storage import (
     FIRST_CHECKPOINT_YEAR,
     PredictionStorage,
@@ -640,14 +641,20 @@ class PredictionRunner:
         match_prediction_stats = compute_match_prediction_stats(
             event, valid_matches, match_predictions
         )
+        ranking_predictions, ranking_prediction_stats = simulate_ranking_predictions(
+            event,
+            valid_matches,
+            match_predictions,
+            rp_joint=predictor.rp_joint,
+        )
         return (
             ShadowEventPredictions(
                 model_version=self.model_version,
                 match_predictions=match_predictions,
                 match_prediction_stats=match_prediction_stats,
                 stat_mean_vars=None,
-                ranking_predictions=None,
-                ranking_prediction_stats=None,
+                ranking_predictions=ranking_predictions,
+                ranking_prediction_stats=ranking_prediction_stats,
             ),
             error_count,
         )

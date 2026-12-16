@@ -1,15 +1,23 @@
 """BPR-local prediction payload TypedDicts (kept isolated until Datastore/API cutover)."""
 
-from typing import Dict, List, Literal, NotRequired, Optional, TypedDict
+from typing import (
+    Dict,
+    List,
+    Literal,
+    NamedTuple,
+    NotRequired,
+    Optional,
+    Tuple,
+    TypedDict,
+)
 
 from backend.common.consts.alliance_color import AllianceColor
 from backend.common.models.event_predictions import (
     TEventStatMeanVars,
     TQualPlayoff,
-    TRankingPredictions,
     TRankingPredictionStats,
 )
-from backend.common.models.keys import MatchKey, Year
+from backend.common.models.keys import MatchKey, TeamKey, Year
 
 # Defined here (numpy-free) so storage/enqueue handlers and bpr share one version string.
 # Bump whenever serialized BPRPredictor state or prediction semantics change incompatibly.
@@ -71,6 +79,19 @@ TMatchPredictions = Dict[TQualPlayoff, Dict[MatchKey, MatchPrediction]]
 TMatchPredictionStats = Dict[TQualPlayoff, MatchPredictionStatsLevel]
 
 
+class RankingPrediction(NamedTuple):
+    avg_rank: float
+    min_rank: int
+    median_rank: int
+    max_rank: int
+    avg_rp: float
+    min_rp: int
+    max_rp: int
+
+
+TRankingPredictionsList = List[Tuple[TeamKey, RankingPrediction]]
+
+
 class ShadowEventPredictions(TypedDict):
     """Shadow-mode per-event GCS payload mirroring TBA's target `EventPredictions` shape."""
 
@@ -78,7 +99,7 @@ class ShadowEventPredictions(TypedDict):
     match_predictions: TMatchPredictions
     match_prediction_stats: Optional[TMatchPredictionStats]
     stat_mean_vars: Optional[TEventStatMeanVars]
-    ranking_predictions: Optional[TRankingPredictions]
+    ranking_predictions: Optional[TRankingPredictionsList]
     ranking_prediction_stats: Optional[TRankingPredictionStats]
 
 

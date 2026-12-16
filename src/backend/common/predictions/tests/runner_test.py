@@ -614,8 +614,9 @@ def test_week0_scale_only_warmup() -> None:
     assert store.load_shadow_event(2026, "2026off") is None
     ev_shadow = store.load_shadow_event(2026, "2026reg")
     assert ev_shadow is not None
-    assert ev_shadow["ranking_predictions"] is None
-    assert ev_shadow["ranking_prediction_stats"] is None
+    assert ev_shadow["ranking_predictions"] is not None
+    assert len(ev_shadow["ranking_predictions"]) == 6
+    assert ev_shadow["ranking_prediction_stats"] == {"last_played_match": "2026reg_qm1"}
 
 
 def test_rebuild_skips_empty_2021_without_double_decay() -> None:
@@ -1151,3 +1152,88 @@ def test_week0_only_preseason_skips_cleanly_without_writing_checkpoint() -> None
     assert res.skipped_empty is True
     assert res.next_checkpoint_year is None
     assert store.load_start_of_season(2027) is None
+
+
+def test_replay_populates_ranking_predictions_for_mixed_and_omits_for_playoff_only() -> (
+    None
+):
+    store = PredictionStorage()
+    _seed_start_of_season(store, 2026)
+    runner = PredictionRunner(storage=store)
+
+    _put_event("2026mix", 2026, start_date=datetime.datetime(2026, 3, 1))
+    _put_event(
+        "2026cmptx",
+        2026,
+        event_type=EventType.CMP_FINALS,
+        start_date=datetime.datetime(2026, 4, 18),
+    )
+
+    # 2026mix: qm1 played, qm2 unplayed -> stochastic ranking simulation.
+    _put_match(
+        "2026mix",
+        2026,
+        CompLevel.QM,
+        1,
+        1,
+        ["frc1", "frc2", "frc3"],
+        ["frc4", "frc5", "frc6"],
+        160,
+        100,
+        _bd_2026(160, 100),
+        actual_time=datetime.datetime(2026, 3, 1, 15, 0),
+    )
+    _put_match(
+        "2026mix",
+        2026,
+        CompLevel.QM,
+        1,
+        2,
+        ["frc1", "frc4", "frc5"],
+        ["frc2", "frc3", "frc6"],
+        -1,
+        -1,
+        scheduled_time=datetime.datetime(2026, 3, 1, 16, 0),
+    )
+    # 2026cmptx: playoff-only Einstein event -> no qual ranking predictions.
+    _put_match(
+        "2026cmptx",
+        2026,
+        CompLevel.F,
+        1,
+        1,
+        ["frc1", "frc2", "frc3"],
+        ["frc4", "frc5", "frc6"],
+        200,
+        175,
+        _bd_2026(200, 175),
+        actual_time=datetime.datetime(2026, 4, 18, 19, 0),
+    )
+
+    res = runner.run_season_replay(2026)
+    assert res.events_emitted == 2
+    assert res.error_count == 0
+
+    mix_shadow = store.load_shadow_event(2026, "2026mix")
+    assert mix_shadow is not None
+    assert mix_shadow["ranking_prediction_stats"] == {
+        "last_played_match": "2026mix_qm1"
+    }
+    rp_list = mix_shadow["ranking_predictions"]
+    assert rp_list is not None
+    assert len(rp_list) == 6
+    # Round-tripped through JSON as [team_key, [avg_rank, min_rank, median_rank, max_rank, avg_rp, min_rp, max_rp]].
+    for team_key, stats in rp_list:
+        assert team_key.startswith("frc")
+        assert len(stats) == 7
+        assert 1 <= stats[1] <= stats[2] <= stats[3] <= 6
+        assert stats[5] <= stats[4] <= stats[6]
+    # frc1..frc3 won qm1 (4 RP from win+energized) so their min_rp >= 4.
+    by_team = {team: stats for team, stats in rp_list}
+    assert by_team["frc1"][5] >= 4
+    assert by_team["frc4"][5] >= 0
+
+    cmp_shadow = store.load_shadow_event(2026, "2026cmptx")
+    assert cmp_shadow is not None
+    assert cmp_shadow["ranking_predictions"] is None
+    assert cmp_shadow["ranking_prediction_stats"] is None
