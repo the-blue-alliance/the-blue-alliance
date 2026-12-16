@@ -379,6 +379,14 @@ def test_rebuild_chains_seasons_and_skips_empty_2021(
         "/backend-tasks-b2/do/math/predictions_rebuild/2020/2022?run_id=run42"
     ]
     assert [t.name for t in tasks] == ["predictions-rebuild-2020-2022-run42"]
+
+    # Duplicate enqueue with the same run_id is deduplicated cleanly.
+    r_enq_dup = tasks_cpu_client.get(
+        "/backend-tasks-b2/enqueue/math/predictions_rebuild/2020/2022?run_id=run42"
+    )
+    assert r_enq_dup.status_code == 200
+    assert b"already enqueued" in r_enq_dup.data
+    assert len(taskqueue_stub.get_filtered_tasks(queue_names="predictions")) == 1
     taskqueue_stub.FlushQueue("predictions")
 
     # Step 1 (2020): saves start_of_2022 directly and chains 2022 with deterministic name!
@@ -433,6 +441,15 @@ def test_missing_checkpoint_returns_200_without_retries(
     assert r_reb.status_code == 200
     assert b"missing checkpoint" in r_reb.data
     assert PredictionStorage().load_shadow_summary(2026) is None
+
+
+def test_response_escapes_html() -> None:
+    from backend.tasks_cpu.handlers.predictions import _response
+    from backend.tasks_cpu.main import app
+
+    with app.test_request_context("/"):
+        resp = _response("<script>alert(1)</script>")
+    assert resp.data == b"&lt;script&gt;alert(1)&lt;/script&gt;"
 
 
 def test_tasks_cpu_startup_never_imports_bpr_or_runner() -> None:

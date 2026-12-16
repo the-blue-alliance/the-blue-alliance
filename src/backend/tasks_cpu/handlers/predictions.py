@@ -15,6 +15,7 @@ import datetime
 import logging
 import re
 import uuid
+from html import escape
 from typing import Optional
 
 import pytz
@@ -49,7 +50,7 @@ def _is_truthy_arg(name: str) -> bool:
 def _response(message: str) -> Response:
     if "X-Appengine-Taskname" in request.headers:
         return make_response("")
-    return make_response(message)
+    return make_response(escape(message))
 
 
 def _enqueue_task(url: str, name: Optional[str] = None) -> bool:
