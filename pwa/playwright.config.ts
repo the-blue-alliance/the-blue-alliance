@@ -20,6 +20,9 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+
+    /* A service worker that takes control mid-test bypasses page.route, so hangRequests and other page-level mocks stop applying */
+    serviceWorkers: 'block',
   },
 
   /* Configure projects for major browsers */
