@@ -32,6 +32,7 @@ import {
   LOCAL_API_AUTH_KEY,
   LOCAL_API_BASE_URL,
   isLocalDataSource,
+  resolveLocalDevUrl,
 } from '~/lib/dataSource';
 import { STALE_TIME } from '~/lib/queryClient';
 import { THEME_INIT_SCRIPT, ThemeProvider } from '~/lib/theme';
@@ -120,20 +121,22 @@ if (import.meta.env.SSR && !globalThis.__TBA_E2E_MOCKS__) {
 // profile menu. isLocalDataSource() is false without a browser, so server
 // rendering always reads prod.
 if (isLocalDataSource()) {
-  client.setConfig({ baseUrl: LOCAL_API_BASE_URL });
+  client.setConfig({ baseUrl: resolveLocalDevUrl(LOCAL_API_BASE_URL) });
 }
 
 // Point mobile API client at local backend when configured
 if (import.meta.env.VITE_TBA_MOBILE_API_BASE_URL) {
   mobileClient.setConfig({
-    baseUrl: import.meta.env.VITE_TBA_MOBILE_API_BASE_URL,
+    baseUrl: resolveLocalDevUrl(import.meta.env.VITE_TBA_MOBILE_API_BASE_URL),
   });
 }
 
 // Point moderation API client at local backend when configured
 if (import.meta.env.VITE_TBA_MODERATION_API_BASE_URL) {
   moderationClient.setConfig({
-    baseUrl: import.meta.env.VITE_TBA_MODERATION_API_BASE_URL,
+    baseUrl: resolveLocalDevUrl(
+      import.meta.env.VITE_TBA_MODERATION_API_BASE_URL,
+    ),
   });
 }
 

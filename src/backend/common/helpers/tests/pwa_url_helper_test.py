@@ -1,4 +1,5 @@
 import pytest
+from flask import Flask
 
 from backend.common.consts.suggestion_type import SuggestionType
 from backend.common.helpers.pwa_url_helper import (
@@ -66,3 +67,25 @@ def test_suggestion_review_url_local_dev(monkeypatch: pytest.MonkeyPatch) -> Non
         PwaUrlHelper.suggestion_review_url(SuggestionType.MEDIA)
         == "http://localhost:5173/suggest/review/media"
     )
+
+
+def test_base_url_local_dev_uses_request_hostname(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setenv("GAE_ENV", "localdev")
+    app = Flask(__name__)
+    with app.test_request_context("/", base_url="http://192.0.2.10:8080"):
+        assert PwaUrlHelper.base_url() == "http://192.0.2.10:5173"
+        assert (
+            PwaUrlHelper.suggestion_review_url(SuggestionType.MEDIA)
+            == "http://192.0.2.10:5173/suggest/review/media"
+        )
+
+
+def test_base_url_prod_ignores_request_hostname(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setenv("GAE_ENV", "standard")
+    app = Flask(__name__)
+    with app.test_request_context("/", base_url="http://evil.example:8080"):
+        assert PwaUrlHelper.base_url() == BETA_BASE_URL

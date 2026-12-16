@@ -1,6 +1,10 @@
 import { describe, expect, test } from 'vitest';
 
-import { getDataSource, setDataSource } from '~/lib/dataSource';
+import {
+  getDataSource,
+  resolveLocalDevUrl,
+  setDataSource,
+} from '~/lib/dataSource';
 import { getDisplayName, getInitials } from '~/lib/profileUtils';
 
 function fakeStorage(initial: Record<string, string> = {}) {
@@ -39,6 +43,80 @@ describe.concurrent('dataSource', () => {
 
   test('prod on the server (no storage)', () => {
     expect(getDataSource(undefined)).toBe('prod');
+  });
+});
+
+describe.concurrent('resolveLocalDevUrl', () => {
+  test.each([
+    [
+      'rewrites localhost API URL to LAN IP',
+      'http://localhost:8080/api/v3',
+      '192.0.2.10',
+      'http://192.0.2.10:8080/api/v3',
+    ],
+    [
+      'rewrites localhost emulator URL without adding a trailing slash',
+      'http://localhost:9099',
+      '192.0.2.10',
+      'http://192.0.2.10:9099',
+    ],
+    [
+      'rewrites 127.0.0.1 URL to LAN hostname',
+      'http://127.0.0.1:8080/api/moderation/v1',
+      'tba-vm.local',
+      'http://tba-vm.local:8080/api/moderation/v1',
+    ],
+    [
+      'brackets IPv6 browser hostnames',
+      'http://localhost:8080/api/v3',
+      '::1',
+      'http://[::1]:8080/api/v3',
+    ],
+    [
+      'handles already-bracketed IPv6 browser hostnames',
+      'http://localhost:8080/api/v3',
+      '[::1]',
+      'http://[::1]:8080/api/v3',
+    ],
+    [
+      'preserves query string ending with slash',
+      'http://localhost:8080/api/v3?next=/',
+      '192.0.2.10',
+      'http://192.0.2.10:8080/api/v3?next=/',
+    ],
+    [
+      'preserves explicit trailing slash',
+      'http://localhost:8080/clientapi/tbaClient/v9/',
+      '192.0.2.10',
+      'http://192.0.2.10:8080/clientapi/tbaClient/v9/',
+    ],
+    [
+      'leaves non-loopback URLs unchanged',
+      'https://www.thebluealliance.com/api/v3',
+      '192.0.2.10',
+      'https://www.thebluealliance.com/api/v3',
+    ],
+    [
+      'leaves URL unchanged when browser hostname is unavailable (SSR)',
+      'http://localhost:8080/api/v3',
+      undefined,
+      'http://localhost:8080/api/v3',
+    ],
+    [
+      'leaves URL unchanged when browser hostname is empty',
+      'http://localhost:8080/api/v3',
+      '',
+      'http://localhost:8080/api/v3',
+    ],
+    ['leaves non-URL values unchanged', 'not-a-url', '192.0.2.10', 'not-a-url'],
+  ])('%s', (_label, rawUrl, browserHostname, expected) => {
+    expect(resolveLocalDevUrl(rawUrl, browserHostname)).toBe(expected);
+  });
+
+  test('defaults to window.location.hostname when omitted', () => {
+    expect(resolveLocalDevUrl('http://localhost:8080/api/v3')).toBe(
+      'http://localhost:8080/api/v3',
+    );
   });
 });
 

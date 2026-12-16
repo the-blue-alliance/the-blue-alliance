@@ -217,6 +217,32 @@ def test_api_history_with_files_dev_server(
     assert "https://storage.cloud.google.com/" not in content
 
 
+@patch("backend.web.handlers.admin.api_history.Environment.project")
+@patch("backend.web.handlers.admin.api_history.Environment.is_dev")
+@patch("backend.web.handlers.admin.api_history.get_files")
+def test_api_history_dev_server_uses_request_hostname(
+    mock_get_files: Mock,
+    mock_is_dev: Mock,
+    mock_project: Mock,
+    web_client: Client,
+    login_gae_admin,
+) -> None:
+    helpers.preseed_event("2020nyny")
+    mock_is_dev.return_value = True
+    mock_project.return_value = "testbed-test"
+    mock_get_files.side_effect = lambda *args, **kwargs: (
+        ["frc-api-response/v3.0/2020/alliances/nyny/2020-03-15 10:30:00.json"]
+        if "alliances" in (args[0] if args else kwargs.get("path", ""))
+        else []
+    )
+
+    resp = web_client.get(
+        "/admin/api_history/2020nyny", base_url="http://192.0.2.10:8080"
+    )
+    assert resp.status_code == 200
+    assert "http://192.0.2.10:8000/blobstore/blob/" in resp.data.decode("utf-8")
+
+
 @patch("backend.web.handlers.admin.api_history.get_files")
 def test_api_history_no_files(
     mock_get_files: Mock,

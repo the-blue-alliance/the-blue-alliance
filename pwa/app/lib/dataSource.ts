@@ -40,3 +40,41 @@ export function setDataSource(
 export function isLocalDataSource(): boolean {
   return import.meta.env.DEV && getDataSource() === 'local';
 }
+
+const LOOPBACK_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]', '::1']);
+
+/**
+ * Rewrite a localhost/loopback dev URL (local backend API, Firebase Auth
+ * emulator) to match the hostname the browser used to reach the PWA, so
+ * accessing the dev server over a LAN works without editing `.env`.
+ *
+ * Non-loopback URLs (e.g. production endpoints) and SSR calls (no browser
+ * hostname) are returned unchanged.
+ */
+export function resolveLocalDevUrl(
+  rawUrl: string,
+  browserHostname: string | undefined = typeof window === 'undefined'
+    ? undefined
+    : window.location.hostname,
+): string {
+  if (!browserHostname) return rawUrl;
+  try {
+    const parsed = new URL(rawUrl);
+    if (!LOOPBACK_HOSTS.has(parsed.hostname)) return rawUrl;
+
+    const bareHost = browserHostname.replace(/^\[|\]$/g, '');
+    const targetHost = bareHost.includes(':') ? `[${bareHost}]` : bareHost;
+    if (parsed.hostname === targetHost) return rawUrl;
+
+    parsed.hostname = targetHost;
+    const rewritten = parsed.toString();
+    const addedTrailingSlash =
+      parsed.pathname === '/' &&
+      !parsed.search &&
+      !parsed.hash &&
+      !rawUrl.endsWith('/');
+    return addedTrailingSlash ? rewritten.slice(0, -1) : rewritten;
+  } catch {
+    return rawUrl;
+  }
+}
