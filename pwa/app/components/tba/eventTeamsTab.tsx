@@ -58,6 +58,7 @@ interface EventTeamsTabProps {
   media: Media[];
   statuses?: { [key: string]: TeamEventStatus | null };
   pitMap?: NexusPitMapData | null;
+  nexusEventKey?: string | null;
   relatedEventKeys?: string[];
 }
 
@@ -193,9 +194,12 @@ export default function EventTeamsTab({
   media,
   statuses,
   pitMap,
+  nexusEventKey,
   relatedEventKeys = [],
 }: EventTeamsTabProps) {
   const { year, first_event_code: firstEventCode } = event;
+  const resolvedNexusEventKey =
+    nexusEventKey || (firstEventCode ? `${year}${firstEventCode}` : null);
   const [search, setSearch] = useState('');
   const entries = useMemo(() => {
     const byTeam = new Map<string, Media[]>();
@@ -346,9 +350,9 @@ export default function EventTeamsTab({
                     />
                   </Suspense>
                 </div>
-                {firstEventCode && (
+                {resolvedNexusEventKey && (
                   <a
-                    href={`https://frc.nexus/en/event/${year}${firstEventCode}/map`}
+                    href={`https://frc.nexus/en/event/${resolvedNexusEventKey}/map`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs text-muted-foreground hover:underline"
@@ -463,17 +467,16 @@ export default function EventTeamsTab({
                         {hasPits && (
                           <span
                             className={
-                              pit && firstEventCode
+                              pit && resolvedNexusEventKey
                                 ? 'relative z-10 shrink-0'
                                 : 'shrink-0'
                             }
                           >
                             Pit{' '}
-                            {pit && firstEventCode ? (
+                            {pit && resolvedNexusEventKey ? (
                               <PitLocationLink
                                 teamNumber={team.team_number}
-                                year={year}
-                                firstEventCode={firstEventCode}
+                                nexusEventKey={resolvedNexusEventKey}
                                 pitLocation={pit}
                               />
                             ) : (

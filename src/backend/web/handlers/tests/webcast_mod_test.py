@@ -751,6 +751,222 @@ def test_offseason_unlink_when_not_linked(
     assert parse_qs(parsed.query)["status"] == ["not_linked"]
 
 
+def test_offseason_nexus_link_with_code(
+    login_user_with_offseason_permission, web_client: Client, taskqueue_stub
+) -> None:
+    event_key = f"{datetime.now().year}ohnew"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/link",
+        data={"nexus_code": event_key, "csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["nexus_linked"]
+
+    event = Event.get_by_id(event_key)
+    assert event is not None
+    assert event.nexus_code == event_key
+    assert event.official is False
+
+    tasks = taskqueue_stub.get_filtered_tasks(queue_names="datafeed")
+    assert any(t.url == f"/tasks/get/nexus_pit_locations/{event_key}" for t in tasks)
+    assert AuditLogEntry.query().count() == 1
+
+
+def test_offseason_nexus_link_with_url(
+    login_user_with_offseason_permission, web_client: Client, taskqueue_stub
+) -> None:
+    next_year = datetime.now().year + 1
+    event_key = f"{next_year}nextoff"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/link",
+        data={
+            "nexus_code": f"https://frc.nexus/en/event/{event_key}/map",
+            "csrf_token": "ignore-me",
+        },
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["nexus_linked"]
+
+    event = Event.get_by_id(event_key)
+    assert event is not None
+    assert event.nexus_code == event_key
+
+    # Linked event shows disabled input + unlink button on /mod/offseasons
+    list_resp = web_client.get("/mod/offseasons")
+    assert list_resp.status_code == 200
+    soup = BeautifulSoup(list_resp.data, "html.parser")
+    nexus_input = soup.find("input", id=f"nexus-code-{event_key}")
+    assert nexus_input is not None
+    assert nexus_input.get("disabled") is not None
+    assert nexus_input.get("value") == event_key
+    assert soup.find("button", id=f"unlink-nexus-{event_key}") is not None
+
+
+def test_offseason_nexus_link_invalid_code(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    event_key = f"{datetime.now().year}ohnew"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/link",
+        data={"nexus_code": "bad code", "csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["invalid_nexus_code"]
+
+
+def test_offseason_nexus_link_already_linked(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    event_key = f"{datetime.now().year}ohnew"
+    event = none_throws(Event.get_by_id(event_key))
+    event.nexus_code = "existing"
+    event.put()
+
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/link",
+        data={"nexus_code": "other", "csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["nexus_already_linked"]
+
+
+def test_offseason_nexus_link_rejects_non_offseason(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    event_key = f"{datetime.now().year}casj"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/link",
+        data={"nexus_code": event_key, "csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["invalid_event_type"]
+
+
+def test_offseason_nexus_unlink(
+    login_user_with_offseason_permission, web_client: Client, taskqueue_stub
+) -> None:
+    event_key = f"{datetime.now().year}ohnew"
+    event = none_throws(Event.get_by_id(event_key))
+    event.nexus_code = event_key
+    event.put()
+
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/unlink",
+        data={"csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["nexus_unlinked"]
+
+    reloaded = Event.get_by_id(event_key)
+    assert reloaded is not None
+    assert reloaded.nexus_code is None
+    assert AuditLogEntry.query().count() == 1
+
+
+def test_offseason_nexus_unlink_when_not_linked(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    event_key = f"{datetime.now().year}ohnew"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/unlink",
+        data={"csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["nexus_not_linked"]
+
+
+def test_offseason_nexus_unlink_rejects_non_offseason(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    event_key = f"{datetime.now().year}casj"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/unlink",
+        data={"csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["invalid_event_type"]
+
+
+def test_offseason_nexus_rejects_invalid_event_key(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    Event(
+        id="badkey",
+        name="Bad Key Event",
+        event_short="bad-key!",
+        year=datetime.now().year,
+        event_type_enum=EventType.OFFSEASON,
+    ).put()
+
+    link_resp = web_client.post(
+        "/mod/offseason/badkey/nexus/link",
+        data={"nexus_code": "2026ohnew", "csrf_token": "ignore-me"},
+    )
+    assert link_resp.status_code == 302
+    assert parse_qs(urlparse(link_resp.headers["Location"]).query)["status"] == [
+        "invalid_event_key"
+    ]
+
+    unlink_resp = web_client.post(
+        "/mod/offseason/badkey/nexus/unlink",
+        data={"csrf_token": "ignore-me"},
+    )
+    assert unlink_resp.status_code == 302
+    assert parse_qs(urlparse(unlink_resp.headers["Location"]).query)["status"] == [
+        "invalid_event_key"
+    ]
+
+
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("", None),
+        ("   ", None),
+        ("2026ohnew", "2026ohnew"),
+        ("  demo0755  ", "demo0755"),
+        ("bad code", None),
+        ("foo/bar", None),
+        ("https://frc.nexus/en/event/2026ohnew", "2026ohnew"),
+        ("https://frc.nexus/en/event/2026ohnew/map", "2026ohnew"),
+        ("https://www.frc.nexus/en/event/demo0755/team/254/map", "demo0755"),
+        ("https://frc.nexus/event/2026iri", "2026iri"),
+        ("HTTPS://FRC.NEXUS/en/event/2026ohnew", "2026ohnew"),
+        ("https://example.com/en/event/2026ohnew", None),
+        ("https://frc.nexus/a/b/event/2026ohnew", None),
+        ("https://frc.nexus/en/event", None),
+        ("https://frc.nexus/en/about", None),
+    ],
+)
+def test_parse_nexus_code(raw: str, expected: Optional[str]) -> None:
+    from backend.web.handlers.webcast_mod import _parse_nexus_code
+
+    assert _parse_nexus_code(raw) == expected
+
+
 def test_offseason_delete(
     login_user_with_offseason_permission, web_client: Client, taskqueue_stub
 ) -> None:

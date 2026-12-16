@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import datetime
 from typing import List, Optional
 from urllib.parse import urlparse
@@ -174,6 +175,34 @@ def _parse_first_code(raw: str, year: int) -> Optional[str]:
     return first_code
 
 
+_NEXUS_CODE_RE = re.compile(r"^[A-Za-z0-9_-]+$")
+
+
+def _parse_nexus_code(raw: str) -> Optional[str]:
+    input_str = raw.strip()
+    if not input_str:
+        return None
+
+    if input_str.lower().startswith(("http://", "https://")):
+        parsed = urlparse(input_str)
+        if parsed.netloc.lower() not in {"frc.nexus", "www.frc.nexus"}:
+            return None
+
+        path_parts = [part for part in parsed.path.split("/") if part]
+        try:
+            event_idx = path_parts.index("event")
+        except ValueError:
+            return None
+        if event_idx not in (0, 1) or event_idx + 1 >= len(path_parts):
+            return None
+        input_str = path_parts[event_idx + 1]
+
+    if not _NEXUS_CODE_RE.fullmatch(input_str):
+        return None
+
+    return input_str
+
+
 def _redirect_offseason_list(*, status: Optional[str] = None) -> Response:
     if status is not None:
         return redirect(url_for("webcast_mod.offseason_list", status=status))
@@ -276,6 +305,57 @@ def offseason_unlink(event_key: EventKey) -> Response:
     EventManipulator.createOrUpdate(event)
 
     return _redirect_offseason_list(status="unlinked")
+
+
+@blueprint.route("/offseason/<event_key>/nexus/link", methods=["POST"])
+@require_permission(AccountPermission.REVIEW_OFFSEASON_EVENTS)
+@audit_post_mutation(target_key_getter=lambda event_key: ndb.Key(Event, event_key))
+def offseason_nexus_link(event_key: EventKey) -> Response:
+    event = _get_event_or_404(event_key)
+    if not Event.validate_key_name(event.key_name):
+        return _redirect_offseason_list(status="invalid_event_key")
+
+    if event.event_type_enum != EventType.OFFSEASON:
+        return _redirect_offseason_list(status="invalid_event_type")
+
+    nexus_code = _parse_nexus_code(request.form.get("nexus_code", ""))
+    if nexus_code is None:
+        return _redirect_offseason_list(status="invalid_nexus_code")
+
+    if event.nexus_code:
+        return _redirect_offseason_list(status="nexus_already_linked")
+
+    event.nexus_code = nexus_code
+    EventManipulator.createOrUpdate(event)
+
+    taskqueue.add(
+        queue_name="datafeed",
+        target="py3-tasks-io",
+        url=f"/tasks/get/nexus_pit_locations/{event.key_name}",
+        method="GET",
+    )
+
+    return _redirect_offseason_list(status="nexus_linked")
+
+
+@blueprint.route("/offseason/<event_key>/nexus/unlink", methods=["POST"])
+@require_permission(AccountPermission.REVIEW_OFFSEASON_EVENTS)
+@audit_post_mutation(target_key_getter=lambda event_key: ndb.Key(Event, event_key))
+def offseason_nexus_unlink(event_key: EventKey) -> Response:
+    event = _get_event_or_404(event_key)
+    if not Event.validate_key_name(event.key_name):
+        return _redirect_offseason_list(status="invalid_event_key")
+
+    if event.event_type_enum != EventType.OFFSEASON:
+        return _redirect_offseason_list(status="invalid_event_type")
+
+    if not event.nexus_code:
+        return _redirect_offseason_list(status="nexus_not_linked")
+
+    event.nexus_code = None
+    EventManipulator.createOrUpdate(event)
+
+    return _redirect_offseason_list(status="nexus_unlinked")
 
 
 @blueprint.route("/offseason/<event_key>/delete", methods=["POST"])

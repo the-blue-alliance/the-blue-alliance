@@ -77,8 +77,7 @@ describe('PitLocationLink', () => {
     render(
       <PitLocationLink
         teamNumber={254}
-        year={2026}
-        firstEventCode="cmptx"
+        nexusEventKey="2026cmptx"
         pitLocation="A1"
       />,
     );

@@ -1,4 +1,5 @@
 import json
+from datetime import datetime
 from typing import Generator
 
 from bs4 import BeautifulSoup
@@ -9,6 +10,7 @@ from werkzeug.test import Client
 
 from backend.common.consts.alliance_color import AllianceColor
 from backend.common.consts.comp_level import CompLevel
+from backend.common.consts.event_type import EventType
 from backend.common.consts.media_type import MediaType
 from backend.common.consts.webcast_status import WebcastStatus
 from backend.common.consts.webcast_type import WebcastType
@@ -524,3 +526,41 @@ def test_team_district_without_display_name(web_client: Client, ndb_stub) -> Non
     resp = web_client.get("/team/254/2020")
     assert resp.status_code == 200
     assert helpers.get_team_info(resp.data).district == "NE District"
+
+
+@freeze_time("2026-10-10")
+def test_team_offseason_nexus_pit_location_footer(web_client: Client, ndb_stub) -> None:
+    helpers.preseed_team(254)
+    # Include a pre-2015 event so years|min < 2015 on /history
+    helpers.preseed_event_for_team(254, "2010test")
+    Event(
+        id="2026ohnew",
+        event_short="ohnew",
+        year=2026,
+        name="Offseason Test",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+        nexus_code="2026ohnew",
+        start_date=datetime(2026, 10, 10),
+        end_date=datetime(2026, 10, 11),
+    ).put()
+    EventTeam(
+        id="2026ohnew_frc254",
+        event=ndb.Key(Event, "2026ohnew"),
+        team=ndb.Key(Team, "frc254"),
+        year=2026,
+        pit_location=EventTeamPitLocation(location="B4"),
+    ).put()
+
+    year_resp = web_client.get("/team/254/2026")
+    assert year_resp.status_code == 200
+    year_html = year_resp.get_data(as_text=True)
+    assert "Pit Locations provided by the" in year_html
+    assert "https://frc.nexus/en/api" in year_html
+
+    history_resp = web_client.get("/team/254/history")
+    assert history_resp.status_code == 200
+    history_html = history_resp.get_data(as_text=True)
+    assert "Pit Locations provided by the" in history_html
+    assert "https://frc.nexus/en/api" in history_html
+    assert "Events API" not in history_html

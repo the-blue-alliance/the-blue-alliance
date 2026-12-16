@@ -884,6 +884,7 @@ function EventPage() {
               media={teamMediaQuery.data}
               statuses={teamStatusesQuery.data}
               pitMap={nexusInfo?.pit_map}
+              nexusEventKey={nexusInfo?.nexus_event_key}
               relatedEventKeys={[
                 ...siblingDivisionKeys,
                 ...event.division_keys,

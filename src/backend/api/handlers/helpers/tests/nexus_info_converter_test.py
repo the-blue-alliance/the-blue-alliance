@@ -184,3 +184,14 @@ def test_nexus_info_to_api_pit_team_key(
 
     assert result is not None
     assert result["pit_map"]["pits"]["A1"]["team_key"] == expected_team_key
+
+
+def test_nexus_info_to_api_includes_nexus_event_key() -> None:
+    result = nexus_info_to_api(
+        None,
+        {"size": {"x": 100, "y": 50}, "pits": {}},
+        nexus_event_key="2026ohnew",
+    )
+
+    assert result is not None
+    assert result["nexus_event_key"] == "2026ohnew"

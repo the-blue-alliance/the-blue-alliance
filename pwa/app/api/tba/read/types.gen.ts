@@ -3056,6 +3056,10 @@ export type NexusEventInfo = {
     [key: string]: NexusMatchInfo;
   };
   pit_map: NexusPitMap | null;
+  /**
+   * The Nexus event key (e.g. `2026casj` or `demo0755`) used to build frc.nexus URLs for this event, or null if unavailable.
+   */
+  nexus_event_key?: string | null;
 };
 
 /**

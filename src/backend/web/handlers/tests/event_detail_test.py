@@ -21,6 +21,7 @@ from backend.common.models.district import District
 from backend.common.models.event import Event
 from backend.common.models.event_details import EventDetails
 from backend.common.models.event_team import EventTeam
+from backend.common.models.event_team_pit_location import EventTeamPitLocation
 from backend.common.models.match import Match
 from backend.common.models.media import Media
 from backend.common.models.regional_champs_pool import RegionalChampsPool
@@ -868,3 +869,67 @@ def test_render_event_district_without_display_name(
     resp = web_client.get("/event/2020nyny")
     assert resp.status_code == 200
     assert '<a href="/events/ne/2020">NE District</a>' in resp.get_data(as_text=True)
+
+
+@freeze_time("2026-10-10")
+def test_render_offseason_event_nexus_footer_without_first_api(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2026ohnew",
+        event_short="ohnew",
+        year=2026,
+        name="Offseason Test",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+        nexus_code="2026ohnew",
+        start_date=datetime(2026, 10, 10),
+        end_date=datetime(2026, 10, 11),
+    ).put()
+    Team(id="frc254", team_number=254).put()
+    EventTeam(
+        id="2026ohnew_frc254",
+        event=ndb.Key(Event, "2026ohnew"),
+        team=ndb.Key(Team, "frc254"),
+        year=2026,
+        pit_location=EventTeamPitLocation(location="A12"),
+    ).put()
+
+    resp = web_client.get("/event/2026ohnew")
+    assert resp.status_code == 200
+    html = resp.get_data(as_text=True)
+    assert "Pit Locations provided by the" in html
+    assert "https://frc.nexus/en/api" in html
+    assert "https://frc.nexus/en/event/2026ohnew/team/254/map" in html
+    assert "Events API" not in html
+
+
+@freeze_time("2026-10-15")
+def test_render_offseason_event_hides_nexus_after_event_ends(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2026ohnew",
+        event_short="ohnew",
+        year=2026,
+        name="Offseason Test",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+        nexus_code="2026ohnew",
+        start_date=datetime(2026, 10, 10),
+        end_date=datetime(2026, 10, 11),
+    ).put()
+    Team(id="frc254", team_number=254).put()
+    EventTeam(
+        id="2026ohnew_frc254",
+        event=ndb.Key(Event, "2026ohnew"),
+        team=ndb.Key(Team, "frc254"),
+        year=2026,
+        pit_location=EventTeamPitLocation(location="A12"),
+    ).put()
+
+    resp = web_client.get("/event/2026ohnew")
+    assert resp.status_code == 200
+    html = resp.get_data(as_text=True)
+    assert "Pit Locations provided by the" not in html
+    assert "https://frc.nexus/en/event/2026ohnew/team/254/map" not in html

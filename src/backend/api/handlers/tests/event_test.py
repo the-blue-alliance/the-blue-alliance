@@ -766,6 +766,7 @@ def test_event_nexus_info_pit_map_only(
         "data_as_of_ms": None,
         "now_queueing": None,
         "matches": {},
+        "nexus_event_key": "2019casj",
         "pit_map": {
             "size": {"x": 100, "y": 100},
             "pits": {
@@ -781,6 +782,34 @@ def test_event_nexus_info_pit_map_only(
             "walls": {},
         },
     }
+
+
+def test_event_nexus_info_offseason_uses_custom_nexus_code(
+    ndb_stub, api_client: Client, memcache_stub, taskqueue_stub
+) -> None:
+    ApiAuthAccess(
+        id="test_auth_key",
+        auth_types_enum=[AuthType.READ_API],
+    ).put()
+    Event(
+        id="2026ohnew",
+        year=2026,
+        event_short="ohnew",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+        nexus_code="2026demo0755",
+    ).put()
+    NexusEventDetails(
+        id="2026ohnew",
+        pitmap_json={"size": {"x": 100, "y": 100}, "pits": {}},
+    ).put()
+
+    resp = api_client.get(
+        "/api/v3/event/2026ohnew/nexus_info",
+        headers={"X-TBA-Auth-Key": "test_auth_key"},
+    )
+    assert resp.status_code == 200
+    assert resp.get_json()["nexus_event_key"] == "2026demo0755"
 
 
 def test_event_nexus_info_with_queue_status_and_pit_map(
