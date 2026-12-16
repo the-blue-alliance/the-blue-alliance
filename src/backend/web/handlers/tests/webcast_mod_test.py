@@ -896,6 +896,51 @@ def test_offseason_nexus_unlink_when_not_linked(
     assert parse_qs(parsed.query)["status"] == ["nexus_not_linked"]
 
 
+def test_offseason_nexus_unlink_rejects_non_offseason(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    event_key = f"{datetime.now().year}casj"
+    response = web_client.post(
+        f"/mod/offseason/{event_key}/nexus/unlink",
+        data={"csrf_token": "ignore-me"},
+    )
+
+    assert response.status_code == 302
+    parsed = urlparse(response.headers["Location"])
+    assert parsed.path == "/mod/offseasons"
+    assert parse_qs(parsed.query)["status"] == ["invalid_event_type"]
+
+
+def test_offseason_nexus_rejects_invalid_event_key(
+    login_user_with_offseason_permission, web_client: Client
+) -> None:
+    Event(
+        id="badkey",
+        name="Bad Key Event",
+        event_short="bad-key!",
+        year=datetime.now().year,
+        event_type_enum=EventType.OFFSEASON,
+    ).put()
+
+    link_resp = web_client.post(
+        "/mod/offseason/badkey/nexus/link",
+        data={"nexus_code": "2026ohnew", "csrf_token": "ignore-me"},
+    )
+    assert link_resp.status_code == 302
+    assert parse_qs(urlparse(link_resp.headers["Location"]).query)["status"] == [
+        "invalid_event_key"
+    ]
+
+    unlink_resp = web_client.post(
+        "/mod/offseason/badkey/nexus/unlink",
+        data={"csrf_token": "ignore-me"},
+    )
+    assert unlink_resp.status_code == 302
+    assert parse_qs(urlparse(unlink_resp.headers["Location"]).query)["status"] == [
+        "invalid_event_key"
+    ]
+
+
 @pytest.mark.parametrize(
     "raw, expected",
     [
