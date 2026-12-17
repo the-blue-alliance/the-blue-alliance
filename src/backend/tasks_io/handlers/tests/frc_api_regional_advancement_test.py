@@ -95,6 +95,33 @@ def test_regional_advancement_updates_existing_pool(
     assert pool.adjustments == data.adjustments
 
 
+@mock.patch.object(DatafeedFMSAPI, "get_regional_rankings")
+def test_regional_advancement_fetch_failed_keeps_existing_pool(
+    api_mock: mock.Mock,
+    tasks_client: Client,
+    taskqueue_stub: testbed.taskqueue_stub.TaskQueueServiceStub,
+) -> None:
+    existing = _parsed_advancement()
+    RegionalChampsPool(
+        id=RegionalChampsPool.render_key_name(2025),
+        year=2025,
+        advancement=existing.advancement,
+        adjustments=existing.adjustments,
+    ).put()
+    api_mock.return_value = InstantFuture(None)
+
+    resp = tasks_client.get("/tasks/get/regional_advancement/2025")
+    assert resp.status_code == 502
+
+    pool = RegionalChampsPool.get_by_id(RegionalChampsPool.render_key_name(2025))
+    assert pool is not None
+    assert pool.advancement == existing.advancement
+    assert pool.adjustments == existing.adjustments
+
+    tasks = taskqueue_stub.get_filtered_tasks(queue_names="default")
+    assert len(tasks) == 0
+
+
 @freeze_time("2026-04-01")
 @mock.patch.object(DatafeedFMSAPI, "get_regional_rankings")
 def test_regional_advancement_default_year(

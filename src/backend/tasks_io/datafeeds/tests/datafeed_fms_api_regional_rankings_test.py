@@ -109,6 +109,7 @@ def test_get_regional_rankings_paginated() -> None:
     mock_api.assert_has_calls([call(2025, 1), call(2025, 2)])
     mock_parse.assert_has_calls([call(response.json()), call(response.json())])
     # Pages are merged together
+    assert result is not None
     assert set(result.advancement.keys()) == {"frc254", "frc1678"}
     assert result.adjustments == {"frc1678": -2}
 
@@ -131,4 +132,33 @@ def test_get_regional_rankings_fetch_failed() -> None:
 
     mock_api.assert_called_once_with(2025, 1)
     mock_parse.assert_not_called()
-    assert result == TParsedRegionalAdvancement(advancement={}, adjustments={})
+    assert result is None
+
+
+def test_get_regional_rankings_later_page_failed() -> None:
+    page = URLFetchResult.mock_for_content("page1", 200, "{}")
+    failed_page = URLFetchResult.mock_for_content("page2", 503, "")
+
+    df = DatafeedFMSAPI()
+    with (
+        patch.object(
+            FRCAPI,
+            "regional_rankings",
+            side_effect=[InstantFuture(page), InstantFuture(failed_page)],
+        ),
+        patch.object(FMSAPIRegionalRankingsParser, "parse") as mock_parse,
+    ):
+        mock_parse.return_value = (
+            TParsedRegionalAdvancement(
+                advancement={
+                    "frc254": TeamRegionalPoolAdvancement(
+                        cmp=True, cmp_status=ChampionshipStatus.EVENT_QUALIFIED
+                    )
+                },
+                adjustments={},
+            ),
+            True,
+        )
+        result = df.get_regional_rankings(2025).get_result()
+
+    assert result is None
