@@ -79,7 +79,7 @@
     "@tanstack/eslint-plugin-query": "5.108.7",
     "@tanstack/eslint-plugin-router": "1.163.0",
     "@testing-library/react": "16.3.3",
-    "@trivago/prettier-plugin-sort-imports": "6.1.0",
+    "@trivago/prettier-plugin-sort-imports": "6.1.2",
     "@types/compression": "1.8.1",
     "@types/culori": "4.0.1",
     "@types/express": "5.0.6",
