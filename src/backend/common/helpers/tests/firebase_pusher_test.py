@@ -6,7 +6,6 @@ from unittest.mock import patch
 import pytest
 import requests
 import requests_mock
-import six
 from firebase_admin import exceptions as firebase_exceptions
 from freezegun import freeze_time
 from google.appengine.ext import ndb, testbed
@@ -60,11 +59,11 @@ class InMemoryRealtimeDb:
                 return self._make_response(404, b"not found")
             return self._make_response(200, data)
         elif request.method == "PUT":
-            body = six.ensure_binary(none_throws(request.body))
+            body = none_throws(request.body)
             self.data[request.path] = body
             return self._make_response(200, body)
         elif request.method == "PATCH":
-            body = six.ensure_binary(none_throws(request.body))
+            body = none_throws(request.body)
             return self._patch(request.path, body)
         elif request.method == "DELETE":
             return self._delete(request.path)
@@ -449,6 +448,26 @@ def test_update_match_skips_pre_2017(
 
     with pytest.raises(firebase_exceptions.NotFoundError):
         FirebasePusher._get_reference("e/2016ct/m/qm1").get()
+
+
+def test_update_match_skips_practice_matches(
+    taskqueue_stub: testbed.taskqueue_stub.TaskQueueServiceStub,
+) -> None:
+    match = Match(
+        id="2026ct_pm1",
+        alliances_json="""{"blue": {"score": -1, "teams": ["frc3464", "frc20", "frc1073"]}, "red": {"score": -1, "teams": ["frc69", "frc571", "frc176"]}}""",
+        comp_level="pm",
+        event=ndb.Key(Event, "2026ct"),
+        year=2026,
+        set_number=1,
+        match_number=1,
+    )
+
+    FirebasePusher.update_match(match, set())
+    drain_deferred(taskqueue_stub)
+
+    with pytest.raises(firebase_exceptions.NotFoundError):
+        FirebasePusher._get_reference("e/2026ct/m/pm1").get()
 
 
 def test_update_match_merges_predicted_time(

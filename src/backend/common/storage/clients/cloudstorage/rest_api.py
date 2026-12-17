@@ -31,7 +31,6 @@ import random
 import time
 from concurrent import futures
 
-import six
 from google.appengine.api import app_identity
 from google.appengine.api import lib_config
 from google.appengine.ext import ndb
@@ -158,7 +157,7 @@ class _RestApi(object):
             maker. When no custom token maker is configured, this is unused.
         """
 
-        if isinstance(scopes, six.string_types):
+        if isinstance(scopes, str):
             scopes = [scopes]
         self.scopes = scopes
         self.make_token_async = token_maker or _config.TOKEN_MAKER

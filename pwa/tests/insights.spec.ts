@@ -1,11 +1,18 @@
-import { expect, test } from '@playwright/test';
+import { getEventsByYear, getInsightsV2Year } from '~/api/tba/read';
+
+import { expect, test } from './fixtures';
+import { gotoHydrated } from './helpers';
+import events2026 from './mocks/data/events/2026.json' with { type: 'json' };
+import insights2026 from './mocks/data/insights/2026.json' with { type: 'json' };
 
 test.describe('/insights/2026 leaderboards', () => {
   test('match leaderboards name the event and match rather than the key', async ({
     page,
+    mockTba,
   }) => {
-    await page.goto('/insights/2026');
-    await page.locator('body[data-hydrated]').waitFor();
+    await mockTba(getInsightsV2Year, { path: { year: 2026 } }, insights2026);
+    await mockTba(getEventsByYear, { path: { year: 2026 } }, events2026);
+    await gotoHydrated(page, '/insights/2026');
     const link = page
       .locator('a[href^="/match/"]')
       .filter({ hasNot: page.locator('[data-slot="tooltip-content"]') })

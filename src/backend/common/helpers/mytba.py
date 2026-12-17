@@ -2,11 +2,10 @@ from dataclasses import dataclass
 from datetime import datetime
 from functools import cached_property
 from itertools import groupby
-from typing import cast, Dict, List, Optional, Set, Type
+from typing import Dict, List, Optional, Set, Type
 
 from google.appengine.ext import ndb
 
-from backend.common.consts.alliance_color import AllianceColor
 from backend.common.consts.model_type import ModelType
 from backend.common.models.event import Event
 from backend.common.models.event_team import EventTeam
@@ -55,9 +54,7 @@ class AttendanceStatsHelper:
                 if match.winning_alliance == "":
                     wlt["ties"] += 1
                 else:
-                    alliance = match.alliances[
-                        cast(AllianceColor, match.winning_alliance)
-                    ]
+                    alliance = match.alliances[match.winning_alliance]
                     if team in alliance["teams"]:
                         wlt["wins"] += 1
                     else:
@@ -199,12 +196,12 @@ class MyTBA:
         )
 
     def favorite(self, model_type: ModelType, model_key: str) -> Optional[Favorite]:
-        return self._first_model(Favorite, model_type, model_key)  # pyre-ignore[7]
+        return self._first_model(Favorite, model_type, model_key)
 
     def subscription(
         self, model_type: ModelType, model_key: str
     ) -> Optional[Subscription]:
-        return self._first_model(Subscription, model_type, model_key)  # pyre-ignore[7]
+        return self._first_model(Subscription, model_type, model_key)
 
     def _first_model(
         self,

@@ -2,15 +2,13 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { beforeAll, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import {
-  AllianceColor,
-  CompLevel,
   type HubScore2026,
-  type Match,
   type MatchScoreBreakdown2026,
   type MatchScoreBreakdown2026Alliance,
   TowerRobot2026,
 } from '~/api/tba/read';
 import ScoreByShift2026 from '~/components/tba/match/scoreByShift2026';
+import { makeMatch, makeAlliance as makeMatchAlliance } from '~/test/factories';
 
 class ResizeObserverMock {
   observe() {}
@@ -18,31 +16,12 @@ class ResizeObserverMock {
   disconnect() {}
 }
 
-// Recharts sizes the chart from the container's bounding box, which jsdom
-// reports as 0x0; give the container a real size (and leave every other
-// element, such as the measured tick text, at zero) so the chart lays out.
-const chartBox: DOMRect = {
-  x: 0,
-  y: 0,
-  top: 0,
-  left: 0,
-  right: 640,
-  bottom: 360,
-  width: 640,
-  height: 360,
-  toJSON: () => ({}),
-};
-const emptyBox: DOMRect = {
-  x: 0,
-  y: 0,
-  top: 0,
-  left: 0,
-  right: 0,
-  bottom: 0,
-  width: 0,
-  height: 0,
-  toJSON: () => ({}),
-};
+// Recharts sizes the chart from the container's clientWidth/clientHeight,
+// which jsdom reports as 0; give the container a real size (and leave every
+// other element at zero) so the chart lays out.
+function chartClientSize(element: Element, size: number) {
+  return element.classList.contains('recharts-responsive-container') ? size : 0;
+}
 
 // Recharts only draws point labels once its entry animation finishes, which
 // never happens in jsdom. It honours prefers-reduced-motion by skipping the
@@ -67,11 +46,14 @@ beforeAll(() => {
 // vitest restores spies and stubs between tests, so re-apply per test.
 beforeEach(() => {
   vi.stubGlobal('matchMedia', reducedMotionMatchMedia);
-  vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(
-    function (this: HTMLElement) {
-      return this.classList.contains('recharts-responsive-container')
-        ? chartBox
-        : emptyBox;
+  vi.spyOn(Element.prototype, 'clientWidth', 'get').mockImplementation(
+    function (this: Element) {
+      return chartClientSize(this, 640);
+    },
+  );
+  vi.spyOn(Element.prototype, 'clientHeight', 'get').mockImplementation(
+    function (this: Element) {
+      return chartClientSize(this, 360);
     },
   );
 });
@@ -148,34 +130,12 @@ const scoreBreakdown: MatchScoreBreakdown2026 = {
   }),
 };
 
-const match: Match = {
-  key: '2026test_qm1',
-  comp_level: CompLevel.QM,
-  set_number: 1,
-  match_number: 1,
+const match = makeMatch({
   alliances: {
-    red: {
-      score: 119,
-      team_keys: ['frc254', 'frc1114', 'frc2056'],
-      surrogate_team_keys: [],
-      dq_team_keys: [],
-    },
-    blue: {
-      score: 49,
-      team_keys: ['frc148', 'frc217', 'frc33'],
-      surrogate_team_keys: [],
-      dq_team_keys: [],
-    },
+    red: makeMatchAlliance(119, ['frc254', 'frc1114', 'frc2056']),
+    blue: makeMatchAlliance(49, ['frc148', 'frc217', 'frc33']),
   },
-  winning_alliance: AllianceColor.RED,
-  event_key: '2026test',
-  time: null,
-  actual_time: null,
-  predicted_time: null,
-  post_result_time: null,
-  score_breakdown: null,
-  videos: [],
-};
+});
 
 // Recharts keeps a hidden offscreen span holding the last measured tick
 // string, so look for ticks in the axis itself.

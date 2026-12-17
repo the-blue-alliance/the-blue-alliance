@@ -71,7 +71,7 @@
                       </td>
                       <td><a href="/event/{{ event.key_name }}">{{event.name}}</a></td>
                       <td>
-                        {% if event.webcast %}
+                        {% if event.webcast and (event.current_webcasts or not event.now) %}
                           {% if event.now %}
                             {% if event.webcast_status == 'offline' %}
                               <a class="btn btn-default btn-small" href="{{event.gameday_url}}" target="_blank" rel="noopener noreferrer"><span class="glyphicon glyphicon-facetime-video"></span> Offline</a>

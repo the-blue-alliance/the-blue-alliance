@@ -31,8 +31,9 @@ import math
 import os
 import threading
 import time
+import urllib.parse
+from http import client as http_client
 
-import six
 from google.appengine import runtime
 from google.appengine.api import app_identity
 from google.appengine.api import urlfetch
@@ -43,7 +44,6 @@ from google.appengine.ext.ndb import eventloop
 from google.appengine.ext.ndb import tasklets
 from google.appengine.ext.ndb import utils
 from google.appengine.runtime import apiproxy_errors
-from six.moves import http_client  # pyre-ignore[21]
 
 _RETRIABLE_EXCEPTIONS = (
     urlfetch.DownloadError,
@@ -55,7 +55,7 @@ _RETRIABLE_EXCEPTIONS = (
 
 _thread_local_settings = threading.local()
 # Used to save default retry setting for each thread.
-_thread_local_settings.default_retry_params = None  # pyre-ignore[16]
+_thread_local_settings.default_retry_params = None
 
 
 def set_default_retry_params(retry_params):
@@ -91,10 +91,7 @@ def _quote_filename(filename, encoding=None):
     # The entire path string is quoted, including the bucket, even though the
     # method claims to only encode the filename. This is OK because bucket name
     # only has unreserved chars so escaping will have no effect on it.
-    if six.PY2:
-        return six.moves.urllib.parse.quote(filename)
-    else:
-        return six.moves.urllib.parse.quote(filename, encoding=encoding)
+    return urllib.parse.quote(filename, encoding=encoding)
 
 
 def _unquote_filename(filename, encoding="utf-8"):
@@ -111,10 +108,7 @@ def _unquote_filename(filename, encoding="utf-8"):
     Returns:
       The filename unquoted.
     """
-    if six.PY2:
-        return six.moves.urllib.parse.unquote(filename)
-    else:
-        return six.moves.urllib.parse.unquote(filename, encoding=encoding)
+    return urllib.parse.unquote(filename, encoding=encoding)
 
 
 def _should_retry(resp):

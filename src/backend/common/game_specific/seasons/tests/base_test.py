@@ -1,8 +1,12 @@
 from __future__ import annotations
 
+import json
+
 import pytest
 
+from backend.common.consts.alliance_color import AllianceColor
 from backend.common.game_specific.base import (
+    alliance_breakdown,
     DefaultSeasonGameConfig,
     NoBonusRankingPointsMixin,
     NoQualAverageInRankingsMixin,
@@ -13,11 +17,28 @@ from backend.common.game_specific.seasons.default import DefaultGame
 from backend.common.game_specific.seasons.game_specifics_2010 import GameSpecifics2010
 from backend.common.game_specific.seasons.game_specifics_2021 import GameSpecifics2021
 from backend.common.game_specific.seasons.game_specifics_2026 import GameSpecifics2026
+from backend.common.models.match import Match
+
+
+def test_alliance_breakdown_returns_the_alliance_half() -> None:
+    match = Match(
+        id="2023test_qm1",
+        alliances_json=json.dumps({"red": {"score": -1}, "blue": {"score": -1}}),
+        score_breakdown_json=json.dumps(
+            {"red": {"totalPoints": 10}, "blue": {"totalPoints": 5}}
+        ),
+    )
+    assert alliance_breakdown(match, AllianceColor.BLUE) == {"totalPoints": 5}
+
+
+def test_alliance_breakdown_requires_a_breakdown() -> None:
+    with pytest.raises(AssertionError):
+        alliance_breakdown(Match(id="2023test_qm1"), AllianceColor.RED)
 
 
 def test_cannot_instantiate_abstract_root() -> None:
     with pytest.raises(TypeError):
-        SeasonGameConfig()  # pyre-ignore[45]
+        SeasonGameConfig()
 
 
 @pytest.mark.parametrize(
@@ -27,6 +48,7 @@ def test_cannot_instantiate_abstract_root() -> None:
         ("finals_can_be_tiebroken", ()),
         ("calculate_event_insights", ([],)),
         ("get_manual_coprs", ()),
+        ("get_per_robot_coprs", ()),
         ("get_prediction_relevant_stats", ()),
         ("prediction_brier_fields", ()),
         ("ranking_bonus_rp_breakdown_fields", ()),
@@ -66,6 +88,7 @@ def test_default_season_game_config_is_a_no_op() -> None:
     assert game.finals_can_be_tiebroken() is False
     assert game.calculate_event_insights([]) is None
     assert game.get_manual_coprs() == {}
+    assert game.get_per_robot_coprs() == {}
     assert game.get_prediction_relevant_stats() == []
     assert game.prediction_brier_fields() == []
     assert game.ranking_bonus_rp_breakdown_fields() == []
@@ -103,6 +126,7 @@ def test_modern_game_config_defaults() -> None:
     remote_season = GameSpecifics2021()
     assert remote_season.finals_can_be_tiebroken() is False
     assert remote_season.get_manual_coprs() == {}
+    assert remote_season.get_per_robot_coprs() == {}
     assert remote_season.prediction_brier_fields() == []
     assert remote_season.qual_average_in_rankings() is False
     assert remote_season.ranking_win_points() == 2

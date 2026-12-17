@@ -8,7 +8,10 @@ from _pytest.monkeypatch import MonkeyPatch
 from flask.testing import FlaskClient
 from google.appengine.ext import ndb
 
-import backend
+import backend.common.helpers.event_helper
+import backend.common.helpers.match_helper
+import backend.common.helpers.season_helper
+import backend.web.handlers.account
 from backend.common import auth
 from backend.common.auth import SESSION_COOKIE_LIFETIME
 from backend.common.consts.client_type import ClientType
@@ -729,6 +732,9 @@ def test_delete_confirmation(login_user, web_client: FlaskClient) -> None:
 
 
 def test_delete_post(login_user, web_client: FlaskClient) -> None:
+    login_user.uid = "account-id"
+    login_user.firebase_uid = "firebase-uid"
+
     with (
         patch.object(
             backend.web.handlers.account, "revoke_session_cookie"
@@ -741,7 +747,7 @@ def test_delete_post(login_user, web_client: FlaskClient) -> None:
     # make sure we log out the current user and that we call the deletion function
     assert mock_revoke_session_cookie.called
     assert mock_delete_account.called
-    assert mock_delete_user.called
+    mock_delete_user.assert_called_once_with("firebase-uid")
 
     assert response.status_code == 302
     parsed_response = urlparse(response.headers["Location"])
@@ -803,6 +809,23 @@ def test_login_rewrites_auth_emulator_host_for_browser(
     template, context = captured_templates[0]
     assert template.name == "account_login_required.html"
     assert context["auth_emulator_host"] == "localhost:9099"
+
+
+def test_login_rewrites_auth_emulator_host_using_request_hostname(
+    captured_templates: List[CapturedTemplate], web_client: FlaskClient
+) -> None:
+    with patch.object(
+        backend.web.handlers.account.Environment,
+        "auth_emulator_host",
+        return_value="firebase:9099",
+    ):
+        response = web_client.get("/account/login", base_url="http://192.0.2.10:8080")
+
+    assert response.status_code == 200
+    assert len(captured_templates) == 1
+    template, context = captured_templates[0]
+    assert template.name == "account_login_required.html"
+    assert context["auth_emulator_host"] == "192.0.2.10:9099"
 
 
 # ---------------------------------------------------------------------------

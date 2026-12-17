@@ -22,7 +22,7 @@
           {% endif %}
         </td>
         <td class="hidden-xs">
-          {% if event.webcast %}
+          {% if event.webcast and (event.current_webcasts or not event.now) %}
             {% if event.now %}
               {% if event.webcast_status == 'offline' %}
                 {% set webcast_ns = namespace(scheduled_start_time_utc=None) %}

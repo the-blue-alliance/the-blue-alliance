@@ -7,10 +7,10 @@ updates:
   cooldown:
     default-days: 7
   open-pull-requests-limit: 10
-  ignore:
-  - dependency-name: pyre-check
-    versions:
-    - 0.0.62
+  groups:
+    type-stubs:
+      patterns:
+        - "types-*"
 - package-ecosystem: npm
   directory: "/"
   schedule:

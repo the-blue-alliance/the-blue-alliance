@@ -1,4 +1,6 @@
 import datetime
+import secrets
+import string
 from typing import List, Optional
 
 from google.appengine.ext import ndb
@@ -22,7 +24,7 @@ class ApiAuthAccess(ndb.Model):
 
     # For both read and write:
     description: str = ndb.TextProperty(indexed=False)  # human-readable description
-    auth_types_enum: List[AuthType] = ndb.IntegerProperty(  # pyre-ignore[8]
+    auth_types_enum: List[AuthType] = ndb.IntegerProperty(
         choices=list(AuthType), repeated=True
     )  # read and write types should never be mixed
     owner: Optional[ndb.Key] = ndb.KeyProperty(kind=Account)
@@ -33,21 +35,44 @@ class ApiAuthAccess(ndb.Model):
 
     # Write only:
     secret: Optional[str] = ndb.TextProperty(indexed=False)
-    event_list: List[ndb.Key] = ndb.KeyProperty(  # pyre-ignore[8]
+    event_list: List[ndb.Key] = ndb.KeyProperty(
         kind=Event, repeated=True
     )  # events for which auth is granted
     # On update, we resolve the events in these districts and add them to event_list
-    district_list: List[ndb.Key] = ndb.KeyProperty(  # pyre-ignore[8]
-        kind=District, repeated=True
-    )
+    district_list: List[ndb.Key] = ndb.KeyProperty(kind=District, repeated=True)
     # Only for offseason events: grant access to MATCH_VIDEO for events whose webcast
     # is here (twitch channel / youtube account)
-    offseason_webcast_channels: List[str] = ndb.StringProperty(  # pyre-ignore[8]
-        repeated=True
-    )
+    offseason_webcast_channels: List[str] = ndb.StringProperty(repeated=True)
     # Allow access for all events marked official
     all_official_events: bool = ndb.BooleanProperty()
     expiration: Optional[datetime.datetime] = ndb.DateTimeProperty()
+
+    # Read keys and write secrets are bearer credentials, and write auth IDs
+    # are the lookup key for a secret. All of them must come from a
+    # cryptographically secure source, never from `random`.
+    TOKEN_ALPHABET = string.ascii_letters + string.digits
+    AUTH_ID_LENGTH = 16
+    READ_KEY_LENGTH = 64
+    SECRET_LENGTH = 64
+
+    @classmethod
+    def generate_auth_id(cls) -> str:
+        """The public identifier of a write key (X-TBA-Auth-Id)."""
+        return cls._generate_token(cls.AUTH_ID_LENGTH)
+
+    @classmethod
+    def generate_read_key(cls) -> str:
+        """The bearer token for the read API (X-TBA-Auth-Key); also the entity ID."""
+        return cls._generate_token(cls.READ_KEY_LENGTH)
+
+    @classmethod
+    def generate_secret(cls) -> str:
+        """The signing secret of a write key (used for X-TBA-Auth-Sig)."""
+        return cls._generate_token(cls.SECRET_LENGTH)
+
+    @classmethod
+    def _generate_token(cls, length: int) -> str:
+        return "".join(secrets.choice(cls.TOKEN_ALPHABET) for _ in range(length))
 
     def put(self, *args, **kwargs):
         # Validation for making sure that we never mix the READ_API and other write types together

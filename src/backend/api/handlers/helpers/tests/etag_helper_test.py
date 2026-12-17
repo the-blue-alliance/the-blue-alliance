@@ -193,12 +193,14 @@ def test_get_incoming_etags_raw_header_fallback(app: Flask) -> None:
         assert get_incoming_etags() == ["*"]
 
 
-def test_get_incoming_etags_raw_header_fallback_multiple(app: Flask) -> None:
+def test_get_incoming_etags_star_in_list(app: Flask) -> None:
+    # Werkzeug treats "*" as match-any only when it is the whole header. In a
+    # list, "*" and W/* parse as one ordinary tag, merged by as_set().
     with app.test_request_context(
         "/api/v3/team/frc254",
         headers={"If-None-Match": "*, , W/*"},
     ):
-        assert get_incoming_etags() == ["*", "*"]
+        assert get_incoming_etags() == ["*"]
 
 
 def test_is_etag_valid_memcache_error(

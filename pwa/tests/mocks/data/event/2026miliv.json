@@ -1,0 +1,43 @@
+{
+  "key": "2026miliv",
+  "name": "FIM District Livonia Event presented by Aisin",
+  "short_name": "Livonia",
+  "event_code": "miliv",
+  "event_type": 1,
+  "event_type_string": "District",
+  "parent_event_key": null,
+  "playoff_type": 10,
+  "playoff_type_string": "Double Elimination Bracket (8 Alliances)",
+  "district": {
+    "key": "2026fim",
+    "year": 2026,
+    "abbreviation": "fim",
+    "display_name": "FIRST in Michigan",
+    "official_advancement_counts": { "dcmp": 160, "cmp": 83 }
+  },
+  "division_keys": [],
+  "first_event_id": null,
+  "first_event_code": "miliv",
+  "year": 2026,
+  "timezone": "America/New_York",
+  "week": 4,
+  "website": "http://www.firstinmichigan.org",
+  "remap_teams": null,
+  "city": "Livonia",
+  "state_prov": "MI",
+  "country": "USA",
+  "postal_code": "48150",
+  "lat": null,
+  "lng": null,
+  "location_name": "Churchill High School",
+  "address": "8900 N Newburgh Road",
+  "gmaps_place_id": null,
+  "gmaps_url": null,
+  "start_date": "2026-04-02",
+  "end_date": "2026-04-04",
+  "webcasts": [
+    { "type": "youtube", "channel": "16HqBUeYWqg", "date": "2026-04-02" },
+    { "type": "youtube", "channel": "l_DiisV8vjY", "date": "2026-04-03" },
+    { "type": "youtube", "channel": "THcjGkxAUE4", "date": "2026-04-04" }
+  ]
+}

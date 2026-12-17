@@ -77,6 +77,12 @@ cron:
     schedule: every day 01:00
     timezone: America/Los_Angeles
 
+  # Match Predictions (BPR shadow mode — writes to GCS only)
+  - description: Nightly Clean Season Predictions Replay (Shadow)
+    url: /backend-tasks-b2/enqueue/math/predictions_season_replay
+    schedule: every day 00:30
+    timezone: America/Los_Angeles
+
   - description: Prediction Insights Calculation
     url: /backend-tasks-b2/enqueue/math/insights/predictions
     schedule: every day 01:00

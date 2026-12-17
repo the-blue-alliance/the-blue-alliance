@@ -28,7 +28,7 @@ def test_preload_apiv3_key_from_sitevar(ndb_stub, local_client: Client) -> None:
     assert resp.status_code == 200
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert soup.find(id="apiv3_key")["value"] == "test_apiv3_key"
+    assert none_throws(soup.find(id="apiv3_key"))["value"] == "test_apiv3_key"
 
 
 def test_preload_nexus_key_from_sitevar(ndb_stub, local_client: Client) -> None:
@@ -40,7 +40,7 @@ def test_preload_nexus_key_from_sitevar(ndb_stub, local_client: Client) -> None:
     assert resp.status_code == 200
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert soup.find(id="nexus_api_key")["value"] == "test_nexus_key"
+    assert none_throws(soup.find(id="nexus_api_key"))["value"] == "test_nexus_key"
 
 
 def test_success_shows_alert(local_client: Client) -> None:

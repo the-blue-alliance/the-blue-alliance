@@ -3,7 +3,7 @@ from unittest.mock import Mock, patch
 from urllib.parse import parse_qsl, urlparse
 
 import pytest
-import werkzeug
+import werkzeug.exceptions
 from flask import make_response, request
 
 import backend.common.auth as backend_auth

@@ -689,3 +689,22 @@ def test_has_permission() -> None:
 )
 def test_email_verified(claims: dict, expected: bool) -> None:
     assert User(session_claims=claims).email_verified is expected
+
+
+def test_firebase_uid_is_the_sign_ins_not_the_accounts() -> None:
+    Account(id="account-id", email="zach@thebluealliance.com").put()
+
+    user = User(
+        session_claims={"uid": "firebase-uid", "email": "zach@thebluealliance.com"}
+    )
+
+    assert user.uid == "account-id"
+    assert user.firebase_uid == "firebase-uid"
+
+
+@pytest.mark.parametrize(
+    "claims, expected",
+    [({}, None), ({"firebase": {"sign_in_provider": "apple.com"}}, "apple.com")],
+)
+def test_sign_in_provider(claims: dict, expected: str | None) -> None:
+    assert User(session_claims=claims).sign_in_provider == expected

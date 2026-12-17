@@ -10,7 +10,9 @@ from contextvars import ContextVar
 from typing import Any, Dict, Generator, Generic, List, Optional, Set, Type, Union
 
 import orjson
+from google.appengine.api import datastore_errors
 from google.appengine.ext import ndb
+from google.appengine.runtime import apiproxy_errors
 from pyre_extensions import none_throws
 
 from backend.common.consts.api_version import ApiMajorVersion
@@ -48,6 +50,16 @@ def track_accessed_query_cache_keys() -> Generator[Dict[str, str], None, None]:
         accessed_query_cache_keys_ctx.reset(token)
 
 
+def _is_too_large_to_cache(e: Exception) -> bool:
+    # Prod Datastore: BadRequestError 'The value of property "result" is longer than 1048487 bytes.'
+    # The local API stub rejects the whole Put RPC as RequestTooLargeError instead.
+    if isinstance(e, apiproxy_errors.RequestTooLargeError):
+        return True
+    return isinstance(e, datastore_errors.BadRequestError) and "is longer than" in str(
+        e
+    )
+
+
 class DatabaseQuery(abc.ABC, Generic[QueryReturn, DictQueryReturn]):
     _query_args: Dict[str, Any]
     DICT_CONVERTER: Optional[Type[ConverterBase[QueryReturn, DictQueryReturn]]] = None
@@ -56,7 +68,7 @@ class DatabaseQuery(abc.ABC, Generic[QueryReturn, DictQueryReturn]):
         self._query_args = kwargs
 
     @abc.abstractmethod
-    def _query_async(self) -> TypedFuture[QueryReturn]: ...
+    def _query_async(self, *args: Any, **kwargs: Any) -> TypedFuture[QueryReturn]: ...
 
     @ndb.tasklet
     def _do_query(self, *args, **kwargs) -> Generator[Any, Any, QueryReturn]:
@@ -78,8 +90,7 @@ class DatabaseQuery(abc.ABC, Generic[QueryReturn, DictQueryReturn]):
                 f"{self.__class__.__name__} does not provide a Dict converter!"
             )
 
-        # See https://github.com/facebook/pyre-check/issues/267
-        return self.DICT_CONVERTER(res).convert(_dict_version)  # pyre-ignore[45]
+        return self.DICT_CONVERTER(res).convert(_dict_version)
 
     def fetch(self) -> QueryReturn:
         return self.fetch_async().get_result()
@@ -159,7 +170,7 @@ class CachedDatabaseQuery(
                 serialized = orjson.dumps(result)
                 span.set_label("byte_size", str(len(serialized)))
                 return hashlib.md5(serialized).hexdigest()
-            except (TypeError, orjson.JSONEncodeError):
+            except TypeError:
                 span.set_label("result_type", "pickle")
                 pickled = pickle.dumps(result, protocol=4)
                 span.set_label("byte_size", str(len(pickled)))
@@ -210,34 +221,21 @@ class CachedDatabaseQuery(
             None,
         )
 
-    @classmethod
-    def validate_db_version_for_deletion(cls, db_version: int) -> None:
-        """Validate that db_version is safe to delete.
-
-        Rules:
-        - Must be a positive integer
-        - Must be less than (CURRENT_VERSION - 1), ensuring the prior version
-          is kept as a buffer.
-
-        Args:
-            db_version: The database version to validate
-
-        Raises:
-            ValueError: If db_version is invalid or too recent
-        """
-        if db_version <= 0:
-            raise ValueError(
-                f"Cannot delete version {db_version}: must be a positive integer"
+    def _log_cache_write_failure(
+        self, cache_key: str, cqr: CachedQueryResult, e: Exception
+    ) -> None:
+        if _is_too_large_to_cache(e):
+            # Expected for very large results: serve uncached, no traceback.
+            logging.warning(
+                "Query result too large to cache; skipping write. "
+                "cache_key=%s query=%s size_bytes=%d",
+                cache_key,
+                self.__class__.__name__,
+                cqr.stored_size_bytes(),
             )
-
-        current_version = cls.DATABASE_QUERY_VERSION
-        min_safe_current = current_version - 1
-        if db_version >= min_safe_current:
-            raise ValueError(
-                f"Cannot delete version {db_version}: must be less than "
-                f"{min_safe_current} (current version {current_version} must "
-                "have at least one prior version as a buffer)"
-            )
+            return
+        logging.warning(f"CachedQueryResult.put_async() failed: {cache_key}")
+        logging.exception(e)
 
     @ndb.tasklet
     def _do_query(self, *args, **kwargs) -> Generator[Any, Any, QueryReturn]:
@@ -271,16 +269,12 @@ class CachedDatabaseQuery(
                 with Span(f"{self.__class__.__name__}._query_async"):
                     query_result = yield self._query_async(*args, **kwargs)
                 if self.CACHE_WRITES_ENABLED:
+                    cqr = CachedQueryResult(id=cache_key, result=query_result)
                     try:
                         with Span("query.async_cache_write"):
-                            yield CachedQueryResult(
-                                id=cache_key, result=query_result
-                            ).put_async()
+                            yield cqr.put_async()
                     except Exception as e:
-                        logging.warning(
-                            f"CachedQueryResult.put_async() failed: {cache_key}"
-                        )
-                        logging.exception(e)
+                        self._log_cache_write_failure(cache_key, cqr, e)
                 self._record_accessed_cache_key(cache_key, query_result)
                 return query_result
 
@@ -304,10 +298,9 @@ class CachedDatabaseQuery(
         if not self.DICT_CACHING_ENABLED:
             with Span(f"{self.__class__.__name__}._query_async"):
                 query_result = yield self._query_async(*args, **kwargs)
-            # See https://github.com/facebook/pyre-check/issues/267
-            converted_result = none_throws(self.DICT_CONVERTER)(  # pyre-ignore[45]
-                query_result
-            ).convert(_dict_version)
+            converted_result = none_throws(self.DICT_CONVERTER)(query_result).convert(
+                _dict_version
+            )
             self._record_accessed_cache_key(cache_key, converted_result)
             return converted_result
 
@@ -321,24 +314,18 @@ class CachedDatabaseQuery(
                 with Span(f"{self.__class__.__name__}._query_async"):
                     query_result = yield self._query_async(*args, **kwargs)
 
-                # See https://github.com/facebook/pyre-check/issues/267
-                converted_result = none_throws(self.DICT_CONVERTER)(  # pyre-ignore[45]
+                converted_result = none_throws(self.DICT_CONVERTER)(
                     query_result
                 ).convert(_dict_version)
 
                 cqr = None
                 if self.CACHE_WRITES_ENABLED:
+                    cqr = CachedQueryResult(id=cache_key, result_dict=converted_result)
                     try:
                         with Span("query.async_cache_write"):
-                            cqr = CachedQueryResult(
-                                id=cache_key, result_dict=converted_result
-                            )
                             yield cqr.put_async()
                     except Exception as e:
-                        logging.warning(
-                            f"CachedQueryResult.put_async() failed: {cache_key}"
-                        )
-                        logging.exception(e)
+                        self._log_cache_write_failure(cache_key, cqr, e)
 
                 if converted_result is None:
                     self._record_accessed_cache_key(cache_key, None)
@@ -412,26 +399,21 @@ class CachedDatabaseQuery(
                     query_result = yield self._query_async(*args, **kwargs)
 
                 converted_result = (
-                    none_throws(self.DICT_CONVERTER)(  # pyre-ignore[45]
-                        query_result
-                    ).convert(_dict_version)
+                    none_throws(self.DICT_CONVERTER)(query_result).convert(
+                        _dict_version
+                    )
                     if self.DICT_CONVERTER is not None
                     else query_result
                 )
 
                 cqr = None
                 if self.DICT_CACHING_ENABLED and self.CACHE_WRITES_ENABLED:
+                    cqr = CachedQueryResult(id=cache_key, result_dict=converted_result)
                     try:
                         with Span("query.async_cache_write"):
-                            cqr = CachedQueryResult(
-                                id=cache_key, result_dict=converted_result
-                            )
                             yield cqr.put_async()
                     except Exception as e:
-                        logging.warning(
-                            f"CachedQueryResult.put_async() failed: {cache_key}"
-                        )
-                        logging.exception(e)
+                        self._log_cache_write_failure(cache_key, cqr, e)
 
                 if converted_result is None:
                     self._record_accessed_cache_key(cache_key, None)

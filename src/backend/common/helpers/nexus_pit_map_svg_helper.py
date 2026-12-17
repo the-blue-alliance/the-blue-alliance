@@ -158,7 +158,7 @@ class NexusEventDetailsSVGHelper:
     def _fmt_number(value: float) -> str:
         rounded = round(value, 4)
         if math.isclose(rounded, round(rounded)):
-            return str(int(round(rounded)))
+            return str(round(rounded))
         return f"{rounded:.4f}".rstrip("0").rstrip(".")
 
     @classmethod

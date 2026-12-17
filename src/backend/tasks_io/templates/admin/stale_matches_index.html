@@ -1,0 +1,11 @@
+{% extends "admin/_base.html" %}
+{% block title %}Stale matches{% endblock %}
+{% block content %}
+<h1>Stale matches</h1>
+<p>Each year lists its events that ended more than {{ stale_after_days }} days ago and still have unplayed qualification or playoff matches. From an event, you can update it from FRC and delete unplayed matches FRC doesn't have.</p>
+<ul class="list-inline" data-testid="years">
+  {% for year in years %}
+  <li><a href="/tasks/admin/matches/stale/year/{{ year }}">{{ year }}</a></li>
+  {% endfor %}
+</ul>
+{% endblock %}

@@ -141,7 +141,7 @@ class Event(CachedModel):
         ndb.KeyProperty()
     )  # This is the division -> event champs relationship
     # event champs -> all divisions
-    divisions: List[ndb.Key] = ndb.KeyProperty(repeated=True)  # pyre-ignore[8]
+    divisions: List[ndb.Key] = ndb.KeyProperty(repeated=True)
     facebook_eid = ndb.TextProperty(indexed=False)  # from Facebook
     custom_hashtag = ndb.TextProperty(indexed=False)  # Custom HashTag
     website = ndb.TextProperty(indexed=False)
@@ -399,7 +399,7 @@ class Event(CachedModel):
         return self.withinDays(-1, 1)
 
     def should_skip_eventteams(self) -> bool:
-        config = cast(EventSyncOverrides, self.sync_overrides or {})
+        config = self.sync_overrides or {}
         if config.get("skip_eventteams", False):
             return True
 

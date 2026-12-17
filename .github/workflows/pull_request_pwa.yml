@@ -157,6 +157,8 @@ jobs:
 
   pwa-playwright:
     name: "[pwa] Playwright Tests"
+    env:
+      VITE_TBA_API_READ_KEY: playwright-no-production-access
     strategy:
       fail-fast: false
       matrix:
@@ -181,10 +183,12 @@ jobs:
 
       - name: Install Playwright browsers
         working-directory: pwa
-        run: pnpm exec playwright install --with-deps
+        run: pnpm exec playwright install --only-shell chromium
 
       - name: Build application
         working-directory: pwa
+        env:
+          PWA_SKIP_PRERENDER: "1"
         run: pnpm run build
 
       - name: Run Playwright tests

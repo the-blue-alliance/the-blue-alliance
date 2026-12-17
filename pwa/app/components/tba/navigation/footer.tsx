@@ -3,13 +3,10 @@ import { useMemo } from 'react';
 import { Fragment } from 'react/jsx-runtime';
 import { Temporal } from 'temporal-polyfill';
 
-import MoonIcon from '~icons/lucide/moon';
-import SunIcon from '~icons/lucide/sun';
 import GithubIcon from '~icons/simple-icons/github';
 
-import andymarkLogo from '~/images/images/andymark-logo.png';
+import { FooterSponsorCredit } from '~/components/tba/navigation/sponsorCredits';
 import { useIsHydrated } from '~/lib/hooks';
-import { useTheme } from '~/lib/theme';
 
 type InternalLink = {
   icon?: React.ComponentType<React.SVGProps<SVGSVGElement>>;
@@ -36,6 +33,8 @@ const links: NavigationLink[] = [
   { label: 'Thanks', to: '/thanks' },
   { label: 'Add Data', to: '/add-data' },
   { label: 'API Documentation', to: '/apidocs' },
+  { label: 'FAQ', to: '/faq' },
+  { label: 'Brand', to: '/brand' },
   {
     label: 'Blog',
     href: 'https://blog.thebluealliance.com',
@@ -47,39 +46,6 @@ const links: NavigationLink[] = [
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-expect-error
 const commitHash = __COMMIT_HASH__ as string;
-
-const themes = [['light', SunIcon] as const, ['dark', MoonIcon] as const];
-
-function ThemeToggle() {
-  const { setTheme, resolvedTheme } = useTheme();
-  const mounted = useIsHydrated();
-  const value = mounted ? resolvedTheme : null;
-
-  return (
-    <button
-      className="group inline-flex cursor-pointer items-center rounded-full
-        border p-1"
-      aria-label="Toggle Theme"
-      data-mounted={mounted}
-      onClick={() => setTheme(value === 'light' ? 'dark' : 'light')}
-    >
-      {themes.map(([key, Icon]) => {
-        return (
-          <Icon
-            key={key}
-            fill="currentColor"
-            data-active={value === key}
-            className={`size-6.5 rounded-full p-1.5 text-muted-foreground
-            transition-colors group-hover:text-accent-foreground
-            data-[active=true]:bg-black/5
-            data-[active=true]:text-accent-foreground
-            dark:data-[active=true]:bg-accent`}
-          />
-        );
-      })}
-    </button>
-  );
-}
 
 // Computed client-side (rather than in the root loader) so the timestamp
 // doesn't make the root loader non-deterministic — a stale value baked into
@@ -105,7 +71,7 @@ export const Footer = () => {
   return (
     <footer
       className="mt-(--footer-inset-top) flex flex-col space-y-3 border-t
-        bg-neutral-50 dark:bg-neutral-900"
+        bg-surface-subtle"
     >
       <div
         className="mx-auto w-full px-4 sm:max-w-160 md:max-w-3xl md:px-8
@@ -148,31 +114,15 @@ export const Footer = () => {
               </Fragment>
             ))}
           </div>
-          <ThemeToggle />
         </div>
         <div
-          className="relative isolate flex justify-between gap-0.5 border-t
-            border-neutral-600/10 py-5 text-sm max-md:flex-col md:items-center"
+          className="relative isolate flex flex-col gap-2 border-t
+            border-neutral-600/10 py-5 text-sm"
         >
-          <span>
-            Thanks to our platinum sponsor
-            <a
-              href="https://www.andymark.com/"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <img
-                src={andymarkLogo}
-                alt="AndyMark"
-                width={450}
-                height={81}
-                className="ml-2 inline h-4 w-auto"
-              />
-            </a>
-          </span>
+          <FooterSponsorCredit />
 
           <p className="text-xs text-neutral-600 dark:text-neutral-400">
-            Data provided by the{' '}
+            Data from{' '}
             <a
               href="https://frc-events.firstinspires.org/services/API"
               target="_blank"
@@ -181,7 +131,7 @@ export const Footer = () => {
             >
               <i>FIRST</i>® Events API
             </a>
-            {renderTime && <>. Generated on {renderTime}</>}. Commit:{' '}
+            {renderTime && <>. Generated {renderTime}</>}. Commit:{' '}
             <a
               href={`https://github.com/the-blue-alliance/the-blue-alliance/commit/${commitHash}`}
               target="_blank"

@@ -1,5 +1,4 @@
 from backend.common.models.alliance import EventAlliance
-from backend.common.models.keys import EventKey
 from backend.common.queries.team_query import EventEventTeamsQuery
 
 
@@ -7,7 +6,7 @@ from backend.common.queries.team_query import EventEventTeamsQuery
 def add_alliance_status(
     event_key: str, alliances: list[EventAlliance]
 ) -> list[EventAlliance]:
-    event_teams = EventEventTeamsQuery(event_key=EventKey(event_key)).fetch()
+    event_teams = EventEventTeamsQuery(event_key=event_key).fetch()
     event_teams_by_key = {
         event_team.team.id(): event_team
         for event_team in event_teams

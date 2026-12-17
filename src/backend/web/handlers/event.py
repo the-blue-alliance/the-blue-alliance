@@ -5,7 +5,7 @@ import json
 import re
 from collections import OrderedDict
 from datetime import datetime, timedelta
-from typing import cast, Dict, List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import pytz
 from flask import abort, redirect, request
@@ -42,7 +42,6 @@ from backend.common.models.match import Match
 from backend.common.models.nexus_event_details import NexusEventDetails
 from backend.common.models.regional_champs_pool import RegionalChampsPool
 from backend.common.models.team import Team
-from backend.common.nexus_api.types import PitMap
 from backend.common.queries import (
     district_query,
     event_query,
@@ -177,7 +176,7 @@ def event_detail(event_key: EventKey) -> Response:
     cleaned_matches = event.matches
     # MatchHelper.delete_invalid_matches(event.matches, event)
     match_count, matches = MatchHelper.organized_matches(cleaned_matches)
-    teams = TeamHelper.sort_teams(event.teams)  # pyre-ignore[6]
+    teams = TeamHelper.sort_teams(event.teams)
 
     # Organize medias by team
     image_medias = MediaHelper.get_images(
@@ -413,7 +412,12 @@ def event_detail(event_key: EventKey) -> Response:
     district = district_future.get_result() if district_future else None
     event_divisions = None
     if event_divisions_future:
-        event_divisions = [e.get_result() for e in event_divisions_future]
+        # Divisions that haven't been imported yet have no Event entity
+        event_divisions = [
+            division
+            for division in (f.get_result() for f in event_divisions_future)
+            if division is not None
+        ]
     elif event_codivisions_future:
         event_divisions = event_codivisions_future.get_result()
 
@@ -548,7 +552,7 @@ def event_pitmap(event_key: EventKey) -> Response:
 
     try:
         template_values = NexusEventDetailsSVGHelper.template_values(
-            cast(PitMap, nexus_event_details.pitmap_json),
+            nexus_event_details.pitmap_json,
             event.nexus_code_for_api,
             highlight_team_keys=highlight_team_keys,
             label_event_keys=_label_event_keys_for(event),

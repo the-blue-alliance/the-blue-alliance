@@ -11,8 +11,6 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   retries: process.env.CI ? 2 : 0,
-  /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: process.env.CI ? [['list'], ['github'], ['blob']] : [['line']],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -22,6 +20,9 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+
+    /* A service worker that takes control mid-test bypasses page.route, so hangRequests and other page-level mocks stop applying */
+    serviceWorkers: 'block',
   },
 
   /* Configure projects for major browsers */
@@ -34,15 +35,17 @@ export default defineConfig({
     /* Test against mobile viewports. */
     {
       name: 'Mobile Chrome',
-      use: { ...devices['iPhone 15'] },
+      use: { ...devices['iPhone 15'], defaultBrowserType: 'chromium' },
       grep: /(mobile)/,
     },
   ],
 
   /* Run build and run prod server before starting the tests */
   webServer: {
-    command: 'pnpm run start',
-    url: 'http://localhost:3000',
+    command:
+      'cross-env NODE_ENV=production node --import ./tests/mocks/ssrPreload.ts ./server.js',
+    // A static file, so the readiness check never renders a page or calls the TBA API
+    url: 'http://localhost:3000/robots.txt',
     reuseExistingServer: !process.env.CI,
     stderr: 'pipe',
   },

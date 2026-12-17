@@ -11,6 +11,7 @@ from backend.common.consts.renamed_districts import RenamedDistricts
 from backend.common.models.cached_model import CachedModel
 from backend.common.models.district_advancement import (
     AdvancementCounts,
+    ApiDistrictRankingTeamData,
     DistrictAdvancement,
     DistrictAdvancementCutoffs,
 )
@@ -35,6 +36,11 @@ class District(CachedModel):
     # District rankings as calculated by TBA
     rankings: List[DistrictRanking] = safe_cast(
         List[DistrictRanking], ndb.JsonProperty()
+    )
+    # Last complete FIRST rankings fetch, used only to order otherwise tied teams.
+    first_rankings: Optional[Dict[TeamKey, ApiDistrictRankingTeamData]] = cast(
+        Optional[Dict[TeamKey, ApiDistrictRankingTeamData]],
+        ndb.JsonProperty(compressed=True),
     )
     # Dict of team key -> advancement data
     advancement: DistrictAdvancement = safe_cast(
@@ -67,6 +73,7 @@ class District(CachedModel):
         "advancement_cutoffs",
         "display_name",
         "elasticsearch_name",
+        "first_rankings",
         "rankings",
         "uses_official_webcast_unit",
     }
@@ -100,9 +107,9 @@ class District(CachedModel):
         # Returns the advancement counts as specified in the FIRST manual for the district
         # If the district/year is not found, returns 0 for both dcmp and cmp
 
-        latest_code = RenamedDistricts.get_latest_code(self.abbreviation)
+        canonical_code = RenamedDistricts.get_canonical_code(self.abbreviation)
         return FIRST_MANUAL_DISTRICT_ADVANCEMENT_COUNTS.get(self.year, {}).get(
-            latest_code, AdvancementCounts(dcmp=0, cmp=0)
+            canonical_code, AdvancementCounts(dcmp=0, cmp=0)
         )
 
     @classmethod

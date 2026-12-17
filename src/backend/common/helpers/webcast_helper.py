@@ -201,7 +201,7 @@ class WebcastParser:
             return youtube_id
 
     @classmethod
-    def _parse_ustream_channel(cls, html: str) -> Optional[str]:
+    def _parse_ustream_channel(cls, html: str | bytes) -> Optional[str]:
         from bs4 import BeautifulSoup
 
         content = html
@@ -213,13 +213,13 @@ class WebcastParser:
             return None
         else:
             channel_id = el["content"]
-            if channel_id:
+            if channel_id and isinstance(channel_id, str):
                 return channel_id
             else:
                 return None
 
     @classmethod
-    def _parse_livestream_channel(cls, html: str) -> Optional[Tuple[str, str]]:
+    def _parse_livestream_channel(cls, html: str | bytes) -> Optional[Tuple[str, str]]:
         from bs4 import BeautifulSoup
 
         content = html
@@ -227,7 +227,7 @@ class WebcastParser:
         # parse html for the channel id
         soup = BeautifulSoup(content, "html.parser")
         el = soup.find("meta", {"name": "twitter:player"})
-        if el is None:
+        if el is None or not isinstance(el["content"], str):
             return None
         else:
             regex1 = re.match(

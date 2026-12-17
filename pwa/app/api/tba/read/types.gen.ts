@@ -44,6 +44,36 @@ export type ApiStatusAppVersion = {
   latest_app_version: number;
 };
 
+export type SponsorsList = {
+  /**
+   * Platinum sponsors in display order. Contains 0 to 3 entries.
+   */
+  sponsors: Array<Sponsor>;
+};
+
+export type Sponsor = {
+  /**
+   * Sponsor name. Use as the logo's alt text, or show it as text when there is no logo.
+   */
+  name: string;
+  /**
+   * Absolute https URL the sponsor credit links to.
+   */
+  url: string;
+  /**
+   * How to show the logo. `wordmark`: the logo already spells the sponsor's name, so show it alone. `mark`: a square logo, shown with the name beside it. Other values may be added later; clients must treat any value they do not recognize as `wordmark`.
+   */
+  logo_style: string;
+  /**
+   * Absolute https URL of a full-color PNG logo for light backgrounds, or null if there is none.
+   */
+  logo_url: string | null;
+  /**
+   * Absolute https URL of a white PNG logo for dark or brand-colored backgrounds, or null if there is none.
+   */
+  logo_url_dark: string | null;
+};
+
 /**
  * AllianceColor
  *
@@ -802,12 +832,15 @@ export type DistrictAdvancementResponse = {
 };
 
 export type DistrictInsight = {
+  /**
+   * District-wide and per-region insight data, or null if the district has no district-data insight.
+   */
   district_data: {
     region_data: {
       [key: string]: DistrictInsightRegionData;
     } | null;
     district_wide_data: DistrictInsightRegionData | null;
-  };
+  } | null;
   team_data: {
     [key: string]: {
       district_seasons: number;
@@ -819,12 +852,24 @@ export type DistrictInsight = {
       individual_awards: number;
       quals_record: WltRecord;
       elims_record: WltRecord;
+      /**
+       * Number of blue banner awards the team has won at this district's events.
+       */
+      blue_banners: number;
       in_district_extra_play_count: number;
       total_matches_played: number;
       dcmp_appearances: number;
       cmp_appearances: number;
     };
   } | null;
+  /**
+   * Per-year district insights, keyed by year (for example `2024`), each mapping an insight name (for example `blue_banners`, `match_highscore`) to that insight's data. The shape of the data depends on the insight. A year with no insights is an empty object.
+   */
+  seasonal_insights: {
+    [key: string]: {
+      [key: string]: unknown;
+    };
+  };
 };
 
 /**
@@ -1013,6 +1058,10 @@ export type HubScore2026 = {
   totalPoints: number;
   transitionCount: number;
   transitionPoints: number;
+  /**
+   * Hub fuel count the FRC Events API reports as uncounted.
+   */
+  uncounted?: number;
 };
 
 export enum EndgameRobot2018 {
@@ -1205,6 +1254,10 @@ export type EventDistrictPoints = {
        * Points awarded for qualification match performance.
        */
       qual_points: number;
+      /**
+       * Team age points awarded at this event under the Regional Championship pool rules, included in `total`. Present only for teams that earned them at a regional event.
+       */
+      rookie_bonus?: number;
     };
   };
   /**
@@ -1223,17 +1276,17 @@ export type EventDistrictPoints = {
  */
 export type EventInsights = {
   /**
-   * Inights for the qualification round of an event
+   * Insights for the qualification round of an event, or null if the event has no played qualification matches (for example, a Championship or District Championship finals event, or an event that has not started).
    */
   qual?: {
     [key: string]: unknown;
-  };
+  } | null;
   /**
-   * Insights for the playoff round of an event
+   * Insights for the playoff round of an event, or null if the event has no played playoff matches.
    */
   playoff?: {
     [key: string]: unknown;
-  };
+  } | null;
 };
 
 /**
@@ -1854,6 +1907,7 @@ export type Match = {
    * Score breakdown for auto, teleop, etc. points. Varies from year to year. May be null.
    */
   score_breakdown:
+    | MatchScoreBreakdown2014
     | MatchScoreBreakdown2015
     | MatchScoreBreakdown2016
     | MatchScoreBreakdown2017
@@ -1882,13 +1936,43 @@ export type Match = {
 };
 
 /**
+ * 2014 score breakdowns exist only for matches uploaded through the trusted API, such as offseason events.
+ */
+export type MatchScoreBreakdown2014 = {
+  blue: MatchScoreBreakdown2014Alliance;
+  red: MatchScoreBreakdown2014Alliance;
+};
+
+export type MatchScoreBreakdown2014Alliance = {
+  /**
+   * Autonomous points.
+   */
+  auto?: number;
+  /**
+   * Assist points.
+   */
+  assist?: number;
+  /**
+   * Truss and catch points.
+   */
+  'truss+catch'?: number;
+  /**
+   * Teleop goal points plus foul points.
+   */
+  'teleop_goal+foul'?: number;
+};
+
+/**
  * See the 2015 FMS API documentation for a description of each value
  */
 export type MatchScoreBreakdown2015 = {
   blue: MatchScoreBreakdown2015Alliance;
   red: MatchScoreBreakdown2015Alliance;
-  coopertition: 'None' | 'Unknown' | 'Stack';
-  coopertition_points: number;
+  coopertition: 'None' | 'Unknown' | 'Set' | 'Stack';
+  /**
+   * Coopertition points. Omitted when the alliances scored no coopertition, where `coopertition` is `None` or `Unknown`.
+   */
+  coopertition_points?: number;
 };
 
 export type MatchScoreBreakdown2015Alliance = {
@@ -1918,6 +2002,10 @@ export type MatchScoreBreakdown2015Alliance = {
   litter_count_landfill?: number;
   litter_count_unprocessed?: number;
   robot_set?: boolean;
+  /**
+   * Coopertition points, present only on breakdowns uploaded through the trusted API (such as offseason events), which record them per alliance. FMS-sourced breakdowns record them in the top-level `coopertition_points` instead.
+   */
+  coopertition_points?: number;
 };
 
 /**
@@ -2271,9 +2359,14 @@ export type MatchScoreBreakdown2023Alliance = {
   foulCount: number;
   foulPoints: number;
   techFoulCount: number;
+  g405Penalty?: boolean;
+  h111Penalty?: boolean;
   linkPoints?: number;
   links?: Array<{
-    nodes: Array<'None' | 'Cone' | 'Cube'>;
+    /**
+     * Indices (0-8) of the three adjacent nodes in the row that form the link.
+     */
+    nodes: Array<number>;
     row: 'Bottom' | 'Mid' | 'Top';
   }> | null;
   sustainabilityBonusAchieved?: boolean;
@@ -2372,7 +2465,7 @@ export type MatchScoreBreakdown2025Alliance = {
   autoLineRobot3: AutoLineRobot2024;
   autoMobilityPoints: number;
   autoPoints: number;
-  autoReef: {
+  autoReef?: {
     topRow: ReefRow2025;
     midRow: ReefRow2025;
     botRow: ReefRow2025;
@@ -2394,22 +2487,22 @@ export type MatchScoreBreakdown2025Alliance = {
   coopertitionCriteriaMet?: boolean;
   coralBonusAchieved?: boolean;
   endGameBargePoints: number;
-  endGameRobot1: EndGameRobot2025;
-  endGameRobot2: EndGameRobot2025;
-  endGameRobot3: EndGameRobot2025;
-  foulCount: number;
+  endGameRobot1?: EndGameRobot2025;
+  endGameRobot2?: EndGameRobot2025;
+  endGameRobot3?: EndGameRobot2025;
+  foulCount?: number;
   foulPoints: number;
-  g206Penalty: boolean;
-  g410Penalty: boolean;
-  g418Penalty: boolean;
-  g428Penalty: boolean;
+  g206Penalty?: boolean;
+  g410Penalty?: boolean;
+  g418Penalty?: boolean;
+  g428Penalty?: boolean;
   netAlgaeCount: number;
   rp: number;
-  techFoulCount: number;
+  techFoulCount?: number;
   teleopCoralCount: number;
   teleopCoralPoints: number;
   teleopPoints: number;
-  teleopReef: {
+  teleopReef?: {
     topRow: ReefRow2025;
     midRow: ReefRow2025;
     botRow: ReefRow2025;
@@ -2440,7 +2533,7 @@ export type MatchScoreBreakdown2026 = {
 };
 
 export type MatchScoreBreakdown2026Alliance = {
-  adjustPoints: number;
+  adjustPoints?: number;
   autoTowerPoints: number;
   autoTowerRobot1: TowerRobot2026;
   autoTowerRobot2: TowerRobot2026;
@@ -2452,6 +2545,10 @@ export type MatchScoreBreakdown2026Alliance = {
   energizedAchieved: boolean;
   foulPoints: number;
   g206Penalty: boolean;
+  /**
+   * Penalties the FRC Events API reports for the alliance, such as `G206`, or `None`.
+   */
+  penalties?: string;
   hubScore: HubScore2026;
   majorFoulCount: number;
   minorFoulCount: number;
@@ -2669,6 +2766,9 @@ export type Media =
       type: 'grabcad';
     } & MediaGrabCad)
   | ({
+      type: 'instagram-image';
+    } & MediaInstagramImage)
+  | ({
       type:
         | 'youtube'
         | 'imgur'
@@ -2679,7 +2779,6 @@ export type Media =
         | 'instagram-profile'
         | 'periscope-profile'
         | 'gitlab-profile'
-        | 'instagram-image'
         | 'external-link';
     } & MediaNoDetails)
   | ({
@@ -2771,6 +2870,75 @@ export type MediaGrabCad = MediaBase & {
   };
 };
 
+export type MediaInstagramImage = MediaBase & {
+  type?: 'instagram-image';
+  /**
+   * The Instagram oEmbed response stored when the media was added. Only instagram-image media added before TBA stopped calling Instagram's oEmbed API (November 2022) carry these fields; newer instagram-image media have empty details.
+   */
+  details?: {
+    /**
+     * oEmbed version, `1.0`.
+     */
+    version?: string;
+    /**
+     * oEmbed resource type, `rich`.
+     */
+    type?: string;
+    /**
+     * The post's caption.
+     */
+    title?: string;
+    /**
+     * Instagram username of the post's author.
+     */
+    author_name?: string;
+    /**
+     * URL of the author's Instagram profile.
+     */
+    author_url?: string;
+    /**
+     * Instagram user ID of the post's author.
+     */
+    author_id?: number;
+    /**
+     * Instagram media ID of the post.
+     */
+    media_id?: string;
+    /**
+     * `Instagram`.
+     */
+    provider_name?: string;
+    /**
+     * `https://www.instagram.com`.
+     */
+    provider_url?: string;
+    /**
+     * Instagram's embed HTML for the post.
+     */
+    html?: string;
+    /**
+     * Width of the embed in pixels.
+     */
+    width?: number;
+    /**
+     * Height of the embed in pixels; null, since the embed sizes itself.
+     */
+    height?: number | null;
+    /**
+     * URL of the post's thumbnail image, as of when the media was added. Instagram CDN URLs expire, so it may no longer load.
+     */
+    thumbnail_url?: string;
+    /**
+     * Width of the thumbnail in pixels.
+     */
+    thumbnail_width?: number;
+    /**
+     * Height of the thumbnail in pixels.
+     */
+    thumbnail_height?: number;
+  };
+};
+
 export type MediaNoDetails = MediaBase & {
   type?:
     | 'youtube'
@@ -2782,7 +2950,6 @@ export type MediaNoDetails = MediaBase & {
     | 'instagram-profile'
     | 'periscope-profile'
     | 'gitlab-profile'
-    | 'instagram-image'
     | 'external-link';
   details?: {};
 };
@@ -2874,19 +3041,85 @@ export type NexusNowQueueing = {
 };
 
 /**
- * Live match-queuing info for an event, sourced from Nexus (https://frc.nexus/) and cached by TBA.
+ * Live match-queuing info and the pit map for an event, sourced from Nexus (https://frc.nexus/) and cached by TBA.
  */
 export type NexusEventInfo = {
   /**
-   * Unix timestamp (in milliseconds) of when this data was last fetched from Nexus.
+   * Unix timestamp (in milliseconds) of when the queuing info was last fetched from Nexus, or null if no queuing info is available.
    */
-  data_as_of_ms: number;
+  data_as_of_ms: number | null;
   now_queueing: NexusNowQueueing | null;
   /**
-   * Map of TBA match key to live queuing info for that match.
+   * Map of TBA match key to live queuing info for that match. Empty if no queuing info is available.
    */
   matches: {
     [key: string]: NexusMatchInfo;
+  };
+  pit_map: NexusPitMap | null;
+  /**
+   * The Nexus event key (e.g. `2026casj` or `demo0755`) used to build frc.nexus URLs for this event, or null if unavailable.
+   */
+  nexus_event_key?: string | null;
+};
+
+/**
+ * A pair of x and y values on a Nexus pit map, used for positions and sizes.
+ */
+export type NexusMapVector = {
+  x?: number;
+  y?: number;
+};
+
+/**
+ * A rectangle on a Nexus pit map.
+ */
+export type NexusMapElement = {
+  position?: NexusMapVector;
+  size?: NexusMapVector;
+  /**
+   * Rotation of the element, in degrees.
+   */
+  angle?: number | null;
+};
+
+export type NexusMapPit = NexusMapElement & {
+  /**
+   * TBA team key of the team in this pit, or null if the pit is unassigned.
+   */
+  team_key: string | null;
+};
+
+export type NexusMapLabel = NexusMapElement & {
+  label?: string;
+};
+
+export type NexusMapArrow = NexusMapElement & {
+  type?: 'single' | 'double';
+  /**
+   * Arrow color as a color name set in Nexus, such as `blue`, `red`, `purple` or `gray`. Absent when the arrow uses the default color.
+   */
+  color?: string;
+};
+
+/**
+ * The pit map for an event, as reported by Nexus. Each collection maps a Nexus element ID to that element.
+ */
+export type NexusPitMap = {
+  size: NexusMapVector;
+  pits: {
+    [key: string]: NexusMapPit;
+  };
+  areas: {
+    [key: string]: NexusMapLabel;
+  };
+  labels: {
+    [key: string]: NexusMapLabel;
+  };
+  arrows: {
+    [key: string]: NexusMapArrow;
+  };
+  walls: {
+    [key: string]: NexusMapElement;
   };
 };
 
@@ -3133,7 +3366,7 @@ export type InsightV2TimeseriesData = {
       /**
        * X-axis value (week string, year integer, event key, or Unix timestamp in seconds when x_type is date).
        */
-      x: string | number | number;
+      x: string | number;
       /**
        * Y-axis value.
        */
@@ -3319,11 +3552,11 @@ export type RegionalRanking = {
   /**
    * Any points added to a team as a result of the rookie bonus.
    */
-  rookie_bonus?: number;
+  rookie_bonus: number;
   /**
    * Additional points awarded in lieu of a second event, based on first event performance
    */
-  single_event_bonus?: number;
+  single_event_bonus: number;
   /**
    * Total district points for the team.
    */
@@ -3331,7 +3564,7 @@ export type RegionalRanking = {
   /**
    * List of events that contributed to the point total for the team.
    */
-  event_points?: Array<{
+  event_points: Array<{
     /**
      * Total points awarded at this event.
      */
@@ -3356,7 +3589,15 @@ export type RegionalRanking = {
      * Points awarded for qualification match performance.
      */
     qual_points: number;
+    /**
+     * Team age points awarded at this event under the Regional Championship pool rules, included in `total`. Present only for teams that earned them at a regional event.
+     */
+    rookie_bonus?: number;
   }>;
+  /**
+   * Any points adjustments applied to the team.
+   */
+  adjustments: number;
 };
 
 export enum RobotAuto2016WithUnknown {
@@ -3436,7 +3677,7 @@ export type Team = {
    */
   country: string | null;
   /**
-   * Will be NULL, for future development.
+   * Always null. Teams are not geocoded, so there is no address or location name; use city, state_prov, country, and postal_code.
    */
   address: string | null;
   /**
@@ -3460,7 +3701,7 @@ export type Team = {
    */
   lng: number | null;
   /**
-   * Will be NULL, for future development.
+   * Always null. Teams are not geocoded, so there is no address or location name; use city, state_prov, country, and postal_code.
    */
   location_name: string | null;
   /**
@@ -3540,7 +3781,15 @@ export type TeamEventStatusAllianceBackup = null | {
 /**
  * Playoff status for this team, may be null if the team did not make playoffs, or playoffs have not begun.
  */
-export type TeamEventStatusPlayoff = null | {
+export type TeamEventStatusPlayoff = {
+  /**
+   * Playoff bracket format, or null if unavailable.
+   */
+  playoff_type?: PlayoffType | null;
+  /**
+   * Current double elimination round, if applicable.
+   */
+  double_elim_round?: DoubleElimRound;
   level?: CompLevel;
   current_level_record?: WltRecord | null;
   record?: WltRecord | null;
@@ -3552,6 +3801,14 @@ export type TeamEventStatusPlayoff = null | {
    * The average match score during playoffs. Year specific. May be null if not relevant for a given year.
    */
   playoff_average?: null | number;
+  /**
+   * Round robin playoffs only: the alliance's 1-indexed rank in the round robin standings, or null if it could not be determined.
+   */
+  round_robin_rank?: number | null;
+  /**
+   * Round robin playoffs only: whether the alliance advanced from the round robin to the finals.
+   */
+  advanced_to_round_robin_finals?: boolean;
 };
 
 export type TeamEventStatusRank = {
@@ -3692,9 +3949,9 @@ export type PlayoffAdvancementAllianceRank = {
    */
   team_keys: Array<string>;
   /**
-   * Name of the alliance (eg `Turing`, `Alliance 1`).
+   * Name of the alliance (eg `Turing`, `Alliance 1`), or null if the alliance does not match one in the event's alliance selections (for example, an event with no alliance selections).
    */
-  alliance_name: string;
+  alliance_name: string | null;
   /**
    * For bracket levels, `red` or `blue`. Absent for round robin standings.
    */
@@ -3740,7 +3997,7 @@ export type PlayoffAdvancement = {
   /**
    * Ranked alliances for this level.
    */
-  rankings?: Array<PlayoffAdvancementAllianceRank> | null;
+  rankings: Array<PlayoffAdvancementAllianceRank>;
   /**
    * Describes each element of every ranking's `sort_orders` array, in order.
    */
@@ -6606,6 +6863,43 @@ export type GetStatusResponses = {
 };
 
 export type GetStatusResponse = GetStatusResponses[keyof GetStatusResponses];
+
+export type GetSponsorsData = {
+  body?: never;
+  headers?: {
+    /**
+     * Value of the `ETag` header in the most recently cached response by the client.
+     */
+    'If-None-Match'?: string;
+  };
+  path?: never;
+  query?: never;
+  url: '/sponsors';
+};
+
+export type GetSponsorsErrors = {
+  /**
+   * Authorization information is missing or invalid.
+   */
+  401: {
+    /**
+     * Authorization error description.
+     */
+    Error: string;
+  };
+};
+
+export type GetSponsorsError = GetSponsorsErrors[keyof GetSponsorsErrors];
+
+export type GetSponsorsResponses = {
+  /**
+   * Successful response
+   */
+  200: SponsorsList;
+};
+
+export type GetSponsorsResponse =
+  GetSponsorsResponses[keyof GetSponsorsResponses];
 
 export type GetTeamData = {
   body?: never;

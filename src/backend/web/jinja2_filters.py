@@ -1,5 +1,5 @@
 # import math
-import email
+import email.utils
 import json
 import re
 import time
@@ -40,7 +40,7 @@ def floatformat(num: float, num_decimals: int) -> str:
     return "%.{}f".format(num_decimals) % num
 
 
-def isoformat(dt: datetime) -> datetime:
+def isoformat(dt: datetime) -> str:
     return dt.isoformat()
 
 
@@ -49,13 +49,13 @@ def utc_timezone_datetime(dt: datetime) -> datetime:
     Used with Python 3 for <time datetime= tag where the datetime does not have a timezone
     already associated with it. Adds a UTC timezone to the given datetime
     """
-    return dt.astimezone(timezone.utc)  # pyre-ignore[16]
+    return dt.astimezone(timezone.utc)
 
 
 def limit_prob(prob: float) -> int:
     prob *= 100
     prob = min(95, max(prob, 5))
-    return int(round(prob))
+    return round(prob)
 
 
 def from_ms_timestamp(timestamp: Optional[int]) -> Optional[datetime]:

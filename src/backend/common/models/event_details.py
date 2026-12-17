@@ -123,7 +123,7 @@ class EventDetails(CachedModel):
                     continue
                 elif game_year >= 2017:
                     rank["extra_stats"] = [
-                        int(round(rank["sort_orders"][0] * rank["matches_played"])),
+                        round(rank["sort_orders"][0] * rank["matches_played"]),
                     ]
                     has_extra_stats = True
                 elif rank["qual_average"] is None:

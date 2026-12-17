@@ -21,6 +21,7 @@ from backend.common.models.district import District
 from backend.common.models.event import Event
 from backend.common.models.event_details import EventDetails
 from backend.common.models.event_team import EventTeam
+from backend.common.models.event_team_pit_location import EventTeamPitLocation
 from backend.common.models.match import Match
 from backend.common.models.media import Media
 from backend.common.models.regional_champs_pool import RegionalChampsPool
@@ -43,7 +44,7 @@ def test_render_event(ndb_stub, web_client: Client) -> None:
     assert "max-age=21600" in resp.headers["Cache-Control"]
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert soup.find(id="event-name").string == "Test Event 2020"
+    assert none_throws(soup.find(id="event-name")).string == "Test Event 2020"
 
 
 def _put_practice_match(match_number: int) -> None:
@@ -98,7 +99,7 @@ def test_render_event_lists_practice_matches_in_match_number_order(
     resp = web_client.get("/event/2020nyny")
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    practice_table = soup.find(id="practice-match-table")
+    practice_table = none_throws(soup.find(id="practice-match-table"))
     match_links = [
         a["href"] for a in practice_table.select("tr.visible-lg .match-name a")
     ]
@@ -115,7 +116,7 @@ def test_render_event_warns_practice_results_are_not_published(
 
     soup = BeautifulSoup(resp.data, "html.parser")
     assert (
-        soup.find(id="practice-results-note").get_text(strip=True)
+        none_throws(soup.find(id="practice-results-note")).get_text(strip=True)
         == "Results are not published for practice matches."
     )
 
@@ -157,17 +158,19 @@ def test_render_full_regional(web_client: Client, setup_full_event) -> None:
     assert resp.status_code == 200
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert soup.find(id="event-name").string == "New York City Regional 2019"
+    assert (
+        none_throws(soup.find(id="event-name")).string == "New York City Regional 2019"
+    )
 
-    qual_match_table = soup.find(id="qual-match-table")
-    qual_matches = qual_match_table.find("tbody").find_all("tr")
+    qual_match_table = none_throws(soup.find(id="qual-match-table"))
+    qual_matches = none_throws(qual_match_table.find("tbody")).find_all("tr")
     assert len(qual_matches) > 1
 
-    elim_match_table = soup.find(id="elim-match-table")
-    elim_matches = elim_match_table.find("tbody").find_all("tr")
+    elim_match_table = none_throws(soup.find(id="elim-match-table"))
+    elim_matches = none_throws(elim_match_table.find("tbody")).find_all("tr")
     assert len(elim_matches) > 1
 
-    alliances_table = soup.find(id="event-alliances")
+    alliances_table = none_throws(soup.find(id="event-alliances"))
     assert len(alliances_table.find_all("tr")) > 1
 
 
@@ -214,7 +217,53 @@ def test_render_event_offline_webcast_has_scheduled_start_tooltip(
     assert offline_button is not None
     assert offline_button.get("data-scheduled-start-utc") == "2020-03-02T18:00:00Z"
     assert offline_button.get("title") == "scheduled to start at"
-    assert "tooltip" in offline_button.get("rel", [])
+    assert "tooltip" in offline_button.get_attribute_list("rel")
+
+
+@freeze_time("2020-03-02")
+def test_render_event_in_progress_without_webcast_today(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event",
+        event_type_enum=EventType.OFFSEASON,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+        webcast_json=json.dumps(
+            [{"type": "twitch", "channel": "firstinspires", "date": "2020-03-01"}]
+        ),
+    ).put()
+    Match(
+        id="2020nyny_qm1",
+        year=2020,
+        comp_level=CompLevel.QM,
+        set_number=1,
+        match_number=1,
+        event=ndb.Key(Event, "2020nyny"),
+        alliances_json=json.dumps(
+            {
+                AllianceColor.RED: MatchAlliance(
+                    teams=["frc1", "frc2", "frc3"], score=-1
+                ),
+                AllianceColor.BLUE: MatchAlliance(
+                    teams=["frc4", "frc5", "frc6"], score=-1
+                ),
+            }
+        ),
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+
+    soup = BeautifulSoup(resp.data, "html.parser")
+    webcast_button = none_throws(
+        soup.select_one("#results .panel-heading .pull-right a")
+    )
+    assert "".join(webcast_button.stripped_strings) == "Add webcast"
+    assert webcast_button["href"] == "/suggest/event/webcast?event_key=2020nyny"
 
 
 def test_render_full_regional_round_robin(web_client: Client, setup_full_event) -> None:
@@ -224,16 +273,19 @@ def test_render_full_regional_round_robin(web_client: Client, setup_full_event) 
     assert resp.status_code == 200
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert soup.find(id="event-name").string == "Einstein Field (Houston) 2019"
+    assert (
+        none_throws(soup.find(id="event-name")).string
+        == "Einstein Field (Houston) 2019"
+    )
 
     qual_match_table = soup.find(id="qual-match-table")
     assert qual_match_table is None
 
-    elim_match_table = soup.find(id="elim-match-table")
-    elim_matches = elim_match_table.find("tbody").find_all("tr")
+    elim_match_table = none_throws(soup.find(id="elim-match-table"))
+    elim_matches = none_throws(elim_match_table.find("tbody")).find_all("tr")
     assert len(elim_matches) > 1
 
-    alliances_table = soup.find(id="event-alliances")
+    alliances_table = none_throws(soup.find(id="event-alliances"))
     assert len(alliances_table.find_all("tr")) > 1
 
 
@@ -246,12 +298,12 @@ def test_render_legacy_double_elim(web_client: Client, test_data_importer) -> No
 
     soup = BeautifulSoup(resp.data, "html.parser")
 
-    qual_match_table = soup.find(id="qual-match-table")
-    qual_matches = qual_match_table.find("tbody").find_all("tr")
+    qual_match_table = none_throws(soup.find(id="qual-match-table"))
+    qual_matches = none_throws(qual_match_table.find("tbody")).find_all("tr")
     assert len(qual_matches) > 1
 
-    elim_match_table = soup.find(id="elim-match-table")
-    elim_matches = elim_match_table.find("tbody").find_all("tr")
+    elim_match_table = none_throws(soup.find(id="elim-match-table"))
+    elim_matches = none_throws(elim_match_table.find("tbody")).find_all("tr")
     assert len(elim_matches) > 1
 
 
@@ -270,8 +322,8 @@ def test_render_double_elim(web_client: Client, test_data_importer) -> None:
     qual_match_table = soup.find(id="qual-match-table")
     assert qual_match_table is None
 
-    elim_match_table = soup.find(id="elim-match-table")
-    elim_matches = elim_match_table.find("tbody").find_all("tr")
+    elim_match_table = none_throws(soup.find(id="elim-match-table"))
+    elim_matches = none_throws(elim_match_table.find("tbody")).find_all("tr")
     assert len(elim_matches) > 1
 
     double_elim_bracket = soup.find(id="double-elim-bracket-table")
@@ -285,7 +337,9 @@ def test_render_regional_cmp_points(web_client: Client, test_data_importer) -> N
     assert resp.status_code == 200
 
     soup = BeautifulSoup(resp.data, "html.parser")
-    assert soup.find(id="event-name").string == "Lake Superior Regional 2025"
+    assert (
+        none_throws(soup.find(id="event-name")).string == "Lake Superior Regional 2025"
+    )
 
     district_point_tab = soup.find("a", {"href": "#district_points"})
     assert district_point_tab is None
@@ -376,7 +430,7 @@ def test_schema_org_sports_event(ndb_stub, web_client: Client) -> None:
     # Find the SportsEvent schema
     sports_event_schema = None
     for script in schema_scripts:
-        data = json.loads(script.string)
+        data = json.loads(none_throws(script.string))
         if data.get("@type") == "SportsEvent":
             sports_event_schema = data
             break
@@ -418,7 +472,7 @@ def test_schema_org_sports_event_with_location(
     schema_scripts = soup.find_all("script", {"type": "application/ld+json"})
     sports_event_schema = None
     for script in schema_scripts:
-        data = json.loads(script.string)
+        data = json.loads(none_throws(script.string))
         if data.get("@type") == "SportsEvent":
             sports_event_schema = data
             break
@@ -504,6 +558,60 @@ def test_render_short_cache_event_with_parent_within_7_days(
     assert "max-age=61" in resp.headers["Cache-Control"]
 
 
+def test_render_event_hides_division_dropdown_for_unimported_divisions(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event 2020",
+        event_type_enum=EventType.CMP_FINALS,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+        divisions=[ndb.Key(Event, "2020nynyd1"), ndb.Key(Event, "2020nynyd2")],
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+    soup = BeautifulSoup(resp.data, "html.parser")
+    assert soup.find(class_="division-button") is None
+    assert soup.select('a[href="/event/"]') == []
+
+
+def test_render_event_lists_only_imported_divisions(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2020nynyd1",
+        event_short="nynyd1",
+        year=2020,
+        name="Test Division 1",
+        short_name="Division 1",
+        event_type_enum=EventType.CMP_DIVISION,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+    ).put()
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event 2020",
+        event_type_enum=EventType.CMP_FINALS,
+        start_date=datetime(2020, 3, 1),
+        end_date=datetime(2020, 3, 5),
+        divisions=[ndb.Key(Event, "2020nynyd1"), ndb.Key(Event, "2020nynyd2")],
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+    soup = BeautifulSoup(resp.data, "html.parser")
+    links = soup.select(".division-button .dropdown-menu a")
+    assert [(a["href"], a.get_text(strip=True)) for a in links] == [
+        ("/event/2020nynyd1", "Division 1")
+    ]
+
+
 @freeze_time("2020-02-10")
 def test_render_long_cache_event_with_divisions_beyond_7_days(
     ndb_stub, web_client: Client
@@ -586,9 +694,12 @@ def test_render_event_smugmug_album(ndb_stub, web_client: Client) -> None:
     assert len(links) == 2
 
     cover, caption = links
-    assert "https://photos.smugmug.com/M/cover-M.png" in cover.find("span")["style"]
+    assert (
+        "https://photos.smugmug.com/M/cover-M.png"
+        in none_throws(cover.find("span"))["style"]
+    )
     assert caption.text == "2026 FIRST Championship - BAE Systems"
-    assert "81 photos" in caption.parent.text
+    assert "81 photos" in none_throws(caption.parent).text
 
 
 def test_render_event_no_smugmug_album(ndb_stub, web_client: Client) -> None:
@@ -625,7 +736,9 @@ def test_media_tab_badge_counts_youtube_and_smugmug(
 
     media_link = soup.find("a", href="#media")
     assert media_link is not None
-    assert media_link.find("span", {"class": "badge"}).get_text(strip=True) == "2"
+    assert (
+        none_throws(media_link.find("span", class_="badge")).get_text(strip=True) == "2"
+    )
 
 
 def test_convert_component_name() -> None:
@@ -756,3 +869,67 @@ def test_render_event_district_without_display_name(
     resp = web_client.get("/event/2020nyny")
     assert resp.status_code == 200
     assert '<a href="/events/ne/2020">NE District</a>' in resp.get_data(as_text=True)
+
+
+@freeze_time("2026-10-10")
+def test_render_offseason_event_nexus_footer_without_first_api(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2026ohnew",
+        event_short="ohnew",
+        year=2026,
+        name="Offseason Test",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+        nexus_code="2026ohnew",
+        start_date=datetime(2026, 10, 10),
+        end_date=datetime(2026, 10, 11),
+    ).put()
+    Team(id="frc254", team_number=254).put()
+    EventTeam(
+        id="2026ohnew_frc254",
+        event=ndb.Key(Event, "2026ohnew"),
+        team=ndb.Key(Team, "frc254"),
+        year=2026,
+        pit_location=EventTeamPitLocation(location="A12"),
+    ).put()
+
+    resp = web_client.get("/event/2026ohnew")
+    assert resp.status_code == 200
+    html = resp.get_data(as_text=True)
+    assert "Pit Locations provided by the" in html
+    assert "https://frc.nexus/en/api" in html
+    assert "https://frc.nexus/en/event/2026ohnew/team/254/map" in html
+    assert "Events API" not in html
+
+
+@freeze_time("2026-10-15")
+def test_render_offseason_event_hides_nexus_after_event_ends(
+    ndb_stub, web_client: Client
+) -> None:
+    Event(
+        id="2026ohnew",
+        event_short="ohnew",
+        year=2026,
+        name="Offseason Test",
+        event_type_enum=EventType.OFFSEASON,
+        official=False,
+        nexus_code="2026ohnew",
+        start_date=datetime(2026, 10, 10),
+        end_date=datetime(2026, 10, 11),
+    ).put()
+    Team(id="frc254", team_number=254).put()
+    EventTeam(
+        id="2026ohnew_frc254",
+        event=ndb.Key(Event, "2026ohnew"),
+        team=ndb.Key(Team, "frc254"),
+        year=2026,
+        pit_location=EventTeamPitLocation(location="A12"),
+    ).put()
+
+    resp = web_client.get("/event/2026ohnew")
+    assert resp.status_code == 200
+    html = resp.get_data(as_text=True)
+    assert "Pit Locations provided by the" not in html
+    assert "https://frc.nexus/en/event/2026ohnew/team/254/map" not in html

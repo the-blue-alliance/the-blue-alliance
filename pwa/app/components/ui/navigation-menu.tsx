@@ -53,7 +53,8 @@ function NavigationMenuTrigger({
       data-slot="navigation-menu-trigger"
       className={cn(
         `group cursor-pointer rounded-full p-2 text-white transition-colors
-        duration-200 hover:bg-black/20`,
+        duration-200 hover:bg-black/20 active:scale-97
+        motion-safe:transition-[color,background-color,scale]`,
         className,
       )}
       {...props}
@@ -70,12 +71,7 @@ function NavigationMenuContent({
   return (
     <NavigationMenuPrimitive.Content
       data-slot="navigation-menu-content"
-      className={cn(
-        `top-0 left-0 w-full p-2 pr-2.5
-        **:focus:data-[slot=navigation-menu-link]:ring-0
-        **:focus:data-[slot=navigation-menu-link]:outline-none md:w-auto`,
-        className,
-      )}
+      className={cn('top-0 left-0 w-full p-2 pr-2.5', className)}
       {...props}
     />
   );
@@ -83,16 +79,23 @@ function NavigationMenuContent({
 
 function NavigationMenuViewport({
   className,
+  anchor,
   ...props
-}: React.ComponentProps<typeof NavigationMenuPrimitive.Viewport>) {
+}: React.ComponentProps<typeof NavigationMenuPrimitive.Viewport> &
+  Pick<
+    React.ComponentProps<typeof NavigationMenuPrimitive.Positioner>,
+    'anchor'
+  >) {
   return (
     <NavigationMenuPrimitive.Portal>
       <NavigationMenuPrimitive.Positioner
+        anchor={anchor}
+        collisionPadding={0}
         className="absolute inset-x-0 top-full isolate z-50 flex justify-center"
       >
         <NavigationMenuPrimitive.Popup
           className="relative h-(--popup-height) w-full rounded-b-xl bg-brand
-            text-white md:w-(--popup-width)"
+            text-white"
         >
           <NavigationMenuPrimitive.Viewport
             data-slot="navigation-menu-viewport"
@@ -113,11 +116,12 @@ function NavigationMenuLink({
     <NavigationMenuPrimitive.Link
       data-slot="navigation-menu-link"
       className={cn(
-        `flex gap-1 rounded-md p-2 text-sm leading-4 transition-all outline-none
-        hover:bg-accent hover:text-accent-foreground focus-visible:ring-[3px]
+        `flex gap-1 rounded-md p-2 text-sm leading-4 outline-hidden
+        transition-[color,background-color,box-shadow] hover:bg-accent
+        hover:text-accent-foreground focus-visible:ring-[3px]
         focus-visible:ring-ring/50 focus-visible:outline-1
         data-active:bg-accent/50 data-active:text-accent-foreground
-        hover:data-active:bg-accent focus:data-active:bg-accent
+        data-active:hover:bg-accent data-active:focus:bg-accent
         [&_svg:not([class*='size-'])]:size-4
         [&_svg:not([class*='text-'])]:text-muted-foreground`,
         className,

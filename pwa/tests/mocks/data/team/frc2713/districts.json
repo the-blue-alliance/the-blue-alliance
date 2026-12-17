@@ -1,0 +1,100 @@
+[
+  {
+    "key": "2014ne",
+    "year": 2014,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 53, "cmp": 24 }
+  },
+  {
+    "key": "2015ne",
+    "year": 2015,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 60, "cmp": 35 }
+  },
+  {
+    "key": "2016ne",
+    "year": 2016,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 34 }
+  },
+  {
+    "key": "2017ne",
+    "year": 2017,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 37 }
+  },
+  {
+    "key": "2018ne",
+    "year": 2018,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 37 }
+  },
+  {
+    "key": "2019ne",
+    "year": 2019,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 33 }
+  },
+  {
+    "key": "2020ne",
+    "year": 2020,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 64, "cmp": 33 }
+  },
+  {
+    "key": "2021ne",
+    "year": 2021,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  },
+  {
+    "key": "2022ne",
+    "year": 2022,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 80, "cmp": 25 }
+  },
+  {
+    "key": "2023ne",
+    "year": 2023,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 90, "cmp": 32 }
+  },
+  {
+    "key": "2024ne",
+    "year": 2024,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 96, "cmp": 31 }
+  },
+  {
+    "key": "2025ne",
+    "year": 2025,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 96, "cmp": 31 }
+  },
+  {
+    "key": "2026ne",
+    "year": 2026,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 32 }
+  },
+  {
+    "key": "2027ne",
+    "year": 2027,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 0, "cmp": 0 }
+  }
+]

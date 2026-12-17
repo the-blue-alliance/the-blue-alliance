@@ -1,0 +1,29 @@
+[
+  {
+    "type": "github-profile",
+    "foreign_key": "frc1124",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://github.com/frc1124",
+    "direct_url": "https://github.com/frc1124",
+    "team_keys": ["frc1124"]
+  },
+  {
+    "type": "instagram-profile",
+    "foreign_key": "1124uberbots",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.instagram.com/1124uberbots",
+    "direct_url": "https://www.instagram.com/1124uberbots",
+    "team_keys": ["frc1124"]
+  },
+  {
+    "type": "youtube-channel",
+    "foreign_key": "Uberbots1124",
+    "details": {},
+    "preferred": false,
+    "view_url": "https://www.youtube.com/Uberbots1124",
+    "direct_url": "https://www.youtube.com/Uberbots1124",
+    "team_keys": ["frc1124"]
+  }
+]

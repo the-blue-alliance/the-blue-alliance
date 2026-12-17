@@ -2,6 +2,7 @@ import datetime
 
 from bs4 import BeautifulSoup
 from freezegun import freeze_time
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.models.regional_champs_pool import RegionalChampsPool
@@ -28,7 +29,9 @@ def test_render_regionals(ndb_stub, web_client: Client) -> None:
     soup = BeautifulSoup(resp.data, "html.parser")
 
     regional_header = soup.find(id="regional-header")
-    assert "".join(regional_header.strings) == "2020 Regional Events 5 Events"
+    assert (
+        "".join(none_throws(regional_header).strings) == "2020 Regional Events 5 Events"
+    )
 
 
 def test_valid_years_dropdown(ndb_stub, web_client: Client) -> None:
@@ -42,7 +45,7 @@ def test_valid_years_dropdown(ndb_stub, web_client: Client) -> None:
 
     expected_years = list(reversed(range(1992, datetime.datetime.now().year + 1)))
     assert [
-        int(y.string) for y in year_dropdown.contents if y != "\n"
+        int(y.get_text()) for y in year_dropdown.contents if y != "\n"
     ] == expected_years
 
 
@@ -60,7 +63,7 @@ def test_valid_districts_dropdown(ndb_stub, web_client: Client) -> None:
 
     expected_districts = ["All Events", "FIM", "MAR", "NE"]
     assert [
-        y.string for y in district_dropdown.contents if y != "\n"
+        y.get_text() for y in district_dropdown.contents if y != "\n"
     ] == expected_districts
 
 
@@ -100,3 +103,15 @@ def test_render_regionals_current_season_with_pool(
     assert "max-age=900" in resp.headers["Cache-Control"]
     soup = BeautifulSoup(resp.data, "html.parser")
     assert soup.find(id="rankings") is not None
+
+
+@freeze_time("2025-01-05")
+def test_render_regionals_with_pool_before_rankings(
+    ndb_stub, web_client: Client
+) -> None:
+    helpers.preseed_regional("2025nyc")
+    RegionalChampsPool(id=RegionalChampsPool.render_key_name(2025), year=2025).put()
+
+    resp = web_client.get("/events/regional/2025")
+    assert resp.status_code == 200
+    assert BeautifulSoup(resp.data, "html.parser").find(id="rankings") is None

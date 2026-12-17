@@ -1,14 +1,13 @@
 import datetime
 import enum
 import json
-import random
-import string
 from typing import (
     AbstractSet,
     Any,
     Dict,
     FrozenSet,
     List,
+    Mapping,
     NamedTuple,
     Optional,
     Set,
@@ -95,6 +94,26 @@ class ReviewOutcome(NamedTuple):
     suggestion_key: str
     created_target_key: Optional[str] = None
     message: Optional[str] = None
+
+
+def _reviewed_text(
+    overrides: Dict[str, Any],
+    contents: Mapping[str, Any],
+    override_key: str,
+    contents_key: Optional[str] = None,
+) -> Optional[str]:
+    """
+    Resolve an optional offseason-event field the reviewer may have cleared.
+
+    The review UI sends "" for a cleared field, so a present override key
+    wins even when blank; only an absent key falls back to the suggestion.
+    Values that are blank after stripping become None.
+    """
+    key = contents_key if contents_key is not None else override_key
+    raw = overrides[override_key] if override_key in overrides else contents.get(key)
+    if raw is None:
+        return None
+    return str(raw).strip() or None
 
 
 class SuggestionReviewer:
@@ -523,21 +542,28 @@ class SuggestionReviewer:
             )
         )
 
+        website = _reviewed_text(overrides, contents, "website")
+        venue = _reviewed_text(overrides, contents, "venue", "venue_name")
+        venue_address = _reviewed_text(overrides, contents, "venue_address", "address")
+        city = _reviewed_text(overrides, contents, "city")
+        state_prov = _reviewed_text(overrides, contents, "state")
+        country = _reviewed_text(overrides, contents, "country")
+
         event = Event(
             id=event_key,
             end_date=end_date,
             event_short=event_short,
             event_type_enum=event_type_enum,
             district_key=None,
-            venue=overrides.get("venue") or contents.get("venue_name"),
-            venue_address=overrides.get("venue_address") or contents.get("address"),
-            city=overrides.get("city") or contents.get("city"),
-            state_prov=overrides.get("state") or contents.get("state"),
-            country=overrides.get("country") or contents.get("country"),
+            venue=venue,
+            venue_address=venue_address,
+            city=city,
+            state_prov=state_prov,
+            country=country,
             name=overrides.get("name") or contents.get("name"),
             short_name=overrides.get("short_name"),
             start_date=start_date,
-            website=overrides.get("website") or contents.get("website"),
+            website=website,
             year=year,
             first_code=first_code,
             official=first_code is not None,
@@ -583,21 +609,11 @@ class SuggestionReviewer:
         else:
             expiration = None
 
-        auth_id = "".join(
-            random.choice(
-                string.ascii_lowercase + string.ascii_uppercase + string.digits
-            )
-            for _ in range(16)
-        )
+        auth_id = ApiAuthAccess.generate_auth_id()
         auth = ApiAuthAccess(
             id=auth_id,
             description="{} @ {}".format(author.display_name, event_key),
-            secret="".join(
-                random.choice(
-                    string.ascii_lowercase + string.ascii_uppercase + string.digits
-                )
-                for _ in range(64)
-            ),
+            secret=ApiAuthAccess.generate_secret(),
             event_list=[ndb.Key(Event, event_key)],
             auth_types_enum=clean_auth_types,
             owner=suggestion.author,
@@ -634,7 +650,5 @@ class SuggestionReviewer:
             target_key=target_key,
             # The target is the team/event; record which suggestion was acted on
             url_args={"suggestion_key": str(none_throws(suggestion.key).id())},
-            form_params={
-                str(k): [str(v)] for k, v in overrides.items() if v is not None
-            },
+            form_params={k: [str(v)] for k, v in overrides.items() if v is not None},
         ).put()

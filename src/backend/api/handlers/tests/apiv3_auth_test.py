@@ -3,8 +3,8 @@ from unittest.mock import patch
 
 import pytest
 from flask import g
+from flask.testing import FlaskClient
 from google.appengine.ext import ndb
-from werkzeug.test import Client
 
 from backend.common import auth
 from backend.common.consts.auth_type import AuthType
@@ -17,14 +17,14 @@ from backend.common.models.match import Match
 from backend.common.models.team import Team
 
 
-def test_not_authenticated(ndb_stub, api_client: Client) -> None:
+def test_not_authenticated(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
     ).put()
     Team(id="frc254", team_number=254).put()
 
-    with api_client.application.test_request_context():  # pyre-ignore[16]
+    with api_client.application.test_request_context():
         assert g.get("auth_owner_id", None) is None
 
         resp = api_client.get("/api/v3/team/frc254")
@@ -32,17 +32,17 @@ def test_not_authenticated(ndb_stub, api_client: Client) -> None:
         assert g.get("auth_owner_id", None) is None
 
     assert resp.status_code == 401
-    assert "required" in resp.json["Error"]
+    assert "required" in resp.get_json()["Error"]
 
 
-def test_bad_auth(ndb_stub, api_client: Client) -> None:
+def test_bad_auth(ndb_stub, api_client: FlaskClient) -> None:
     account = Account()
     ApiAuthAccess(
         id="test_auth_key", auth_types_enum=[AuthType.READ_API], owner=account.key
     ).put()
     Team(id="frc254", team_number=254).put()
 
-    with api_client.application.test_request_context():  # pyre-ignore[16]
+    with api_client.application.test_request_context():
         assert g.get("auth_owner_id", None) is None
 
         resp = api_client.get(
@@ -52,11 +52,13 @@ def test_bad_auth(ndb_stub, api_client: Client) -> None:
         assert g.get("auth_owner_id", None) is None
 
     assert resp.status_code == 401
-    assert "invalid" in resp.json["Error"]
+    assert "invalid" in resp.get_json()["Error"]
 
 
 @pytest.mark.parametrize("account", [None, Account()])
-def test_authenticated_header(ndb_stub, api_client: Client, account: Account) -> None:
+def test_authenticated_header(
+    ndb_stub, api_client: FlaskClient, account: Account
+) -> None:
     if account:
         account.put()
     ApiAuthAccess(
@@ -66,7 +68,7 @@ def test_authenticated_header(ndb_stub, api_client: Client, account: Account) ->
     ).put()
     Team(id="frc254", team_number=254).put()
 
-    with api_client.application.test_request_context():  # pyre-ignore[16]
+    with api_client.application.test_request_context():
         assert g.get("auth_owner_id", None) is None
 
         resp = api_client.get(
@@ -80,7 +82,9 @@ def test_authenticated_header(ndb_stub, api_client: Client, account: Account) ->
 
 
 @pytest.mark.parametrize("account", [None, Account()])
-def test_authenticated_urlparam(ndb_stub, api_client: Client, account: Account) -> None:
+def test_authenticated_urlparam(
+    ndb_stub, api_client: FlaskClient, account: Account
+) -> None:
     if account:
         account.put()
     ApiAuthAccess(
@@ -90,7 +94,7 @@ def test_authenticated_urlparam(ndb_stub, api_client: Client, account: Account) 
     ).put()
     Team(id="frc254", team_number=254).put()
 
-    with api_client.application.test_request_context():  # pyre-ignore[16]
+    with api_client.application.test_request_context():
         assert g.get("auth_owner_id", None) is None
 
         resp = api_client.get("/api/v3/team/frc254?X-TBA-Auth-Key=test_auth_key")
@@ -101,14 +105,14 @@ def test_authenticated_urlparam(ndb_stub, api_client: Client, account: Account) 
     assert resp.status_code == 200
 
 
-def test_authenticated_user(ndb_stub, api_client: Client) -> None:
+def test_authenticated_user(ndb_stub, api_client: FlaskClient) -> None:
     email = "zach@thebluealliance.com"
     account = Account(email=email)
 
     Team(id="frc254", team_number=254).put()
     account.put()
 
-    with api_client.application.test_request_context():  # pyre-ignore[16]
+    with api_client.application.test_request_context():
         assert g.get("auth_owner_id", None) is None
 
         with patch.object(auth, "_decoded_claims", return_value={"email": email}):
@@ -119,7 +123,7 @@ def test_authenticated_user(ndb_stub, api_client: Client) -> None:
     assert resp.status_code == 200
 
 
-def test_team_key_valid(ndb_stub, api_client: Client) -> None:
+def test_team_key_valid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -139,7 +143,7 @@ def test_team_key_valid(ndb_stub, api_client: Client) -> None:
     assert resp.status_code == 200
 
 
-def test_team_key_invalid(ndb_stub, api_client: Client) -> None:
+def test_team_key_invalid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -151,17 +155,17 @@ def test_team_key_invalid(ndb_stub, api_client: Client) -> None:
         "/api/v3/team/254", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "254 is not a valid team key"
+    assert resp.get_json()["Error"] == "254 is not a valid team key"
 
     # Test different model return
     resp = api_client.get(
         "/api/v3/team/254/events", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "254 is not a valid team key"
+    assert resp.get_json()["Error"] == "254 is not a valid team key"
 
 
-def test_team_key_does_not_exist(ndb_stub, api_client: Client) -> None:
+def test_team_key_does_not_exist(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -173,17 +177,17 @@ def test_team_key_does_not_exist(ndb_stub, api_client: Client) -> None:
         "/api/v3/team/frc604", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "team key: frc604 does not exist"
+    assert resp.get_json()["Error"] == "team key: frc604 does not exist"
 
     # Test different model return
     resp = api_client.get(
         "/api/v3/team/frc604/events", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "team key: frc604 does not exist"
+    assert resp.get_json()["Error"] == "team key: frc604 does not exist"
 
 
-def test_event_key_valid(ndb_stub, api_client: Client) -> None:
+def test_event_key_valid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -208,7 +212,7 @@ def test_event_key_valid(ndb_stub, api_client: Client) -> None:
     assert resp.status_code == 200
 
 
-def test_event_key_invalid(ndb_stub, api_client: Client) -> None:
+def test_event_key_invalid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -225,17 +229,17 @@ def test_event_key_invalid(ndb_stub, api_client: Client) -> None:
         "/api/v3/event/casj", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "casj is not a valid event key"
+    assert resp.get_json()["Error"] == "casj is not a valid event key"
 
     # Test different model return
     resp = api_client.get(
         "/api/v3/event/casj/teams", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "casj is not a valid event key"
+    assert resp.get_json()["Error"] == "casj is not a valid event key"
 
 
-def test_event_key_does_not_exist(ndb_stub, api_client: Client) -> None:
+def test_event_key_does_not_exist(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -252,17 +256,17 @@ def test_event_key_does_not_exist(ndb_stub, api_client: Client) -> None:
         "/api/v3/event/2019casf", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "event key: 2019casf does not exist"
+    assert resp.get_json()["Error"] == "event key: 2019casf does not exist"
 
     # Test different model return
     resp = api_client.get(
         "/api/v3/event/2019casf/teams", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "event key: 2019casf does not exist"
+    assert resp.get_json()["Error"] == "event key: 2019casf does not exist"
 
 
-def test_match_key_valid(ndb_stub, api_client: Client) -> None:
+def test_match_key_valid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -287,7 +291,7 @@ def test_match_key_valid(ndb_stub, api_client: Client) -> None:
     assert resp.status_code == 200
 
 
-def test_match_key_invalid(ndb_stub, api_client: Client) -> None:
+def test_match_key_invalid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -310,10 +314,10 @@ def test_match_key_invalid(ndb_stub, api_client: Client) -> None:
         "/api/v3/match/2020casj_qm", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "2020casj_qm is not a valid match key"
+    assert resp.get_json()["Error"] == "2020casj_qm is not a valid match key"
 
 
-def test_match_key_does_not_exist(ndb_stub, api_client: Client) -> None:
+def test_match_key_does_not_exist(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -336,18 +340,18 @@ def test_match_key_does_not_exist(ndb_stub, api_client: Client) -> None:
         "/api/v3/match/2020casj_qm2", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "match key: 2020casj_qm2 does not exist"
+    assert resp.get_json()["Error"] == "match key: 2020casj_qm2 does not exist"
 
 
-def test_district_key_valid(ndb_stub, api_client: Client) -> None:
+def test_district_key_valid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
     ).put()
     District(
-        id="2020mar",
+        id="2020fma",
         year=2020,
-        abbreviation="mar",
+        abbreviation="fma",
     ).put()
 
     # Test model return
@@ -373,7 +377,7 @@ def test_district_key_valid(ndb_stub, api_client: Client) -> None:
     assert resp.status_code == 200
 
 
-def test_district_key_invalid(ndb_stub, api_client: Client) -> None:
+def test_district_key_invalid(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -389,17 +393,17 @@ def test_district_key_invalid(ndb_stub, api_client: Client) -> None:
         "/api/v3/district/mar/rankings", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "mar is not a valid district key"
+    assert resp.get_json()["Error"] == "mar is not a valid district key"
 
     # Test different model return
     resp = api_client.get(
         "/api/v3/district/mar/events", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "mar is not a valid district key"
+    assert resp.get_json()["Error"] == "mar is not a valid district key"
 
 
-def test_district_key_does_not_exist(ndb_stub, api_client: Client) -> None:
+def test_district_key_does_not_exist(ndb_stub, api_client: FlaskClient) -> None:
     ApiAuthAccess(
         id="test_auth_key",
         auth_types_enum=[AuthType.READ_API],
@@ -415,17 +419,19 @@ def test_district_key_does_not_exist(ndb_stub, api_client: Client) -> None:
         "/api/v3/district/2020tx/rankings", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "district key: 2020tx does not exist"
+    assert resp.get_json()["Error"] == "district key: 2020tx does not exist"
 
     # Test different model return
     resp = api_client.get(
         "/api/v3/district/2020tx/events", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp.status_code == 404
-    assert resp.json["Error"] == "district key: 2020tx does not exist"
+    assert resp.get_json()["Error"] == "district key: 2020tx does not exist"
 
 
-def test_auth_key_cache_hit_on_subsequent_read(ndb_stub, api_client: Client) -> None:
+def test_auth_key_cache_hit_on_subsequent_read(
+    ndb_stub, api_client: FlaskClient
+) -> None:
     from backend.api.handlers.decorators import auth_key_cache
 
     account = Account()
@@ -456,7 +462,7 @@ def test_auth_key_cache_hit_on_subsequent_read(ndb_stub, api_client: Client) -> 
         "get_by_id",
         side_effect=AssertionError("Should not call get_by_id"),
     ):
-        with api_client.application.test_request_context():  # pyre-ignore[16]
+        with api_client.application.test_request_context():
             resp2 = api_client.get(
                 "/api/v3/team/frc254", headers={"X-TBA-Auth-Key": "cached_auth_key"}
             )
@@ -465,7 +471,9 @@ def test_auth_key_cache_hit_on_subsequent_read(ndb_stub, api_client: Client) -> 
             assert g.auth_description == "Test Key Description"
 
 
-def test_auth_key_cache_does_not_cache_bad_keys(ndb_stub, api_client: Client) -> None:
+def test_auth_key_cache_does_not_cache_bad_keys(
+    ndb_stub, api_client: FlaskClient
+) -> None:
     from backend.api.handlers.decorators import auth_key_cache
 
     Team(id="frc254", team_number=254).put()

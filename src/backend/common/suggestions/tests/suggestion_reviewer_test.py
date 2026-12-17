@@ -147,7 +147,7 @@ def test_delegated_team_admin_cannot_review_suggestion_without_target(
 ) -> None:
     user = make_user([])
     _grant_team_admin(user, 254)
-    suggestion = _pending_suggestion("media", None)  # pyre-ignore[6]
+    suggestion = _pending_suggestion("media", None)
     assert not SuggestionReviewer.user_can_review_suggestion(user, suggestion)
 
 
@@ -333,6 +333,109 @@ def test_offseason_untouched_first_code_keeps_suggested_code(
     event = none_throws(Event.get_by_id("2026iri"))
     assert event.first_code == "IRI"
     assert event.official is True
+
+
+def _create_detailed_offseason_suggestion(suggestion_id: int) -> Suggestion:
+    suggestion = Suggestion(
+        id=suggestion_id,
+        author=ndb.Key(Account, "author"),
+        target_model="offseason-event",
+        review_state=SuggestionState.REVIEW_PENDING,
+    )
+    suggestion.contents = {
+        "name": "Detailed Offseason",
+        "start_date": "2026-07-16",
+        "end_date": "2026-07-18",
+        "first_code": "IRI",
+        "website": "https://example.com/suggested",
+        "venue_name": "Suggested Hall",
+        "address": "1 Suggested St",
+        "city": "Indianapolis",
+        "state": "IN",
+        "country": "US",
+    }
+    suggestion.put()
+    return suggestion
+
+
+def test_offseason_cleared_optional_fields_stay_empty(ndb_stub, taskqueue_stub) -> None:
+    # The review UI sends "" for a cleared field; it must not fall back to
+    # the suggested value
+    user = make_user([AccountPermission.REVIEW_OFFSEASON_EVENTS])
+    _create_detailed_offseason_suggestion(83)
+
+    outcome = SuggestionReviewer.accept_suggestion(
+        "83",
+        user,
+        overrides={
+            "event_short": "clr",
+            "website": "",
+            "venue": "",
+            "venue_address": "",
+            "city": "   ",
+            "state": "",
+            "country": "",
+        },
+    )
+
+    assert outcome.result == SuggestionReviewResult.ACCEPTED
+    event = none_throws(Event.get_by_id("2026clr"))
+    assert event.website is None
+    assert event.venue is None
+    assert event.venue_address is None
+    assert event.city is None
+    assert event.state_prov is None
+    assert event.country is None
+
+
+def test_offseason_untouched_optional_fields_keep_suggested_values(
+    ndb_stub, taskqueue_stub
+) -> None:
+    user = make_user([AccountPermission.REVIEW_OFFSEASON_EVENTS])
+    _create_detailed_offseason_suggestion(84)
+
+    outcome = SuggestionReviewer.accept_suggestion(
+        "84", user, overrides={"event_short": "keep"}
+    )
+
+    assert outcome.result == SuggestionReviewResult.ACCEPTED
+    event = none_throws(Event.get_by_id("2026keep"))
+    assert event.website == "https://example.com/suggested"
+    assert event.venue == "Suggested Hall"
+    assert event.venue_address == "1 Suggested St"
+    assert event.city == "Indianapolis"
+    assert event.state_prov == "IN"
+    assert event.country == "US"
+
+
+def test_offseason_overridden_optional_fields_use_new_values(
+    ndb_stub, taskqueue_stub
+) -> None:
+    user = make_user([AccountPermission.REVIEW_OFFSEASON_EVENTS])
+    _create_detailed_offseason_suggestion(85)
+
+    outcome = SuggestionReviewer.accept_suggestion(
+        "85",
+        user,
+        overrides={
+            "event_short": "new",
+            "website": "https://example.com/new",
+            "venue": "New Hall",
+            "venue_address": "2 New St",
+            "city": "Carmel",
+            "state": "IN",
+            "country": "US",
+        },
+    )
+
+    assert outcome.result == SuggestionReviewResult.ACCEPTED
+    event = none_throws(Event.get_by_id("2026new"))
+    assert event.website == "https://example.com/new"
+    assert event.venue == "New Hall"
+    assert event.venue_address == "2 New St"
+    assert event.city == "Carmel"
+    assert event.state_prov == "IN"
+    assert event.country == "US"
 
 
 def test_offseason_event_type_defaults_from_the_suggestion(
@@ -557,6 +660,25 @@ def test_accept_webcast_invalid_type(ndb_stub, taskqueue_stub, event) -> None:
     assert outcome.result == SuggestionReviewResult.INVALID
     assert outcome.message == "Invalid webcast_type carrier_pigeon"
     assert not none_throws(Event.get_by_id(event.key_name)).webcast
+
+
+def test_accept_webcast_direct_link(ndb_stub, taskqueue_stub, event) -> None:
+    user = make_user([AccountPermission.REVIEW_MEDIA])
+    suggestion = _create_webcast_suggestion(event.key_name)
+
+    outcome = SuggestionReviewer.accept_suggestion(
+        str(none_throws(suggestion.key).id()),
+        user,
+        overrides={
+            "webcast_type": "direct_link",
+            "webcast_channel": "https://example.com/stream",
+        },
+    )
+
+    assert outcome.result == SuggestionReviewResult.ACCEPTED
+    assert none_throws(Event.get_by_id(event.key_name)).webcast == [
+        {"type": "direct_link", "channel": "https://example.com/stream"}
+    ]
 
 
 def test_accept_webcast_with_file_and_date(ndb_stub, taskqueue_stub, event) -> None:

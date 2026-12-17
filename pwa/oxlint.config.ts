@@ -43,7 +43,9 @@ export default defineConfig({
     'app/api/colors/',
     'pnpm-lock.yaml',
   ],
-  rules: {},
+  rules: {
+    'jsx-a11y/prefer-tag-over-role': 'off',
+  },
   overrides: [
     {
       files: ALL_TS_FILES,
@@ -64,7 +66,7 @@ export default defineConfig({
     {
       // Standalone scripts are outside the `~/` alias, so relative sibling
       // imports are the only option.
-      files: ['scripts/**/*.{ts,mjs}'],
+      files: ['scripts/**/*.{ts,mjs}', 'tests/**/*.ts'],
       rules: {
         'no-relative-import-paths/no-relative-import-paths': 'off',
       },

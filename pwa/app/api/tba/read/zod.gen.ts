@@ -17,6 +17,18 @@ export const zApiStatus = z.object({
   kickoff_datetime: z.string().optional(),
 });
 
+export const zSponsor = z.object({
+  name: z.string(),
+  url: z.string(),
+  logo_style: z.string(),
+  logo_url: z.string().nullable(),
+  logo_url_dark: z.string().nullable(),
+});
+
+export const zSponsorsList = z.object({
+  sponsors: z.array(zSponsor),
+});
+
 /**
  * AllianceColor
  *
@@ -339,6 +351,7 @@ export const zHubScore2026 = z.object({
   totalPoints: z.int(),
   transitionCount: z.int(),
   transitionPoints: z.int(),
+  uncounted: z.int().optional(),
 });
 
 export const zEndgameRobot2018 = z.enum([
@@ -386,6 +399,7 @@ export const zEventDistrictPoints = z.object({
       elim_points: z.int(),
       award_points: z.int(),
       qual_points: z.int(),
+      rookie_bonus: z.int().optional(),
     }),
   ),
   tiebreakers: z
@@ -403,8 +417,8 @@ export const zEventDistrictPoints = z.object({
  * A year-specific event insight object expressed as a JSON string, separated in to `qual` and `playoff` fields. See also Event_Insights_2016, Event_Insights_2017, etc.
  */
 export const zEventInsights = z.object({
-  qual: z.record(z.string(), z.unknown()).optional(),
-  playoff: z.record(z.string(), z.unknown()).optional(),
+  qual: z.record(z.string(), z.unknown()).nullish(),
+  playoff: z.record(z.string(), z.unknown()).nullish(),
 });
 
 /**
@@ -569,6 +583,21 @@ export const zLeaderboardInsight = z.object({
   year: z.int(),
 });
 
+export const zMatchScoreBreakdown2014Alliance = z.object({
+  auto: z.int().optional(),
+  assist: z.int().optional(),
+  'truss+catch': z.int().optional(),
+  'teleop_goal+foul': z.int().optional(),
+});
+
+/**
+ * 2014 score breakdowns exist only for matches uploaded through the trusted API, such as offseason events.
+ */
+export const zMatchScoreBreakdown2014 = z.object({
+  blue: zMatchScoreBreakdown2014Alliance,
+  red: zMatchScoreBreakdown2014Alliance,
+});
+
 export const zMatchScoreBreakdown2015Alliance = z.object({
   auto: z.string().nullish(),
   auto_points: z.int().nullish(),
@@ -596,6 +625,7 @@ export const zMatchScoreBreakdown2015Alliance = z.object({
   litter_count_landfill: z.int().optional(),
   litter_count_unprocessed: z.int().optional(),
   robot_set: z.boolean().optional(),
+  coopertition_points: z.int().optional(),
 });
 
 /**
@@ -604,8 +634,8 @@ export const zMatchScoreBreakdown2015Alliance = z.object({
 export const zMatchScoreBreakdown2015 = z.object({
   blue: zMatchScoreBreakdown2015Alliance,
   red: zMatchScoreBreakdown2015Alliance,
-  coopertition: z.enum(['None', 'Unknown', 'Stack']),
-  coopertition_points: z.int(),
+  coopertition: z.enum(['None', 'Unknown', 'Set', 'Stack']),
+  coopertition_points: z.int().optional(),
 });
 
 export const zMatchScoreBreakdown2018Alliance = z.object({
@@ -720,7 +750,7 @@ export const zMatchScoreBreakdown2024 = z.object({
 });
 
 export const zMatchScoreBreakdown2026Alliance = z.object({
-  adjustPoints: z.int(),
+  adjustPoints: z.int().optional(),
   autoTowerPoints: z.int(),
   autoTowerRobot1: zTowerRobot2026,
   autoTowerRobot2: zTowerRobot2026,
@@ -732,6 +762,7 @@ export const zMatchScoreBreakdown2026Alliance = z.object({
   energizedAchieved: z.boolean(),
   foulPoints: z.int(),
   g206Penalty: z.boolean(),
+  penalties: z.string().optional(),
   hubScore: zHubScore2026,
   majorFoulCount: z.int(),
   minorFoulCount: z.int(),
@@ -914,6 +945,31 @@ export const zMediaGrabCad = zMediaBase.and(
   }),
 );
 
+export const zMediaInstagramImage = zMediaBase.and(
+  z.object({
+    type: z.literal('instagram-image').optional(),
+    details: z
+      .object({
+        version: z.string().optional(),
+        type: z.string().optional(),
+        title: z.string().optional(),
+        author_name: z.string().optional(),
+        author_url: z.string().optional(),
+        author_id: z.int().optional(),
+        media_id: z.string().optional(),
+        provider_name: z.string().optional(),
+        provider_url: z.string().optional(),
+        html: z.string().optional(),
+        width: z.int().optional(),
+        height: z.int().nullish(),
+        thumbnail_url: z.string().optional(),
+        thumbnail_width: z.int().optional(),
+        thumbnail_height: z.int().optional(),
+      })
+      .optional(),
+  }),
+);
+
 export const zMediaNoDetails = zMediaBase.and(
   z.object({
     type: z
@@ -927,7 +983,6 @@ export const zMediaNoDetails = zMediaBase.and(
         'instagram-profile',
         'periscope-profile',
         'gitlab-profile',
-        'instagram-image',
         'external-link',
       ])
       .optional(),
@@ -1007,6 +1062,11 @@ export const zMedia = z.union([
     .and(zMediaGrabCad),
   z
     .object({
+      type: z.literal('instagram-image'),
+    })
+    .and(zMediaInstagramImage),
+  z
+    .object({
       type: z.literal('youtube'),
     })
     .and(zMediaNoDetails),
@@ -1048,11 +1108,6 @@ export const zMedia = z.union([
   z
     .object({
       type: z.literal('gitlab-profile'),
-    })
-    .and(zMediaNoDetails),
-  z
-    .object({
-      type: z.literal('instagram-image'),
     })
     .and(zMediaNoDetails),
   z
@@ -1114,11 +1169,13 @@ export const zMatchScoreBreakdown2023Alliance = z.object({
   foulCount: z.int(),
   foulPoints: z.int(),
   techFoulCount: z.int(),
+  g405Penalty: z.boolean().optional(),
+  h111Penalty: z.boolean().optional(),
   linkPoints: z.int().optional(),
   links: z
     .array(
       z.object({
-        nodes: z.array(z.enum(['None', 'Cone', 'Cube'])),
+        nodes: z.array(z.int().gte(0).lte(8)),
         row: z.enum(['Bottom', 'Mid', 'Top']),
       }),
     )
@@ -1174,12 +1231,62 @@ export const zNexusNowQueueing = z.object({
 });
 
 /**
- * Live match-queuing info for an event, sourced from Nexus (https://frc.nexus/) and cached by TBA.
+ * A pair of x and y values on a Nexus pit map, used for positions and sizes.
+ */
+export const zNexusMapVector = z.object({
+  x: z.number().optional(),
+  y: z.number().optional(),
+});
+
+/**
+ * A rectangle on a Nexus pit map.
+ */
+export const zNexusMapElement = z.object({
+  position: zNexusMapVector.optional(),
+  size: zNexusMapVector.optional(),
+  angle: z.number().nullish(),
+});
+
+export const zNexusMapPit = zNexusMapElement.and(
+  z.object({
+    team_key: z.string().nullable(),
+  }),
+);
+
+export const zNexusMapLabel = zNexusMapElement.and(
+  z.object({
+    label: z.string().optional(),
+  }),
+);
+
+export const zNexusMapArrow = zNexusMapElement.and(
+  z.object({
+    type: z.enum(['single', 'double']).optional(),
+    color: z.string().optional(),
+  }),
+);
+
+/**
+ * The pit map for an event, as reported by Nexus. Each collection maps a Nexus element ID to that element.
+ */
+export const zNexusPitMap = z.object({
+  size: zNexusMapVector,
+  pits: z.record(z.string(), zNexusMapPit),
+  areas: z.record(z.string(), zNexusMapLabel),
+  labels: z.record(z.string(), zNexusMapLabel),
+  arrows: z.record(z.string(), zNexusMapArrow),
+  walls: z.record(z.string(), zNexusMapElement),
+});
+
+/**
+ * Live match-queuing info and the pit map for an event, sourced from Nexus (https://frc.nexus/) and cached by TBA.
  */
 export const zNexusEventInfo = z.object({
-  data_as_of_ms: z.int(),
+  data_as_of_ms: z.int().nullable(),
   now_queueing: zNexusNowQueueing.nullable(),
   matches: z.record(z.string(), zNexusMatchInfo),
+  pit_map: zNexusPitMap.nullable(),
+  nexus_event_key: z.string().nullish(),
 });
 
 export const zNotablesInsight = z.object({
@@ -1315,7 +1422,7 @@ export const zInsightV2TimeseriesData = z.object({
       label: z.string(),
       points: z.array(
         z.object({
-          x: z.union([z.string(), z.int(), z.number()]),
+          x: z.union([z.string(), z.number()]),
           y: z.number(),
           context: z
             .object({
@@ -1520,43 +1627,47 @@ export const zMatchScoreBreakdown2025Alliance = z.object({
   autoLineRobot3: zAutoLineRobot2024,
   autoMobilityPoints: z.int(),
   autoPoints: z.int(),
-  autoReef: z.object({
-    topRow: zReefRow2025,
-    midRow: zReefRow2025,
-    botRow: zReefRow2025,
-    trough: z.int(),
-    tba_botRowCount: z.int().optional(),
-    tba_midRowCount: z.int().optional(),
-    tba_topRowCount: z.int().optional(),
-  }),
+  autoReef: z
+    .object({
+      topRow: zReefRow2025,
+      midRow: zReefRow2025,
+      botRow: zReefRow2025,
+      trough: z.int(),
+      tba_botRowCount: z.int().optional(),
+      tba_midRowCount: z.int().optional(),
+      tba_topRowCount: z.int().optional(),
+    })
+    .optional(),
   bargeBonusAchieved: z.boolean().optional(),
   coopertitionCriteriaMet: z.boolean().optional(),
   coralBonusAchieved: z.boolean().optional(),
   endGameBargePoints: z.int(),
-  endGameRobot1: zEndGameRobot2025,
-  endGameRobot2: zEndGameRobot2025,
-  endGameRobot3: zEndGameRobot2025,
-  foulCount: z.int(),
+  endGameRobot1: zEndGameRobot2025.optional(),
+  endGameRobot2: zEndGameRobot2025.optional(),
+  endGameRobot3: zEndGameRobot2025.optional(),
+  foulCount: z.int().optional(),
   foulPoints: z.int(),
-  g206Penalty: z.boolean(),
-  g410Penalty: z.boolean(),
-  g418Penalty: z.boolean(),
-  g428Penalty: z.boolean(),
+  g206Penalty: z.boolean().optional(),
+  g410Penalty: z.boolean().optional(),
+  g418Penalty: z.boolean().optional(),
+  g428Penalty: z.boolean().optional(),
   netAlgaeCount: z.int(),
   rp: z.number(),
-  techFoulCount: z.int(),
+  techFoulCount: z.int().optional(),
   teleopCoralCount: z.int(),
   teleopCoralPoints: z.int(),
   teleopPoints: z.int(),
-  teleopReef: z.object({
-    topRow: zReefRow2025,
-    midRow: zReefRow2025,
-    botRow: zReefRow2025,
-    trough: z.int(),
-    tba_botRowCount: z.int().optional(),
-    tba_midRowCount: z.int().optional(),
-    tba_topRowCount: z.int().optional(),
-  }),
+  teleopReef: z
+    .object({
+      topRow: zReefRow2025,
+      midRow: zReefRow2025,
+      botRow: zReefRow2025,
+      trough: z.int(),
+      tba_botRowCount: z.int().optional(),
+      tba_midRowCount: z.int().optional(),
+      tba_topRowCount: z.int().optional(),
+    })
+    .optional(),
   totalPoints: z.int(),
   wallAlgaeCount: z.int(),
 });
@@ -1592,21 +1703,21 @@ export const zRegionalAdvancement = z.object({
 export const zRegionalRanking = z.object({
   team_key: z.string(),
   rank: z.int(),
-  rookie_bonus: z.int().optional(),
-  single_event_bonus: z.int().optional(),
+  rookie_bonus: z.int(),
+  single_event_bonus: z.int(),
   point_total: z.int(),
-  event_points: z
-    .array(
-      z.object({
-        total: z.int(),
-        alliance_points: z.int(),
-        elim_points: z.int(),
-        award_points: z.int(),
-        event_key: z.string(),
-        qual_points: z.int(),
-      }),
-    )
-    .optional(),
+  event_points: z.array(
+    z.object({
+      total: z.int(),
+      alliance_points: z.int(),
+      elim_points: z.int(),
+      award_points: z.int(),
+      event_key: z.string(),
+      qual_points: z.int(),
+      rookie_bonus: z.int().optional(),
+    }),
+  ),
+  adjustments: z.int(),
 });
 
 export const zRobotAuto2016WithUnknown = z.enum([
@@ -1954,6 +2065,7 @@ export const zMatch = z.object({
     .nullable(),
   score_breakdown: z
     .union([
+      zMatchScoreBreakdown2014,
       zMatchScoreBreakdown2015,
       zMatchScoreBreakdown2016,
       zMatchScoreBreakdown2017,
@@ -1994,10 +2106,12 @@ export const zWltRecord = z.object({
 });
 
 export const zDistrictInsight = z.object({
-  district_data: z.object({
-    region_data: z.record(z.string(), zDistrictInsightRegionData).nullable(),
-    district_wide_data: zDistrictInsightRegionData.nullable(),
-  }),
+  district_data: z
+    .object({
+      region_data: z.record(z.string(), zDistrictInsightRegionData).nullable(),
+      district_wide_data: zDistrictInsightRegionData.nullable(),
+    })
+    .nullable(),
   team_data: z
     .record(
       z.string(),
@@ -2011,6 +2125,7 @@ export const zDistrictInsight = z.object({
         individual_awards: z.int(),
         quals_record: zWltRecord,
         elims_record: zWltRecord,
+        blue_banners: z.int(),
         in_district_extra_play_count: z.int(),
         total_matches_played: z.int(),
         dcmp_appearances: z.int(),
@@ -2018,6 +2133,7 @@ export const zDistrictInsight = z.object({
       }),
     )
     .nullable(),
+  seasonal_insights: z.record(z.string(), z.record(z.string(), z.unknown())),
 });
 
 export const zEliminationAlliance = z.object({
@@ -2077,15 +2193,17 @@ export const zEventRanking = z.object({
 /**
  * Playoff status for this team, may be null if the team did not make playoffs, or playoffs have not begun.
  */
-export const zTeamEventStatusPlayoff = z
-  .object({
-    level: zCompLevel.optional(),
-    current_level_record: zWltRecord.nullish(),
-    record: zWltRecord.nullish(),
-    status: z.enum(['won', 'eliminated', 'playing']).optional(),
-    playoff_average: z.number().nullish(),
-  })
-  .nullable();
+export const zTeamEventStatusPlayoff = z.object({
+  playoff_type: zPlayoffType.nullish(),
+  double_elim_round: zDoubleElimRound.optional(),
+  level: zCompLevel.optional(),
+  current_level_record: zWltRecord.nullish(),
+  record: zWltRecord.nullish(),
+  status: z.enum(['won', 'eliminated', 'playing']).optional(),
+  playoff_average: z.number().nullish(),
+  round_robin_rank: z.int().nullish(),
+  advanced_to_round_robin_finals: z.boolean().optional(),
+});
 
 export const zTeamEventStatusRank = z.object({
   num_teams: z.int().optional(),
@@ -2128,7 +2246,7 @@ export const zTeamEventStatus = z.object({
  */
 export const zPlayoffAdvancementAllianceRank = z.object({
   team_keys: z.array(z.string()),
-  alliance_name: z.string(),
+  alliance_name: z.string().nullable(),
   alliance_color: z.string().nullish(),
   rank: z.int().nullish(),
   record: zWltRecord.nullish(),
@@ -2144,7 +2262,7 @@ export const zPlayoffAdvancement = z.object({
   level: z.string(),
   level_name: z.string(),
   type: z.string(),
-  rankings: z.array(zPlayoffAdvancementAllianceRank).nullish(),
+  rankings: z.array(zPlayoffAdvancementAllianceRank),
   sort_order_info: z.array(zPlayoffAdvancementSortOrderInfo),
   extra_stats_info: z.array(zPlayoffAdvancementSortOrderInfo),
 });
@@ -3058,6 +3176,15 @@ export const zGetStatusHeaders = z.object({
  * Successful response
  */
 export const zGetStatusResponse = zApiStatus;
+
+export const zGetSponsorsHeaders = z.object({
+  'If-None-Match': z.string().optional(),
+});
+
+/**
+ * Successful response
+ */
+export const zGetSponsorsResponse = zSponsorsList;
 
 export const zGetTeamHeaders = z.object({
   'If-None-Match': z.string().optional(),

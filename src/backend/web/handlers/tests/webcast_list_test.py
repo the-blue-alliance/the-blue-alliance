@@ -2,6 +2,7 @@ import json
 
 from bs4 import BeautifulSoup
 from freezegun import freeze_time
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.web.handlers.tests import helpers
@@ -14,8 +15,8 @@ def test_render_webcast_list(ndb_stub, web_client: Client) -> None:
     resp = web_client.get("/webcasts")
     assert resp.status_code == 200
 
-    table = BeautifulSoup(resp.data, "html.parser").find("table")
-    rows = table.find("tbody").find_all("tr")
+    table = none_throws(BeautifulSoup(resp.data, "html.parser").find("table"))
+    rows = none_throws(table.find("tbody")).find_all("tr")
 
     assert len(rows) == 1
     event_row = rows[0]
