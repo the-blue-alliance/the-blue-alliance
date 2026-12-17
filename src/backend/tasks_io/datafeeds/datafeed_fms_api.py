@@ -560,7 +560,7 @@ class DatafeedFMSAPI:
     @typed_tasklet
     def get_regional_rankings(
         self, year: Year
-    ) -> Generator[Any, Any, TParsedRegionalAdvancement]:
+    ) -> Generator[Any, Any, Optional[TParsedRegionalAdvancement]]:
         advancement: RegionalPoolAdvancement = {}
         adjustments: Dict[TeamKey, int] = {}
 
@@ -573,8 +573,9 @@ class DatafeedFMSAPI:
                 yield self.api.regional_rankings(year, page)
             )
             result = self._parse(api_result, parser)
-            if not result:
-                break
+            if result is None:
+                logging.warning("No regional rankings for %d page %d", year, page)
+                return None
 
             advancement_page, more_pages = result
             advancement.update(advancement_page.advancement)

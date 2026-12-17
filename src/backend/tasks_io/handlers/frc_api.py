@@ -51,9 +51,6 @@ from backend.common.models.team import Team
 from backend.common.sitevars.apistatus import ApiStatus
 from backend.common.suggestions.suggestion_creator import SuggestionCreator
 from backend.tasks_io.datafeeds.datafeed_fms_api import DatafeedFMSAPI
-from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_regional_rankings_parser import (
-    TParsedRegionalAdvancement,
-)
 
 blueprint = Blueprint("frc_api", __name__)
 
@@ -1074,25 +1071,26 @@ def get_regional_advancement(year: Optional[Year]) -> Response:
         return make_response("Invalid year for regional pool", 400)
 
     df = DatafeedFMSAPI(save_response=True)
-    data: TParsedRegionalAdvancement = df.get_regional_rankings(year).get_result()
+    data = df.get_regional_rankings(year).get_result()
+    if data is None:
+        return make_response("No complete FIRST regional rankings", 502)
 
     pool_future = RegionalChampsPool.get_or_insert_async(
         RegionalChampsPool.render_key_name(year)
     )
     pool = pool_future.get_result()
 
-    if data:
-        pool.advancement = data.advancement
-        pool.adjustments = data.adjustments
-        RegionalChampsPoolManipulator.createOrUpdate(pool)
+    pool.advancement = data.advancement
+    pool.adjustments = data.adjustments
+    RegionalChampsPoolManipulator.createOrUpdate(pool)
 
-        # If adjust points changed, enqueue a rankings update to incorporate them
-        taskqueue.add(
-            url=url_for("math.regional_champs_pool_rankings_calc", year=year),
-            method="GET",
-            target="py3-tasks-io",
-            queue_name="default",
-        )
+    # If adjust points changed, enqueue a rankings update to incorporate them
+    taskqueue.add(
+        url=url_for("math.regional_champs_pool_rankings_calc", year=year),
+        method="GET",
+        target="py3-tasks-io",
+        queue_name="default",
+    )
 
     if (
         "X-Appengine-Taskname" not in request.headers
