@@ -42,7 +42,7 @@ def test_parse_regional_rankings(test_data_importer):
     assert "frc10541" in advancement
     team_10541 = advancement["frc10541"]
     assert team_10541["cmp"] is False
-    assert team_10541["cmp_status"] == ChampionshipStatus.EVENT_QUALIFIED
+    assert team_10541["cmp_status"] == ChampionshipStatus.DECLINED
 
 
 def test_parse_regional_rankings_pagination():
@@ -155,6 +155,33 @@ def test_parse_regional_rankings_not_qualified_statuses_skipped() -> None:
     assert (
         parsed_data.advancement["frc4"]["cmp_status"]
         == ChampionshipStatus.EVENT_QUALIFIED
+    )
+
+
+def test_parse_regional_rankings_declined() -> None:
+    parsed_data, _ = FMSAPIRegionalRankingsParser().parse(
+        _response(
+            [
+                _team(
+                    1,
+                    championshipStatus="QualifiedFromRegionalPool",
+                    qualifiedFirstCmpEventWeek=6,
+                    declinedFirstCmp=True,
+                ),
+                _team(2, championshipStatus="QualifiedFromRegionalPool"),
+            ]
+        )
+    )
+
+    assert parsed_data.advancement["frc1"] == {
+        "cmp": False,
+        "cmp_status": ChampionshipStatus.DECLINED,
+        "qualifying_pool_week": 6,
+    }
+    assert parsed_data.advancement["frc2"]["cmp"] is True
+    assert (
+        parsed_data.advancement["frc2"]["cmp_status"]
+        == ChampionshipStatus.POOL_QUALIFIED
     )
 
 

@@ -56,10 +56,10 @@ class FMSAPIRegionalRankingsParser(
             if not cmp_status:
                 continue
 
-            # Build the team advancement record
+            declined = team_data.get("declinedFirstCmp", False)
             team_advancement = TeamRegionalPoolAdvancement(
-                cmp=(not team_data.get("declinedFirstCmp", False)),
-                cmp_status=cmp_status,
+                cmp=not declined,
+                cmp_status=ChampionshipStatus.DECLINED if declined else cmp_status,
             )
 
             # Add optional fields if present
