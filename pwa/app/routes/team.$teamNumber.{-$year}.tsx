@@ -61,6 +61,7 @@ import { Separator } from '~/components/ui/separator';
 import { BLUE_BANNER_AWARDS } from '~/lib/api/AwardType';
 import { DISTRICT_EVENT_TYPES, SEASON_EVENT_TYPES } from '~/lib/api/EventType';
 import { sortAwardsByEventDate } from '~/lib/awardUtils';
+import { getDivisionIcon } from '~/lib/divisionIcons';
 import { getRemappedRobots, sortEventsComparator } from '~/lib/eventUtils';
 import {
   calculateRobotsRecord,
@@ -317,6 +318,7 @@ function TeamPage(): React.JSX.Element {
       ...sortedEvents.map((e) => ({
         slug: e.key,
         label: e.short_name?.trim() ? e.short_name : e.name,
+        icon: getDivisionIcon(e),
       })),
     ],
     [sortedEvents],

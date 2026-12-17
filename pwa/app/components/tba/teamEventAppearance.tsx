@@ -31,6 +31,7 @@ import { Skeleton } from '~/components/ui/skeleton';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '~/components/ui/tabs';
 import { BLUE_BANNER_AWARDS } from '~/lib/api/AwardType';
 import { DISTRICT_EVENT_TYPES, SEASON_EVENT_TYPES } from '~/lib/api/EventType';
+import { getDivisionIcon } from '~/lib/divisionIcons';
 import { getEventDateString, getEventWeekString } from '~/lib/eventUtils';
 import {
   type TeamAvgScore,
@@ -152,6 +153,18 @@ function Section({
   );
 }
 
+// Inline with the title text, so a wrapped title restarts under the icon
+// instead of under the first word.
+function HeadingIcon({
+  icon: Icon,
+}: {
+  icon: ReturnType<typeof getDivisionIcon>;
+}) {
+  return Icon ? (
+    <Icon className="mr-2 inline-block size-6 align-middle" aria-hidden />
+  ) : null;
+}
+
 export interface RobotAppearance {
   robotKey: string;
   sourceTeamKey?: string;
@@ -192,6 +205,7 @@ export default function TeamEventAppearance({
   const bannerAwards = awards.filter((a) =>
     BLUE_BANNER_AWARDS.has(a.award_type),
   );
+  const divisionIcon = getDivisionIcon(event);
 
   const robots = [
     { robotKey: team.key, status, matches, awards },
@@ -234,6 +248,7 @@ export default function TeamEventAppearance({
       >
         <div className="w-full md:w-[32%]">
           <h2 className="mb-1 text-2xl font-medium">
+            <HeadingIcon icon={divisionIcon} />
             <EventLink eventOrKey={event.key}>{event.name}</EventLink>
           </h2>
 

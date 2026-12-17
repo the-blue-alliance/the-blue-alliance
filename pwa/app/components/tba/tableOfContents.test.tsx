@@ -170,6 +170,26 @@ describe('TableOfContents', () => {
     expect(container.querySelector('[data-toc-placeholder]')).toBeTruthy();
   });
 
+  test('shows a section icon beside its label and hides it from assistive technology', () => {
+    render(
+      <TableOfContents
+        tocItems={[
+          { slug: 'info', label: 'Info' },
+          {
+            slug: 'newton',
+            label: 'Newton',
+            icon: (props) => <svg data-testid="newton-icon" {...props} />,
+          },
+        ]}
+        inView={new Set()}
+      />,
+    );
+    const icon = within(
+      screen.getByRole('link', { name: 'Newton' }),
+    ).getByTestId('newton-icon');
+    expect(icon.getAttribute('aria-hidden')).toBe('true');
+  });
+
   test('clicking a desktop link without a target does not scroll', () => {
     render(
       <TableOfContents
