@@ -509,6 +509,23 @@ export type ListSubscriptionsResponses = {
 export type ListSubscriptionsResponse =
   ListSubscriptionsResponses[keyof ListSubscriptionsResponses];
 
+export type DeleteAccountData = {
+  body?: never;
+  path?: never;
+  query?: never;
+  url: '/account/delete';
+};
+
+export type DeleteAccountResponses = {
+  /**
+   * Successful response
+   */
+  200: BaseResponse;
+};
+
+export type DeleteAccountResponse =
+  DeleteAccountResponses[keyof DeleteAccountResponses];
+
 export type ListApiKeysData = {
   body?: never;
   path?: never;

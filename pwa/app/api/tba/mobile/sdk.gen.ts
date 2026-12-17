@@ -12,6 +12,8 @@ import type {
   AddApiReadKeyResponses,
   AddWebhookData,
   AddWebhookResponses,
+  DeleteAccountData,
+  DeleteAccountResponses,
   DeleteApiReadKeyData,
   DeleteApiReadKeyResponses,
   DeleteWebhookData,
@@ -247,6 +249,27 @@ export const listSubscriptions = <ThrowOnError extends boolean = false>(
   >({
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/subscriptions/list',
+    ...options,
+  });
+
+/**
+ * Delete the signed-in account
+ *
+ * Permanently deletes the signed-in account: its favorites, subscriptions, registered devices, webhooks, API keys and Firebase user. Pending suggestions are withdrawn. Requires a Firebase App Check token in `X-Firebase-AppCheck` and a Google or Apple sign-in. `code` is 403 when either is missing and 401 when not signed in. An HTTP 500 means the deletion didn't finish and can be retried.
+ */
+export const deleteAccount = <ThrowOnError extends boolean = false>(
+  options?: Options<DeleteAccountData, ThrowOnError>,
+): RequestResult<DeleteAccountResponses, unknown, ThrowOnError> =>
+  (options?.client ?? client).post<
+    DeleteAccountResponses,
+    unknown,
+    ThrowOnError
+  >({
+    security: [
+      { scheme: 'bearer', type: 'http' },
+      { name: 'X-Firebase-AppCheck', type: 'apiKey' },
+    ],
+    url: '/account/delete',
     ...options,
   });
 

@@ -51,7 +51,12 @@ class AccountDeletionHelper:
         ndb.put_multi(
             [cls._delete_suggestion(s) for s in pending_suggestions_future.get_result()]
         )
-        ndb.delete_multi(keys_to_delete)
+        cls._delete_in_transaction(keys_to_delete)
+
+    @classmethod
+    @ndb.transactional(xg=True)
+    def _delete_in_transaction(cls, keys: list[ndb.Key]) -> None:
+        ndb.delete_multi(keys)
 
     @classmethod
     def _delete_suggestion(cls, suggestion: Suggestion) -> Suggestion:

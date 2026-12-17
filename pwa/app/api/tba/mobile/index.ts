@@ -3,6 +3,7 @@
 export {
   addApiReadKey,
   addWebhook,
+  deleteAccount,
   deleteApiReadKey,
   deleteWebhook,
   listApiKeys,
@@ -42,6 +43,9 @@ export type {
   ApiWriteKeyRequestResponse,
   BaseResponse,
   ClientOptions,
+  DeleteAccountData,
+  DeleteAccountResponse,
+  DeleteAccountResponses,
   DeleteApiReadKeyData,
   DeleteApiReadKeyResponse,
   DeleteApiReadKeyResponses,

@@ -5,6 +5,7 @@ import {
   type Options,
   addApiReadKey,
   addWebhook,
+  deleteAccount,
   deleteApiReadKey,
   deleteWebhook,
   listApiKeys,
@@ -32,6 +33,8 @@ import type {
   AddApiReadKeyResponse2,
   AddWebhookData,
   AddWebhookResponse2,
+  DeleteAccountData,
+  DeleteAccountResponse,
   DeleteApiReadKeyData,
   DeleteApiReadKeyResponse,
   DeleteWebhookData,
@@ -313,6 +316,35 @@ export const listSubscriptionsMutation = (
   > = {
     mutationFn: async (fnOptions) => {
       const { data } = await listSubscriptions({
+        ...options,
+        ...fnOptions,
+        throwOnError: true,
+      });
+      return data;
+    },
+  };
+  return mutationOptions;
+};
+
+/**
+ * Delete the signed-in account
+ *
+ * Permanently deletes the signed-in account: its favorites, subscriptions, registered devices, webhooks, API keys and Firebase user. Pending suggestions are withdrawn. Requires a Firebase App Check token in `X-Firebase-AppCheck` and a Google or Apple sign-in. `code` is 403 when either is missing and 401 when not signed in. An HTTP 500 means the deletion didn't finish and can be retried.
+ */
+export const deleteAccountMutation = (
+  options?: Partial<Options<DeleteAccountData>>,
+): UseMutationOptions<
+  DeleteAccountResponse,
+  DefaultError,
+  Options<DeleteAccountData>
+> => {
+  const mutationOptions: UseMutationOptions<
+    DeleteAccountResponse,
+    DefaultError,
+    Options<DeleteAccountData>
+  > = {
+    mutationFn: async (fnOptions) => {
+      const { data } = await deleteAccount({
         ...options,
         ...fnOptions,
         throwOnError: true,
