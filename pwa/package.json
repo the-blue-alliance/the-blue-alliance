@@ -91,7 +91,7 @@
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-v8": "5.1.2",
     "eslint-plugin-no-relative-import-paths": "1.7.3",
-    "jsdom": "31.0.1",
+    "jsdom": "31.1.0",
     "json-schema-to-ts": "3.1.1",
     "lighthouse": "13.7.0",
     "msw": "3.0.10",
