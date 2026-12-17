@@ -1,3 +1,5 @@
+from unittest.mock import patch
+
 import pytest
 from google.appengine.ext import ndb
 
@@ -89,3 +91,13 @@ def test_deletes_api_keys(account_key) -> None:
     AccountDeletionHelper.delete_account(account_key)
 
     assert ApiAuthAccess.query(ApiAuthAccess.owner == account_key).count() == 0
+
+
+def test_keeps_account_when_another_delete_fails(account_key) -> None:
+    with (
+        patch.object(ndb, "delete_multi", side_effect=RuntimeError),
+        pytest.raises(RuntimeError),
+    ):
+        AccountDeletionHelper.delete_account(account_key)
+
+    assert account_key.get() is not None

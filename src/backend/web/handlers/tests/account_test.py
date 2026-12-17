@@ -732,6 +732,9 @@ def test_delete_confirmation(login_user, web_client: FlaskClient) -> None:
 
 
 def test_delete_post(login_user, web_client: FlaskClient) -> None:
+    login_user.uid = "account-id"
+    login_user.firebase_uid = "firebase-uid"
+
     with (
         patch.object(
             backend.web.handlers.account, "revoke_session_cookie"
@@ -744,7 +747,7 @@ def test_delete_post(login_user, web_client: FlaskClient) -> None:
     # make sure we log out the current user and that we call the deletion function
     assert mock_revoke_session_cookie.called
     assert mock_delete_account.called
-    assert mock_delete_user.called
+    mock_delete_user.assert_called_once_with("firebase-uid")
 
     assert response.status_code == 302
     parsed_response = urlparse(response.headers["Location"])

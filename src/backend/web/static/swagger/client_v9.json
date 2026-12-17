@@ -2,9 +2,9 @@
   "openapi": "3.1.0",
   "info": {
     "title": "TBA Mobile API",
-    "version": "9.1.0",
+    "version": "9.2.0",
     "description": "API for TBA Mobile clients",
-    "x-changes": "9.1.0: Fix NotificationType to the names the server accepts and returns (`match_video`, not `match_video_added`) and add `starting_comp_level` and `schedule_updated`. /model/setPreferences now returns code 400 for an unknown notification type instead of failing, and its description documents the JSON-encoded `message`. /unregister takes UnregistrationRequest, which only requires `mobile_id`. FavoriteCollection, SubscriptionCollection, ApiKeysResponse and AddApiReadKeyResponse now include the `code` and `message` the server always sent. Mark always-present list fields required and drop the never-returned `device_key` from FavoriteMessage and SubscriptionMessage. Document MediaSuggestionMessage's `reference_type` and `details_json`. Add WebhookTestNotificationType for /webhooks/test. Remove the unused ApiKey security scheme."
+    "x-changes": "9.2.0: Add /account/delete. 9.1.0: Fix NotificationType to the names the server accepts and returns (`match_video`, not `match_video_added`) and add `starting_comp_level` and `schedule_updated`. /model/setPreferences now returns code 400 for an unknown notification type instead of failing, and its description documents the JSON-encoded `message`. /unregister takes UnregistrationRequest, which only requires `mobile_id`. FavoriteCollection, SubscriptionCollection, ApiKeysResponse and AddApiReadKeyResponse now include the `code` and `message` the server always sent. Mark always-present list fields required and drop the never-returned `device_key` from FavoriteMessage and SubscriptionMessage. Document MediaSuggestionMessage's `reference_type` and `details_json`. Add WebhookTestNotificationType for /webhooks/test. Remove the unused ApiKey security scheme."
   },
   "servers": [
     {
@@ -787,6 +787,12 @@
         "type": "http",
         "scheme": "bearer",
         "bearerFormat": "JWT"
+      },
+      "AppCheck": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Firebase-AppCheck",
+        "description": "A Firebase App Check token"
       }
     }
   },
@@ -1102,6 +1108,31 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/SubscriptionCollection"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/account/delete": {
+      "post": {
+        "summary": "Delete the signed-in account",
+        "description": "Permanently deletes the signed-in account. Requires a Firebase App Check token and a Google or Apple sign-in.",
+        "operationId": "deleteAccount",
+        "security": [
+          {
+            "BearerAuth": [],
+            "AppCheck": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BaseResponse"
                 }
               }
             }

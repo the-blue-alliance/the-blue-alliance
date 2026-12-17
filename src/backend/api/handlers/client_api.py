@@ -46,6 +46,7 @@ from backend.api.client_api_types import (
     WebhookTestMessage,
 )
 from backend.api.handlers.decorators import client_api_method
+from backend.common.auth import delete_user
 from backend.common.consts.auth_type import WRITE_TYPE_NAMES
 from backend.common.consts.client_type import (
     ClientType,
@@ -62,6 +63,7 @@ from backend.common.consts.notification_type import (
     TYPE_NAMES as NOTIFICATION_TYPE_NAMES,
     TYPES as NOTIFICATION_NAME_TO_TYPE,
 )
+from backend.common.helpers.account_deletion import AccountDeletionHelper
 from backend.common.helpers.mytba_helper import MyTBAHelper
 from backend.common.helpers.season_helper import SeasonHelper
 from backend.common.helpers.tbans_helper import TBANSHelper
@@ -78,6 +80,10 @@ from backend.common.suggestions.suggestion_creator import (
     SuggestionCreator,
 )
 from backend.common.suggestions.suggestion_notifier import SuggestionNotifier
+
+# Accounts are matched to sign-ins by email, so a provider that doesn't check who owns
+# the email could delete someone else's account
+ACCOUNT_DELETION_SIGN_IN_PROVIDERS = {"google.com", "apple.com"}
 
 
 def _parse_messaging_id_type(req: RegistrationRequest) -> MessagingIdType | None:
@@ -226,6 +232,26 @@ def unregister_mobile_client(req: RegistrationRequest) -> BaseResponse:
         return BaseResponse(code=404, message="User doesn't exist. Can't remove it")
     ndb.delete_multi(to_delete)
     return BaseResponse(code=200, message="User deleted")
+
+
+@client_api_method(VoidRequest, BaseResponse)
+def delete_account(req: VoidRequest) -> BaseResponse:
+    if not ClientApiAuthHelper.has_valid_app_check_token():
+        return BaseResponse(code=403, message="App Check verification failed")
+
+    current_user = ClientApiAuthHelper.get_current_user()
+    if current_user is None:
+        return BaseResponse(code=401, message="Unauthorized to delete account")
+
+    if current_user.sign_in_provider not in ACCOUNT_DELETION_SIGN_IN_PROVIDERS:
+        return BaseResponse(
+            code=403, message="Sign in with Google or Apple to delete your account"
+        )
+
+    # The sign-in goes last, since a failed deletion can't be retried without it
+    AccountDeletionHelper.delete_account(none_throws(current_user.account_key))
+    delete_user(current_user.firebase_uid)
+    return BaseResponse(code=200, message="Account deleted")
 
 
 @client_api_method(PingRequest, BaseResponse)

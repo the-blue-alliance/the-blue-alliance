@@ -79,6 +79,15 @@ class User:
         return none_throws(none_throws(self._account).key.id())
 
     @property
+    def firebase_uid(self) -> str:
+        # Can differ from the Account's ID, since Accounts are matched to sign-ins by email
+        return self._session_claims["uid"]
+
+    @property
+    def sign_in_provider(self) -> Optional[str]:
+        return self._session_claims.get("firebase", {}).get("sign_in_provider")
+
+    @property
     def is_registered(self) -> bool:
         if self._account is None:
             return False

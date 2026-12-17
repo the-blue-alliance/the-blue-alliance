@@ -2,13 +2,20 @@ import logging
 
 from flask import request
 
-from backend.common.auth import verify_id_token
+from backend.common.auth import verify_app_check_token, verify_id_token
 from backend.common.models.user import User
 
 logger = logging.getLogger(__name__)
 
 
 class ClientApiAuthHelper:
+    @staticmethod
+    def has_valid_app_check_token() -> bool:
+        app_check_token = request.headers.get("X-Firebase-AppCheck")
+        if not app_check_token:
+            return False
+        return verify_app_check_token(app_check_token) is not None
+
     @staticmethod
     def get_current_user() -> User | None:
         auth_header = request.headers.get("Authorization")

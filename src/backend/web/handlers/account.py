@@ -208,9 +208,9 @@ def delete() -> Response:
 
         # delete the user in firebase
         try:
-            delete_user(str(user.uid))
+            delete_user(user.firebase_uid)
         except Exception:
-            logging.warning(f"Firebase delete_user failed for uid {user.uid}")
+            logging.warning(f"Firebase delete_user failed for uid {user.firebase_uid}")
         return redirect(url_for("index"))
     else:
         return make_response(render_template("account_delete.html"))
