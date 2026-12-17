@@ -255,7 +255,7 @@ export const listSubscriptions = <ThrowOnError extends boolean = false>(
 /**
  * Delete the signed-in account
  *
- * Permanently deletes the signed-in account: its favorites, subscriptions, registered devices, webhooks, API keys and Firebase user. Pending suggestions are withdrawn. Requires a Firebase App Check token in `X-Firebase-AppCheck` and a Google or Apple sign-in. `code` is 403 when either is missing and 401 when not signed in. An HTTP 500 means the deletion didn't finish and can be retried.
+ * Permanently deletes the signed-in account. Requires a Firebase App Check token and a Google or Apple sign-in.
  */
 export const deleteAccount = <ThrowOnError extends boolean = false>(
   options?: Options<DeleteAccountData, ThrowOnError>,

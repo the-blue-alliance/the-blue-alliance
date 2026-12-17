@@ -8,6 +8,7 @@ from werkzeug.test import Client, TestResponse
 
 from backend.common import auth
 from backend.common.consts.model_type import ModelType
+from backend.common.helpers.account_deletion import AccountDeletionHelper
 from backend.common.models.account import Account
 from backend.common.models.favorite import Favorite
 
@@ -131,6 +132,20 @@ def test_rejects_other_sign_in_providers(
 
     assert none_throws(resp.json)["code"] == 403
     assert account_key.get() is not None
+    mock_delete_user.assert_not_called()
+
+
+def test_keeps_sign_in_when_tba_deletion_fails(
+    api_client: Client,
+    account_key: ndb.Key,
+    mock_app_check: Mock,
+    mock_delete_user: Mock,
+) -> None:
+    with patch.object(
+        AccountDeletionHelper, "delete_account", side_effect=RuntimeError
+    ):
+        assert delete_account(api_client).status_code == 500
+
     mock_delete_user.assert_not_called()
 
 

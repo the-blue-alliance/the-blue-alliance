@@ -41,7 +41,6 @@ class AccountDeletionHelper:
         ).fetch_async(keys_only=True)
 
         keys_to_delete = [
-            account_key,
             *mobile_clients_future.get_result(),
             *favorites_future.get_result(),
             *subscriptions_future.get_result(),
@@ -51,12 +50,9 @@ class AccountDeletionHelper:
         ndb.put_multi(
             [cls._delete_suggestion(s) for s in pending_suggestions_future.get_result()]
         )
-        cls._delete_in_transaction(keys_to_delete)
-
-    @classmethod
-    @ndb.transactional(xg=True)
-    def _delete_in_transaction(cls, keys: list[ndb.Key]) -> None:
-        ndb.delete_multi(keys)
+        ndb.delete_multi(keys_to_delete)
+        # Last, so a retry can still find anything a failed delete left behind
+        account_key.delete()
 
     @classmethod
     def _delete_suggestion(cls, suggestion: Suggestion) -> Suggestion:

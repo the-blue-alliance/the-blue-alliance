@@ -93,23 +93,11 @@ def test_deletes_api_keys(account_key) -> None:
     assert ApiAuthAccess.query(ApiAuthAccess.owner == account_key).count() == 0
 
 
-def test_keeps_everything_when_a_delete_fails(account_key) -> None:
-    favorite_key = Favorite(
-        parent=account_key,
-        user_id=str(account_key.id()),
-        model_type=ModelType.TEAM,
-        model_key="frc1124",
-    ).put()
-
-    def delete_account_then_fail(keys: list[ndb.Key]) -> None:
-        account_key.delete()
-        raise RuntimeError("datastore unavailable")
-
+def test_keeps_account_when_another_delete_fails(account_key) -> None:
     with (
-        patch.object(ndb, "delete_multi", side_effect=delete_account_then_fail),
+        patch.object(ndb, "delete_multi", side_effect=RuntimeError),
         pytest.raises(RuntimeError),
     ):
         AccountDeletionHelper.delete_account(account_key)
 
     assert account_key.get() is not None
-    assert favorite_key.get() is not None
