@@ -1,7 +1,7 @@
-import { defineConfig } from '@hey-api/openapi-ts';
+import type { UserConfig } from '@hey-api/openapi-ts';
 import path from 'path';
 
-export default defineConfig({
+export default {
   input: path.resolve(
     __dirname,
     '../../src/backend/web/static/swagger/api_moderation_v1.json',
@@ -19,4 +19,4 @@ export default defineConfig({
     '@hey-api/client-fetch',
     '@tanstack/react-query',
   ],
-});
+} satisfies UserConfig;
