@@ -1,6 +1,6 @@
-import { defineConfig } from '@hey-api/openapi-ts';
+import type { UserConfig } from '@hey-api/openapi-ts';
 
-export default defineConfig({
+export default {
   input: '../src/backend/web/static/swagger/api_v3.json',
   output: {
     path: 'app/api/tba/read/',
@@ -23,4 +23,4 @@ export default defineConfig({
       validator: true,
     },
   ],
-});
+} satisfies UserConfig;
