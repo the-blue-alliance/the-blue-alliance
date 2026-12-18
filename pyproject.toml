@@ -39,7 +39,7 @@ test = [
     "pytest-custom_exit_code",
     "pytest-split",
     "pytest-testmon",
-    "pytest-xdist>=3.8.0",
+    "pytest-xdist>=3.9.0",
     "requests-mock==1.12.1",
 ]
 ci = [
