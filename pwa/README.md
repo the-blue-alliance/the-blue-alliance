@@ -286,7 +286,7 @@ Unfortunately, Iconify wants you to get the icons from their API, but we'd rathe
 
 ## PR Screenshots
 
-CI does not post screenshots. PRs that change what a user sees include a Before | After | Diff table the author captures; see [AGENTS.md](AGENTS.md#pr-screenshots) for the rule and the capture scripts.
+CI does not post screenshots. PRs that change what a user sees include a Before | After | Diff table the author captures; see [the pr-screenshots skill](../.claude/skills/pr-screenshots/SKILL.md) for the steps and capture scripts.
 
 ## Playwright tests
 
