@@ -37,8 +37,10 @@ async function hoverFirstCheckmark(row: HTMLElement): Promise<HTMLElement> {
     const tooltip = document.querySelector<HTMLElement>(
       '[data-slot="tooltip-content"]',
     );
-    expect(tooltip).not.toBeNull();
-    return tooltip!;
+    if (!tooltip) {
+      throw new Error('Tooltip is not open yet');
+    }
+    return tooltip;
   });
 }
 
@@ -57,7 +59,7 @@ describe('ConditionalCheckmark team tooltips', () => {
         match={makeMatch(2023)}
       />,
     );
-    const row = screen.getByText('Mobility').closest('tr')!;
+    const row = screen.getByRole('row', { name: /Mobility/ });
     const tip = await hoverFirstCheckmark(row);
     expect(tip.textContent).toBe('254');
   });
@@ -75,7 +77,7 @@ describe('ConditionalCheckmark team tooltips', () => {
         match={makeMatch(2024)}
       />,
     );
-    const row = screen.getByText('Auto Leave').closest('tr')!;
+    const row = screen.getByRole('row', { name: /Auto Leave/ });
     const tip = await hoverFirstCheckmark(row);
     expect(tip.textContent).toBe('254');
   });

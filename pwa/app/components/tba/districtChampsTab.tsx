@@ -503,7 +503,7 @@ function AllRankingsTable({
   }>;
   districtTeamSet: Set<string>;
 }) {
-  type Row = {
+  interface Row {
     rank: number;
     teamKey: string;
     division: string;
@@ -512,7 +512,7 @@ function AllRankingsTable({
     losses: number;
     ties: number;
     matchesPlayed: number;
-  };
+  }
 
   const rows: Row[] = divisions.flatMap(({ name, rankings, eventKey }) => {
     if (!rankings?.rankings) return [];

@@ -45,6 +45,8 @@ export default defineConfig({
   ],
   rules: {
     'jsx-a11y/prefer-tag-over-role': 'off',
+    'typescript/no-non-null-assertion': 'error',
+    'typescript/consistent-type-definitions': ['error', 'interface'],
   },
   overrides: [
     {
