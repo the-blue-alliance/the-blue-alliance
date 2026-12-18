@@ -1,77 +1,24 @@
 # The Blue Alliance Agent Guide
 
-## Overview
-The Blue Alliance (TBA) is a FIRST Robotics Competition (FRC) data archive and scouting tool. Teams use TBA to scout for competitions, track team performance, view match results, and relive events. Built on Google App Engine with Python 3.
-
-## Tech Stack
-- **Platform**: Google App Engine (serverless, auto-scaling)
-- **Framework**: Flask (web framework)
-- **Templates**: Jinja2
-- **Database**: Google Cloud Datastore (NoSQL)
-- **Cache**: Google Cloud Memorystore (Redis)
-- **Tasks**: Google Cloud Tasks (async execution)
-- **Data Source**: FRC Events API
-- **Testing**: pytest, pytest-cov
-- **Linting**: flake8, black (formatting), pyrefly (type checking)
-
-## Project Structure
-```
-src/backend/
-  ├── api/              # APIv3 endpoints and handlers
-  ├── web/              # Web service (user-facing pages)
-  ├── tasks_io/         # I/O-bound async tasks (data fetching)
-  ├── tasks_cpu/        # CPU-bound async tasks (calculations)
-  ├── default/          # Default service
-  └── common/
-      ├── models/       # Database models
-      ├── queries/      # Database query helpers
-      ├── helpers/      # Business logic and utilities
-      ├── manipulators/ # Database write operations
-      ├── sitevars/     # Database-backed config
-      ├── consts/       # Constants and enums
-      └── cache/        # Caching infrastructure
-docs/                   # Architecture and setup guides
-ops/                    # Build, deploy, and dev scripts
-```
+The Blue Alliance (TBA) is a FIRST Robotics Competition (FRC) data archive and scouting tool, running on Google App Engine (Python 3, Flask, Jinja2, Cloud Datastore via NDB, Redis, Cloud Tasks). Upstream data comes from the FRC Events API.
 
 ## Architecture
-- **Frontend** (web/api services): Handle HTTP requests, read from Datastore, render HTML/JSON responses
-- **Backend** (tasks services): Cron-triggered jobs that fetch upstream data, compute statistics, and write to Datastore
-- Services share a common Datastore database
-- Aggressive caching at multiple levels (see docs/Architecture/Architecture-Caching.md)
+- The web and api services serve requests by reading Datastore. The tasks services (cron jobs and deferred tasks) fetch upstream data, compute statistics, and write to Datastore. All services share one Datastore.
+- Caching happens at several levels, so a write can stay invisible until caches clear; see docs/Architecture/Architecture-Caching.md.
 
 ## Key Conventions
-- Python 3 (migrated from Python 2, see docs/Developing/Py2ToPy3.md)
-- **All Python code must be well-typed** - use type hints and pass `make typecheck` (pyrefly). Fix new errors; don't add them to `pyrefly_baseline.json`
-- **Tests must accompany every change** - no code changes without corresponding tests
-- Use manipulators for all database writes
-- Use queries for database reads
-- Models in `common/models/` are NDB entities
-- Async work via `defer()` to task queues (see docs/common/Queues-and-defer.md)
-- **NEVER** modify data directly without manipulators
-- Configuration via `tba_dev_config.json` for local dev
-- **UI changes SHOULD ship with a before/after screenshot table in the PR description** (see [Pull Requests](#pull-requests))
+- Write every Datastore change through a manipulator in `common/manipulators/`. Manipulators clear the caches and fire the hooks that depend on the change, which a direct `put()` skips. Read through `common/queries/`, which handles caching.
+- Type every Python change well enough to pass `make typecheck` (pyrefly). Fix new errors rather than adding them to `pyrefly_baseline.json`, which only holds old ones.
+- Every code change ships with tests.
+- Run async work through `defer()` to a task queue (see docs/common/Queues-and-defer.md).
+- Local dev configuration lives in `tba_dev_config.json`.
+- Code was migrated from Python 2; docs/Developing/Py2ToPy3.md covers the differences.
 
 ## Pull Requests
-- **Before/after screenshots are a SHOULD for any change a user can see.** That covers PWA routes and components, Jinja templates, CSS, and email templates, and bug fixes whose effect shows on a page (an error page that now renders, a hover tooltip that now appears; capture the hover state). Put a Markdown table in the PR description under `## Screenshots` with **Before**, **After**, and **Diff** columns, one row per affected state (for example empty vs. populated, upcoming vs. finished, light vs. dark mode). A PR without one is incomplete unless the change has no visible effect, and in that case say so in the description.
-- **The Diff column is a pixel diff of the other two**, made with `uv run --group dev python3 ops/pr_screenshots/diff_screenshots.py before.png after.png diff.png`. It paints changed pixels red on a faded copy of the after image and prints the changed percentage; put that percentage in the cell under the image. A diff proves a refactor or dependency bump changed nothing (0.00%) as clearly as it shows what a feature touched, so include it even when before and after look identical.
-- **Check layout changes at every standard width, with worst-case data, before opening the PR.** Phone (320, 360, 375, 390, 414, 430), tablet (768, 820, 834, 1024) and desktop (1280, 1440, 1920), plus the Bootstrap breakpoints on Jinja pages (767/768 and 991/992). Seed the longest real values: 32- and 64-character keys and secrets, long event and team names, empty optional fields. At each width, confirm that `document.documentElement.scrollWidth` equals the window width and that no element extends past its panel. Then look at the screenshots for cramped layouts, which a measurement won't catch. Do this for every change to layout or CSS, not only "responsive" work. The table only needs the widths where something changed.
-- Put the table in the PR body, not in a trailing comment, so it stays with the description as the PR evolves. Update it when the UI changes after review.
-- **The author captures the screenshots, not CI.** CI posts no screenshots; whoever opens the PR (human or agent) captures before and after for the states the change affects. For PWA pages and components, render the component with fixture data on a throwaway route and run `pwa/scripts/screenshot-route.mjs` against the dev server, once on `main` and once on the branch, then diff the pair. The same script captures any local page, including Jinja pages on `http://localhost:8080`. For Jinja pages, render through the Flask test client with a logged-in fixture user. Then commit the PNGs to the `ci-screenshots` branch (`pr-<N>-<what>-{before,after,diff}-*.png`) and reference them as `https://github.com/the-blue-alliance/the-blue-alliance/raw/ci-screenshots/<file>`. Contributors without push access can drag the images into the PR description instead. Never commit screenshots or throwaway routes to the feature branch.
+- A PR that changes what a user sees (PWA routes and components, Jinja templates, CSS, email templates, or a bug fix whose effect shows on a page) should have a `## Screenshots` table in its description with Before, After, and Diff columns, one row per affected state. The `pr-screenshots` skill has the steps. If a change has no visible effect, say so in the description instead.
+- Check every layout or CSS change at the standard widths with worst-case data before opening the PR; the skill lists the widths and data.
 - Reviewers should ask for the table when a UI PR lacks it.
-- **Screenshots are for reviewers; tests are what prove production still works.** A screenshot shows what changed, never that nothing broke. Every change still needs tests that would fail if it broke production: unit tests beside the code, Playwright route specs for PWA routes, and the Ops Fullstack Test (`ops/test_ops.sh`), which boots the whole stack in CI.
-
-### Jinja pages that need a login or seeded data
-
-Account, admin, and suggestion-review pages are Jinja pages the dev server can only show after a login, so render them through the Flask test client instead and screenshot the saved HTML against the running dev server's CSS:
-
-1. Have the dev server up (`docker compose up`); it serves the CSS/JS at `http://localhost:8080`.
-2. Render the page with a **throwaway** pytest in `src/backend/web/handlers/tests/`. Use the fixtures the real tests use (`web_client`, `login_user`; set `login_user.permissions` and `login_user.has_permission.return_value = True` for gated pages), seed whatever models the page needs, `GET` it, and write `response.data` to a file after inserting `<base href="http://localhost:8080/">` right after `<head>`. Run it with `make test ARGS='src/backend/web/handlers/tests/<file> -q -s'`, then **delete the file**; it is a tool, not a test. Redact secrets the page renders (API keys, tokens) in the seed data.
-3. Screenshot: `cd pwa && node scripts/screenshot_html.mjs /tmp/after.html /tmp/after.png '[data-testid=...]'`. (The script lives in `pwa/` because Node resolves `@playwright/test` from the script's own directory, not from where you run it.) Pass a selector for an element inside the content you want; the script captures its surrounding content container. Do not target `div.container`, the navbar is one too.
-4. Get the **before** the same way after `git checkout origin/main -- <the templates and handlers you changed>`, then `git checkout HEAD -- <those files>` to restore the branch.
-5. Diff each pair (`uv run --group dev python3 ops/pr_screenshots/diff_screenshots.py /tmp/before.png /tmp/after.png /tmp/diff.png`), publish all three to the `ci-screenshots` branch, and fill the Before | After | Diff table as described above.
-
-Look at every screenshot before posting it: an identical byte size across two supposedly different pages means the locator grabbed the wrong element.
+- Screenshots show reviewers what changed, never that nothing broke. Every change still needs tests that would fail if it broke production: unit tests beside the code, Playwright route specs for PWA routes, and the Ops Fullstack Test (`ops/test_ops.sh`), which boots the whole stack in CI.
 
 ## Development Setup
 **Recommended**: Use docker compose for the local dev server, and `uv` for Python tooling (tests, linting).
@@ -91,38 +38,9 @@ docker compose logs -f webpack
 ```
 
 ## Running Python Commands
-All Python dependencies are managed by `uv` and isolated in a virtual environment. Use one of these approaches:
-
-### Via `uv run` (preferred for one-off commands)
-`uv run` executes a command within the managed virtual environment, automatically syncing dependencies first if needed.
-
-```bash
-# Run a Python script with all dev dependencies available
-uv run --group dev python3 script.py
-
-# Run with a specific dependency group
-uv run --group test python3 -c "import pytest; print(pytest.__version__)"
-uv run --group typecheck pyrefly check
-```
-
-### Via `uv shell` (preferred for interactive sessions)
-Activate a shell with the virtual environment so all subsequent commands use the managed Python.
-
-```bash
-# Activate the uv-managed virtual environment
-source .venv/bin/activate
-
-# Now python3 and all installed packages are available directly
-python3 script.py
-pytest src/backend/common/models/tests/event_test.py
-```
-
-If the `.venv` doesn't exist yet, run `make sync` first to create it and install all dependencies.
+Use the `make` targets below for standard tasks; they wrap `uv run` with the right dependency groups. For anything else, use `uv run --group <group> ...` (for example `uv run --group dev python3 script.py`). If `.venv` doesn't exist yet, run `make sync`.
 
 `.venv` belongs to the host. The `tba` and `webpack` containers keep their own venv at `/venv` (set by `UV_PROJECT_ENVIRONMENT` in `docker-compose.yml`), so inside a container use `uv run`/`make`, or `source /venv/bin/activate`.
-
-### Via `make` targets (preferred for standard workflows)
-The Makefile wraps `uv run` with the correct dependency groups. Use these for all standard dev tasks:
 
 ```bash
 make test               # Run all tests
@@ -146,32 +64,11 @@ make test ARGS='src/backend/...'
 ```
 
 ```bash
-# Sync all dev dependencies explicitly
-make sync
-
-# Run all tests
-make test
-
-# Run a specific test file
-make test ARGS='src/backend/common/helpers/tests/tbans_helper_test.py'
-
-# Run a specific test class
+# pytest arguments go in ARGS (a file, file::Class::method, or -k "pattern")
 make test ARGS='src/backend/common/helpers/tests/tbans_helper_test.py::TestTBANSHelper'
 
-# Run a specific test method
-make test ARGS='src/backend/common/helpers/tests/tbans_helper_test.py::TestTBANSHelper::test_ping_webhook'
-
-# Run tests matching a name pattern
-make test ARGS='src/ -k "test_ping"'
-
-# Lint Python (black --check + flake8)
-make lint
-
-# Auto-fix formatting with black, then run flake8
+# Lint Python (black --check + flake8); ARGS='--fix' runs black first
 make lint ARGS='--fix'
-
-# Type check
-make typecheck
 ```
 
 ## File Organization
