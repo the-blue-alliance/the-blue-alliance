@@ -3,10 +3,10 @@
 Targets a high-school FRC audience: plain English, strict left-to-right flow of time,
 zero diagonal crossing spaghetti, 100% full connectivity across 5 events in 4 weeks
 (10 teams/event, 5 real 3v3 matches/event), including 2 simultaneous events in Week 1:
-  - Week 1 (2 simultaneous events): Event 1A (Regional A) & Event 1B (Regional B)
-  - Week 3: Event 2 (Regional C — bridges 5 teams from 1A + 5 teams from 1B)
-  - Week 6: Event 3 (District Champs — mixes 3w and 5w returning teams)
-  - Week 7: Event 4 (World Champs — mixes 1w tight links and 6w direct jumps)
+  - Week 1 (2 simultaneous events): Event A & Event B
+  - Week 3: Event C (bridges 5 teams from Event A + 5 teams from Event B)
+  - Week 6: District Champs (mixes 3w and 5w returning teams)
+  - Week 7: World Champs (mixes 1w tight links and 6w direct jumps)
 """
 
 from __future__ import annotations
@@ -274,9 +274,9 @@ def _draw_event_column(
 
 def build_meso_timeline_4col(theme: Dict[str, str]) -> str:
     # 20 recognizable 2024-2026 top-EPA FRC teams (5-digit numbers = rookies)
-    # Rows 0..9 play Week 1 Regional A; rows 10..19 play Week 1 Regional B simultaneously!
+    # Rows 0..9 play Week 1 Event A; rows 10..19 play Week 1 Event B simultaneously!
     teams = [
-        # Week 1 Event 1A (Regional A)
+        # Week 1 Event A
         "581",
         "604",
         "4414",
@@ -287,7 +287,7 @@ def build_meso_timeline_4col(theme: Dict[str, str]) -> str:
         "1678",
         "10501",
         "2910",
-        # Week 1 Event 1B (Regional B — simultaneous!)
+        # Week 1 Event B (simultaneous!)
         "6328",
         "1114",
         "10642",
@@ -303,7 +303,7 @@ def build_meso_timeline_4col(theme: Dict[str, str]) -> str:
 
     row_h = 26.5
     top_row_y = 166.0
-    # Clean header band between row 9 and row 10 so Regional B's header sits cleanly between the two Week-1 groups
+    # Clean header band between row 9 and row 10 so Event B's header sits cleanly between the two Week-1 groups
     split_gap = 108.0
     row_ys = [
         (top_row_y + i * row_h) if i < 10 else (top_row_y + i * row_h + split_gap)
@@ -314,9 +314,9 @@ def build_meso_timeline_4col(theme: Dict[str, str]) -> str:
     # Each tuple: (col_idx, title, subtitle, wk, active_rows, accent, header_y)
     e1b_header_y = row_ys[9] + 41.0
     events_spec = [
-        (0, "Regional A", "", 0, list(range(0, 10)), theme["s_stroke"], 72.0),
-        (0, "Regional B", "", 0, list(range(10, 20)), theme["u_stroke"], e1b_header_y),
-        (1, "Regional C", "", 2, list(range(5, 15)), theme["s_stroke"], 72.0),
+        (0, "Event A", "", 0, list(range(0, 10)), theme["s_stroke"], 72.0),
+        (0, "Event B", "", 0, list(range(10, 20)), theme["u_stroke"], e1b_header_y),
+        (1, "Event C", "", 2, list(range(5, 15)), theme["s_stroke"], 72.0),
         (
             2,
             "District Champs",
@@ -429,7 +429,7 @@ def build_meso_timeline_4col(theme: Dict[str, str]) -> str:
             weight="700",
         )
 
-    # Clean pill badge centered inside the gap between Regional A and Regional B
+    # Clean pill badge centered inside the gap between Event A and Event B
     sb.pill_badge(
         col_xs[0] + ev_w / 2 - 46,
         row_ys[9] + 21.0,
