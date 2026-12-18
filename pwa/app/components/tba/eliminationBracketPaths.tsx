@@ -11,10 +11,10 @@ import { AllianceColor, Match } from '~/api/tba/read';
 /** Alliance color when a bracket series has a winner (never NO_ALLIANCE). */
 type BracketWinningAlliance = Exclude<AllianceColor, AllianceColor.NO_ALLIANCE>;
 
-type MatchResult = {
+interface MatchResult {
   score: number;
   won: boolean;
-};
+}
 
 export interface SeriesResult {
   redTeams: string[];
@@ -29,22 +29,25 @@ export interface SeriesResult {
   matchBlueTeams: string[];
 }
 
-export type WinnerLink = { from: string; to: string };
+export interface WinnerLink {
+  from: string;
+  to: string;
+}
 
-export type PlayoffMatchHandle = {
+export interface PlayoffMatchHandle {
   card: HTMLElement | null;
   redRow: HTMLDivElement | null;
   blueRow: HTMLDivElement | null;
   redAlliance: number | null;
   blueAlliance: number | null;
-};
+}
 
-export type AdvancementPath = {
+export interface AdvancementPath {
   d: string;
   winner: BracketWinningAlliance;
   allianceNumber: number | null;
   key: string;
-};
+}
 
 const saturatedColors = {
   red: 'var(--alliance-red-accent)',

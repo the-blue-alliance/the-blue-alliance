@@ -5,7 +5,9 @@ import { beforeEach, describe, expect, test, vi } from 'vitest';
 
 import { useFirebaseWebcasts } from '~/lib/gameday/useFirebaseWebcasts';
 
-type Snapshot = { val: () => unknown };
+interface Snapshot {
+  val: () => unknown;
+}
 type OnUpdate = (snapshot: Snapshot) => void;
 
 const firebaseMocks = vi.hoisted(() => ({

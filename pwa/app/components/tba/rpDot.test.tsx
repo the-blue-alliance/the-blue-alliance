@@ -12,24 +12,23 @@ describe('RpDots', () => {
       bargeBonusAchieved: false,
     };
 
-    const { container } = render(
+    render(
       <TooltipProvider delay={0}>
         <RpDots score_breakdown={scoreBreakdown as any} year={2025} />
       </TooltipProvider>,
     );
 
-    const trigger = container.querySelector('button');
-    expect(trigger).toBeTruthy();
-    expect(trigger?.getAttribute('aria-label')).toBe(
+    const trigger = screen.getByRole('button');
+    expect(trigger.getAttribute('aria-label')).toBe(
       'Auto Bonus (Achieved), Coral Bonus (Achieved), Barge Bonus (Not Achieved)',
     );
 
-    const svgs = trigger?.querySelectorAll('svg');
-    expect(svgs?.length).toBe(3);
+    const svgs = trigger.querySelectorAll('svg');
+    expect(svgs.length).toBe(3);
 
     // Hover trigger
-    fireEvent.pointerEnter(trigger!);
-    fireEvent.mouseEnter(trigger!);
+    fireEvent.pointerEnter(trigger);
+    fireEvent.mouseEnter(trigger);
 
     await waitFor(() => {
       expect(screen.getByText('Auto Bonus')).toBeTruthy();
@@ -45,14 +44,13 @@ describe('RpDots', () => {
       bargeBonusAchieved: false,
     };
 
-    const { container } = render(
+    render(
       <TooltipProvider delay={0}>
         <RpDots score_breakdown={scoreBreakdown as any} year={2025} />
       </TooltipProvider>,
     );
 
-    const trigger = container.querySelector('button');
-    fireEvent.focus(trigger!);
+    fireEvent.focus(screen.getByRole('button'));
 
     await waitFor(() => {
       expect(screen.getByText('Auto Bonus')).toBeTruthy();

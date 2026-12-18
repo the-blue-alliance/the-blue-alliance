@@ -1347,7 +1347,7 @@ function ChampsQualPointsTab({
   eventWeek: number | null;
   year: number;
 }) {
-  type RowData = {
+  interface RowData {
     teamKey: string;
     qualPoints: number;
     elimPoints: number;
@@ -1355,7 +1355,7 @@ function ChampsQualPointsTab({
     awardPoints: number;
     total: number;
     advancement: RegionalAdvancement | null;
-  };
+  }
 
   const hasPoints = champsPoolPoints !== null;
 
