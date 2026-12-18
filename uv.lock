@@ -628,7 +628,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-logging"
-version = "3.17.2"
+version = "3.17.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -642,9 +642,9 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/30/04/b7fdd245af0ba6443e26667f87b2533ae21718665dcde5345728c40d8863/google_cloud_logging-3.17.2.tar.gz", hash = "sha256:523b940b52d5f2b884b5a18998168eadc0a02c0855a9be580f60d824d1ca1735", size = 294590, upload-time = "2026-12-03T00:20:27.561Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/f5/10e67be8931f5cba57945068dbcd2a9d4acc82196d72b1cfaa697e9e17e4/google_cloud_logging-3.17.3.tar.gz", hash = "sha256:94039290d3922709c6ca219279c05e8c1bb0b1fa7f509c9f021cd8abd5dc8c44", size = 301670, upload-time = "2026-12-10T20:56:33.102Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dc/a0/0b7d5dff9f267f72d873a1b31a5aebc9620d981677f7c37b3e48fca5f744/google_cloud_logging-3.17.2-py3-none-any.whl", hash = "sha256:89fc9d898e984aa22b90e4c628e2fade038f4d6bbe80516f18255114edc9df98", size = 234296, upload-time = "2026-12-03T00:20:26.235Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/f6/34a391f16265ed45dc164090498146af87b374c3e749cdac05cdeeef0804/google_cloud_logging-3.17.3-py3-none-any.whl", hash = "sha256:9c7cf3efa3c9edb5512c106c75852e4259495e6ac6ce00a9c69fd7f9af1c92c7", size = 236071, upload-time = "2026-12-10T20:56:31.61Z" },
 ]
 
 [[package]]
@@ -2035,7 +2035,7 @@ requires-dist = [
     { name = "flask-wtf", specifier = "==1.3.0" },
     { name = "google-api-core", specifier = "==2.46.0" },
     { name = "google-api-python-client", specifier = "==2.204.0" },
-    { name = "google-cloud-logging", specifier = "==3.17.2" },
+    { name = "google-cloud-logging", specifier = "==3.17.3" },
     { name = "google-cloud-run", specifier = "==0.16.3" },
     { name = "grpcio", specifier = "==1.86.0" },
     { name = "gunicorn", specifier = "==27.0.1" },
