@@ -3,6 +3,7 @@ import json
 from typing import Dict, Optional
 from unittest import mock
 
+import pytest
 from freezegun import freeze_time
 from google.appengine.ext import ndb, testbed
 from werkzeug.test import Client
@@ -23,12 +24,13 @@ def create_event(
     end_date: Optional[datetime.datetime] = None,
     remap_teams: Optional[Dict[str, str]] = None,
     disable_sync_flags: int = 0,
+    event_type: EventType = EventType.REGIONAL,
 ) -> Event:
     e = Event(
         id="2019casj",
         year=2019,
         event_short="casj",
-        event_type_enum=EventType.REGIONAL,
+        event_type_enum=event_type,
         start_date=datetime.datetime(2019, 4, 1),
         end_date=end_date or datetime.datetime(2019, 4, 3),
         official=official,
@@ -395,3 +397,44 @@ def test_get_awards_remapteams(api_mock: mock.Mock, tasks_client: Client) -> Non
     ets = EventTeam.query(EventTeam.event == e.key).fetch()
     assert len(ets) == 1
     assert ets[0].team == ndb.Key(Team, "frc254")
+
+
+@pytest.mark.parametrize(
+    "official, event_type",
+    [
+        (True, EventType.OFFSEASON),
+        (True, EventType.PRESEASON),
+        (False, EventType.OFFSEASON),
+        (False, EventType.REGIONAL),
+    ],
+)
+@mock.patch.object(DatafeedFMSAPI, "get_awards")
+def test_get_awards_only_links_existing_teams_unless_official_and_in_season(
+    api_mock: mock.Mock,
+    tasks_client: Client,
+    official: bool,
+    event_type: EventType,
+) -> None:
+    e = create_event(official=official, event_type=event_type)
+    Team(id="frc254", team_number=254).put()
+    api_mock.return_value = InstantFuture(
+        [
+            Award(
+                id="2019casj_1",
+                year=2019,
+                award_type_enum=AwardType.WINNER,
+                event_type_enum=event_type,
+                event=e.key,
+                name_str="Winner",
+                team_list=[ndb.Key(Team, "frc254"), ndb.Key(Team, "frc9930")],
+            )
+        ]
+    )
+
+    resp = tasks_client.get("/tasks/get/fmsapi_awards/2019casj")
+    assert resp.status_code == 200
+
+    assert Award.get_by_id("2019casj_1") is not None
+    assert Team.get_by_id("frc9930") is None
+    ets = EventTeam.query(EventTeam.event == e.key).fetch()
+    assert [et.team.id() for et in ets] == ["frc254"]
