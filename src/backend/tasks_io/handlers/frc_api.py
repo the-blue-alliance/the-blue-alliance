@@ -710,6 +710,48 @@ def event_rankings(event_key: EventKey) -> Response:
     return make_response("")
 
 
+def _create_event_teams_from_results(event: Event, result_keys: Set[TeamKey]) -> None:
+    """
+    Link the teams in an event's matches or awards to the event.
+
+    Only official in-season events create Teams we haven't seen before. Other
+    events' results can contain placeholder team numbers, so they only link
+    Teams that already exist. `official` isn't enough by itself: it's also set
+    on offseason events that are linked to an FRC event code.
+    """
+    # Strip all suffixes (eg B teams)
+    team_ids = {"frc" + re.sub("[^0-9]", "", key) for key in result_keys}
+    # Drop placeholders like frc0
+    team_ids = {team_id for team_id in team_ids if Team.validate_key_name(team_id)}
+
+    if event.official and event.is_in_season:
+        teams = listify(
+            TeamManipulator.createOrUpdate(
+                [
+                    Team(id=team_id, team_number=int(team_id[3:]))
+                    for team_id in team_ids
+                ],
+                update_manual_attrs=False,
+            )
+        )
+    else:
+        existing_teams = ndb.get_multi([ndb.Key(Team, team_id) for team_id in team_ids])
+        teams = [team for team in existing_teams if team is not None]
+
+    EventTeamManipulator.createOrUpdate(
+        [
+            EventTeam(
+                id=event.key_name + "_" + team.key_name,
+                event=event.key,
+                team=team.key,
+                year=event.year,
+            )
+            for team in teams
+        ],
+        update_manual_attrs=False,
+    )
+
+
 @blueprint.route("/tasks/enqueue/fmsapi_matches/now", defaults={"year": None})
 @blueprint.route("/tasks/enqueue/fmsapi_matches/<int:year>")
 def enqueue_event_matches(year: Optional[Year]) -> Response:
@@ -789,35 +831,10 @@ def event_matches(event_key: EventKey) -> Response:
     # EventTeam sync only runs on the daily event_details fetch, so without this,
     # teams can appear on matches (e.g. finals-field alliances at a DCMP) without
     # having an EventTeam binding them to the event.
-    team_ids: Set[TeamKey] = set()
-    for match in new_matches:
-        for team_key_name in match.team_key_names:
-            # strip all suffixes (eg B teams)
-            team_ids.add("frc" + re.sub("[^0-9]", "", team_key_name))
-    team_ids.discard("frc")
-
-    if team_ids:
-        teams = listify(
-            TeamManipulator.createOrUpdate(
-                [
-                    Team(id=team_id, team_number=int(team_id[3:]))
-                    for team_id in team_ids
-                ],
-                update_manual_attrs=False,
-            )
-        )
-        EventTeamManipulator.createOrUpdate(
-            [
-                EventTeam(
-                    id=event_key + "_" + team.key_name,
-                    event=event.key,
-                    team=team.key,
-                    year=event.year,
-                )
-                for team in teams
-            ],
-            update_manual_attrs=False,
-        )
+    _create_event_teams_from_results(
+        event,
+        {team_key for match in new_matches for team_key in match.team_key_names},
+    )
 
     template_values = {"matches": new_matches, "deleted_keys": keys_to_delete}
 
@@ -893,35 +910,14 @@ def awards_event(event_key: EventKey) -> Response:
     # new_awards could be a single object or None
     new_awards = listify(new_awards)
 
-    # Create EventTeams
-    team_ids: Set[TeamKey] = set()
-    for award in new_awards:
-        for team in award.team_list:
-            team_id = none_throws(team.string_id())
-            # strip all suffixes (eg B teams)
-            team_ids.add("frc" + re.sub("[^0-9]", "", team_id))
-
-    teams = TeamManipulator.createOrUpdate(
-        [Team(id=team_id, team_number=int(team_id[3:])) for team_id in team_ids],
-        update_manual_attrs=False,
+    _create_event_teams_from_results(
+        event,
+        {
+            none_throws(team.string_id())
+            for award in new_awards
+            for team in award.team_list
+        },
     )
-
-    if teams:
-        # teams might be a single object
-        teams = listify(teams)
-
-        EventTeamManipulator.createOrUpdate(
-            [
-                EventTeam(
-                    id=event_key + "_" + team.key_name,
-                    event=event.key,
-                    team=team.key,
-                    year=event.year,
-                )
-                for team in teams
-            ],
-            update_manual_attrs=False,
-        )
 
     # Only write out if not in taskqueue
     if "X-Appengine-Taskname" not in request.headers:
