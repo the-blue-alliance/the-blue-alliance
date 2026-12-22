@@ -15,6 +15,9 @@ from backend.tasks_io.handlers.match_suggestions import (
 from backend.tasks_io.handlers.math import blueprint as math_blueprint
 from backend.tasks_io.handlers.nexus_api import blueprint as nexus_api_blueprint
 from backend.tasks_io.handlers.tasks import blueprint as tasks_blueprint
+from backend.tasks_io.handlers.youtube_videos import (
+    blueprint as youtube_videos_blueprint,
+)
 
 configure_logging()
 
@@ -32,3 +35,4 @@ app.register_blueprint(match_suggestions_blueprint)
 app.register_blueprint(math_blueprint)
 app.register_blueprint(tasks_blueprint)
 app.register_blueprint(nexus_api_blueprint)
+app.register_blueprint(youtube_videos_blueprint)
