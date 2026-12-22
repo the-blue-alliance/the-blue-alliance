@@ -6,7 +6,6 @@ import threading
 import time
 
 SCRIPTS_MAIN = [
-    "src/backend/web/static/jwplayer/jwplayer.js",
     "src/backend/web/static/xcharts/d3.v2.min.js",
     "src/backend/web/static/xcharts/xcharts.min.js",
     "src/backend/web/static/javascript/utils/client_detection.js",
