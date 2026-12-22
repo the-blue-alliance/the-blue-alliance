@@ -110,7 +110,7 @@
     "tw-animate-css": "1.5.0",
     "typescript": "7.1.2",
     "unplugin-icons": "24.0.1",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "vitest": "5.1.2",
     "workbox-build": "7.4.1"
   },
