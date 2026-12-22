@@ -10,6 +10,7 @@ The Blue Alliance (TBA) is a FIRST Robotics Competition (FRC) data archive and s
 - Write every Datastore change through a manipulator in `common/manipulators/`. Manipulators clear the caches and fire the hooks that depend on the change, which a direct `put()` skips. Read through `common/queries/`, which handles caching.
 - Type every Python change well enough to pass `make typecheck` (pyrefly). Fix new errors rather than adding them to `pyrefly_baseline.json`, which only holds old ones.
 - Every code change ships with tests.
+- Tests raise `NeedIndexError` when a query needs a composite index that `src/index.yaml` doesn't define, as production does. Rewrite the query, or add the index and say so in the PR: it has to finish building in production before the query works.
 - Run async work through `defer()` to a task queue (see docs/common/Queues-and-defer.md).
 - Local dev configuration lives in `tba_dev_config.json`.
 - Code was migrated from Python 2; docs/Developing/Py2ToPy3.md covers the differences.

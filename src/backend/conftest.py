@@ -1,5 +1,6 @@
 import time
 from concurrent import futures
+from pathlib import Path
 from typing import Callable, Generator, List, Sequence, Tuple
 
 import pytest
@@ -17,6 +18,9 @@ from backend.common.storage.clients.cloudstorage.stub_dispatcher import (
     dispatch as dispatch_gcs_stub,
 )
 from backend.tests.json_data_importer import JsonDataImporter
+
+# Directory containing index.yaml
+SRC_ROOT = Path(__file__).resolve().parents[1]
 
 
 @pytest.fixture(autouse=True)
@@ -111,7 +115,9 @@ def ndb_stub(
     memcache_stub,
     monkeypatch: pytest.MonkeyPatch,
 ) -> testbed.datastore_file_stub.DatastoreFileStub:
-    gae_testbed.init_datastore_v3_stub()
+    # Raise NeedIndexError for queries that index.yaml doesn't cover, as production
+    # does. With require_indexes on, the stub reads index.yaml but never writes it.
+    gae_testbed.init_datastore_v3_stub(require_indexes=True, root_path=str(SRC_ROOT))
 
     # monkeypatch the ndb library to work with freezegun
     fake_datetime = getattr(freezegun_api, "FakeDatetime")
@@ -165,11 +171,11 @@ def blobstorage_stub(
 @pytest.fixture()
 def gcs_stub(
     gae_testbed: testbed.Testbed,
+    ndb_stub: testbed.datastore_file_stub.DatastoreFileStub,
     memcache_stub,
     urlfetch_stub: testbed.urlfetch_stub.URLFetchServiceStub,
 ):
     gae_testbed.init_blobstore_stub()
-    gae_testbed.init_datastore_v3_stub()
 
     def is_gcs(url: str) -> bool:
         if "/_ah/gcs/" in url:
