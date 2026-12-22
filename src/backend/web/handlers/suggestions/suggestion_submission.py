@@ -33,12 +33,12 @@ from backend.web.profiled_render import render_template
 blueprint = Blueprint("suggestions", __name__)
 
 _FRC_EVENTS_URL_RE = re.compile(r"^/(\d{4})/([A-Za-z0-9]+)$")
-_PREFILLED_VIDEO_RE = re.compile(r"([a-z0-9]+):([A-Za-z0-9_-]{11})")
+_PREFILLED_VIDEO_RE = re.compile(r"^([a-z0-9]+):([A-Za-z0-9_-]{11})\Z")
 
 
 def _parse_prefilled_videos(videos: str) -> list[tuple[str, str]]:
     """Parses "qm1:<youtube id>,qf2m1:<youtube id>", skipping malformed entries"""
-    matches = (_PREFILLED_VIDEO_RE.fullmatch(video) for video in videos.split(","))
+    matches = (_PREFILLED_VIDEO_RE.match(video) for video in videos.split(","))
     return [(match.group(1), match.group(2)) for match in matches if match]
 
 
