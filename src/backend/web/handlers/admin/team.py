@@ -123,7 +123,6 @@ def _team_delete_blockers(team: Team, event_teams: list[EventTeam]) -> list[str]
     blockers = [f"{label}: {value}" for label, value in fields.items() if value]
 
     linked_queries = {
-        "awards": Award.query(Award.team_list == team.key),
         "robots": Robot.query(Robot.team == team.key),
         "districts": DistrictTeam.query(DistrictTeam.team == team.key),
         "regional pools": RegionalPoolTeam.query(RegionalPoolTeam.team == team.key),
@@ -146,9 +145,13 @@ def _team_delete_blockers(team: Team, event_teams: list[EventTeam]) -> list[str]
     if moderators:
         blockers.append(f"media moderators: {len(moderators)}")
 
-    # Some old real teams have no details, but they played official events.
-    # frc0 is never real, and official events have used it as a placeholder.
+    # Some old real teams have no details, but they won awards or played official
+    # events. frc0 is never real, and both have used it as a placeholder.
     if Team.validate_key_name(team.key_name):
+        award_count = Award.query(Award.team_list == team.key).count()
+        if award_count:
+            blockers.append(f"awards: {award_count}")
+
         official_events = [
             event.key_name
             for event in ndb.get_multi([et.event for et in event_teams])
