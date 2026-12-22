@@ -506,6 +506,26 @@ def test_team_delete_allows_team_zero_at_official_event(
     assert Team.get_by_id("frc0") is None
 
 
+def test_team_delete_allows_team_zero_with_awards(
+    web_client: Client, login_gae_admin, taskqueue_stub
+) -> None:
+    Team(id="frc0", team_number=0).put()
+    Award(
+        id="2018ncgre_10",
+        year=2018,
+        award_type_enum=AwardType.ROOKIE_ALL_STAR,
+        event_type_enum=EventType.DISTRICT,
+        event=ndb.Key(Event, "2018ncgre"),
+        name_str="Rookie All Star Award",
+        team_list=[ndb.Key(Team, "frc0")],
+    ).put()
+
+    resp = web_client.post("/admin/team/0/delete")
+    assert resp.status_code == 302
+    assert Team.get_by_id("frc0") is None
+    assert Award.get_by_id("2018ncgre_10") is not None
+
+
 def test_team_delete_without_events(
     web_client: Client, login_gae_admin, taskqueue_stub
 ) -> None:
