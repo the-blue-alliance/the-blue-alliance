@@ -128,17 +128,23 @@ def _team_delete_blockers(team: Team, event_teams: list[EventTeam]) -> list[str]
         "districts": DistrictTeam.query(DistrictTeam.team == team.key),
         "regional pools": RegionalPoolTeam.query(RegionalPoolTeam.team == team.key),
         "media": Media.query(Media.references == team.key),
-        # Codes are generated for every team number, so only redeemed ones count
-        "media moderators": TeamAdminAccess.query(
-            TeamAdminAccess.team_number == team.team_number,
-            TeamAdminAccess.account > None,
-        ),
     }
     blockers += [
         f"{label}: {count}"
         for label, query in linked_queries.items()
         if (count := query.count())
     ]
+
+    # Codes are generated for every team number, so only redeemed ones count
+    moderators = [
+        access
+        for access in TeamAdminAccess.query(
+            TeamAdminAccess.team_number == team.team_number
+        ).fetch()
+        if access.account
+    ]
+    if moderators:
+        blockers.append(f"media moderators: {len(moderators)}")
 
     # Some old real teams have no details, but they played official events.
     # frc0 is never real, and official events have used it as a placeholder.
@@ -173,7 +179,7 @@ def team_delete(team_number: int) -> str | Response:
 
     event_teams = EventTeam.query(EventTeam.team == team.key).fetch()
     blockers = _team_delete_blockers(team, event_teams)
-    mytba_keys = _mytba_keys(team, event_teams)
+    mytba_keys = [] if blockers else _mytba_keys(team, event_teams)
 
     if request.method == "POST":
         if blockers:
