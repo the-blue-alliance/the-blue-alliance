@@ -45,19 +45,6 @@ jest.mock("query-string", () => ({
       ).toString(),
   },
 }));
-jest.mock("../firebaseMirror", () =>
-  jest.fn().mockImplementation(function MockFirebaseMirror({ ref }) {
-    this.ref = ref;
-    this.watching = {};
-    this.watch = jest.fn((path) => {
-      this.watching[path] = true;
-    });
-    this.reducer =
-      () =>
-      (state = { data: {} }) =>
-        state;
-  })
-);
 
 const specialWebcast = {
   key_name: "bluezone",
@@ -114,6 +101,7 @@ const loadGameday = ({ devtools = true } = {}) => {
         });
     require("../gameday2");
     firebaseMirror = require("../reducers").firebaseMirror;
+    jest.spyOn(firebaseMirror, "watch");
   });
   return firebaseMirror;
 };
@@ -179,7 +167,11 @@ describe("gameday2 entry point", () => {
     });
 
     // Removing one of two webcasts for an event keeps the event subscription
-    const { removeWebcast, togglePositionLivescore } = require("../actions");
+    const {
+      addWebcastAtPosition,
+      removeWebcast,
+      togglePositionLivescore,
+    } = require("../actions");
     store.dispatch(removeWebcast("2024casj-1"));
     expect(mockOff).not.toHaveBeenCalledWith("e/2024casj/m", "value");
 
@@ -187,8 +179,14 @@ describe("gameday2 entry point", () => {
     store.dispatch(removeWebcast("2024nyny-0"));
     expect(mockOff).toHaveBeenCalledWith("e/2024nyny/m", "value");
     expect(mockOff).toHaveBeenCalledWith("le/2024nyny", "value");
-    expect(firebaseMirror.watching["e/2024nyny/m"]).toBe(false);
-    expect(firebaseMirror.watching["le/2024nyny"]).toBe(false);
+
+    // Adding it back subscribes again, and its matches reach the store
+    delete mockListeners["e/2024nyny/m"];
+    store.dispatch(addWebcastAtPosition("2024nyny-0", 2));
+    mockListeners["e/2024nyny/m"]({ val: () => ({ qm1: { c: "qm" } }) });
+    expect(store.getState().firebaseMirror.data.e["2024nyny"].m).toEqual({
+      qm1: { c: "qm" },
+    });
 
     // Turning off a livescore unsubscribes from it
     store.dispatch(togglePositionLivescore(0));

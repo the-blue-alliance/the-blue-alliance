@@ -101,8 +101,7 @@ store.subscribe(() => {
     if (!existingEventKeys.has(eventKey)) {
       subscribedEvents.delete(eventKey);
 
-      firebaseMirror.ref.child(`e/${eventKey}/m`).off("value");
-      firebaseMirror.watching[`e/${eventKey}/m`] = false; // So watch() subscribes again
+      firebaseMirror.unwatch(`e/${eventKey}/m`);
     }
   });
 
@@ -131,8 +130,7 @@ store.subscribe(() => {
   });
   removedLivescores.forEach((eventKey) => {
     lastLivescores.delete(eventKey);
-    firebaseMirror.ref.child(`le/${eventKey}`).off("value");
-    firebaseMirror.watching[`le/${eventKey}`] = false; // So watch() subscribes again
+    firebaseMirror.unwatch(`le/${eventKey}`);
   });
 });
 

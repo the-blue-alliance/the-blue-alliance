@@ -35,6 +35,12 @@ export default class FirebaseMirror {
     });
   }
 
+  // Stops updates for a path. Its last value stays in Redux.
+  unwatch(path) {
+    this.ref.child(path).off("value");
+    delete this.watching[path];
+  }
+
   reducer() {
     return (state = initialState, action) => {
       if (action.type !== FIREBASE_MIRROR_VALUE) {

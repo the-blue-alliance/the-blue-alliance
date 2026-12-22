@@ -2,14 +2,16 @@ import FirebaseMirror, { FIREBASE_MIRROR_VALUE } from "../firebaseMirror";
 
 function makeRef() {
   const listeners = {};
+  const off = jest.fn();
   const ref = {
     child: jest.fn((path) => ({
       on: jest.fn((event, cb) => {
         listeners[path] = { event, cb };
       }),
+      off: (event) => off(path, event),
     })),
   };
-  return { ref, listeners };
+  return { ref, listeners, off };
 }
 
 function snapshot(value) {
@@ -66,13 +68,18 @@ describe("FirebaseMirror", () => {
     expect(ref.child).toHaveBeenCalledTimes(1);
   });
 
-  it("subscribes again after watching[path] is reset to false", () => {
-    const { ref } = makeRef();
+  it("unsubscribes on unwatch() and can watch the path again", () => {
+    const { ref, listeners, off } = makeRef();
     const firebaseMirror = new FirebaseMirror({ ref });
     firebaseMirror.watch("le/2024casj");
-    firebaseMirror.watching["le/2024casj"] = false;
+    const firstListener = listeners["le/2024casj"];
+
+    firebaseMirror.unwatch("le/2024casj");
+    expect(off).toHaveBeenCalledWith("le/2024casj", "value");
+    expect(firebaseMirror.watching).toEqual({});
+
     firebaseMirror.watch("le/2024casj");
-    expect(ref.child).toHaveBeenCalledTimes(2);
+    expect(listeners["le/2024casj"]).not.toBe(firstListener);
   });
 
   describe("reducer", () => {
@@ -112,6 +119,12 @@ describe("FirebaseMirror", () => {
       });
       expect(before.data.e).toEqual({ "2024casj": { m: { qm1: 1 } } });
       expect(after.data.e["2024casj"]).toBe(before.data.e["2024casj"]);
+    });
+
+    it("stores data at a path that was empty when first watched", () => {
+      let state = reducer(undefined, watched("e/2024casj/m", null));
+      state = reducer(state, watched("e/2024casj/m", { qm1: 1 }));
+      expect(state.data.e["2024casj"].m).toEqual({ qm1: 1 });
     });
 
     it("stores null when a watched path is deleted", () => {
