@@ -48,6 +48,8 @@ export const Route = createFileRoute('/suggest/team/media')({
     ]);
   },
   headers: publicCacheControlHeaders(),
+  // The form state starts from the link, so a new link needs a fresh form
+  remountDeps: ({ search }) => search,
   component: SuggestTeamMedia,
 });
 
@@ -245,6 +247,7 @@ function SuggestTeamMedia(): JSX.Element {
         >
           <Input
             type="url"
+            aria-label="Media URL"
             placeholder="https://imgur.com/aF8T5ZE"
             value={mediaUrl}
             onChange={(e) => setMediaUrl(e.target.value)}

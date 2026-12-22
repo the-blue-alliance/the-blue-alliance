@@ -52,6 +52,21 @@ test.describe('/suggest/event/media', () => {
       page.getByRole('heading', { name: 'Sign in to suggest media' }),
     ).toBeVisible();
   });
+});
+
+test.describe('/suggest/event/media with a pre-filled link', () => {
+  test.beforeEach(async ({ mockTba }) => {
+    await mockTba(
+      getEvent,
+      { path: { event_key: '2026necmp' } },
+      event2026necmp,
+    );
+    await mockTba(
+      getEventMedia,
+      { path: { event_key: '2026necmp' } },
+      event2026necmpMedia,
+    );
+  });
 
   test('fills the media URL given in the link', async ({ page }) => {
     await gotoHydrated(

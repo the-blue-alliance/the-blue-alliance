@@ -299,7 +299,7 @@ def test_prefills_videos_from_query(login_user, web_client: Client) -> None:
 
 def test_skips_malformed_prefilled_videos(login_user, web_client: Client) -> None:
     response = web_client.get(
-        "/suggest/event/video?event_key=2016necmp&videos=f1m1,qm1:short,,qm2:JbwUzl3W9ug"
+        "/suggest/event/video?event_key=2016necmp&videos=f1m1,qm1:short,,qm3:bHGyTjxbLz8%0A,qm2:JbwUzl3W9ug"
     )
     soup = BeautifulSoup(response.data, "html.parser")
     assert [i["value"] for i in soup.select("[name^=video_id_]")] == ["JbwUzl3W9ug"]

@@ -42,6 +42,17 @@ test.describe('/suggest/team/social_media', () => {
       page.getByRole('heading', { name: 'Sign in to suggest social media' }),
     ).toBeVisible();
   });
+});
+
+test.describe('/suggest/team/social_media with a pre-filled link', () => {
+  test.beforeEach(async ({ mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc1124' } }, team1124);
+    await mockTba(
+      getTeamSocialMedia,
+      { path: { team_key: 'frc1124' } },
+      team1124SocialMedia,
+    );
+  });
 
   test('fills the social media URL given in the link', async ({ page }) => {
     await gotoHydrated(

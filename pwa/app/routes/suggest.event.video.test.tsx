@@ -15,10 +15,10 @@ function load(event_key: string, event: Promise<unknown>) {
 }
 
 describe('suggest event video route', () => {
-  test('passes the validated search through as loader deps', () => {
+  test('leaves pre-filled values out of the loader deps', () => {
     expect(
       Route.options.loaderDeps?.({
-        search: { event_key: '2024mil' },
+        search: { event_key: '2024mil', videos: 'qm10:MQ0VNzIvHx0' },
       } as never),
     ).toEqual({ event_key: '2024mil' });
   });

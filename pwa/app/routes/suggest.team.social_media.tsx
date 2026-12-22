@@ -49,6 +49,8 @@ export const Route = createFileRoute('/suggest/team/social_media')({
     ]);
   },
   headers: publicCacheControlHeaders(),
+  // The form state starts from the link, so a new link needs a fresh form
+  remountDeps: ({ search }) => search,
   component: SuggestTeamSocialMedia,
 });
 

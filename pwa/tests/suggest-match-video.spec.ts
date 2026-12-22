@@ -47,6 +47,17 @@ test.describe('/suggest/match/video', () => {
       page.getByRole('heading', { name: 'Sign in to suggest videos' }),
     ).toBeVisible();
   });
+});
+
+test.describe('/suggest/match/video with a pre-filled link', () => {
+  test.beforeEach(async ({ mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2024mil' } }, event2024mil);
+    await mockTba(
+      getMatch,
+      { path: { match_key: '2024mil_f1m2' } },
+      match2024milF1m2,
+    );
+  });
 
   test('fills the YouTube URL given in the link', async ({ page }) => {
     await gotoHydrated(
@@ -57,5 +68,18 @@ test.describe('/suggest/match/video', () => {
     await expect(
       page.getByRole('textbox', { name: 'YouTube URL' }),
     ).toHaveValue('https://youtu.be/MQ0VNzIvHx0');
+  });
+
+  test('leaves the YouTube URL blank when the link gives a number', async ({
+    page,
+  }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/match/video?match_key=2024mil_f1m2&youtube_url=123',
+    );
+
+    await expect(
+      page.getByRole('textbox', { name: 'YouTube URL' }),
+    ).toHaveValue('');
   });
 });

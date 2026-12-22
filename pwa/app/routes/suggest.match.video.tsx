@@ -45,6 +45,8 @@ export const Route = createFileRoute('/suggest/match/video')({
     ]);
   },
   headers: publicCacheControlHeaders(),
+  // The form state starts from the link, so a new link needs a fresh form
+  remountDeps: ({ search }) => search,
   component: SuggestMatchVideo,
 });
 

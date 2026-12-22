@@ -233,11 +233,11 @@ def test_prefills_youtube_url_from_query(login_user, web_client: Client) -> None
 
 
 def test_prefilled_youtube_url_is_escaped(login_user, web_client: Client) -> None:
+    payload = '"><script>alert(1)</script>'
     response = web_client.get(
         "/suggest/match/video",
-        query_string={
-            "match_key": "2016necmp_f1m1",
-            "youtube_url": '"><script>alert(1)</script>',
-        },
+        query_string={"match_key": "2016necmp_f1m1", "youtube_url": payload},
     )
-    assert b"<script>alert(1)</script>" not in response.data
+    field = BeautifulSoup(response.data, "html.parser").select_one("[name=youtube_url]")
+    assert field is not None
+    assert field["value"] == payload

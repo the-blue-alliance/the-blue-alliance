@@ -17,7 +17,7 @@ test.describe('/suggest/team/media', () => {
       '/suggest/team/media?team_key=frc1124&year=2024&media_url=https://imgur.com/aF8T5ZE',
     );
 
-    await expect(page.getByPlaceholder('https://imgur.com/')).toHaveValue(
+    await expect(page.getByRole('textbox', { name: 'Media URL' })).toHaveValue(
       'https://imgur.com/aF8T5ZE',
     );
   });
