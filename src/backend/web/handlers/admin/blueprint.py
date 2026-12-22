@@ -109,6 +109,7 @@ from backend.web.handlers.admin.suggestions_seed import (
     suggestion_seed_post,
 )
 from backend.web.handlers.admin.team import (
+    team_delete,
     team_detail,
     team_list,
     team_robot_name_update,
@@ -448,6 +449,9 @@ admin_routes.add_url_rule(
 admin_routes.add_url_rule("/teams", view_func=team_list)
 admin_routes.add_url_rule("/teams/<int:page_num>", view_func=team_list)
 admin_routes.add_url_rule("/team/<int:team_number>", view_func=team_detail)
+admin_routes.add_url_rule(
+    "/team/<int:team_number>/delete", view_func=team_delete, methods=["GET", "POST"]
+)
 admin_routes.add_url_rule(
     "/team/website", view_func=team_website_update, methods=["POST"]
 )
