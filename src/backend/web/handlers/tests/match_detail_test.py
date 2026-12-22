@@ -235,6 +235,60 @@ def test_render_match_meta_description(web_client: Client, setup_full_match) -> 
     assert og_desc.get("content") == content
 
 
+def _put_match_with_dead_tba_video(youtube_videos: list[str]) -> None:
+    Event(
+        id="2008iri",
+        year=2008,
+        name="Indiana Robotics Invitational",
+        event_short="iri",
+        event_type_enum=99,
+    ).put()
+    Match(
+        id="2008iri_qm35",
+        event=ndb.Key(Event, "2008iri"),
+        year=2008,
+        comp_level=CompLevel.QM,
+        set_number=1,
+        match_number=35,
+        team_key_names=["frc1592", "frc45", "frc987", "frc1", "frc731", "frc503"],
+        alliances_json=json.dumps(
+            {
+                AllianceColor.RED: MatchAlliance(
+                    teams=["frc1592", "frc45", "frc987"], score=98
+                ),
+                AllianceColor.BLUE: MatchAlliance(
+                    teams=["frc1", "frc731", "frc503"], score=106
+                ),
+            }
+        ),
+        youtube_videos=youtube_videos,
+        tba_videos=["mp4", "jpg"],
+    ).put()
+
+
+def test_dead_tba_video_shows_only_youtube(web_client: Client, ndb_stub) -> None:
+    _put_match_with_dead_tba_video(youtube_videos=["7HBAVyikxe0"])
+
+    resp = web_client.get("/match/2008iri_qm35")
+    assert resp.status_code == 200
+    assert "videos.thebluealliance.net" not in resp.text
+
+    soup = BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("video") is None
+    assert soup.find(id="youtube_7HBAVyikxe0") is not None
+
+
+def test_dead_tba_video_without_youtube_asks_for_videos(
+    web_client: Client, ndb_stub
+) -> None:
+    _put_match_with_dead_tba_video(youtube_videos=[])
+
+    resp = web_client.get("/match/2008iri_qm35")
+    assert resp.status_code == 200
+    assert "videos.thebluealliance.net" not in resp.text
+    assert "We don't know about any videos for this match yet." in resp.text
+
+
 def test_render_2015_snake_case_score_breakdown(web_client: Client, ndb_stub) -> None:
     Event(
         id="2015test",

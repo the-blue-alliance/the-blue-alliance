@@ -29,7 +29,6 @@ from backend.common.models.event import Event
 from backend.common.models.keys import EventKey, MatchKey, TeamKey, Year
 from backend.common.models.match_score_breakdown import MatchScoreBreakdown
 from backend.common.models.match_video import MatchVideo
-from backend.common.models.tba_video import TBAVideo
 from backend.common.models.team import Team
 
 
@@ -107,7 +106,8 @@ class Match(CachedModel):
     )  # UTC time scores were shown to the audience
     # list of Youtube IDs
     youtube_videos: List[str] = ndb.StringProperty(repeated=True)
-    # list of filetypes a TBA video exists for
+    # Filetypes once hosted at videos.thebluealliance.net/<event_key>/<match_key>.<filetype>.
+    # The files are gone; kept only as a record of which videos existed.
     tba_videos: List[str] = ndb.StringProperty(repeated=True)
     push_sent = (
         ndb.BooleanProperty()
@@ -158,7 +158,6 @@ class Match(CachedModel):
         }
         self._alliances: Optional[Dict[AllianceColor, MatchAlliance]] = None
         self._score_breakdown: Optional[MatchScoreBreakdown] = None
-        self._tba_video: Optional[TBAVideo] = None
         self._winning_alliance: Optional[TMatchWinner] = None
         self._youtube_videos: Optional[List[str]] = None
         self._updated_attrs = []  # Used in MatchManipulator to track what changed
@@ -417,20 +416,11 @@ class Match(CachedModel):
 
     @property
     def has_video(self) -> bool:
-        return (len(self.youtube_videos) + len(self.tba_videos)) > 0
+        return len(self.youtube_videos) > 0
 
     @property
     def details_url(self) -> str:
         return "/match/%s" % self.key_name
-
-    @property
-    def tba_video(self) -> Optional[TBAVideo]:
-        if len(self.tba_videos) > 0:
-            if self._tba_video is None:
-                self._tba_video = TBAVideo(
-                    self.event_key_name, self.key_name, self.tba_videos
-                )
-        return self._tba_video
 
     @property
     def play_order(self) -> int:
@@ -481,11 +471,6 @@ class Match(CachedModel):
         for v in self.youtube_videos_formatted:
             v = v.replace("?start=", "?t=")  # links must use ?t=
             videos.append({"type": "youtube", "key": v})
-        tba_video = self.tba_video
-        if tba_video is not None:
-            tba_path = tba_video.streamable_path
-            if tba_path is not None:
-                videos.append({"type": "tba", "key": tba_path})
         return videos
 
     @property

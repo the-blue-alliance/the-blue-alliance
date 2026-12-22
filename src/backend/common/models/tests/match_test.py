@@ -437,26 +437,24 @@ def test_full_name_non_double_elim() -> None:
     assert match.full_name == "Semifinals"
 
 
-def test_tba_video() -> None:
-    no_video = get_base_qual_match()
-    assert no_video.tba_video is None
-
-    has_video = get_base_qual_match(tba_videos=["mp4", "jpg"])
-    video = has_video.tba_video
-    assert video is not None
-    assert video.thumbnail_path is not None
-    assert video.streamable_path is not None
-    assert video.downloadable_path is not None
-
-
 def test_videos() -> None:
     no_videos = get_base_qual_match()
     assert no_videos.videos == []
+    assert not no_videos.has_video
 
-    has_videos = get_base_qual_match(tba_videos=["mp4"])
-    videos = has_videos.videos
-    assert len(videos) == 1
-    assert videos[0]["type"] == "tba"
+    has_videos = get_base_qual_match(youtube_videos=["abc123"])
+    assert has_videos.videos == [{"type": "youtube", "key": "abc123"}]
+    assert has_videos.has_video
+
+
+def test_videos_ignores_dead_tba_videos() -> None:
+    dead_only = get_base_qual_match(tba_videos=["mp4"])
+    assert dead_only.videos == []
+    assert not dead_only.has_video
+
+    both = get_base_qual_match(tba_videos=["mp4"], youtube_videos=["abc123"])
+    assert both.videos == [{"type": "youtube", "key": "abc123"}]
+    assert both.has_video
 
 
 @pytest.mark.parametrize(

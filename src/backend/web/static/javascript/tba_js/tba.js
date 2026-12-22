@@ -46,18 +46,6 @@ $(document).ready(function(){
 	// Fitvids
 	$('.fitvids').fitVids();
 
-	// JWPlayer
-	if ($("#tbavideo_container").length != 0) {
-    jwplayer("tbavideo_container").setup({
-      players: [
-          { type: "flash", src: "/jwplayer/player.swf" },
-          { type: "html5" }
-      ],
-      provider: "http",
-      controlbar: "bottom",
-    });
-	}
-
   // Featherlight Gallery
   $('.gallery').featherlightGallery('image');
   // NOTE:

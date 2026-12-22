@@ -676,7 +676,6 @@ def test_do_match_insights_computes_all_match_stats(ndb_stub) -> None:
         },
         "score_breakdown": None,
         "winning_alliance": "red",
-        "tba_video": None,
         "youtube_videos_formatted": [],
     }
 

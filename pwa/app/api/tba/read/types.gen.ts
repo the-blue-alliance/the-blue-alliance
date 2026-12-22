@@ -1925,7 +1925,7 @@ export type Match = {
    */
   videos: Array<{
     /**
-     * Can be one of 'youtube' or 'tba'
+     * Always 'youtube'
      */
     type: string;
     /**
