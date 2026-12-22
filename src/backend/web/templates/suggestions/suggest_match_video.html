@@ -65,7 +65,7 @@
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
             <input name="match_key" type="hidden" value="{{match.key.id()}}" />
             <div class="input-group">
-              <input class="form-control" type="text" name="youtube_url" placeholder="https://www.youtube.com/watch?v=MQ0VNzIvHx0" value="" />
+              <input class="form-control" type="text" name="youtube_url" placeholder="https://www.youtube.com/watch?v=MQ0VNzIvHx0" value="{{ youtube_url }}" />
               <span class="input-group-btn">
                 <button class="btn btn-success" type="submit"><span class="glyphicon glyphicon-plus-sign"></span> Add Video</button>
               </span>

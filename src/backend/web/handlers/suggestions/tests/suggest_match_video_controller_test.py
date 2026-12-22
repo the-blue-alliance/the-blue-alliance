@@ -220,3 +220,24 @@ def test_invalid_match_key(login_user, web_client: Client) -> None:
 
     response = web_client.get("/suggest/match/video")
     assert response.status_code == 404
+
+
+def test_prefills_youtube_url_from_query(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/match/video?match_key=2016necmp_f1m1&youtube_url=https://youtu.be/bHGyTjxbLz8"
+    )
+    soup = BeautifulSoup(response.data, "html.parser")
+    field = soup.select_one("[name=youtube_url]")
+    assert field is not None
+    assert field["value"] == ("https://youtu.be/bHGyTjxbLz8")
+
+
+def test_prefilled_youtube_url_is_escaped(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/match/video",
+        query_string={
+            "match_key": "2016necmp_f1m1",
+            "youtube_url": '"><script>alert(1)</script>',
+        },
+    )
+    assert b"<script>alert(1)</script>" not in response.data

@@ -52,4 +52,15 @@ test.describe('/suggest/event/media', () => {
       page.getByRole('heading', { name: 'Sign in to suggest media' }),
     ).toBeVisible();
   });
+
+  test('fills the media URL given in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/event/media?event_key=2026necmp&media_url=https://youtu.be/pRaKQ0yCLJY',
+    );
+
+    await expect(page.getByRole('textbox', { name: 'Media URL' })).toHaveValue(
+      'https://youtu.be/pRaKQ0yCLJY',
+    );
+  });
 });

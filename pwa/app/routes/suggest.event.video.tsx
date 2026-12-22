@@ -21,11 +21,12 @@ import { doThrowNotFound, publicCacheControlHeaders } from '~/lib/utils';
 
 const searchSchema = z.object({
   event_key: z.string().catch(''),
+  videos: z.string().optional().catch(undefined),
 });
 
 export const Route = createFileRoute('/suggest/event/video')({
   validateSearch: searchSchema,
-  loaderDeps: ({ search }) => search,
+  loaderDeps: ({ search: { event_key } }) => ({ event_key }),
   loader: async ({ deps: { event_key }, context: { queryClient } }) => {
     if (!isValidEventKey(event_key)) {
       throw notFound();
@@ -47,14 +48,26 @@ function playlistIdFromUrl(url: string): string | null {
   return URL.canParse(url) ? new URL(url).searchParams.get('list') : null;
 }
 
+// Parses "qm1:<youtube id>,qf2m1:<youtube id>", skipping malformed entries
+function parsePrefilledVideos(videos: string): PlaylistVideo[] {
+  return videos.split(',').flatMap((video) => {
+    const match = /^([a-z0-9]+):([\w-]{11})$/.exec(video);
+    if (!match) return [];
+    const [, match_partial, video_id] = match;
+    return [{ match_partial, video_id, video_title: `youtu.be/${video_id}` }];
+  });
+}
+
 function SuggestEventVideos(): JSX.Element {
-  const { event_key } = Route.useSearch();
+  const { event_key, videos: prefilledVideos } = Route.useSearch();
   const { user } = useAuth();
   const [playlistUrl, setPlaylistUrl] = useState('');
   const [playlistError, setPlaylistError] = useState<
     'invalid_url' | 'load_failed' | null
   >(null);
-  const [videos, setVideos] = useState<PlaylistVideo[]>([]);
+  const [videos, setVideos] = useState<PlaylistVideo[]>(() =>
+    parsePrefilledVideos(prefilledVideos ?? ''),
+  );
   const [submitStatus, setSubmitStatus] = useState<
     { numAdded: number } | 'error' | null
   >(null);
@@ -253,7 +266,7 @@ function SuggestEventVideos(): JSX.Element {
       {videos.length > 0 && (
         <form onSubmit={(e) => handleSubmit(e)} className="space-y-4">
           <h2 className="text-lg font-semibold">
-            Videos in playlist ({videos.length})
+            Videos to suggest ({videos.length})
           </h2>
           <ol className="divide-y rounded-lg border">
             {videos.map((v, i) => (

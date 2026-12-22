@@ -159,3 +159,13 @@ def test_suggest_media(
         default_preferred=False,
         site_name="Imgur Image",
     )
+
+
+def test_prefills_media_url_from_query(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/team/media?team_key=frc1124&year=2016&media_url=https://imgur.com/aF8T5ZE"
+    )
+    soup = BeautifulSoup(response.data, "html.parser")
+    field = soup.select_one("[name=media_url]")
+    assert field is not None
+    assert field["value"] == "https://imgur.com/aF8T5ZE"

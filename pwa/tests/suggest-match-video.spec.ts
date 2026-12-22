@@ -47,4 +47,15 @@ test.describe('/suggest/match/video', () => {
       page.getByRole('heading', { name: 'Sign in to suggest videos' }),
     ).toBeVisible();
   });
+
+  test('fills the YouTube URL given in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/match/video?match_key=2024mil_f1m2&youtube_url=https://youtu.be/MQ0VNzIvHx0',
+    );
+
+    await expect(
+      page.getByRole('textbox', { name: 'YouTube URL' }),
+    ).toHaveValue('https://youtu.be/MQ0VNzIvHx0');
+  });
 });

@@ -42,4 +42,15 @@ test.describe('/suggest/team/social_media', () => {
       page.getByRole('heading', { name: 'Sign in to suggest social media' }),
     ).toBeVisible();
   });
+
+  test('fills the social media URL given in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/team/social_media?team_key=frc1124&media_url=https://github.com/frc1124',
+    );
+
+    await expect(
+      page.getByRole('textbox', { name: 'Social media URL' }),
+    ).toHaveValue('https://github.com/frc1124');
+  });
 });

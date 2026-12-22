@@ -33,6 +33,13 @@ from backend.web.profiled_render import render_template
 blueprint = Blueprint("suggestions", __name__)
 
 _FRC_EVENTS_URL_RE = re.compile(r"^/(\d{4})/([A-Za-z0-9]+)$")
+_PREFILLED_VIDEO_RE = re.compile(r"^([a-z0-9]+):([A-Za-z0-9_-]{11})$")
+
+
+def _parse_prefilled_videos(videos: str) -> list[tuple[str, str]]:
+    """Parses "qm1:<youtube id>,qf2m1:<youtube id>", skipping malformed entries"""
+    matches = (_PREFILLED_VIDEO_RE.match(video) for video in videos.split(","))
+    return [(match.group(1), match.group(2)) for match in matches if match]
 
 
 def _parse_frc_events_link(frc_events_link: str) -> tuple[int, str] | None:
@@ -193,6 +200,7 @@ def suggest_match_video() -> str:
         "status": request.args.get("status"),
         "event": event,
         "match": match,
+        "youtube_url": request.args.get("youtube_url", ""),
     }
     return render_template("suggestions/suggest_match_video.html", template_values)
 
@@ -236,7 +244,11 @@ def suggest_match_video_playlist() -> Response:
     if not event:
         abort(404)
 
-    template_values = {"event": event, "num_added": request.args.get("num_added")}
+    template_values = {
+        "event": event,
+        "num_added": request.args.get("num_added"),
+        "prefilled_videos": _parse_prefilled_videos(request.args.get("videos", "")),
+    }
     return render_template(
         "suggestions/suggest_match_video_playlist.html", template_values
     )
@@ -320,6 +332,7 @@ def suggest_event_media() -> Response:
         "event": event,
         "status": request.args.get("status"),
         "medias_by_slugname": medias_by_slugname,
+        "media_url": request.args.get("media_url", ""),
     }
     return render_template("suggestions/suggest_event_media.html", template_values)
 
@@ -381,6 +394,7 @@ def suggest_team_media() -> Response:
         "status": request.args.get("status"),
         "team": team,
         "year": year,
+        "media_url": request.args.get("media_url", ""),
     }
     return render_template("suggestions/suggest_team_media.html", template_values)
 
@@ -430,6 +444,7 @@ def suggest_team_social_media() -> Response:
         "team": team,
         "status": request.args.get("status"),
         "social_medias": social_medias,
+        "media_url": request.args.get("media_url", ""),
     }
     return render_template(
         "suggestions/suggest_team_social_media.html", template_values

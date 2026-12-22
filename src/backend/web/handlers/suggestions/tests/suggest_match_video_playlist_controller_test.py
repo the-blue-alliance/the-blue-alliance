@@ -2,7 +2,7 @@ import json
 from datetime import datetime
 from typing import cast, List
 from unittest.mock import patch
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 import pytest
 from bs4 import BeautifulSoup
@@ -279,3 +279,34 @@ def test_ajax_resolve_playlist(login_user, web_client: Client) -> None:
         assert resp.status_code == 200
         assert json.loads(resp.data) == expected
         playlist_mock.assert_called_with("plist1234")
+
+
+def test_prefills_videos_from_query(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/event/video?event_key=2016necmp&videos=f1m1:bHGyTjxbLz8,qm2:JbwUzl3W9ug"
+    )
+    soup = BeautifulSoup(response.data, "html.parser")
+    inputs = soup.select("form#event_videos #video_list input")
+    values = {i["name"]: i["value"] for i in inputs}
+    assert values == {
+        "num_videos": "2",
+        "video_id_0": "bHGyTjxbLz8",
+        "match_partial_0": "f1m1",
+        "video_id_1": "JbwUzl3W9ug",
+        "match_partial_1": "qm2",
+    }
+
+
+def test_skips_malformed_prefilled_videos(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/event/video?event_key=2016necmp&videos=f1m1,qm1:short,,qm2:JbwUzl3W9ug"
+    )
+    soup = BeautifulSoup(response.data, "html.parser")
+    assert [i["value"] for i in soup.select("[name^=video_id_]")] == ["JbwUzl3W9ug"]
+
+
+def test_login_redirect_keeps_prefilled_videos(web_client: Client) -> None:
+    path = "/suggest/event/video?event_key=2016necmp&videos=f1m1:bHGyTjxbLz8"
+    response = web_client.get(path)
+    next_url = parse_qs(urlparse(response.headers["Location"]).query)["next"][0]
+    assert next_url.endswith(path)

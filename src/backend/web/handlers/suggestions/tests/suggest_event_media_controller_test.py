@@ -171,3 +171,13 @@ def test_suggest_media(
         media_type_enum=MediaType.YOUTUBE_VIDEO,
         site_name="YouTube Video",
     )
+
+
+def test_prefills_media_url_from_query(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/event/media?event_key=2016nyny&media_url=https://imgur.com/aF8T5ZE"
+    )
+    soup = BeautifulSoup(response.data, "html.parser")
+    field = soup.select_one("[name=media_url]")
+    assert field is not None
+    assert field["value"] == "https://imgur.com/aF8T5ZE"
