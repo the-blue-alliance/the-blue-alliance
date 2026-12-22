@@ -1,0 +1,37 @@
+{% extends "admin/base.html" %}
+
+{% block title %}{{ team.key_name }} - Delete{% endblock %}
+
+{% block content %}
+
+<h1>Delete {{ team.key_name }}?</h1>
+
+{% if blockers %}
+<div class="alert alert-danger">
+    <p>This looks like a real team, so it can&rsquo;t be deleted here. It has:</p>
+    <ul>
+    {% for blocker in blockers %}
+        <li>{{ blocker }}</li>
+    {% endfor %}
+    </ul>
+</div>
+
+<a href="/admin/team/{{ team.team_number }}" class="btn btn-default btn-lg"><span class="glyphicon glyphicon-arrow-left"></span> Back to Team {{ team.team_number }}</a>
+{% else %}
+<form action="/admin/team/{{ team.team_number }}/delete" method="post">
+    <p>This can&rsquo;t be undone. It will also remove the team from {{ event_teams|length }} event{{ "" if event_teams|length == 1 else "s" }}:</p>
+    <ul>
+    {% for event_team in event_teams %}
+        <li><a href="/admin/event/{{ event_team.event.string_id() }}">{{ event_team.event.string_id() }}</a></li>
+    {% endfor %}
+    </ul>
+    <p>Matches and awards that mention {{ team.key_name }} are kept.</p>
+
+    <a href="/admin/team/{{ team.team_number }}" class="btn btn-default btn-lg"><span class="glyphicon glyphicon-ban-circle"></span> Cancel Delete</a>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+
+    <button type="submit" class="btn btn-danger btn-small pull-right"><span class="glyphicon glyphicon-trash"></span> Delete Team</button>
+</form>
+{% endif %}
+
+{% endblock %}

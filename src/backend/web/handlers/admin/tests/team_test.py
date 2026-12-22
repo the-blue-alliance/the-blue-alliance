@@ -1,7 +1,9 @@
 import json
+from collections.abc import Callable
 from unittest.mock import patch
 
 import bs4
+import pytest
 from google.appengine.ext import ndb
 from werkzeug.test import Client
 
@@ -296,3 +298,141 @@ def test_team_detail_media_years_sorted_newest_first(
     assert resp.status_code == 200
     template_values = mock_render.call_args[0][1]
     assert template_values["team_media_years"] == [2019, 2018]
+
+
+# ---------------------------------------------------------------------------
+# /admin/team/<team_number>/delete
+# ---------------------------------------------------------------------------
+
+
+def _store_event_team(event_key: str, team_number: int) -> None:
+    EventTeam(
+        id=f"{event_key}_frc{team_number}",
+        event=ndb.Key(Event, event_key),
+        team=ndb.Key(Team, f"frc{team_number}"),
+        year=int(event_key[:4]),
+    ).put()
+
+
+def test_team_detail_links_to_delete(web_client: Client, login_gae_admin) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    resp = web_client.get("/admin/team/9930")
+    soup = bs4.BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("a", href="/admin/team/9930/delete") is not None
+
+
+@pytest.mark.parametrize("method", ["GET", "POST"])
+def test_team_delete_not_found(
+    web_client: Client, login_gae_admin, method: str
+) -> None:
+    resp = web_client.open("/admin/team/9930/delete", method=method)
+    assert resp.status_code == 404
+
+
+def test_team_delete_requires_admin(web_client: Client) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    web_client.post("/admin/team/9930/delete")
+    assert Team.get_by_id("frc9930") is not None
+
+
+def test_team_delete_get_previews_without_deleting(
+    web_client: Client, login_gae_admin
+) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    _store_event_team("2021wils3", 9930)
+
+    resp = web_client.get("/admin/team/9930/delete")
+    assert resp.status_code == 200
+    soup = bs4.BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("a", href="/admin/event/2021wils3") is not None
+    assert soup.find("form", action="/admin/team/9930/delete") is not None
+
+    assert Team.get_by_id("frc9930") is not None
+    assert EventTeam.get_by_id("2021wils3_frc9930") is not None
+
+
+# frc0 isn't a valid team key, but it was created and has to be deletable
+@pytest.mark.parametrize("team_number", [0, 9930])
+def test_team_delete_post_removes_team_and_event_teams(
+    web_client: Client, login_gae_admin, taskqueue_stub, team_number: int
+) -> None:
+    Team(id=f"frc{team_number}", team_number=team_number, rookie_year=0).put()
+    helpers.preseed_team(254)
+    _store_event_team("2021wils3", team_number)
+    _store_event_team("2021wils4", team_number)
+    _store_event_team("2021wils3", 254)
+
+    resp = web_client.post(f"/admin/team/{team_number}/delete")
+    assert resp.status_code == 302
+    assert resp.headers["Location"] == "/admin/teams"
+
+    assert Team.get_by_id(f"frc{team_number}") is None
+    assert Team.get_by_id("frc254") is not None
+    # Only the other team's link is left
+    assert [et.key_name for et in EventTeam.query().fetch()] == ["2021wils3_frc254"]
+
+
+@pytest.mark.parametrize(
+    "team_fields",
+    [
+        {"name": "Sponsor / School"},
+        {"nickname": "The Cheesy Poofs"},
+        {"school_name": "Bellarmine College Prep"},
+        {"city": "San Jose"},
+        {"rookie_year": 1999},
+    ],
+)
+def test_team_delete_refuses_team_with_details(
+    web_client: Client, login_gae_admin, team_fields: dict[str, str | int]
+) -> None:
+    Team(id="frc254", team_number=254, **team_fields).put()
+    _store_event_team("2021casj", 254)
+    _assert_team_delete_refused(web_client)
+
+
+@pytest.mark.parametrize(
+    "make_linked_model",
+    [
+        lambda: Robot(
+            id="frc254_2020",
+            team=ndb.Key(Team, "frc254"),
+            year=2020,
+            robot_name="Dreadnought",
+        ),
+        lambda: DistrictTeam(
+            id="2020fim_frc254",
+            team=ndb.Key(Team, "frc254"),
+            district_key=ndb.Key(District, "2020fim"),
+            year=2020,
+        ),
+        lambda: RegionalPoolTeam(
+            id="2025_frc254", team=ndb.Key(Team, "frc254"), year=2025
+        ),
+        lambda: Media(
+            id="youtube_abc",
+            foreign_key="abc",
+            media_type_enum=MediaType.YOUTUBE_VIDEO,
+            references=[ndb.Key(Team, "frc254")],
+        ),
+    ],
+    ids=["robot", "district", "regional_pool", "media"],
+)
+def test_team_delete_refuses_team_with_linked_data(
+    web_client: Client, login_gae_admin, make_linked_model: Callable[[], ndb.Model]
+) -> None:
+    Team(id="frc254", team_number=254).put()
+    _store_event_team("2021casj", 254)
+    make_linked_model().put()
+    _assert_team_delete_refused(web_client)
+
+
+def _assert_team_delete_refused(web_client: Client) -> None:
+    resp = web_client.get("/admin/team/254/delete")
+    assert resp.status_code == 200
+    soup = bs4.BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("form", action="/admin/team/254/delete") is None
+
+    resp = web_client.post("/admin/team/254/delete")
+    assert resp.status_code == 400
+    assert Team.get_by_id("frc254") is not None
+    assert EventTeam.get_by_id("2021casj_frc254") is not None

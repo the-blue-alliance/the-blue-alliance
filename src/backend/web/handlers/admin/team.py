@@ -4,6 +4,7 @@ from flask import abort, redirect, request, url_for
 from werkzeug.wrappers import Response
 
 from backend.common.consts.media_type import SOCIAL_TYPES
+from backend.common.manipulators.event_team_manipulator import EventTeamManipulator
 from backend.common.manipulators.robot_manipulator import RobotManipulator
 from backend.common.manipulators.team_manipulator import TeamManipulator
 from backend.common.models.district_team import DistrictTeam
@@ -93,6 +94,60 @@ def team_detail(team_number: int) -> str:
     }
 
     return render_template("admin/team_details.html", template_values)
+
+
+def _team_delete_blockers(team: Team) -> list[str]:
+    """
+    Reasons this looks like a real team. Teams made from placeholder numbers in
+    match results only have a team number.
+    """
+    fields = {
+        "name": team.name,
+        "nickname": team.nickname,
+        "school name": team.school_name,
+        "city": team.city,
+        "rookie year": team.rookie_year,
+    }
+    blockers = [f"{label}: {value}" for label, value in fields.items() if value]
+
+    linked_queries = {
+        "robots": Robot.query(Robot.team == team.key),
+        "districts": DistrictTeam.query(DistrictTeam.team == team.key),
+        "regional pools": RegionalPoolTeam.query(RegionalPoolTeam.team == team.key),
+        "media": Media.query(Media.references == team.key),
+    }
+    blockers += [
+        f"{label}: {count}"
+        for label, query in linked_queries.items()
+        if (count := query.count())
+    ]
+    return blockers
+
+
+def team_delete(team_number: int) -> str | Response:
+    # Don't validate the team key, so invalid teams like frc0 can be deleted
+    team = Team.get_by_id(f"frc{team_number}")
+    if not team:
+        abort(404)
+
+    event_teams = EventTeam.query(EventTeam.team == team.key).fetch()
+    blockers = _team_delete_blockers(team)
+
+    if request.method == "POST":
+        if blockers:
+            abort(400)
+
+        # Delete the links first, so an event never links to a missing team
+        EventTeamManipulator.delete(event_teams)
+        TeamManipulator.delete(team)
+        return redirect(url_for("admin.team_list"))
+
+    template_values = {
+        "team": team,
+        "event_teams": event_teams,
+        "blockers": blockers,
+    }
+    return render_template("admin/team_delete.html", template_values)
 
 
 def team_robot_name_update() -> Response:
