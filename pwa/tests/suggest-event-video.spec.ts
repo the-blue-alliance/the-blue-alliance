@@ -35,3 +35,63 @@ test.describe('/suggest/event/video', () => {
     ).toBeVisible();
   });
 });
+
+test.describe('/suggest/event/video with a pre-filled link', () => {
+  test.beforeEach(async ({ mockTba }) => {
+    await mockTba(getEvent, { path: { event_key: '2024mil' } }, event2024mil);
+  });
+
+  test('fills the match ID for a video given in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/event/video?event_key=2024mil&videos=qm10:MQ0VNzIvHx0',
+    );
+
+    await expect(
+      page.getByRole('textbox', { name: 'Match ID for youtu.be/MQ0VNzIvHx0' }),
+    ).toHaveValue('qm10');
+  });
+
+  test('skips malformed videos in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/event/video?event_key=2024mil&videos=qm9,qm10:MQ0VNzIvHx0,qm11:short',
+    );
+
+    await expect(
+      page.getByRole('heading', { name: 'Videos to suggest (1)' }),
+    ).toBeVisible();
+  });
+
+  test('links each video given in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/event/video?event_key=2024mil&videos=qm10:MQ0VNzIvHx0,qm11:pRaKQ0yCLJY',
+    );
+
+    await expect(page.getByRole('link', { name: /^youtu\.be/ })).toHaveText([
+      'youtu.be/MQ0VNzIvHx0',
+      'youtu.be/pRaKQ0yCLJY',
+    ]);
+  });
+
+  test('replaces the videos when the link changes without a reload', async ({
+    page,
+  }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/event/video?event_key=2024mil&videos=qm10:MQ0VNzIvHx0',
+    );
+    await page.evaluate(() =>
+      window.history.pushState(
+        {},
+        '',
+        '/suggest/event/video?event_key=2024mil&videos=qm11:pRaKQ0yCLJY',
+      ),
+    );
+
+    await expect(
+      page.getByRole('textbox', { name: /^Match ID for/ }),
+    ).toHaveValue('qm11');
+  });
+});

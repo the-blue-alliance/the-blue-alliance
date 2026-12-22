@@ -28,11 +28,12 @@ import { doThrowNotFound, publicCacheControlHeaders } from '~/lib/utils';
 
 const searchSchema = z.object({
   team_key: z.string().catch(''),
+  media_url: z.string().optional().catch(undefined),
 });
 
 export const Route = createFileRoute('/suggest/team/social_media')({
   validateSearch: searchSchema,
-  loaderDeps: ({ search }) => search,
+  loaderDeps: ({ search: { team_key } }) => ({ team_key }),
   loader: async ({ deps: { team_key }, context: { queryClient } }) => {
     if (!/^frc\d+$/.test(team_key)) {
       throw notFound();
@@ -48,6 +49,8 @@ export const Route = createFileRoute('/suggest/team/social_media')({
     ]);
   },
   headers: publicCacheControlHeaders(),
+  // The form state starts from the link, so a new link needs a fresh form
+  remountDeps: ({ search }) => search,
   component: SuggestTeamSocialMedia,
 });
 
@@ -56,9 +59,9 @@ type SubmitStatus =
 // v8 ignore stop
 
 function SuggestTeamSocialMedia(): JSX.Element {
-  const { team_key } = Route.useSearch();
+  const { team_key, media_url } = Route.useSearch();
   const { user } = useAuth();
-  const [mediaUrl, setMediaUrl] = useState('');
+  const [mediaUrl, setMediaUrl] = useState(media_url ?? '');
   const [status, setStatus] = useState<SubmitStatus>('idle');
   const [loginOpen, setLoginOpen] = useState(false);
 

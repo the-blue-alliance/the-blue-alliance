@@ -53,3 +53,29 @@ test.describe('/suggest/event/media', () => {
     ).toBeVisible();
   });
 });
+
+test.describe('/suggest/event/media with a pre-filled link', () => {
+  test.beforeEach(async ({ mockTba }) => {
+    await mockTba(
+      getEvent,
+      { path: { event_key: '2026necmp' } },
+      event2026necmp,
+    );
+    await mockTba(
+      getEventMedia,
+      { path: { event_key: '2026necmp' } },
+      event2026necmpMedia,
+    );
+  });
+
+  test('fills the media URL given in the link', async ({ page }) => {
+    await gotoHydrated(
+      page,
+      '/suggest/event/media?event_key=2026necmp&media_url=https://youtu.be/pRaKQ0yCLJY',
+    );
+
+    await expect(page.getByRole('textbox', { name: 'Media URL' })).toHaveValue(
+      'https://youtu.be/pRaKQ0yCLJY',
+    );
+  });
+});

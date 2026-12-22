@@ -101,7 +101,19 @@
             <form action="/suggest/event/video" method="post" id="event_videos">
               <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
               <input name="event_key" type="hidden" value="{{event.key.id()}}" />
-              <ul id="video_list"></ul>
+              <ul id="video_list">
+                {% if prefilled_videos %}
+                <input name="num_videos" type="hidden" value="{{ prefilled_videos|length }}" />
+                {% for match_partial, video_id in prefilled_videos %}
+                <li>
+                  <div class="input-group">
+                    <a href="https://youtu.be/{{ video_id }}" target="_blank" rel="noopener noreferrer"><h4>youtu.be/{{ video_id }}</h4></a>
+                    <span>Match ID: <input name="video_id_{{ loop.index0 }}" type="hidden" value="{{ video_id }}" /><input class="form-control" name="match_partial_{{ loop.index0 }}" type="text" value="{{ match_partial }}" /></span>
+                  </div>
+                </li>
+                {% endfor %}
+                {% endif %}
+              </ul>
               <span class="input-group-btn">
                 <button class="btn btn-success" type="submit"><span class="glyphicon glyphicon-plus-sign"></span> Add Suggestions</button>
               </span>

@@ -149,3 +149,13 @@ def test_suggest_media(
         default_preferred=False,
         site_name="GitHub Profile",
     )
+
+
+def test_prefills_media_url_from_query(login_user, web_client: Client) -> None:
+    response = web_client.get(
+        "/suggest/team/social_media?team_key=frc1124&media_url=https://github.com/frc1124"
+    )
+    soup = BeautifulSoup(response.data, "html.parser")
+    field = soup.select_one("[name=media_url]")
+    assert field is not None
+    assert field["value"] == "https://github.com/frc1124"

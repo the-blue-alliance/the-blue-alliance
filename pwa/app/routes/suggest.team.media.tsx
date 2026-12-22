@@ -30,11 +30,12 @@ import { publicCacheControlHeaders } from '~/lib/utils';
 const searchSchema = z.object({
   team_key: z.string().catch(''),
   year: z.number().int().catch(0),
+  media_url: z.string().optional().catch(undefined),
 });
 
 export const Route = createFileRoute('/suggest/team/media')({
   validateSearch: searchSchema,
-  loaderDeps: ({ search }) => search,
+  loaderDeps: ({ search: { team_key, year } }) => ({ team_key, year }),
   loader: async ({ deps: { team_key, year }, context: { queryClient } }) => {
     if (!/^frc\d+$/.test(team_key)) {
       throw notFound();
@@ -47,6 +48,8 @@ export const Route = createFileRoute('/suggest/team/media')({
     ]);
   },
   headers: publicCacheControlHeaders(),
+  // The form state starts from the link, so a new link needs a fresh form
+  remountDeps: ({ search }) => search,
   component: SuggestTeamMedia,
 });
 
@@ -55,9 +58,9 @@ type SubmitStatus =
 // v8 ignore stop
 
 function SuggestTeamMedia(): JSX.Element {
-  const { team_key, year } = Route.useSearch();
+  const { team_key, year, media_url } = Route.useSearch();
   const { user } = useAuth();
-  const [mediaUrl, setMediaUrl] = useState('');
+  const [mediaUrl, setMediaUrl] = useState(media_url ?? '');
   const [status, setStatus] = useState<SubmitStatus>('idle');
   const [loginOpen, setLoginOpen] = useState(false);
   const queryClient = useQueryClient();
@@ -244,6 +247,7 @@ function SuggestTeamMedia(): JSX.Element {
         >
           <Input
             type="url"
+            aria-label="Media URL"
             placeholder="https://imgur.com/aF8T5ZE"
             value={mediaUrl}
             onChange={(e) => setMediaUrl(e.target.value)}

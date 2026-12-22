@@ -19,10 +19,13 @@ function load(match_key: string, match: Promise<unknown>) {
 }
 
 describe('suggest match video route', () => {
-  test('passes the validated search through as loader deps', () => {
+  test('leaves pre-filled values out of the loader deps', () => {
     expect(
       Route.options.loaderDeps?.({
-        search: { match_key: '2024mil_f1m2' },
+        search: {
+          match_key: '2024mil_f1m2',
+          youtube_url: 'https://youtu.be/MQ0VNzIvHx0',
+        },
       } as never),
     ).toEqual({ match_key: '2024mil_f1m2' });
   });

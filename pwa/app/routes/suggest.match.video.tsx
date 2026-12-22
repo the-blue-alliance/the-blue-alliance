@@ -22,11 +22,12 @@ import { doThrowNotFound, publicCacheControlHeaders } from '~/lib/utils';
 
 const searchSchema = z.object({
   match_key: z.string().catch(''),
+  youtube_url: z.string().optional().catch(undefined),
 });
 
 export const Route = createFileRoute('/suggest/match/video')({
   validateSearch: searchSchema,
-  loaderDeps: ({ search }) => search,
+  loaderDeps: ({ search: { match_key } }) => ({ match_key }),
   loader: async ({ deps: { match_key }, context: { queryClient } }) => {
     if (!isValidMatchKey(match_key)) {
       throw notFound();
@@ -44,6 +45,8 @@ export const Route = createFileRoute('/suggest/match/video')({
     ]);
   },
   headers: publicCacheControlHeaders(),
+  // The form state starts from the link, so a new link needs a fresh form
+  remountDeps: ({ search }) => search,
   component: SuggestMatchVideo,
 });
 
@@ -51,9 +54,9 @@ type SubmitStatus = 'idle' | MatchVideoSuggestionResponse['status'] | 'error'; /
 // v8 ignore stop
 
 function SuggestMatchVideo(): JSX.Element {
-  const { match_key } = Route.useSearch();
+  const { match_key, youtube_url } = Route.useSearch();
   const { user } = useAuth();
-  const [youtubeUrl, setYoutubeUrl] = useState('');
+  const [youtubeUrl, setYoutubeUrl] = useState(youtube_url ?? '');
   const [status, setStatus] = useState<SubmitStatus>('idle');
   const [loginOpen, setLoginOpen] = useState(false);
 
