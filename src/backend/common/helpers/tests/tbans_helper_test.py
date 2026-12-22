@@ -69,7 +69,7 @@ from backend.common.tests.creators.match_test_creator import MatchTestCreator
 def fcm_messaging_ids(user_id):
     clients = MobileClient.query(
         MobileClient.client_type.IN(FCM_CLIENTS), ancestor=ndb.Key(Account, user_id)
-    ).fetch(projection=[MobileClient.messaging_id])
+    ).fetch()
     return [c.messaging_id for c in clients]
 
 

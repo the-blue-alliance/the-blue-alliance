@@ -65,6 +65,7 @@ jobs:
               - 'pyproject.toml'
               - 'uv.lock'
               - '.test_durations'
+              - 'src/index.yaml'
       - name: Set up uv
         if: steps.changes.outputs.python == 'true'
         uses: astral-sh/setup-uv@v7
@@ -93,6 +94,7 @@ jobs:
               - 'pyproject.toml'
               - 'uv.lock'
               - '.test_durations'
+              - 'src/index.yaml'
       - name: Set up uv
         if: steps.changes.outputs.python == 'true'
         uses: astral-sh/setup-uv@v7
