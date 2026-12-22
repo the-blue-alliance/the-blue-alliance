@@ -6,6 +6,7 @@ from unittest import mock
 import pytest
 from freezegun import freeze_time
 from google.appengine.ext import ndb, testbed
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.consts.comp_level import CompLevel
@@ -23,12 +24,13 @@ def create_event(
     official: bool,
     remap_teams: Optional[Dict[str, str]] = None,
     disable_sync_flags: int = 0,
+    event_type: EventType = EventType.REGIONAL,
 ) -> None:
     Event(
         id="2020nyny",
         year=2020,
         event_short="nyny",
-        event_type_enum=EventType.REGIONAL,
+        event_type_enum=event_type,
         start_date=datetime.datetime(2020, 4, 1),
         end_date=datetime.datetime(2020, 4, 2),
         official=official,
@@ -434,3 +436,92 @@ def test_no_delete_invalid(
     assert Match.get_by_id("2020nyny_f1m1") is not None
     assert Match.get_by_id("2020nyny_f1m2") is not None
     assert Match.get_by_id("2020nyny_f1m3") is not None
+
+
+def create_match(team_keys: list[str]) -> Match:
+    return Match(
+        id="2020nyny_qm1",
+        event=ndb.Key(Event, "2020nyny"),
+        comp_level=CompLevel.QM,
+        set_number=1,
+        match_number=1,
+        year=2020,
+        alliances_json=json.dumps(
+            {
+                "red": {"score": -1, "teams": team_keys},
+                "blue": {"score": -1, "teams": []},
+            }
+        ),
+        team_key_names=team_keys,
+    )
+
+
+def event_team_ids() -> set[str]:
+    return {
+        et.team.id()
+        for et in EventTeam.query(EventTeam.event == ndb.Key(Event, "2020nyny")).fetch()
+    }
+
+
+@pytest.mark.parametrize(
+    "official, event_type",
+    [
+        (True, EventType.OFFSEASON),
+        (True, EventType.PRESEASON),
+        (False, EventType.OFFSEASON),
+        (False, EventType.REGIONAL),
+    ],
+)
+@mock.patch.object(DatafeedFMSAPI, "get_event_matches")
+def test_get_only_links_existing_teams_unless_official_and_in_season(
+    fmsapi_matches_mock,
+    tasks_client: Client,
+    official: bool,
+    event_type: EventType,
+) -> None:
+    create_event(official=official, event_type=event_type)
+    Team(id="frc254", team_number=254, nickname="The Cheesy Poofs").put()
+    fmsapi_matches_mock.return_value = InstantFuture(
+        [create_match(["frc254", "frc9930"])]
+    )
+
+    resp = tasks_client.get("/tasks/get/fmsapi_matches/2020nyny")
+    assert resp.status_code == 200
+
+    assert Team.get_by_id("frc9930") is None
+    assert event_team_ids() == {"frc254"}
+    assert none_throws(Team.get_by_id("frc254")).nickname == "The Cheesy Poofs"
+
+
+@mock.patch.object(DatafeedFMSAPI, "get_event_matches")
+def test_get_stored_offseason_matches_do_not_create_teams(
+    fmsapi_matches_mock,
+    tasks_client: Client,
+) -> None:
+    create_event(official=True, event_type=EventType.OFFSEASON)
+    create_match(["frc0", "frc9930"]).put()
+    # FRC returns nothing, so only the stored match is processed
+    fmsapi_matches_mock.return_value = InstantFuture([])
+
+    for _ in range(2):
+        resp = tasks_client.get("/tasks/get/fmsapi_matches/2020nyny")
+        assert resp.status_code == 200
+
+    assert Match.get_by_id("2020nyny_qm1") is not None
+    assert Team.query().count() == 0
+    assert event_team_ids() == set()
+
+
+@mock.patch.object(DatafeedFMSAPI, "get_event_matches")
+def test_get_ignores_team_zero(
+    fmsapi_matches_mock,
+    tasks_client: Client,
+) -> None:
+    create_event(official=True)
+    fmsapi_matches_mock.return_value = InstantFuture([create_match(["frc0", "frc254"])])
+
+    resp = tasks_client.get("/tasks/get/fmsapi_matches/2020nyny")
+    assert resp.status_code == 200
+
+    assert Team.get_by_id("frc0") is None
+    assert event_team_ids() == {"frc254"}
