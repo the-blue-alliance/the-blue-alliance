@@ -115,28 +115,25 @@ export const getEventMatches = createSelector(
   }
 );
 
-export const getTickerMatches = createSelector(
-  [getFirebaseMirrorData, getEventMatches],
-  (mirrorData, matches) => {
-    let lastMatch = null;
-    let selectedMatches = [];
-    matches.forEach((match) => {
-      if (match.r === -1 || match.b === -1) {
-        selectedMatches.push(match);
-      } else {
-        lastMatch = match;
-        selectedMatches = []; // Reset selectedMatches if matches get skipped
-      }
-    });
-
-    // Prepend lastMatch to matches
-    if (lastMatch != null) {
-      selectedMatches.unshift(lastMatch);
+export const getTickerMatches = createSelector([getEventMatches], (matches) => {
+  let lastMatch = null;
+  let selectedMatches = [];
+  matches.forEach((match) => {
+    if (match.r === -1 || match.b === -1) {
+      selectedMatches.push(match);
+    } else {
+      lastMatch = match;
+      selectedMatches = []; // Reset selectedMatches if matches get skipped
     }
+  });
 
-    return selectedMatches;
+  // Prepend lastMatch to matches
+  if (lastMatch != null) {
+    selectedMatches.unshift(lastMatch);
   }
-);
+
+  return selectedMatches;
+});
 
 export const getCurrentMatchState = createSelector(
   [getFirebaseMirrorData, getEventKey],
