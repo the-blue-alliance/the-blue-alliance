@@ -1,4 +1,5 @@
 import datetime
+import logging
 from typing import Any, Dict, Optional
 
 from flask import g, session
@@ -31,6 +32,16 @@ def _verify_id_token(id_token: str) -> Optional[dict]:
 
 def verify_id_token(id_token: str) -> Optional[dict]:
     return _verify_id_token(id_token)
+
+
+def verify_app_check_token(app_check_token: str) -> Optional[dict]:
+    from firebase_admin import app_check
+
+    try:
+        return app_check.verify_token(app_check_token, app=app())
+    except Exception as e:
+        logging.warning(f"App Check token verification failed: {e}")
+        return None
 
 
 def create_session_cookie(id_token: str, expires_in: datetime.timedelta) -> None:
@@ -67,11 +78,11 @@ def _decoded_claims() -> Optional[Dict[str, Any]]:
     if not session_cookie:
         return None
 
+    from firebase_admin import auth
+
     # Verify the session cookie. In this case an additional check is added to detect
     # if the user's Firebase session was revoked, user deleted/disabled, etc.
     try:
-        from firebase_admin import auth
-
         return auth.verify_session_cookie(session_cookie, check_revoked=True, app=app())
     except (
         auth.InvalidSessionCookieError,

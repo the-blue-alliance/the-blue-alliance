@@ -7,9 +7,8 @@ from __future__ import print_function
 import calendar
 import datetime
 import hashlib
-
-import six
-import six.moves.http_client  # pyre-ignore[21]
+import http.client
+import io
 
 from google.appengine.api import datastore
 from google.appengine.api import namespace_manager
@@ -64,9 +63,7 @@ class _AE_GCSFileInfo_(db.Model):
         return dict(o.split(":", 1) for o in self.raw_options)
 
     def set_options(self, options_dict):
-        self.raw_options = [
-            "%s:%s" % (k.lower(), v) for k, v in six.iteritems(options_dict)
-        ]
+        self.raw_options = ["%s:%s" % (k.lower(), v) for k, v in options_dict.items()]
         if "content-type" in options_dict:
             self.content_type = options_dict["content-type"]
 
@@ -214,7 +211,7 @@ class CloudStorageStub(object):
             )
             gcs_file = _AE_GCSFileInfo_.get(key)
             if not gcs_file:
-                raise ValueError("Invalid token", six.moves.http_client.BAD_REQUEST)
+                raise ValueError("Invalid token", http.client.BAD_REQUEST)
             return gcs_file.next_offset - 1
         finally:
             namespace_manager.set_namespace(ns)
@@ -254,26 +251,26 @@ class CloudStorageStub(object):
             )
             gcs_file = _AE_GCSFileInfo_.get(key)
             if not gcs_file:
-                raise ValueError("Invalid token", six.moves.http_client.BAD_REQUEST)
+                raise ValueError("Invalid token", http.client.BAD_REQUEST)
             if gcs_file.next_offset == -1:
                 raise ValueError(
                     "Received more uploads after file %s "
                     "was finalized." % gcs_file.filename,
-                    six.moves.http_client.OK,
+                    http.client.OK,
                 )
             if content:
                 start, end = content_range
                 if len(content) != (end - start + 1):
                     raise ValueError(
                         "Invalid content range %d-%d" % content_range,
-                        six.moves.http_client.REQUESTED_RANGE_NOT_SATISFIABLE,
+                        http.client.REQUESTED_RANGE_NOT_SATISFIABLE,
                     )
                 # No hole in upload.
                 if start > gcs_file.next_offset:
                     raise ValueError(
                         "Expect start offset %s, got %s"
                         % (gcs_file.next_offset, start),
-                        six.moves.http_client.REQUESTED_RANGE_NOT_SATISFIABLE,
+                        http.client.REQUESTED_RANGE_NOT_SATISFIABLE,
                     )
                 # No overwrites of uploads.
                 elif end < gcs_file.next_offset:
@@ -283,7 +280,7 @@ class CloudStorageStub(object):
                     content = content[gcs_file.next_offset - start :]
                     start = gcs_file.next_offset
                     blobkey = "%s-%d-%d" % (token, start, end)
-                    self.blob_storage.StoreBlob(blobkey, six.BytesIO(content))
+                    self.blob_storage.StoreBlob(blobkey, io.BytesIO(content))
                     new_content = _AE_GCSPartialFile_(
                         parent=gcs_file,
                         _app="testbed-test",
@@ -300,7 +297,7 @@ class CloudStorageStub(object):
                 raise ValueError(
                     "Got finalization request with wrong file length. "
                     "Expecting %s, got %s" % (gcs_file.next_offset, length),
-                    six.moves.http_client.REQUESTED_RANGE_NOT_SATISFIABLE,
+                    http.client.REQUESTED_RANGE_NOT_SATISFIABLE,
                 )
             elif length is not None:
                 return self._end_creation(token, _upload_filename)
@@ -381,7 +378,7 @@ class CloudStorageStub(object):
         if error_msg:
             raise ValueError(error_msg)
 
-        gcs_file.etag = hashlib.md5(six.ensure_binary(content)).hexdigest()
+        gcs_file.etag = hashlib.md5(content).hexdigest()
         gcs_file.creation = datetime.datetime.now(datetime.UTC)
         gcs_file.size = len(content)
 
@@ -397,7 +394,7 @@ class CloudStorageStub(object):
         blob_info["size"] = gcs_file.size
         datastore.Put(blob_info)
 
-        self.blob_storage.StoreBlob(token, six.BytesIO(content))
+        self.blob_storage.StoreBlob(token, io.BytesIO(content))
 
         gcs_file.finalized = True
         # Accepting no more uploads.

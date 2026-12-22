@@ -1,0 +1,79 @@
+[
+  {
+    "key": "2024chs",
+    "year": 2024,
+    "abbreviation": "chs",
+    "display_name": "FIRST Chesapeake",
+    "official_advancement_counts": { "dcmp": 54, "cmp": 17 }
+  },
+  {
+    "key": "2024fim",
+    "year": 2024,
+    "abbreviation": "fim",
+    "display_name": "FIRST in Michigan",
+    "official_advancement_counts": { "dcmp": 160, "cmp": 86 }
+  },
+  {
+    "key": "2024fin",
+    "year": 2024,
+    "abbreviation": "fin",
+    "display_name": "FIRST Indiana Robotics",
+    "official_advancement_counts": { "dcmp": 38, "cmp": 11 }
+  },
+  {
+    "key": "2024fit",
+    "year": 2024,
+    "abbreviation": "fit",
+    "display_name": "Texas - FIRST Texas",
+    "official_advancement_counts": { "dcmp": 86, "cmp": 29 }
+  },
+  {
+    "key": "2024fma",
+    "year": 2024,
+    "abbreviation": "fma",
+    "display_name": "FIRST Mid-Atlantic",
+    "official_advancement_counts": { "dcmp": 60, "cmp": 22 }
+  },
+  {
+    "key": "2024fnc",
+    "year": 2024,
+    "abbreviation": "fnc",
+    "display_name": "FIRST North Carolina",
+    "official_advancement_counts": { "dcmp": 40, "cmp": 13 }
+  },
+  {
+    "key": "2024isr",
+    "year": 2024,
+    "abbreviation": "isr",
+    "display_name": "FIRST Israel",
+    "official_advancement_counts": { "dcmp": 45, "cmp": 11 }
+  },
+  {
+    "key": "2024ne",
+    "year": 2024,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 96, "cmp": 31 }
+  },
+  {
+    "key": "2024ont",
+    "year": 2024,
+    "abbreviation": "ont",
+    "display_name": "FIRST Canada - Ontario",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 23 }
+  },
+  {
+    "key": "2024pch",
+    "year": 2024,
+    "abbreviation": "pch",
+    "display_name": "Peachtree",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 16 }
+  },
+  {
+    "key": "2024pnw",
+    "year": 2024,
+    "abbreviation": "pnw",
+    "display_name": "Pacific Northwest",
+    "official_advancement_counts": { "dcmp": 50, "cmp": 22 }
+  }
+]

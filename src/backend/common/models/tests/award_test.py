@@ -1,6 +1,6 @@
 import json
 from datetime import datetime
-from typing import Any
+from unittest.mock import Mock
 
 import orjson
 import pytest
@@ -255,17 +255,10 @@ def test_recipient_list_uses_orjson(monkeypatch: pytest.MonkeyPatch) -> None:
         name_str="WFFA",
         recipient_json_list=[json.dumps(r) for r in recipients],
     )
-    loads_called = False
-    real_loads = orjson.loads
-
-    def mock_loads(val: Any) -> Any:
-        nonlocal loads_called
-        loads_called = True
-        return real_loads(val)
-
+    mock_loads = Mock(wraps=orjson.loads)
     monkeypatch.setattr("backend.common.models.award.orjson.loads", mock_loads)
     assert a.recipient_list == recipients
-    assert loads_called is True
+    mock_loads.assert_called()
 
 
 def test_recipient_dict_groups_awardees_by_team() -> None:

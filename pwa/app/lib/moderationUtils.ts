@@ -72,11 +72,11 @@ export function formatEventDateRange(
   return `${format(startDate)} – ${format(endDate)}`;
 }
 
-export type EventTiming = {
+export interface EventTiming {
   kind: 'upcoming' | 'ongoing' | 'past';
   /** "Starts in 3 days", "Happening now", "Ended 12 days ago". */
   label: string;
-};
+}
 
 /**
  * Where an event sits relative to today, so a reviewer can tell at a glance

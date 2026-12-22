@@ -58,9 +58,7 @@ class GamedaySpecialWebcasts(Sitevar[ContentType]):
     @classmethod
     def add_special_webcast(cls, webcast: WebcastType) -> None:
         sv_value = cls.get()
-        if any(
-            filter(lambda w: w["key_name"] == webcast["key_name"], sv_value["webcasts"])
-        ):
+        if any(w["key_name"] == webcast["key_name"] for w in sv_value["webcasts"]):
             return
         sv_value["webcasts"].append(webcast)
         cls.put(sv_value)

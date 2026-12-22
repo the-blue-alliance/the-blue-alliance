@@ -3,6 +3,9 @@
 # Resolution-time minimumReleaseAge (pnpm 11 default, 1440) still applies when resolving new versions.
 trustLockfile: true
 
+# `pnpm add` writes exact versions, so package.json pins every dependency.
+saveExact: true
+
 allowBuilds:
   '@firebase/util': true
   '@sentry/cli': true

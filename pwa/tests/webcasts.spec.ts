@@ -1,8 +1,15 @@
-import { expect, test } from '@playwright/test';
+import { getEventsByYear, getStatus } from '~/api/tba/read';
+
+import { expect, test } from './fixtures';
+import events2026 from './mocks/data/events/2026.json' with { type: 'json' };
+import status from './mocks/data/status.json' with { type: 'json' };
 
 test('hydrates when the viewer is on a different date than the server', async ({
   page,
+  mockTba,
 }) => {
+  await mockTba(getStatus, {}, { ...status, current_season: 2026 });
+  await mockTba(getEventsByYear, { path: { year: 2026 } }, events2026);
   const pageErrors: Error[] = [];
   page.on('pageerror', (error) => pageErrors.push(error));
   // Every event is in the future for this viewer, but not for the server
@@ -11,14 +18,7 @@ test('hydrates when the viewer is on a different date than the server', async ({
   await page.goto('/webcasts');
   await expect(page.locator('body[data-hydrated]')).toBeVisible();
 
-  // Re-sorted by the viewer's date; early in a season nothing has a webcast
-  const title = await page
-    .getByRole('heading', { name: /Events with Webcasts/ })
-    .textContent();
-  const webcastCount = Number(title?.match(/(\d+) Events with Webcasts/)?.[1]);
-  await expect(page.getByRole('heading', { name: 'Upcoming' })).toHaveCount(
-    webcastCount > 0 ? 1 : 0,
-  );
+  await expect(page.getByRole('heading', { name: 'Upcoming' })).toHaveCount(1);
   await expect(page.getByRole('heading', { name: 'Past' })).toHaveCount(0);
   expect(pageErrors).toHaveLength(0);
 });

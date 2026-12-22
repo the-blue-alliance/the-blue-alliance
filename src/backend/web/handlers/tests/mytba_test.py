@@ -10,12 +10,14 @@ from google.appengine.ext import ndb
 from backend.common.consts.award_type import AwardType
 from backend.common.consts.event_type import EventType
 from backend.common.consts.model_type import ModelType
+from backend.common.helpers.mytba import MyTBA
 from backend.common.helpers.mytba_helper import MyTBAHelper
 from backend.common.helpers.season_helper import SeasonHelper
 from backend.common.models.award import Award
 from backend.common.models.event import Event
 from backend.common.models.event_team import EventTeam
 from backend.common.models.favorite import Favorite
+from backend.common.models.subscription import Subscription
 from backend.common.models.team import Team
 from backend.web.handlers.conftest import CapturedTemplate
 
@@ -234,3 +236,35 @@ def test_mytba_live_non_numeric_year_falls_back_to_current_season(
     context = captured_templates[0][1]
     assert context["year"] == season
     assert context["past_only"] is False
+
+
+@pytest.mark.parametrize("path", ["/mytba", "/account/mytba"])
+@pytest.mark.parametrize("model", [Favorite, Subscription])
+@pytest.mark.parametrize(
+    "model_type, model_key",
+    [
+        (ModelType.TEAM, "frc9930"),
+        (ModelType.EVENT, "2021wils3"),
+        (ModelType.MATCH, "2021wils3_qm1"),
+        (ModelType.EVENT_TEAM, "2021wils3_frc9930"),
+    ],
+)
+def test_mytba_pages_skip_follows_of_deleted_models(
+    web_client: FlaskClient,
+    login_user,
+    ndb_stub,
+    path: str,
+    model: type[Favorite] | type[Subscription],
+    model_type: ModelType,
+    model_key: str,
+) -> None:
+    follow = model(
+        parent=login_user.account_key,
+        user_id=str(login_user.account_key.id()),
+        model_type=model_type,
+        model_key=model_key,
+    )
+    follow.put()
+    login_user.myTBA = MyTBA([follow])
+
+    assert web_client.get(path).status_code == 200

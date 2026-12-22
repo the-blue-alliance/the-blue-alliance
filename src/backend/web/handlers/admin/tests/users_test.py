@@ -2,6 +2,7 @@ from typing import List
 
 import bs4
 from google.appengine.ext import ndb
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.consts.account_permission import AccountPermission
@@ -44,7 +45,7 @@ def test_user_list_explicit_page(web_client: Client, login_gae_admin) -> None:
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
 
-    user_count = soup.find("h1")
+    user_count = none_throws(soup.find("h1"))
     assert user_count.string == "1005 Users"
 
     page_selector = soup.find(id="page-selector")
@@ -62,7 +63,7 @@ def test_user_list_page_out_of_range(web_client: Client, login_gae_admin) -> Non
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
 
-    user_count = soup.find("h1")
+    user_count = none_throws(soup.find("h1"))
     assert user_count.string == "1005 Users"
 
     page_selector = soup.find(id="page-selector")

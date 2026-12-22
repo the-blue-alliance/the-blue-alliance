@@ -47,7 +47,7 @@ def test_existing_session_gets_marker(web_client: FlaskClient) -> None:
         session["session"] = "firebase-cookie"
     with _valid_session_cookie():
         resp = web_client.get("/_/account/info")
-    assert resp.json["logged_in"] is True
+    assert resp.get_json()["logged_in"] is True
     assert _signed_in_set_cookie(resp).startswith(f"{SIGNED_IN_COOKIE}=1;")
 
 
@@ -57,7 +57,7 @@ def test_synced_marker_untouched(web_client: FlaskClient) -> None:
     web_client.set_cookie(SIGNED_IN_COOKIE, "1")
     with _valid_session_cookie():
         resp = web_client.get("/_/account/info")
-    assert resp.json["logged_in"] is True
+    assert resp.get_json()["logged_in"] is True
     assert _signed_in_set_cookie(resp) == ""
 
 

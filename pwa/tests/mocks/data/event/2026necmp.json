@@ -1,0 +1,42 @@
+{
+  "key": "2026necmp",
+  "name": "New England FIRST District Championship",
+  "short_name": "New England",
+  "event_code": "necmp",
+  "event_type": 2,
+  "event_type_string": "District Championship",
+  "parent_event_key": null,
+  "playoff_type": 9,
+  "playoff_type_string": "Elimination Bracket (2 Alliances)",
+  "district": {
+    "key": "2026ne",
+    "year": 2026,
+    "abbreviation": "ne",
+    "display_name": "New England",
+    "official_advancement_counts": { "dcmp": 100, "cmp": 32 }
+  },
+  "division_keys": ["2026necmp1", "2026necmp2"],
+  "first_event_id": null,
+  "first_event_code": "necmp",
+  "year": 2026,
+  "timezone": "America/New_York",
+  "week": 6,
+  "website": "https://nefirst.org/",
+  "remap_teams": null,
+  "city": "West Springfield",
+  "state_prov": "MA",
+  "country": "USA",
+  "postal_code": "01089",
+  "lat": null,
+  "lng": null,
+  "location_name": "Eastern States Exposition",
+  "address": "1305 Memorial Ave",
+  "gmaps_place_id": null,
+  "gmaps_url": null,
+  "start_date": "2026-04-18",
+  "end_date": "2026-04-18",
+  "webcasts": [
+    { "type": "youtube", "channel": "LlmZ2I6WSc8", "date": "2026-04-18" },
+    { "type": "youtube", "channel": "_nc5hmVJrZw", "date": "2026-04-18" }
+  ]
+}

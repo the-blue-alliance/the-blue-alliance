@@ -1,4 +1,3 @@
-from typing import Any
 from unittest.mock import MagicMock
 
 import orjson
@@ -29,7 +28,7 @@ def test_decorator_order_cache_hit_bypasses_validate_keys(
         "/api/v3/team/frc254", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp1.status_code == 200
-    assert resp1.json["key"] == "frc254"
+    assert resp1.get_json()["key"] == "frc254"
     etag = resp1.headers.get("ETag")
     assert etag is not None
 
@@ -43,7 +42,7 @@ def test_decorator_order_cache_hit_bypasses_validate_keys(
         "/api/v3/team/frc254", headers={"X-TBA-Auth-Key": "test_auth_key"}
     )
     assert resp2.status_code == 200
-    assert resp2.json["key"] == "frc254"
+    assert resp2.get_json()["key"] == "frc254"
     # Team.get_by_id_async should NOT have been called because validate_keys was bypassed
     mock_get_by_id_async.assert_not_called()
 
@@ -146,7 +145,7 @@ def test_apiv3_404_returns_404_not_304_when_etag_matches(
     )
     assert resp2.status_code == 404
     assert resp2.headers.get("ETag") == etag
-    assert "Error" in resp2.json
+    assert "Error" in resp2.get_json()
 
     # 2. Invalid key format: returns 404 with ETag
     resp3 = api_client.get(
@@ -163,7 +162,7 @@ def test_apiv3_404_returns_404_not_304_when_etag_matches(
     )
     assert resp4.status_code == 404
     assert resp4.headers.get("ETag") == bad_format_etag
-    assert "Error" in resp4.json
+    assert "Error" in resp4.get_json()
 
 
 def test_apiv3_query_params_ignored_for_caching(
@@ -196,7 +195,7 @@ def test_apiv3_query_params_ignored_for_caching(
     # 2. Request with query param auth: ?X-TBA-Auth-Key=test_auth_key
     resp2 = api_client.get("/api/v3/team/frc254?X-TBA-Auth-Key=test_auth_key")
     assert resp2.status_code == 200
-    assert resp2.json["key"] == "frc254"
+    assert resp2.get_json()["key"] == "frc254"
     mock_get_by_id_async.assert_not_called()
 
     # 3. Request with arbitrary query parameters: ?foo=bar&baz=qux
@@ -205,7 +204,7 @@ def test_apiv3_query_params_ignored_for_caching(
         headers={"X-TBA-Auth-Key": "test_auth_key"},
     )
     assert resp3.status_code == 200
-    assert resp3.json["key"] == "frc254"
+    assert resp3.get_json()["key"] == "frc254"
     mock_get_by_id_async.assert_not_called()
 
     # 4. Request with query params and If-None-Match
@@ -222,21 +221,8 @@ def test_client_api_method_uses_orjson(
 ) -> None:
     from backend.api.main import app
 
-    loads_called = False
-    dumps_called = False
-    real_loads = orjson.loads
-    real_dumps = orjson.dumps
-
-    def mock_loads(val: Any) -> Any:
-        nonlocal loads_called
-        loads_called = True
-        return real_loads(val)
-
-    def mock_dumps(val: Any) -> bytes:
-        nonlocal dumps_called
-        dumps_called = True
-        return real_dumps(val)
-
+    mock_loads = MagicMock(wraps=orjson.loads)
+    mock_dumps = MagicMock(wraps=orjson.dumps)
     monkeypatch.setattr("backend.api.handlers.decorators.orjson.loads", mock_loads)
     monkeypatch.setattr("backend.api.handlers.decorators.orjson.dumps", mock_dumps)
 
@@ -254,5 +240,5 @@ def test_client_api_method_uses_orjson(
         assert resp.status_code == 200
         assert resp.mimetype == "application/json"
         assert resp.data == b'{"echo":"hello"}'
-        assert loads_called is True
-        assert dumps_called is True
+        mock_loads.assert_called()
+        mock_dumps.assert_called()

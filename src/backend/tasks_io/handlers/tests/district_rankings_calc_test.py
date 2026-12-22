@@ -16,7 +16,10 @@ from backend.common.helpers.district_helper import (
 )
 from backend.common.helpers.season_helper import SeasonHelper
 from backend.common.models.district import District
-from backend.common.models.district_advancement import DistrictAdvancementCutoffs
+from backend.common.models.district_advancement import (
+    ApiDistrictRankingTeamData,
+    DistrictAdvancementCutoffs,
+)
 from backend.common.models.district_ranking import DistrictRanking
 from backend.common.models.event import Event
 from backend.common.models.event_district_points import TeamAtEventDistrictPoints
@@ -117,7 +120,10 @@ def test_calc_no_district(tasks_client: Client) -> None:
 )
 @mock.patch.object(DistrictHelper, "calculate_rankings")
 def test_calc(
-    calc_mock: mock.Mock, event_type: EventType, is_dcmp: bool, tasks_client: Client
+    calc_mock: mock.Mock,
+    event_type: EventType,
+    is_dcmp: bool,
+    tasks_client: Client,
 ) -> None:
     District(
         id="2020ne",
@@ -183,7 +189,8 @@ def test_calc(
 
 @mock.patch.object(DistrictHelper, "calculate_rankings")
 def test_calc_no_output_in_taskqueue(
-    calc_mock: mock.Mock, tasks_client: Client
+    calc_mock: mock.Mock,
+    tasks_client: Client,
 ) -> None:
     District(
         id="2020ne",
@@ -373,12 +380,29 @@ def test_calc_skips_cutoffs_when_dcmp_award_only(
 
 
 @mock.patch.object(DistrictHelper, "calculate_rankings")
-def test_calc_with_adjustments(calc_mock: mock.Mock, tasks_client: Client) -> None:
+def test_calc_with_adjustments(
+    calc_mock: mock.Mock,
+    tasks_client: Client,
+) -> None:
+    api_district_rankings = {
+        "frc254": ApiDistrictRankingTeamData(
+            rank=1,
+            total_points=5,
+            team_age_points=0,
+            event1_code=None,
+            event1_points=None,
+            event2_code=None,
+            event2_points=None,
+            district_cmp_code=None,
+            district_cmp_points=None,
+        )
+    }
     District(
         id="2020ne",
         year=2020,
         abbreviation="ne",
         adjustments={"frc254": 5},
+        first_rankings=api_district_rankings,
     ).put()
     calc_mock.return_value = {
         "frc254": DistrictRankingTeamTotal(
@@ -403,7 +427,11 @@ def test_calc_with_adjustments(calc_mock: mock.Mock, tasks_client: Client) -> No
     assert resp.data == b""
 
     calc_mock.assert_called_once_with(
-        mock.ANY, mock.ANY, mock.ANY, adjustments={"frc254": 5}
+        mock.ANY,
+        mock.ANY,
+        mock.ANY,
+        adjustments={"frc254": 5},
+        api_district_rankings=api_district_rankings,
     )
 
     district = District.get_by_id("2020ne")

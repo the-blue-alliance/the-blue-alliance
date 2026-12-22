@@ -79,11 +79,18 @@ function NavigationMenuContent({
 
 function NavigationMenuViewport({
   className,
+  anchor,
   ...props
-}: React.ComponentProps<typeof NavigationMenuPrimitive.Viewport>) {
+}: React.ComponentProps<typeof NavigationMenuPrimitive.Viewport> &
+  Pick<
+    React.ComponentProps<typeof NavigationMenuPrimitive.Positioner>,
+    'anchor'
+  >) {
   return (
     <NavigationMenuPrimitive.Portal>
       <NavigationMenuPrimitive.Positioner
+        anchor={anchor}
+        collisionPadding={0}
         className="absolute inset-x-0 top-full isolate z-50 flex justify-center"
       >
         <NavigationMenuPrimitive.Popup

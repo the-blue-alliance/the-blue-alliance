@@ -30,3 +30,6 @@ build/temp/
 
 # Frontend source
 frontend/
+
+# Documentation diagrams and generator scripts
+/backend/common/predictions/bpr/docs/

@@ -1,5 +1,7 @@
 import { useRouter, useRouterState } from '@tanstack/react-router';
 import {
+  type ComponentType,
+  type SVGProps,
   createContext,
   startTransition,
   useCallback,
@@ -128,6 +130,8 @@ export interface TocNode {
   slug: string;
   /** The display text for this node */
   label: string;
+  /** Decorative icon shown before the label in the section list */
+  icon?: ComponentType<SVGProps<SVGSVGElement>>;
   /** Child nodes - supports arbitrary nesting levels */
   children?: TocNode[];
 }
@@ -137,11 +141,13 @@ export function TableOfContents({
   tocItems,
   inView,
   mobileOnly = false,
+  disabled = false,
 }: {
   children?: React.ReactNode;
   tocItems: TocNode[];
   inView: Set<string>;
   mobileOnly?: boolean;
+  disabled?: boolean;
 }) {
   const [mobilePopoverOpen, setMobilePopoverOpen] = useState<boolean>(false);
   const router = useRouter();
@@ -198,10 +204,11 @@ export function TableOfContents({
         >
           <div className="flex items-center gap-1">
             <Popover
-              open={mobilePopoverOpen}
+              open={mobilePopoverOpen && !disabled}
               onOpenChange={setMobilePopoverOpen}
             >
               <PopoverTrigger
+                disabled={disabled}
                 render={
                   <Button
                     variant="ghost"
@@ -289,6 +296,10 @@ function TOCContent({
   activeItem: TocNode | undefined;
   onItemClick?: () => void;
 }) {
+  const hasIcon = (nodes: TocNode[]): boolean =>
+    nodes.some((n) => n.icon || (n.children && hasIcon(n.children)));
+  const iconGutter = hasIcon(tocItems);
+
   return (
     <TableOfContentsList>
       {tocItems.map((node) => (
@@ -298,6 +309,7 @@ function TOCContent({
           activeItem={activeItem}
           depth={0}
           onItemClick={onItemClick}
+          iconGutter={iconGutter}
         />
       ))}
     </TableOfContentsList>
@@ -309,11 +321,14 @@ function TOCNode({
   activeItem,
   depth,
   onItemClick,
+  iconGutter = false,
 }: {
   node: TocNode;
   activeItem: TocNode | undefined;
   depth: number;
   onItemClick?: () => void;
+  /** Reserve the icon column so labels line up when only some rows have icons */
+  iconGutter?: boolean;
 }) {
   // Check if this node or any of its descendants is active
   const isNodeOrDescendantActive = useMemo(() => {
@@ -350,7 +365,20 @@ function TOCNode({
           isActive={isNodeOrDescendantActive}
           onClick={handleClick}
         >
-          {node.label}
+          {node.icon || iconGutter ? (
+            // Top-aligned so a wrapped label keeps the icon beside its first
+            // line; mt-0.5 centers the 16px icon on the 20px line.
+            <span className="inline-flex items-start gap-1.5">
+              {node.icon ? (
+                <node.icon className="mt-0.5 size-4 shrink-0" aria-hidden />
+              ) : (
+                <span className="size-4 shrink-0" aria-hidden />
+              )}
+              {node.label}
+            </span>
+          ) : (
+            node.label
+          )}
         </TableOfContentsLink>
       </TableOfContentsItem>
       {node.children && (
@@ -363,6 +391,7 @@ function TOCNode({
                 activeItem={activeItem}
                 depth={depth + 1}
                 onItemClick={onItemClick}
+                iconGutter={iconGutter}
               />
             ))}
           </TableOfContentsList>

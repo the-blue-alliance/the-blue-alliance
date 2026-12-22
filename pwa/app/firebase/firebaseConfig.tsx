@@ -10,6 +10,8 @@ import {
 } from 'firebase/auth';
 import type { Database } from 'firebase/database';
 
+import { resolveLocalDevUrl } from '~/lib/dataSource';
+
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
@@ -34,9 +36,13 @@ const auth = isServer
     });
 
 if (auth && import.meta.env.VITE_FIREBASE_AUTH_EMULATOR_HOST) {
-  connectAuthEmulator(auth, import.meta.env.VITE_FIREBASE_AUTH_EMULATOR_HOST, {
-    disableWarnings: true,
-  });
+  connectAuthEmulator(
+    auth,
+    resolveLocalDevUrl(import.meta.env.VITE_FIREBASE_AUTH_EMULATOR_HOST),
+    {
+      disableWarnings: true,
+    },
+  );
 }
 
 let cachedDatabase: Database | null = null;

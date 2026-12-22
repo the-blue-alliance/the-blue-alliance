@@ -56,8 +56,8 @@ class HighestLosingScoreV2Calculator(MatchAllianceLeaderboardV2Calculator):
                 continue
 
             self._record_match(
-                match_key=match.key_name,  # type: ignore[union-attr]
+                match_key=match.key_name,
                 score=losing_score,
-                alliance=list(match.alliances[losing_color]["teams"]),  # type: ignore[index]
+                alliance=list(match.alliances[losing_color]["teams"]),
                 district=event.event_district_abbrev,
             )

@@ -17,7 +17,7 @@ def test_parser_parse_online_video() -> None:
                     "title": "Live Stream Title",
                 },
                 "liveStreamingDetails": {
-                    "concurrentViewers": 1337,
+                    "concurrentViewers": "1337",
                 },
             }
         ]
@@ -89,7 +89,7 @@ def test_parser_parse_multiple_videos() -> None:
                     "liveBroadcastContent": "live",
                     "title": "Live Stream 1",
                 },
-                "liveStreamingDetails": {"concurrentViewers": 100},
+                "liveStreamingDetails": {"concurrentViewers": "100"},
             },
             {
                 "id": "video2",
@@ -104,7 +104,7 @@ def test_parser_parse_multiple_videos() -> None:
                     "liveBroadcastContent": "live",
                     "title": "Live Stream 3",
                 },
-                "liveStreamingDetails": {"concurrentViewers": 500},
+                "liveStreamingDetails": {"concurrentViewers": "500"},
             },
         ]
     }
@@ -267,7 +267,7 @@ def test_parser_parse_no_scheduled_start_time() -> None:
                     "title": "Live Stream",
                 },
                 "liveStreamingDetails": {
-                    "concurrentViewers": 42,
+                    "concurrentViewers": "42",
                 },
             }
         ]

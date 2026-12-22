@@ -213,7 +213,15 @@ def preseed_event_for_team(team_number: TeamNumber, event_key: EventKey) -> Gene
     ).put_async()
 
 
-def get_team_info(resp_data: str) -> TeamInfo:
+def _strip_string(tag: Optional[bs4.element.Tag]) -> Optional[str]:
+    return none_throws(tag.string).strip() if tag else None
+
+
+def _optional_str(value: object) -> Optional[str]:
+    return None if value is None else str(value)
+
+
+def get_team_info(resp_data: bytes) -> TeamInfo:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
     header = soup.find(id="team-title")
     location = soup.find(id="team-location")
@@ -226,20 +234,20 @@ def get_team_info(resp_data: str) -> TeamInfo:
     district = soup.find(id="team-district")
     if district is not None and district.name != "a":
         district = district.find("a")
-    social_media = soup.find(id="team-social-media")
+    social_media_soup = soup.find(id="team-social-media")
     social_media = (
         [
-            (m["data-media-type"], "".join(m.stripped_strings))
-            for m in social_media.find_all(attrs={"data-media-type": True})
+            (str(m["data-media-type"]), "".join(m.stripped_strings))
+            for m in social_media_soup.select("[data-media-type]")
         ]
-        if social_media
+        if social_media_soup
         else None
     )
     preferred_carousel = soup.find(id=re.compile(r"team-carousel-frc\d+"))
     preferred_medias = (
         [
-            (m["data-media-type"], m["data-foreign-key"])
-            for m in preferred_carousel.find_all(attrs={"data-media-type": True})
+            (str(m["data-media-type"]), str(m["data-foreign-key"]))
+            for m in preferred_carousel.select("[data-media-type]")
         ]
         if preferred_carousel
         else None
@@ -249,17 +257,18 @@ def get_team_info(resp_data: str) -> TeamInfo:
     current_soup = soup.find(id="current-event")
     if current_soup:
         current_webcast = current_soup.find(id="current-event-webcast")
-        currently_competing = current_soup.find(attrs={"class": "panel-title"})
-        upcoming_matches = current_soup.find(attrs={"class": "panel-body"})
+        currently_competing = current_soup.find(class_="panel-title")
+        upcoming_matches = current_soup.find(class_="panel-body")
         upcoming_match_table = (
-            upcoming_matches.find(attrs={"class": "match-table"})
-            if upcoming_matches
-            else None
+            upcoming_matches.find(class_="match-table") if upcoming_matches else None
         )
         current_event = TeamCurrentEvent(
-            event_key=current_soup["data-event-key"],
+            event_key=str(current_soup["data-event-key"]),
             webcast=(
-                (current_webcast["href"], "".join(current_webcast.stripped_strings))
+                (
+                    str(current_webcast["href"]),
+                    "".join(current_webcast.stripped_strings),
+                )
                 if current_webcast
                 else None
             ),
@@ -272,32 +281,32 @@ def get_team_info(resp_data: str) -> TeamInfo:
         )
 
     return TeamInfo(
-        header="".join(header.stripped_strings),
-        location=location.string.strip() if location else None,
-        full_name=full_name.string.strip() if full_name else None,
-        rookie_year=rookie_year.string.strip() if rookie_year else None,
-        last_competed=last_competed.string.strip() if last_competed else None,
-        website=website.string.strip() if website else None,
-        home_cmp=home_cmp.string.strip() if home_cmp else None,
-        hof=hof.string.strip() if hof else None,
-        district=district.string.strip() if district else None,
-        district_link=district["href"] if district else None,
+        header="".join(none_throws(header).stripped_strings),
+        location=_strip_string(location),
+        full_name=_strip_string(full_name),
+        rookie_year=_strip_string(rookie_year),
+        last_competed=_strip_string(last_competed),
+        website=_strip_string(website),
+        home_cmp=_strip_string(home_cmp),
+        hof=_strip_string(hof),
+        district=_strip_string(district),
+        district_link=str(district["href"]) if district else None,
         social_media=social_media or None,
         preferred_medias=preferred_medias or None,
         current_event=current_event,
     )
 
 
-def get_team_history(resp_data: str) -> Optional[List[TeamEventHistory]]:
+def get_team_history(resp_data: bytes) -> Optional[List[TeamEventHistory]]:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
     history_table = soup.find(id="competition-list-table")
     if not history_table:
         return None
 
-    events = history_table.find("tbody").find_all("tr")
+    events = none_throws(history_table.find("tbody")).find_all("tr")
     return [
         TeamEventHistory(
-            year=int(e.find_all("td")[0].string),
+            year=int(none_throws(e.find_all("td")[0].string)),
             event="".join(e.find_all("td")[1].stripped_strings),
             awards=list(e.find_all("td")[2].stripped_strings),
         )
@@ -305,25 +314,27 @@ def get_team_history(resp_data: str) -> Optional[List[TeamEventHistory]]:
     ]
 
 
-def get_page_title(resp_data: str) -> str:
+def get_page_title(resp_data: bytes) -> str:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
-    title = soup.find("title")
-    return title.string.strip()
+    return none_throws(_strip_string(soup.find("title")))
 
 
-def get_years_participated_dropdown(resp_data: str) -> List[str]:
+def get_years_participated_dropdown(resp_data: bytes) -> List[str]:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
-    dropdown = soup.find("ul", id="team-year-dropdown")
-    return [li.string.strip() for li in dropdown.contents if li.name == "li"]
+    dropdown = none_throws(soup.find("ul", id="team-year-dropdown"))
+    return [
+        none_throws(_strip_string(li))
+        for li in dropdown.find_all("li", recursive=False)
+    ]
 
 
 def get_team_event_participation(
-    resp_data: str, event_key: EventKey
+    resp_data: bytes, event_key: EventKey
 ) -> TeamEventParticipation:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
-    event = soup.find(id=event_key)
+    event = none_throws(soup.find(id=event_key))
     return TeamEventParticipation(
-        event_name=event.find("h3").string.strip(),
+        event_name=none_throws(_strip_string(event.find("h3"))),
     )
 
 
@@ -343,31 +354,31 @@ def assert_alert(div: bs4.element.Tag, title: str, message: str, success: bool) 
     assert alert_message.text == message
 
 
-def find_teams_tables(resp_data: str) -> List[bs4.element.Tag]:
+def find_teams_tables(resp_data: bytes) -> List[bs4.element.Tag]:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
     return soup.find_all(id=re.compile(r"^teams_[ab]$"))
 
 
 def get_teams_from_table(table: bs4.element.Tag) -> List[ParsedTeam]:
-    team_rows = table.find("tbody").find_all("tr")
+    team_rows = none_throws(table.find("tbody")).find_all("tr")
     parsed_teams = []
     for t in team_rows:
-        team_number = t.find(id=re.compile(r"^team-\d+-number"))
-        team_name = t.find(id=re.compile(r"^team-\d+-name"))
-        team_location = t.find(id=re.compile(r"^team-\d+-location"))
+        team_number = none_throws(t.find(id=re.compile(r"^team-\d+-number")))
+        team_name = none_throws(t.find(id=re.compile(r"^team-\d+-name")))
+        team_location = none_throws(t.find(id=re.compile(r"^team-\d+-location")))
         parsed_teams.append(
             ParsedTeam(
-                team_number=int(team_number.string),
-                team_number_link=team_number.get("href"),
-                team_name=team_name.string,
-                team_name_link=team_name.get("href"),
-                team_location=team_location.string,
+                team_number=int(none_throws(team_number.string)),
+                team_number_link=_optional_str(team_number.get("href")),
+                team_name=none_throws(team_name.string),
+                team_name_link=_optional_str(team_name.get("href")),
+                team_location=none_throws(team_location.string),
             )
         )
     return parsed_teams
 
 
-def get_all_teams(resp_data: str) -> List[ParsedTeam]:
+def get_all_teams(resp_data: bytes) -> List[ParsedTeam]:
     tables = find_teams_tables(resp_data)
     if len(tables) == 0:
         return []
@@ -375,24 +386,24 @@ def get_all_teams(resp_data: str) -> List[ParsedTeam]:
     return get_teams_from_table(tables[0]) + get_teams_from_table(tables[1])
 
 
-def get_HOF_awards(resp_data: str) -> Optional[List[TeamHOFInfo]]:
+def get_HOF_awards(resp_data: bytes) -> Optional[List[TeamHOFInfo]]:
     soup = bs4.BeautifulSoup(resp_data, "html.parser")
     banners = soup.find_all("div", class_="panel-default")
 
     return [
         TeamHOFInfo(
             team_number=int(
-                none_throws(re.match(r"\/team\/(\d+)", b.find("a")["href"]))[1]
-            ),
-            year=int(
                 none_throws(
-                    re.match(
-                        r"(\d+)",
-                        b.find("div", {"class": "award-event"}).find("span").string,
-                    )
+                    re.match(r"\/team\/(\d+)", str(none_throws(b.find("a"))["href"]))
                 )[1]
             ),
-            event=b.find("div", {"class": "award-event"}).find("span").string,
+            year=int(none_throws(re.match(r"(\d+)", _award_event(b)))[1]),
+            event=_award_event(b),
         )
         for b in banners
     ]
+
+
+def _award_event(banner: bs4.element.Tag) -> str:
+    award_event = none_throws(banner.find("div", class_="award-event"))
+    return none_throws(none_throws(award_event.find("span")).string)

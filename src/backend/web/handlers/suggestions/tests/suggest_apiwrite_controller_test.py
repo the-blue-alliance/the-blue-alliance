@@ -64,14 +64,14 @@ def test_get_form(login_user, web_client: Client) -> None:
     assert form["action"] == "/request/apiwrite"
     assert form["method"] == "post"
 
-    csrf = form.find(attrs={"name": "csrf_token"})
+    csrf = form.select_one("[name=csrf_token]")
     assert csrf is not None
     assert csrf["type"] == "hidden"
     assert csrf["value"] is not None
 
-    assert form.find(attrs={"name": "event_key"}) is not None
-    assert form.find(attrs={"name": "role"}) is not None
-    assert len(form.find_all(attrs={"name": "auth_types"})) == len(WRITE_TYPE_NAMES)
+    assert form.select_one("[name=event_key]") is not None
+    assert form.select_one("[name=role]") is not None
+    assert len(form.select("[name=auth_types]")) == len(WRITE_TYPE_NAMES)
 
 
 def test_submit_no_data(login_user, ndb_stub, web_client: Client) -> None:

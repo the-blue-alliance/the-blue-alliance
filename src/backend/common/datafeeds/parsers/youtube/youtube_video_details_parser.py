@@ -74,7 +74,7 @@ def _parse_timestamp(timestamp: str) -> Optional[str]:
     try:
         dt = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
         return dt.strftime("%Y-%m-%d")
-    except (ValueError, AttributeError):
+    except ValueError, AttributeError:
         return None
 
 
@@ -130,7 +130,7 @@ def _parse_video_item(item: _VideoItem) -> Optional[ParsedVideoDetails]:
         if viewers_str:
             try:
                 result["concurrent_viewers"] = int(viewers_str)
-            except (ValueError, TypeError):
+            except ValueError, TypeError:
                 pass
 
     return result

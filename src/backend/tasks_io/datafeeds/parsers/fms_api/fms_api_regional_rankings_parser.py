@@ -1,9 +1,8 @@
 from dataclasses import dataclass
-from typing import cast, Dict, List, Tuple
+from typing import Dict, Tuple
 
 from backend.common.frc_api.types import (
     RegionalRankingTeamDetailListModelV31,
-    RegionalRankingTeamDetailModelV31,
 )
 from backend.common.models.keys import TeamKey
 from backend.common.models.regional_pool_advancement import (
@@ -33,9 +32,7 @@ class FMSAPIRegionalRankingsParser(
         advancement: RegionalPoolAdvancement = {}
         adjustments: Dict[TeamKey, int] = {}
 
-        api_teams = cast(
-            List[RegionalRankingTeamDetailModelV31], response.get("teams") or []
-        )
+        api_teams = response.get("teams") or []
         for team_data in api_teams:
             team_key = f"frc{team_data['teamNumber']}"
 
@@ -59,10 +56,10 @@ class FMSAPIRegionalRankingsParser(
             if not cmp_status:
                 continue
 
-            # Build the team advancement record
+            declined = team_data.get("declinedFirstCmp", False)
             team_advancement = TeamRegionalPoolAdvancement(
-                cmp=(not team_data.get("declinedFirstCmp", False)),
-                cmp_status=cmp_status,
+                cmp=not declined,
+                cmp_status=ChampionshipStatus.DECLINED if declined else cmp_status,
             )
 
             # Add optional fields if present

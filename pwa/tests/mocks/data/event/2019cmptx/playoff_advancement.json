@@ -1,0 +1,98 @@
+[
+  {
+    "level": "sf",
+    "level_name": "Round Robin Semifinals",
+    "rankings": [
+      {
+        "team_keys": ["frc254", "frc3310", "frc6986", "frc948"],
+        "alliance_name": "Turing",
+        "record": { "wins": 5, "losses": 0, "ties": 0 },
+        "matches_played": 5,
+        "rank": 1,
+        "sort_orders": [10, 228, 148],
+        "extra_stats": [1]
+      },
+      {
+        "team_keys": ["frc973", "frc1323", "frc5026", "frc4201"],
+        "alliance_name": "Newton",
+        "record": { "wins": 4, "losses": 1, "ties": 0 },
+        "matches_played": 5,
+        "rank": 2,
+        "sort_orders": [8, 252, 126],
+        "extra_stats": [1]
+      },
+      {
+        "team_keys": ["frc1678", "frc7179", "frc3132", "frc1939"],
+        "alliance_name": "Carver",
+        "record": { "wins": 2, "losses": 3, "ties": 0 },
+        "matches_played": 5,
+        "rank": 3,
+        "sort_orders": [4, 213, 104],
+        "extra_stats": [0]
+      },
+      {
+        "team_keys": ["frc971", "frc179", "frc3646", "frc498"],
+        "alliance_name": "Galileo",
+        "record": { "wins": 2, "losses": 3, "ties": 0 },
+        "matches_played": 5,
+        "rank": 4,
+        "sort_orders": [4, 207, 120],
+        "extra_stats": [0]
+      },
+      {
+        "team_keys": ["frc2122", "frc2046", "frc6485", "frc4192"],
+        "alliance_name": "Hopper",
+        "record": { "wins": 1, "losses": 4, "ties": 0 },
+        "matches_played": 5,
+        "rank": 5,
+        "sort_orders": [2, 204, 120],
+        "extra_stats": [0]
+      },
+      {
+        "team_keys": ["frc148", "frc3847", "frc6829", "frc2907"],
+        "alliance_name": "Roebling",
+        "record": { "wins": 1, "losses": 4, "ties": 0 },
+        "matches_played": 5,
+        "rank": 6,
+        "sort_orders": [2, 159, 108],
+        "extra_stats": [0]
+      }
+    ],
+    "type": "round_robin",
+    "sort_order_info": [
+      { "name": "Champ Points", "type": "int", "precision": 0 },
+      { "name": "Cargo Points", "type": "int", "precision": 0 },
+      { "name": "Hatch Panel Points", "type": "int", "precision": 0 }
+    ],
+    "extra_stats_info": [
+      { "name": "Advance to Finals", "type": "bool", "precision": 0 }
+    ]
+  },
+  {
+    "level": "f1",
+    "level_name": "Finals",
+    "rankings": [
+      {
+        "team_keys": ["frc973", "frc1323", "frc5026", "frc4201"],
+        "alliance_name": "Newton",
+        "alliance_color": "blue",
+        "record": { "wins": 2, "losses": 1, "ties": 0 },
+        "matches_played": 3,
+        "sort_orders": [2],
+        "extra_stats": []
+      },
+      {
+        "team_keys": ["frc254", "frc3310", "frc6986", "frc948"],
+        "alliance_name": "Turing",
+        "alliance_color": "red",
+        "record": { "wins": 1, "losses": 2, "ties": 0 },
+        "matches_played": 3,
+        "sort_orders": [1],
+        "extra_stats": []
+      }
+    ],
+    "type": "best_of_3",
+    "sort_order_info": [{ "name": "Wins", "type": "int", "precision": 0 }],
+    "extra_stats_info": []
+  }
+]

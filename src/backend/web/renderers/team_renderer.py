@@ -1,6 +1,6 @@
 import datetime
 from collections import defaultdict
-from typing import Any, cast, Dict, Generator, List, Optional, Tuple
+from typing import Any, Dict, Generator, List, Optional, Tuple
 
 from google.appengine.ext import ndb
 
@@ -126,6 +126,7 @@ class TeamRenderer:
         current_event = None
         matches_upcoming = None
         short_cache = False
+        has_any_pit_location = False
         for event in events:
             event_matches = matches_by_event_key_future.get_result().get(event.key, [])
             event_awards = awards_by_event_key_future.get_result().get(event.key, [])
@@ -202,6 +203,17 @@ class TeamRenderer:
             )
 
             alliance_info = alliance_info_by_event_future.get_result()[event.key]
+            nexus_pit_location = (
+                eventteam.pit_location["location"]
+                if eventteam and eventteam.pit_location
+                else None
+            )
+            if (
+                (event.official or event.nexus_code)
+                and (event.future or event.within_a_day)
+                and nexus_pit_location is not None
+            ):
+                has_any_pit_location = True
 
             participation.append(
                 {
@@ -219,11 +231,7 @@ class TeamRenderer:
                     "playlist": playlist,
                     "district_points": district_points,
                     "regional_champs_points": regional_champs_points,
-                    "nexus_pit_location": (
-                        eventteam.pit_location["location"]
-                        if eventteam and eventteam.pit_location
-                        else None
-                    ),
+                    "nexus_pit_location": nexus_pit_location,
                 }
             )
 
@@ -253,10 +261,7 @@ class TeamRenderer:
             year_elim_avg = None
 
             season_wlt = {"wins": 0, "losses": 0, "ties": 0}
-            season_wlt = cast(WLTRecord, season_wlt)
-
             offseason_wlt = {"wins": 0, "losses": 0, "ties": 0}
-            offseason_wlt = cast(WLTRecord, offseason_wlt)
 
             for wlt in season_wlt_list:
                 season_wlt["wins"] += wlt["wins"]
@@ -330,12 +335,7 @@ class TeamRenderer:
             "hof": hall_of_fame_future.get_result(),
             "team_district_points": team_district_points,
             "team_regional_champs_pool_points": team_regional_champs_pool_points,
-            "has_any_pit_location": any(
-                comp["event"].official
-                and (comp["event"].now or comp["event"].future)
-                and comp["nexus_pit_location"] is not None
-                for comp in participation
-            ),
+            "has_any_pit_location": has_any_pit_location,
         }
 
         return template_values, short_cache

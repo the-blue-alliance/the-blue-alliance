@@ -261,7 +261,7 @@ class MatchstatsHelper(object):
         ].items():
             try:
                 float(value)
-            except (ValueError, TypeError):
+            except ValueError, TypeError:
                 pass
             else:
                 coprs[component] = cls.calc_ridge_stat(

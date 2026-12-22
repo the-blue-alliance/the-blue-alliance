@@ -20,6 +20,9 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+
+    /* A service worker that takes control mid-test bypasses page.route, so hangRequests and other page-level mocks stop applying */
+    serviceWorkers: 'block',
   },
 
   /* Configure projects for major browsers */
@@ -41,7 +44,8 @@ export default defineConfig({
   webServer: {
     command:
       'cross-env NODE_ENV=production node --import ./tests/mocks/ssrPreload.ts ./server.js',
-    url: 'http://localhost:3000',
+    // A static file, so the readiness check never renders a page or calls the TBA API
+    url: 'http://localhost:3000/robots.txt',
     reuseExistingServer: !process.env.CI,
     stderr: 'pipe',
   },

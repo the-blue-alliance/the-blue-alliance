@@ -705,8 +705,10 @@ function EventPage() {
         className="mt-4"
       >
         <TabsList
-          className="flex h-auto flex-wrap items-center justify-evenly
-            *:basis-1/2 lg:*:basis-1"
+          className="grid h-auto grid-cols-2 items-center max-lg:*:min-w-0
+            max-lg:*:px-2 max-lg:*:whitespace-normal lg:flex lg:flex-wrap
+            lg:justify-evenly lg:*:basis-1
+            [&>:last-child:nth-child(odd)]:col-span-2"
         >
           {(matches.length > 0 || alliances.length > 0) && (
             <AnimatedTabsTrigger value="results">
@@ -835,6 +837,7 @@ function EventPage() {
             sortedMatches={sortedMatches}
             alliances={alliances}
             nexusStatusByKey={nexusStatusByKey}
+            isActive={tabs.value === 'results'}
           />
         </TabsContent>
 
@@ -881,6 +884,7 @@ function EventPage() {
               media={teamMediaQuery.data}
               statuses={teamStatusesQuery.data}
               pitMap={nexusInfo?.pit_map}
+              nexusEventKey={nexusInfo?.nexus_event_key}
               relatedEventKeys={[
                 ...siblingDivisionKeys,
                 ...event.division_keys,
@@ -1006,11 +1010,13 @@ function ResultsTab({
   sortedMatches,
   alliances,
   nexusStatusByKey,
+  isActive,
 }: {
   event: Event;
   sortedMatches: Match[];
   alliances: EliminationAlliance[];
   nexusStatusByKey?: Record<string, NexusMatchStatus>;
+  isActive: boolean;
 }) {
   const [inView, setInView] = useState<Set<string>>(new Set());
 
@@ -1079,13 +1085,20 @@ function ResultsTab({
     (level) => level.type === 'round_robin',
   );
 
+  const hasBracket =
+    showDoubleElim8Bracket || showDoubleElim4Bracket || showTraditionalBracket;
+
   const tocItems = [
     ...(hasQuals
       ? [{ slug: 'qual-matches', label: 'Qualification Matches' }]
       : []),
-    { slug: 'alliances', label: 'Alliances' },
+    ...(alliances.length > 0
+      ? [{ slug: 'alliances', label: 'Alliances' }]
+      : []),
     { slug: 'playoff-matches', label: 'Playoff Matches' },
-    { slug: 'playoff-bracket', label: 'Playoff Bracket' },
+    ...(hasBracket
+      ? [{ slug: 'playoff-bracket', label: 'Playoff Bracket' }]
+      : []),
   ];
 
   const isEinstein = !hasQuals && event.event_type === EventType.CMP_FINALS;
@@ -1136,14 +1149,21 @@ function ResultsTab({
 
   return (
     <>
-      <TableOfContents tocItems={tocItems} inView={inView} mobileOnly />
+      {(sortedMatches.length > 0 || alliances.length > 0) && (
+        <TableOfContents
+          tocItems={tocItems}
+          inView={inView}
+          mobileOnly
+          disabled={!isActive}
+        />
+      )}
 
       <div className="flex flex-wrap gap-4 lg:flex-nowrap">
         {hasQuals && (
           <TableOfContentsSection
             id="qual-matches"
             setInView={setInView}
-            className="basis-full lg:basis-1/2"
+            className="min-w-0 basis-full lg:basis-1/2"
           >
             <h2 className="mb-2 text-xl font-medium">Qualification Matches</h2>
             <QualMatchesCollapse matches={quals} hasElims={elims.length > 0}>
@@ -1154,13 +1174,17 @@ function ResultsTab({
 
         {isEinstein ? (
           <>
-            <div className="basis-full lg:basis-1/2">
+            <div className="min-w-0 basis-full lg:basis-1/2">
               {playoffMatchesSection}
             </div>
-            <div className="basis-full lg:basis-1/2">{alliancesSection}</div>
+            <div className="min-w-0 basis-full lg:basis-1/2">
+              {alliancesSection}
+            </div>
           </>
         ) : (
-          <div className={`basis-full ${hasQuals ? 'lg:basis-1/2' : ''}`}>
+          <div
+            className={`min-w-0 basis-full ${hasQuals ? 'lg:basis-1/2' : ''}`}
+          >
             {alliancesSection}
             {playoffMatchesSection}
           </div>
@@ -1323,7 +1347,7 @@ function ChampsQualPointsTab({
   eventWeek: number | null;
   year: number;
 }) {
-  type RowData = {
+  interface RowData {
     teamKey: string;
     qualPoints: number;
     elimPoints: number;
@@ -1331,7 +1355,7 @@ function ChampsQualPointsTab({
     awardPoints: number;
     total: number;
     advancement: RegionalAdvancement | null;
-  };
+  }
 
   const hasPoints = champsPoolPoints !== null;
 

@@ -18,7 +18,7 @@ class _StreamDataSnippet(TypedDict):
 
 
 class _StreamDataLiveDetails(TypedDict):
-    concurrentViewers: NotRequired[int]
+    concurrentViewers: NotRequired[str]
     scheduledStartTime: NotRequired[str]
 
 

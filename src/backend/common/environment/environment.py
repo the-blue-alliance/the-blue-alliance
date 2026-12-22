@@ -24,7 +24,7 @@ class Environment:
     def _strtobool(value: str) -> bool:
         if not value:
             return False
-        return str(value).lower() in ("y", "yes", "t", "true", "on", "1")
+        return value.lower() in ("y", "yes", "t", "true", "on", "1")
 
     @staticmethod
     def is_unit_test() -> bool:
@@ -70,15 +70,11 @@ class Environment:
 
     @classmethod
     def flask_response_cache_enabled(cls) -> bool:
-        return bool(
-            cls._strtobool(os.environ.get("FLASK_RESPONSE_CACHE_ENABLED", "true"))
-        )
+        return cls._strtobool(os.environ.get("FLASK_RESPONSE_CACHE_ENABLED", "true"))
 
     @classmethod
     def cache_control_header_enabled(cls) -> bool:
-        return bool(
-            cls._strtobool(os.environ.get("CACHE_CONTROL_HEADER_ENABLED", "true"))
-        )
+        return cls._strtobool(os.environ.get("CACHE_CONTROL_HEADER_ENABLED", "true"))
 
     @staticmethod
     def storage_mode() -> EnvironmentMode:

@@ -1,4 +1,5 @@
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from typing import Any, List, NamedTuple, Optional
 
 import pytest
@@ -164,3 +165,12 @@ def test_format_date_string() -> None:
 def test_get_item() -> None:
     assert filters.get_item({"a": 1}, "a") == 1
     assert filters.get_item({"a": 1}, "b") is None
+
+
+def test_rfc2822() -> None:
+    dt = datetime(2024, 3, 15, 12, 30, 45)
+    formatted = filters.rfc2822(dt)
+    assert formatted.endswith(" -0000")
+    assert parsedate_to_datetime(formatted) == dt.astimezone(timezone.utc).replace(
+        tzinfo=None
+    )

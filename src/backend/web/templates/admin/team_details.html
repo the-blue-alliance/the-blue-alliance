@@ -12,6 +12,7 @@
     <a href="/backend-tasks/get/team_details/{{ team.key.string_id() }}" class="btn btn-default"><span class="glyphicon glyphicon-refresh"></span> Refresh from FIRST</a>
     <a href="/backend-tasks/do/team_blacklist_website/{{ team.key.string_id() }}" class="btn btn-danger"><span class="glyphicon glyphicon-remove"></span> Blacklist website</a>
     <a href="/admin/cache/clear/team/{{team.key_name}}" class="btn btn-danger"><span class="glyphicon glyphicon-trash"></span> Clear Cache</a>
+    <a href="/admin/team/{{ team.team_number }}/delete" class="btn btn-danger"><span class="glyphicon glyphicon-trash"></span> Delete Team</a>
 </div>
 <hr>
 

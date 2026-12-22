@@ -1,7 +1,7 @@
 import datetime
 from unittest.mock import ANY, Mock, patch
 
-from firebase_admin import auth
+from firebase_admin import app_check, auth
 from flask import Flask, g, session
 
 import backend.common.auth as backend_auth
@@ -13,6 +13,7 @@ from backend.common.auth import (
     delete_user,
     is_signed_in_session,
     revoke_session_cookie,
+    verify_app_check_token,
     verify_id_token,
 )
 from backend.common.models.user import User
@@ -34,13 +35,26 @@ def test_expired_id_token() -> None:
         assert decoded_token is None
 
 
+def test_verify_app_check_token() -> None:
+    with patch.object(app_check, "verify_token") as mock_verify_token:
+        mock_verify_token.return_value = {"app_id": "1:123:ios:abc"}
+        assert verify_app_check_token("abc123") == {"app_id": "1:123:ios:abc"}
+
+    mock_verify_token.assert_called_once_with("abc123", app=ANY)
+
+
+def test_invalid_app_check_token() -> None:
+    with patch.object(app_check, "verify_token", side_effect=ValueError("expired")):
+        assert verify_app_check_token("abc123") is None
+
+
 def test_create_session_cookie(secret_app: Flask) -> None:
     id_token = "abc"
     expires_in = datetime.timedelta(seconds=1)
 
     with secret_app.test_request_context("/"):
         assert session.get("session") is None
-        assert session.permanent is False
+        assert not session.permanent
 
         with patch.object(auth, "create_session_cookie") as mock_create_session_cookie:
             create_session_cookie(id_token, expires_in)
@@ -49,7 +63,7 @@ def test_create_session_cookie(secret_app: Flask) -> None:
         )
 
         assert session["session"] is not None
-        assert session.permanent is True
+        assert session.permanent
 
 
 def test_revoke_session_cookie_no_claims(secret_app: Flask) -> None:

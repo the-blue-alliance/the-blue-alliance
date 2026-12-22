@@ -62,22 +62,22 @@ def test_get_form(login_user, web_client: Client) -> None:
     assert form["action"] == "/suggest/team/media"
     assert form["method"] == "post"
 
-    csrf = form.find(attrs={"name": "csrf_token"})
+    csrf = form.select_one("[name=csrf_token]")
     assert csrf is not None
     assert csrf["type"] == "hidden"
     assert csrf["value"] is not None
 
-    team_key = form.find(attrs={"name": "team_key"})
+    team_key = form.select_one("[name=team_key]")
     assert team_key is not None
     assert team_key["type"] == "hidden"
     assert team_key["value"] == "frc1124"
 
-    year = form.find(attrs={"name": "year"})
+    year = form.select_one("[name=year]")
     assert year is not None
     assert year["type"] == "hidden"
     assert year["value"] == "2016"
 
-    assert form.find(attrs={"name": "media_url"}) is not None
+    assert form.select_one("[name=media_url]") is not None
 
 
 def test_submit_no_team(login_user, ndb_stub, web_client: Client) -> None:

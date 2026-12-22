@@ -45,7 +45,7 @@ def test_event_list_current_year(web_client: Client, login_gae_admin) -> None:
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert soup.find("title").contents == ["Event List (2021) - TBA Admin"]
+    assert none_throws(soup.find("title")).contents == ["Event List (2021) - TBA Admin"]
 
 
 def test_event_list(web_client: Client, login_gae_admin) -> None:
@@ -54,7 +54,7 @@ def test_event_list(web_client: Client, login_gae_admin) -> None:
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert soup.find("title").contents == ["Event List (2020) - TBA Admin"]
+    assert none_throws(soup.find("title")).contents == ["Event List (2020) - TBA Admin"]
 
 
 def test_event_list_none_for_year(web_client: Client, login_gae_admin) -> None:
@@ -1654,7 +1654,7 @@ def test_event_detail_district_points_sorted(
     table = heading.find_next("table")
     assert table is not None
     rows = table.find_all("tr")[1:]
-    teams = [row.find("a").get_text(strip=True) for row in rows]
+    teams = [none_throws(row.find("a")).get_text(strip=True) for row in rows]
     # Sorted by total points descending
     assert teams == ["2", "1"]
     totals = [row.find_all("td")[-1].get_text(strip=True) for row in rows]
@@ -1698,7 +1698,7 @@ def test_event_create_get(web_client: Client, login_gae_admin) -> None:
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
     form = soup.find("form", method="post")
     assert form is not None
-    assert form["action"].startswith("/admin/event/edit")
+    assert str(form["action"]).startswith("/admin/event/edit")
     assert form.find("input", attrs={"name": "event_short"}) is not None
     assert form.find("select", attrs={"name": "event_type"}) is not None
 

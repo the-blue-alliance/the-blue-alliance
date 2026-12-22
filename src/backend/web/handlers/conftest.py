@@ -82,7 +82,7 @@ def captured_templates() -> Generator[List[CapturedTemplate], None, None]:
 
 
 def get_inputs_from_form(soup: BeautifulSoup) -> Dict:
-    fields = {}
+    fields: Dict[Any, Any] = {}
     for form_input in soup.find_all("input"):
         # ignore submit/image with no name attribute
         if form_input["type"] in ["submit", "image"] and "name" not in form_input:

@@ -8,6 +8,7 @@ from google.appengine.api.blobstore import blobstore_stub
 from backend.common.consts.event_code_exceptions import EVENT_CODE_EXCEPTIONS
 from backend.common.consts.fms_report_type import FMSReportType
 from backend.common.environment import Environment
+from backend.common.helpers.dev_host_helper import dev_request_hostname
 from backend.common.helpers.fms_companion_helper import FMSCompanionHelper
 from backend.common.helpers.fms_report_helper import FMSReportHelper
 from backend.common.helpers.trusted_api_logger import TrustedApiLogger
@@ -157,6 +158,8 @@ def _get_storage_files(
 
         logging.info(f"File paths: {file_paths}")
         files = []
+        is_dev = Environment.is_dev()
+        dev_host = dev_request_hostname() if is_dev else "localhost"
 
         for file_path in file_paths:
             # Extract filename from full path
@@ -177,7 +180,7 @@ def _get_storage_files(
                 try:
                     dt = datetime.datetime.fromisoformat(name_without_ext)
                     timestamp = dt.strftime("%Y-%m-%d %I:%M:%S %p UTC")
-                except (ValueError, AttributeError):
+                except ValueError, AttributeError:
                     # Not ISO format, assume FMS format: name.timestamp
                     # FMS format: take everything after the first "." (there
                     # is always one, per the check above)
@@ -186,7 +189,7 @@ def _get_storage_files(
                     try:
                         dt = datetime.datetime.fromisoformat(raw_timestamp)
                         timestamp = dt.strftime("%Y-%m-%d %I:%M:%S %p UTC")
-                    except (ValueError, AttributeError):
+                    except ValueError, AttributeError:
                         timestamp = raw_timestamp
             else:
                 # FRC API format: timestamp without extension
@@ -196,11 +199,11 @@ def _get_storage_files(
                         name_without_ext, "%Y-%m-%d %H:%M:%S"
                     )
                     timestamp = dt.strftime("%Y-%m-%d %I:%M:%S %p UTC")
-                except (ValueError, AttributeError):
+                except ValueError, AttributeError:
                     timestamp = name_without_ext
 
             # Generate URL based on environment
-            if Environment.is_dev():
+            if is_dev:
                 # For dev server, use local blobstore URL
                 gcs_filename = f"{bucket}/{file_path}"
                 blobkey = (
@@ -209,7 +212,7 @@ def _get_storage_files(
                     )
                 )
                 public_url = (
-                    f"http://localhost:8000/blobstore/blob/{blobkey}?display=inline"
+                    f"http://{dev_host}:8000/blobstore/blob/{blobkey}?display=inline"
                 )
             else:
                 # For production, use authenticated GCS URL

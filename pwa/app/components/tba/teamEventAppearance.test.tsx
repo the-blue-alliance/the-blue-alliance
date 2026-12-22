@@ -316,6 +316,30 @@ describe('TeamEventAppearance', () => {
     expect(screen.getByTestId('rank').textContent).toBe('3 of 40');
   });
 
+  test('shows an icon beside the name of a Championship division', () => {
+    render(
+      <TeamEventAppearance
+        event={{
+          ...fullEvent,
+          key: '2026new',
+          name: 'FIRST Championship - Newton Division',
+          event_type: EventType.CMP_DIVISION,
+        }}
+        matches={[]}
+        status={null}
+        team={team}
+        awards={[]}
+        maybeDistrictPoints={null}
+        maybeRegionalPoolPoints={null}
+        maybeAlliances={null}
+      />,
+    );
+
+    expect(
+      screen.getByRole('heading', { level: 2 }).querySelector('svg'),
+    ).toBeTruthy();
+  });
+
   test('labels a 2016 week 1 event as Week 1', () => {
     render(
       <TeamEventAppearance

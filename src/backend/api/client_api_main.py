@@ -4,6 +4,7 @@ from flask_cors import CORS
 from backend.api.handlers.client_api import (
     add_api_read_key,
     add_webhook,
+    delete_account,
     delete_api_read_key,
     delete_webhook,
     list_api_keys,
@@ -99,6 +100,11 @@ client_api.add_url_rule(
     "/unregister",
     methods=["POST"],
     view_func=unregister_mobile_client,
+)
+client_api.add_url_rule(
+    "/account/delete",
+    methods=["POST"],
+    view_func=delete_account,
 )
 client_api.add_url_rule(
     "/api_keys/list",

@@ -109,6 +109,7 @@ from backend.web.handlers.admin.suggestions_seed import (
     suggestion_seed_post,
 )
 from backend.web.handlers.admin.team import (
+    team_delete,
     team_detail,
     team_list,
     team_robot_name_update,
@@ -119,6 +120,8 @@ from backend.web.handlers.admin.team_media_mod import (
     team_media_mod_add_post,
     team_media_mod_edit,
     team_media_mod_edit_post,
+    team_media_mod_generate,
+    team_media_mod_generate_post,
     team_media_mod_list,
 )
 from backend.web.handlers.admin.users import (
@@ -168,9 +171,8 @@ def admin_home() -> str:
 
     memcache_stats = MemcacheClient.get().get_stats() or {"hits": 0, "misses": 0}
 
-    # Negation for descending order is valid NDB syntax, but Pyre doesn't understand it
     # https://docs.cloud.google.com/appengine/docs/standard/services/ndb/queries?tab=python#order
-    users = Account.query().order(-Account.created).fetch(5)  # pyre-ignore[16]
+    users = Account.query().order(-Account.created).fetch(5)
 
     commit_sha, commit_shortlog = Environment.commit_info()
 
@@ -448,6 +450,9 @@ admin_routes.add_url_rule("/teams", view_func=team_list)
 admin_routes.add_url_rule("/teams/<int:page_num>", view_func=team_list)
 admin_routes.add_url_rule("/team/<int:team_number>", view_func=team_detail)
 admin_routes.add_url_rule(
+    "/team/<int:team_number>/delete", view_func=team_delete, methods=["GET", "POST"]
+)
+admin_routes.add_url_rule(
     "/team/website", view_func=team_website_update, methods=["POST"]
 )
 
@@ -478,6 +483,10 @@ admin_routes.add_url_rule(
 admin_routes.add_url_rule("/media/modcodes/add", view_func=team_media_mod_add)
 admin_routes.add_url_rule(
     "/media/modcodes/add", view_func=team_media_mod_add_post, methods=["POST"]
+)
+admin_routes.add_url_rule("/media/modcodes/generate", view_func=team_media_mod_generate)
+admin_routes.add_url_rule(
+    "/media/modcodes/generate", view_func=team_media_mod_generate_post, methods=["POST"]
 )
 admin_routes.add_url_rule(
     "/media/modcodes/edit/<int:team_number>/<int:year>",

@@ -51,12 +51,6 @@ from backend.common.models.team import Team
 from backend.common.sitevars.apistatus import ApiStatus
 from backend.common.suggestions.suggestion_creator import SuggestionCreator
 from backend.tasks_io.datafeeds.datafeed_fms_api import DatafeedFMSAPI
-from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_district_rankings_parser import (
-    TParsedDistrictAdvancement,
-)
-from backend.tasks_io.datafeeds.parsers.fms_api.fms_api_regional_rankings_parser import (
-    TParsedRegionalAdvancement,
-)
 
 blueprint = Blueprint("frc_api", __name__)
 
@@ -83,11 +77,11 @@ def enqueue_rolling_team_details() -> Response:
     """
     PERIOD = 14  # a particular team will be updated every PERIOD days
     days_since_epoch = (datetime.datetime.now() - datetime.datetime(1970, 1, 1)).days
-    bucket_num = int(days_since_epoch % PERIOD)
+    bucket_num = days_since_epoch % PERIOD
 
     highest_team_key = Team.query().order(-Team.team_number).fetch(1, keys_only=True)[0]
     highest_team_num = int(highest_team_key.id()[3:])
-    bucket_size = int(highest_team_num // PERIOD) + 1
+    bucket_size = highest_team_num // PERIOD + 1
 
     min_team = bucket_num * bucket_size
     max_team = min_team + bucket_size
@@ -293,7 +287,7 @@ def event_list(year: Year) -> Response:
     (
         matched_offseason_events,
         new_offseason_events,
-    ) = OffseasonEventHelper.categorize_offseasons(int(year), fmsapi_events_offseason)
+    ) = OffseasonEventHelper.categorize_offseasons(year, fmsapi_events_offseason)
 
     # For all matched offseason events, make sure the FIRST code matches the TBA FIRST code
     for tba_event, first_event in matched_offseason_events:
@@ -716,6 +710,48 @@ def event_rankings(event_key: EventKey) -> Response:
     return make_response("")
 
 
+def _create_event_teams_from_results(event: Event, result_keys: Set[TeamKey]) -> None:
+    """
+    Link the teams in an event's matches or awards to the event.
+
+    Only official in-season events create Teams we haven't seen before. Other
+    events' results can contain placeholder team numbers, so they only link
+    Teams that already exist. `official` isn't enough by itself: it's also set
+    on offseason events that are linked to an FRC event code.
+    """
+    # Strip all suffixes (eg B teams)
+    team_ids = {"frc" + re.sub("[^0-9]", "", key) for key in result_keys}
+    # Drop placeholders like frc0
+    team_ids = {team_id for team_id in team_ids if Team.validate_key_name(team_id)}
+
+    if event.official and event.is_in_season:
+        teams = listify(
+            TeamManipulator.createOrUpdate(
+                [
+                    Team(id=team_id, team_number=int(team_id[3:]))
+                    for team_id in team_ids
+                ],
+                update_manual_attrs=False,
+            )
+        )
+    else:
+        existing_teams = ndb.get_multi([ndb.Key(Team, team_id) for team_id in team_ids])
+        teams = [team for team in existing_teams if team is not None]
+
+    EventTeamManipulator.createOrUpdate(
+        [
+            EventTeam(
+                id=event.key_name + "_" + team.key_name,
+                event=event.key,
+                team=team.key,
+                year=event.year,
+            )
+            for team in teams
+        ],
+        update_manual_attrs=False,
+    )
+
+
 @blueprint.route("/tasks/enqueue/fmsapi_matches/now", defaults={"year": None})
 @blueprint.route("/tasks/enqueue/fmsapi_matches/<int:year>")
 def enqueue_event_matches(year: Optional[Year]) -> Response:
@@ -795,35 +831,10 @@ def event_matches(event_key: EventKey) -> Response:
     # EventTeam sync only runs on the daily event_details fetch, so without this,
     # teams can appear on matches (e.g. finals-field alliances at a DCMP) without
     # having an EventTeam binding them to the event.
-    team_ids: Set[TeamKey] = set()
-    for match in new_matches:
-        for team_key_name in match.team_key_names:
-            # strip all suffixes (eg B teams)
-            team_ids.add("frc" + re.sub("[^0-9]", "", team_key_name))
-    team_ids.discard("frc")
-
-    if team_ids:
-        teams = listify(
-            TeamManipulator.createOrUpdate(
-                [
-                    Team(id=team_id, team_number=int(team_id[3:]))
-                    for team_id in team_ids
-                ],
-                update_manual_attrs=False,
-            )
-        )
-        EventTeamManipulator.createOrUpdate(
-            [
-                EventTeam(
-                    id=event_key + "_" + team.key_name,
-                    event=event.key,
-                    team=team.key,
-                    year=event.year,
-                )
-                for team in teams
-            ],
-            update_manual_attrs=False,
-        )
+    _create_event_teams_from_results(
+        event,
+        {team_key for match in new_matches for team_key in match.team_key_names},
+    )
 
     template_values = {"matches": new_matches, "deleted_keys": keys_to_delete}
 
@@ -899,35 +910,14 @@ def awards_event(event_key: EventKey) -> Response:
     # new_awards could be a single object or None
     new_awards = listify(new_awards)
 
-    # Create EventTeams
-    team_ids: Set[TeamKey] = set()
-    for award in new_awards:
-        for team in award.team_list:
-            team_id = none_throws(team.string_id())
-            # strip all suffixes (eg B teams)
-            team_ids.add("frc" + re.sub("[^0-9]", "", team_id))
-
-    teams = TeamManipulator.createOrUpdate(
-        [Team(id=team_id, team_number=int(team_id[3:])) for team_id in team_ids],
-        update_manual_attrs=False,
+    _create_event_teams_from_results(
+        event,
+        {
+            none_throws(team.string_id())
+            for award in new_awards
+            for team in award.team_list
+        },
     )
-
-    if teams:
-        # teams might be a single object
-        teams = listify(teams)
-
-        EventTeamManipulator.createOrUpdate(
-            [
-                EventTeam(
-                    id=event_key + "_" + team.key_name,
-                    event=event.key,
-                    team=team.key,
-                    year=event.year,
-                )
-                for team in teams
-            ],
-            update_manual_attrs=False,
-        )
 
     # Only write out if not in taskqueue
     if "X-Appengine-Taskname" not in request.headers:
@@ -967,7 +957,7 @@ def enqueue_district_advancement(year: Optional[Year]) -> Response:
     if year is None:
         year = SeasonHelper.get_current_season()
 
-    districts = District.query(District.year == int(year)).fetch()
+    districts = District.query(District.year == year).fetch()
     district_keys = [district.key.id() for district in districts]
     for district_key in district_keys:
         taskqueue.add(
@@ -996,11 +986,18 @@ def district_rankings(district_key: DistrictKey) -> Response:
         return make_response(f"No District for key: {Markup.escape(district_key)}", 404)
 
     df = DatafeedFMSAPI()
-    data: TParsedDistrictAdvancement = df.get_district_rankings(
-        district_key
-    ).get_result()
-    district.advancement = data.advancement
-    district = DistrictManipulator.createOrUpdate(district, update_manual_attrs=False)
+    data = df.get_district_rankings(district_key).get_result()
+    if data is None:
+        return make_response("No complete FIRST district rankings", 502)
+    district = DistrictManipulator.createOrUpdate(
+        District(
+            key=district.key,
+            year=district.year,
+            abbreviation=district.abbreviation,
+            advancement=data.advancement,
+        ),
+        update_manual_attrs=False,
+    )
 
     if (
         "X-Appengine-Taskname" not in request.headers
@@ -1026,21 +1023,31 @@ def district_adjustments(district_key: DistrictKey) -> Response:
         return make_response(f"No District for key: {Markup.escape(district_key)}", 404)
 
     df = DatafeedFMSAPI()
-    data: TParsedDistrictAdvancement = df.get_district_rankings(
-        district_key
-    ).get_result()
-    district.adjustments = data.adjustments
-    district = DistrictManipulator.createOrUpdate(district, update_manual_attrs=False)
+    data = df.get_district_rankings(district_key).get_result()
+    if data is not None:
+        district = DistrictManipulator.createOrUpdate(
+            District(
+                key=district.key,
+                year=district.year,
+                abbreviation=district.abbreviation,
+                adjustments=data.adjustments,
+                first_rankings=data.api_district_rankings,
+            ),
+            update_manual_attrs=False,
+        )
 
     if (
         "X-Appengine-Taskname" not in request.headers
     ):  # Only write out if not in taskqueue
+        if data is None:
+            return make_response("No complete FIRST district rankings", 502)
         return make_response(
             render_template(
                 "datafeeds/fms_district_adjustments_get.html", district=district
             )
         )
 
+    # Even if the refresh failed, recalculate local points with the last complete data.
     taskqueue.add(
         url=url_for("math.district_rankings_calc", district_key=district_key),
         method="GET",
@@ -1060,25 +1067,26 @@ def get_regional_advancement(year: Optional[Year]) -> Response:
         return make_response("Invalid year for regional pool", 400)
 
     df = DatafeedFMSAPI(save_response=True)
-    data: TParsedRegionalAdvancement = df.get_regional_rankings(year).get_result()
+    data = df.get_regional_rankings(year).get_result()
+    if data is None:
+        return make_response("No complete FIRST regional rankings", 502)
 
     pool_future = RegionalChampsPool.get_or_insert_async(
         RegionalChampsPool.render_key_name(year)
     )
     pool = pool_future.get_result()
 
-    if data:
-        pool.advancement = data.advancement
-        pool.adjustments = data.adjustments
-        RegionalChampsPoolManipulator.createOrUpdate(pool)
+    pool.advancement = data.advancement
+    pool.adjustments = data.adjustments
+    RegionalChampsPoolManipulator.createOrUpdate(pool)
 
-        # If adjust points changed, enqueue a rankings update to incorporate them
-        taskqueue.add(
-            url=url_for("math.regional_champs_pool_rankings_calc", year=year),
-            method="GET",
-            target="py3-tasks-io",
-            queue_name="default",
-        )
+    # If adjust points changed, enqueue a rankings update to incorporate them
+    taskqueue.add(
+        url=url_for("math.regional_champs_pool_rankings_calc", year=year),
+        method="GET",
+        target="py3-tasks-io",
+        queue_name="default",
+    )
 
     if (
         "X-Appengine-Taskname" not in request.headers

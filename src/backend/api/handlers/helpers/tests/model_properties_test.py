@@ -13,7 +13,6 @@ from backend.api.handlers.helpers.model_properties import (
     simple_match_properties,
     simple_team_properties,
 )
-from backend.common.consts.api_version import ApiMajorVersion
 from backend.common.consts.event_type import EventType
 from backend.common.models.event import Event
 from backend.common.models.match import Match
@@ -24,14 +23,14 @@ from backend.common.queries.dict_converters.team_converter import TeamConverter
 
 
 def test_filter_event_properties(ndb_stub) -> None:
-    event = EventConverter(
+    event = EventConverter.eventConverter_v3(
         Event(
             id="2020casj",
             event_type_enum=EventType.REGIONAL,
             event_short="casj",
             year=2020,
         )
-    ).convert(ApiMajorVersion.API_V3)
+    )
 
     assert set(event.keys()).difference(set(simple_event_properties)) != set()
 
@@ -50,7 +49,7 @@ def test_filter_event_properties(ndb_stub) -> None:
 
 
 def test_filter_match_properties(ndb_stub) -> None:
-    match = MatchConverter(
+    match = MatchConverter.matchConverter_v3(
         Match(
             id="2020casj_qm1",
             year=2020,
@@ -65,7 +64,7 @@ def test_filter_match_properties(ndb_stub) -> None:
                 }
             ),
         )
-    ).convert(ApiMajorVersion.API_V3)
+    )
 
     assert set(match.keys()).difference(set(simple_match_properties)) != set()
 
@@ -81,7 +80,7 @@ def test_filter_match_properties(ndb_stub) -> None:
 
 
 def test_filter_team_properties(ndb_stub) -> None:
-    team = TeamConverter(Team(id="frc604")).convert(ApiMajorVersion.API_V3)
+    team = TeamConverter.teamConverter_v3(Team(id="frc604"))
 
     assert set(team.keys()).difference(set(simple_team_properties)) != set()
 

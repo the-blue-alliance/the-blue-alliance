@@ -47,12 +47,12 @@ class HighestMatchCleanCombinedScoreV2Calculator(MatchAllianceLeaderboardV2Calcu
                 continue
 
             combined = red_clean + blue_clean
-            all_teams = list(match.alliances[AllianceColor.RED]["teams"]) + list(  # type: ignore[index]
-                match.alliances[AllianceColor.BLUE]["teams"]  # type: ignore[index]
+            all_teams = list(match.alliances[AllianceColor.RED]["teams"]) + list(
+                match.alliances[AllianceColor.BLUE]["teams"]
             )
 
             self._record_match(
-                match_key=match.key_name,  # type: ignore[union-attr]
+                match_key=match.key_name,
                 score=combined,
                 alliance=all_teams,
                 district=event.event_district_abbrev,

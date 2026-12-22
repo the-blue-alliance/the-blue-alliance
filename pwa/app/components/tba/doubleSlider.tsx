@@ -2,7 +2,7 @@ import { Slider as SliderPrimitive } from '@base-ui/react/slider';
 import { cn } from 'cn';
 import { useState } from 'react';
 
-type SliderProps = {
+interface SliderProps {
   className?: string;
   min: number;
   max: number;
@@ -11,7 +11,7 @@ type SliderProps = {
   formatLabel?: (value: number) => string;
   value?: number[] | readonly number[];
   onValueChange?: (values: number[]) => void;
-};
+}
 
 function DoubleSlider({
   className,

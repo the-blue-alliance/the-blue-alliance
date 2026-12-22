@@ -78,9 +78,9 @@ class HighestCountByMatchV2Calculator(MatchAllianceLeaderboardV2Calculator):
                 high_color = AllianceColor.BLUE
 
             self._record_match(
-                match_key=match.key_name,  # type: ignore[union-attr]
+                match_key=match.key_name,
                 score=high_count,
-                alliance=list(match.alliances[high_color]["teams"]),  # type: ignore[index]
+                alliance=list(match.alliances[high_color]["teams"]),
                 district=event.event_district_abbrev,
             )
 

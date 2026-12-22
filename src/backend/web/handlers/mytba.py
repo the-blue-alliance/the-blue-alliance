@@ -41,7 +41,12 @@ def mytba_live() -> Response:
     )
     favorite_teams_future = ndb.get_multi_async(favorite_team_keys)
 
-    favorite_teams = [team_future.get_result() for team_future in favorite_teams_future]
+    # Skip favorites of teams that have since been deleted
+    favorite_teams = [
+        team
+        for team_future in favorite_teams_future
+        if (team := team_future.get_result()) is not None
+    ]
 
     favorite_teams_events_futures = []
     favorite_teams_awards_futures = {}

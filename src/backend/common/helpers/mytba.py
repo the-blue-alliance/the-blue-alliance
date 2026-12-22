@@ -2,11 +2,10 @@ from dataclasses import dataclass
 from datetime import datetime
 from functools import cached_property
 from itertools import groupby
-from typing import cast, Dict, List, Optional, Set, Type
+from typing import Any, Dict, List, Optional, Set, Type
 
 from google.appengine.ext import ndb
 
-from backend.common.consts.alliance_color import AllianceColor
 from backend.common.consts.model_type import ModelType
 from backend.common.models.event import Event
 from backend.common.models.event_team import EventTeam
@@ -55,9 +54,7 @@ class AttendanceStatsHelper:
                 if match.winning_alliance == "":
                     wlt["ties"] += 1
                 else:
-                    alliance = match.alliances[
-                        cast(AllianceColor, match.winning_alliance)
-                    ]
+                    alliance = match.alliances[match.winning_alliance]
                     if team in alliance["teams"]:
                         wlt["wins"] += 1
                     else:
@@ -90,14 +87,18 @@ class MyTBA:
     def _event_keys(models: List[MyTBAModel]) -> Set[ndb.Key]:
         return {ndb.Key(Event, model.model_key) for model in models}
 
+    @staticmethod
+    def _get_existing(keys: Set[ndb.Key]) -> List[Any]:
+        """Users can still follow models that have since been deleted. Skip those."""
+        return [model for model in ndb.get_multi(keys) if model is not None]
+
     @property
     def events(self) -> List[Event]:
         event_models = self.event_models
         wildcard_event_models = [m for m in event_models if m.is_wildcard]
 
         event_keys = MyTBA._event_keys([m for m in event_models if not m.is_wildcard])
-        futures = ndb.get_multi_async(event_keys)
-        events = [f.get_result() for f in futures]
+        events = MyTBA._get_existing(event_keys)
 
         # Add dummy Event models for wildcard events - for render purposes
         for model in wildcard_event_models:
@@ -122,8 +123,7 @@ class MyTBA:
     @property
     def teams(self) -> List[Team]:
         team_keys = {ndb.Key(Team, model.model_key) for model in self.team_models}
-        futures = ndb.get_multi_async(team_keys)
-        return [f.get_result() for f in futures]
+        return MyTBA._get_existing(team_keys)
 
     @property
     def match_models(self) -> List[MyTBAModel]:
@@ -132,8 +132,7 @@ class MyTBA:
     @property
     def matches(self) -> List[Match]:
         match_keys = {ndb.Key(Match, model.model_key) for model in self.match_models}
-        futures = ndb.get_multi_async(match_keys)
-        return [f.get_result() for f in futures]
+        return MyTBA._get_existing(match_keys)
 
     @property
     def event_matches(self) -> Dict[ndb.Key, List[Match]]:
@@ -154,8 +153,7 @@ class MyTBA:
         event_team_keys = {
             ndb.Key(EventTeam, model.model_key) for model in self.event_teams_models
         }
-        futures = ndb.get_multi_async(event_team_keys)
-        return [f.get_result() for f in futures]
+        return MyTBA._get_existing(event_team_keys)
 
     @property
     def attendance_stats_helper(self) -> AttendanceStatsHelper:
@@ -199,12 +197,12 @@ class MyTBA:
         )
 
     def favorite(self, model_type: ModelType, model_key: str) -> Optional[Favorite]:
-        return self._first_model(Favorite, model_type, model_key)  # pyre-ignore[7]
+        return self._first_model(Favorite, model_type, model_key)
 
     def subscription(
         self, model_type: ModelType, model_key: str
     ) -> Optional[Subscription]:
-        return self._first_model(Subscription, model_type, model_key)  # pyre-ignore[7]
+        return self._first_model(Subscription, model_type, model_key)
 
     def _first_model(
         self,

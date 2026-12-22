@@ -1,19 +1,29 @@
 import json
+from collections.abc import Callable
 from unittest.mock import patch
 
 import bs4
+import pytest
 from google.appengine.ext import ndb
 from werkzeug.test import Client
 
+from backend.common.consts.award_type import AwardType
+from backend.common.consts.event_type import EventType
 from backend.common.consts.media_type import MediaType
+from backend.common.consts.model_type import ModelType
+from backend.common.models.account import Account
+from backend.common.models.award import Award
 from backend.common.models.district import District
 from backend.common.models.district_team import DistrictTeam
 from backend.common.models.event import Event
 from backend.common.models.event_team import EventTeam
+from backend.common.models.favorite import Favorite
 from backend.common.models.media import Media
 from backend.common.models.regional_pool_team import RegionalPoolTeam
 from backend.common.models.robot import Robot
+from backend.common.models.subscription import Subscription
 from backend.common.models.team import Team
+from backend.common.models.team_admin_access import TeamAdminAccess
 from backend.common.sitevars.website_blocklist import WebsiteBlocklist
 from backend.web.handlers.tests import helpers
 
@@ -296,3 +306,254 @@ def test_team_detail_media_years_sorted_newest_first(
     assert resp.status_code == 200
     template_values = mock_render.call_args[0][1]
     assert template_values["team_media_years"] == [2019, 2018]
+
+
+# ---------------------------------------------------------------------------
+# /admin/team/<team_number>/delete
+# ---------------------------------------------------------------------------
+
+
+def _store_event_team(event_key: str, team_number: int) -> None:
+    EventTeam(
+        id=f"{event_key}_frc{team_number}",
+        event=ndb.Key(Event, event_key),
+        team=ndb.Key(Team, f"frc{team_number}"),
+        year=int(event_key[:4]),
+    ).put()
+
+
+def _make_event(event_key: str, event_type: EventType) -> Event:
+    return Event(
+        id=event_key,
+        year=int(event_key[:4]),
+        event_short=event_key[4:],
+        event_type_enum=event_type,
+        official=True,
+    )
+
+
+def test_team_detail_links_to_delete(web_client: Client, login_gae_admin) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    resp = web_client.get("/admin/team/9930")
+    soup = bs4.BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("a", href="/admin/team/9930/delete") is not None
+
+
+@pytest.mark.parametrize("method", ["GET", "POST"])
+def test_team_delete_not_found(
+    web_client: Client, login_gae_admin, method: str
+) -> None:
+    resp = web_client.open("/admin/team/9930/delete", method=method)
+    assert resp.status_code == 404
+
+
+def test_team_delete_requires_admin(web_client: Client) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    resp = web_client.post("/admin/team/9930/delete")
+    assert resp.status_code == 401
+    assert Team.get_by_id("frc9930") is not None
+
+
+def test_team_delete_get_previews_without_deleting(
+    web_client: Client, login_gae_admin
+) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    _store_event_team("2021wils3", 9930)
+
+    resp = web_client.get("/admin/team/9930/delete")
+    assert resp.status_code == 200
+    soup = bs4.BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("a", href="/admin/event/2021wils3") is not None
+    form = soup.find("form", action="/admin/team/9930/delete")
+    assert form is not None
+    assert form.find("input", attrs={"name": "csrf_token"}) is not None
+
+    assert Team.get_by_id("frc9930") is not None
+    assert EventTeam.get_by_id("2021wils3_frc9930") is not None
+
+
+# frc0 isn't a valid team key, but it was created and has to be deletable
+@pytest.mark.parametrize("team_number", [0, 9930])
+def test_team_delete_post_removes_team_and_event_teams(
+    web_client: Client, login_gae_admin, taskqueue_stub, team_number: int
+) -> None:
+    Team(id=f"frc{team_number}", team_number=team_number, rookie_year=0).put()
+    helpers.preseed_team(254)
+    _store_event_team("2021wils3", team_number)
+    _store_event_team("2021wils4", team_number)
+    _store_event_team("2021wils3", 254)
+
+    resp = web_client.post(f"/admin/team/{team_number}/delete")
+    assert resp.status_code == 302
+    assert resp.headers["Location"] == "/admin/teams"
+
+    assert Team.get_by_id(f"frc{team_number}") is None
+    assert Team.get_by_id("frc254") is not None
+    assert taskqueue_stub.get_filtered_tasks(queue_names="cache-clearing")
+    # Only the other team's link is left
+    assert [et.key_name for et in EventTeam.query().fetch()] == ["2021wils3_frc254"]
+
+
+@pytest.mark.parametrize(
+    "team_fields",
+    [
+        {"name": "Sponsor / School"},
+        {"nickname": "The Cheesy Poofs"},
+        {"school_name": "Bellarmine College Prep"},
+        {"city": "San Jose"},
+        {"state_prov": "CA"},
+        {"country": "USA"},
+        {"postalcode": "95126"},
+        {"home_cmp": "cmptx"},
+        {"website": "https://www.team254.com"},
+        {"motto": "Go Poofs"},
+        {"rookie_year": 1999},
+        {"first_tpid": 12345},
+    ],
+)
+def test_team_delete_refuses_team_with_details(
+    web_client: Client, login_gae_admin, team_fields: dict[str, str | int]
+) -> None:
+    Team(id="frc254", team_number=254, **team_fields).put()
+    _store_event_team("2021casj", 254)
+    _assert_team_delete_refused(web_client)
+
+
+@pytest.mark.parametrize(
+    "make_linked_model",
+    [
+        lambda: Robot(
+            id="frc254_2020",
+            team=ndb.Key(Team, "frc254"),
+            year=2020,
+            robot_name="Dreadnought",
+        ),
+        lambda: DistrictTeam(
+            id="2020fim_frc254",
+            team=ndb.Key(Team, "frc254"),
+            district_key=ndb.Key(District, "2020fim"),
+            year=2020,
+        ),
+        lambda: RegionalPoolTeam(
+            id="2025_frc254", team=ndb.Key(Team, "frc254"), year=2025
+        ),
+        lambda: Award(
+            id="2021casj_1",
+            year=2021,
+            award_type_enum=AwardType.WINNER,
+            event_type_enum=EventType.REGIONAL,
+            event=ndb.Key(Event, "2021casj"),
+            name_str="Winner",
+            team_list=[ndb.Key(Team, "frc254")],
+        ),
+        lambda: TeamAdminAccess(
+            id="frc254_2021",
+            team_number=254,
+            year=2021,
+            account=ndb.Key(Account, "moderator"),
+        ),
+        lambda: _make_event("2021casj", EventType.REGIONAL),
+        lambda: Media(
+            id="youtube_abc",
+            foreign_key="abc",
+            media_type_enum=MediaType.YOUTUBE_VIDEO,
+            references=[ndb.Key(Team, "frc254")],
+        ),
+    ],
+    ids=[
+        "robot",
+        "district",
+        "regional_pool",
+        "award",
+        "redeemed_access",
+        "official_event",
+        "media",
+    ],
+)
+def test_team_delete_refuses_team_with_linked_data(
+    web_client: Client, login_gae_admin, make_linked_model: Callable[[], ndb.Model]
+) -> None:
+    Team(id="frc254", team_number=254).put()
+    _store_event_team("2021casj", 254)
+    make_linked_model().put()
+    _assert_team_delete_refused(web_client)
+
+
+def test_team_delete_allows_placeholder_team(
+    web_client: Client, login_gae_admin, taskqueue_stub
+) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    # Linked offseason events are marked official too
+    _make_event("2021wils3", EventType.OFFSEASON).put()
+    _store_event_team("2021wils3", 9930)
+    # Codes are generated for every number, so an unredeemed one means nothing
+    TeamAdminAccess(id="frc9930_2021", team_number=9930, year=2021).put()
+
+    resp = web_client.post("/admin/team/9930/delete")
+    assert resp.status_code == 302
+    assert Team.get_by_id("frc9930") is None
+
+
+def test_team_delete_allows_team_zero_at_official_event(
+    web_client: Client, login_gae_admin, taskqueue_stub
+) -> None:
+    Team(id="frc0", team_number=0).put()
+    _make_event("2024mdsev", EventType.DISTRICT).put()
+    _store_event_team("2024mdsev", 0)
+
+    resp = web_client.post("/admin/team/0/delete")
+    assert resp.status_code == 302
+    assert Team.get_by_id("frc0") is None
+
+
+def test_team_delete_without_events(
+    web_client: Client, login_gae_admin, taskqueue_stub
+) -> None:
+    Team(id="frc1074", team_number=1074).put()
+
+    resp = web_client.get("/admin/team/1074/delete")
+    assert b"remove the team from" not in resp.data
+
+    resp = web_client.post("/admin/team/1074/delete")
+    assert resp.status_code == 302
+    assert Team.get_by_id("frc1074") is None
+
+
+@pytest.mark.parametrize("model", [Favorite, Subscription])
+def test_team_delete_removes_mytba_models(
+    web_client: Client,
+    login_gae_admin,
+    taskqueue_stub,
+    model: type[Favorite] | type[Subscription],
+) -> None:
+    Team(id="frc9930", team_number=9930).put()
+    _store_event_team("2021wils3", 9930)
+    for model_key, model_type in [
+        ("frc9930", ModelType.TEAM),
+        ("2021wils3_frc9930", ModelType.EVENT_TEAM),
+        ("frc254", ModelType.TEAM),
+    ]:
+        model(
+            parent=ndb.Key(Account, "user"),
+            user_id="user",
+            model_key=model_key,
+            model_type=model_type,
+        ).put()
+
+    resp = web_client.get("/admin/team/9930/delete")
+    assert b"will be removed: 2" in resp.data
+
+    web_client.post("/admin/team/9930/delete")
+    assert [m.model_key for m in model.query().fetch()] == ["frc254"]
+
+
+def _assert_team_delete_refused(web_client: Client) -> None:
+    resp = web_client.get("/admin/team/254/delete")
+    assert resp.status_code == 200
+    soup = bs4.BeautifulSoup(resp.data, "html.parser")
+    assert soup.find("form", action="/admin/team/254/delete") is None
+
+    resp = web_client.post("/admin/team/254/delete")
+    assert resp.status_code == 400
+    assert Team.get_by_id("frc254") is not None
+    assert EventTeam.get_by_id("2021casj_frc254") is not None

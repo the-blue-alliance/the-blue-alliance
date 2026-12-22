@@ -26,7 +26,7 @@ from backend.common.manipulators.insight_manipulator import InsightManipulator
 from backend.common.manipulators.insight_v2_manipulator import InsightV2Manipulator
 from backend.common.models.insight import Insight, LeaderboardKeyType
 from backend.common.models.insight_v2 import InsightV2
-from backend.common.models.keys import DistrictAbbreviation, Year
+from backend.common.models.keys import Year
 from backend.common.queries.district_query import DistrictsInYearQuery
 
 blueprint = Blueprint("insights", __name__)
@@ -370,7 +370,7 @@ def do_district_insights_for_abbreviation(abbrev: str, year: Year) -> Response:
     )
 
     insights = InsightsHelper.doDistrictInsightsForAbbreviation(
-        DistrictAbbreviation(abbrev), year=year if year != 0 else None
+        abbrev, year=year if year != 0 else None
     )
 
     logging.info(

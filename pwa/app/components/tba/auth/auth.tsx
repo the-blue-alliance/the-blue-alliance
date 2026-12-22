@@ -22,12 +22,12 @@ import { createLogger } from '~/lib/utils';
 
 const authLogger = createLogger('auth');
 
-export type AuthContextType = {
+export interface AuthContextType {
   isInitialLoading: boolean;
   login: (provider: AuthProvider) => Promise<void>;
   logout: () => Promise<void>;
   user: User | null;
-};
+}
 
 const AuthContext = createContext<AuthContextType | null>(null);
 

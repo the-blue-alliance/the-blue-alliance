@@ -1,4 +1,3 @@
-from backend.common.consts.api_version import ApiMajorVersion
 from backend.common.models.team import Team
 from backend.common.queries.dict_converters.team_converter import TeamConverter
 
@@ -6,9 +5,8 @@ from backend.common.queries.dict_converters.team_converter import TeamConverter
 def test_teamConverter_v3_default_names(ndb_context) -> None:
     team = Team(id="frc254", team_number=254)
 
-    converted = TeamConverter(team).convert(ApiMajorVersion.API_V3)
+    converted = TeamConverter.teamConverter_v3(team)
 
-    assert converted is not None
     assert converted["key"] == "frc254"
     assert converted["nickname"] == "Team 254"
     assert converted["name"] == "Team 254"
@@ -54,9 +52,8 @@ def test_teamConverter_v3_location_from_team_fields(ndb_context) -> None:
         postalcode="95126",
     )
 
-    converted = TeamConverter(team).convert(ApiMajorVersion.API_V3)
+    converted = TeamConverter.teamConverter_v3(team)
 
-    assert converted is not None
     assert converted["city"] == "San Jose"
     assert converted["state_prov"] == "CA"
     assert converted["country"] == "USA"

@@ -755,8 +755,7 @@ class Test2016nytrEventTeamStatusHelper(unittest.TestCase):
             kind={"EventDetails": EventDetails, "Event": Event, "Match": Match},
             post_processor=self.eventKeyAdder,
         )
-        self.event = Event.get_by_id("2016nytr")
-        self.assertIsNotNone(self.event)
+        self.event = none_throws(Event.get_by_id("2016nytr"))
 
     def eventKeyAdder(self, obj):
         obj.event = ndb.Key(Event, "2016nytr")
@@ -1027,9 +1026,8 @@ class Test2016nytrEventTeamStatusHelperNoEventDetails(unittest.TestCase):
             kind={"EventDetails": EventDetails, "Event": Event, "Match": Match},
             post_processor=self.eventKeyAdder,
         )
-        self.event = Event.get_by_id("2016nytr")
+        self.event = none_throws(Event.get_by_id("2016nytr"))
         EventDetails.get_by_id("2016nytr").key.delete()  # Remove EventDetails
-        self.assertIsNotNone(self.event)
 
     # Because I can't figure out how to get these to generate
     def eventKeyAdder(self, obj):
@@ -1134,8 +1132,7 @@ class Test2016casjEventTeamStatusHelperNoEventDetails(unittest.TestCase):
             kind={"EventDetails": EventDetails, "Event": Event, "Match": Match},
             post_processor=self.eventKeyAdder,
         )
-        self.event = Event.get_by_id("2016casj")
-        self.assertIsNotNone(self.event)
+        self.event = none_throws(Event.get_by_id("2016casj"))
 
     # Because I can't figure out how to get these to generate
     def eventKeyAdder(self, obj):
@@ -1264,8 +1261,7 @@ class Test2015casjEventTeamStatusHelper(unittest.TestCase):
             kind={"EventDetails": EventDetails, "Event": Event, "Match": Match},
             post_processor=self.eventKeyAdder,
         )
-        self.event = Event.get_by_id("2015casj")
-        self.assertIsNotNone(self.event)
+        self.event = none_throws(Event.get_by_id("2015casj"))
 
     # Because I can't figure out how to get these to generate
     def eventKeyAdder(self, obj):
@@ -1393,9 +1389,8 @@ class Test2015casjEventTeamStatusHelperNoEventDetails(unittest.TestCase):
             kind={"EventDetails": EventDetails, "Event": Event, "Match": Match},
             post_processor=self.eventKeyAdder,
         )
-        self.event = Event.get_by_id("2015casj")
+        self.event = none_throws(Event.get_by_id("2015casj"))
         EventDetails.get_by_id("2015casj").key.delete()  # Remove EventDetails
-        self.assertIsNotNone(self.event)
 
     # Because I can't figure out how to get these to generate
     def eventKeyAdder(self, obj):
@@ -1538,7 +1533,7 @@ class Test2022cmptxEventTeamStatusHelper(unittest.TestCase):
             __file__, "data/2022cmptx_alliances.json", "2022cmptx"
         )
 
-        self.event = Event.get_by_id("2022cmptx")
+        self.event = none_throws(Event.get_by_id("2022cmptx"))
 
     def test_event_winner(self) -> None:
         status = EventTeamStatusHelper.generate_team_at_event_status(
@@ -1772,7 +1767,7 @@ class Test2023njflaEventTeamStatusHelper(unittest.TestCase):
             __file__, "data/2023njfla_alliances.json", "2023njfla"
         )
 
-        self.event = Event.get_by_id("2023njfla")
+        self.event = none_throws(Event.get_by_id("2023njfla"))
 
     def test_event_winner(self) -> None:
         status = EventTeamStatusHelper.generate_team_at_event_status(

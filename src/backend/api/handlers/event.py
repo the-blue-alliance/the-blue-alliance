@@ -194,7 +194,7 @@ def event_teams_statuses(event_key: EventKey) -> TypedFlaskResponse[dict]:
             status_strings = event_team.status_strings
             status_dict = status.copy()
             status_dict.update(
-                {  # pyre-ignore[55]
+                {
                     "alliance_status_str": status_strings["alliance"],
                     "playoff_status_str": status_strings["playoff"],
                     "overall_status_str": status_strings["overall"],
@@ -289,10 +289,16 @@ def event_nexus_info(
     """
     track_call_after_response("event/nexus_info", event_key)
 
+    event_future = EventQuery(event_key).fetch_async()
+    nexus_event_details_future = NexusEventDetails.get_by_id_async(event_key)
     queue_status = EventNexusQueueStatusMemcache(event_key).get()
-    nexus_event_details = NexusEventDetails.get_by_id(event_key)
+    event_model = event_future.get_result()
+    nexus_event_details = nexus_event_details_future.get_result()
     pit_map = nexus_event_details.pitmap_json if nexus_event_details else None
-    nexus_info: Optional[NexusInfoDict] = nexus_info_to_api(queue_status, pit_map)
+    nexus_event_key = event_model.nexus_code_for_api if event_model else None
+    nexus_info: Optional[NexusInfoDict] = nexus_info_to_api(
+        queue_status, pit_map, nexus_event_key=nexus_event_key
+    )
     return profiled_jsonify(nexus_info)
 
 

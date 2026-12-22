@@ -213,7 +213,7 @@ class WebcastParser:
             return None
         else:
             channel_id = el["content"]
-            if channel_id:
+            if channel_id and isinstance(channel_id, str):
                 return channel_id
             else:
                 return None
@@ -227,7 +227,7 @@ class WebcastParser:
         # parse html for the channel id
         soup = BeautifulSoup(content, "html.parser")
         el = soup.find("meta", {"name": "twitter:player"})
-        if el is None:
+        if el is None or not isinstance(el["content"], str):
             return None
         else:
             regex1 = re.match(

@@ -309,12 +309,11 @@ def test_AfterResponseMiddleware_toplevel_awaits_async(app: Flask, ndb_stub) -> 
     from google.appengine.ext import ndb
 
     middleware_app = cast(WSGIApplication, AfterResponseMiddleware(app))
-    tasklet_finished = False
+    work_done = Mock()
 
     @ndb.tasklet
     def async_work():
-        nonlocal tasklet_finished
-        tasklet_finished = True
+        work_done()
 
     def callback():
         async_work()
@@ -327,7 +326,7 @@ def test_AfterResponseMiddleware_toplevel_awaits_async(app: Flask, ndb_stub) -> 
     environ = create_environ(path="/async", base_url="http://localhost")
     run_wsgi_app(middleware_app, environ, buffered=True)
 
-    assert tasklet_finished is True
+    work_done.assert_called_once()
     assert not hasattr(response_context, "request")
 
 

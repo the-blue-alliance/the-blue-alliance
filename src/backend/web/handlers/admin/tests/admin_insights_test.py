@@ -1,5 +1,6 @@
 import bs4
 from freezegun import freeze_time
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.common.helpers.insights_helper_utils import create_insight
@@ -19,7 +20,7 @@ def test_insights_list_defaults_to_current_season(
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert "2026" in soup.find("title").get_text()
+    assert "2026" in none_throws(soup.find("title")).get_text()
 
 
 def test_insights_list_explicit_year(web_client: Client, login_gae_admin) -> None:
@@ -27,7 +28,7 @@ def test_insights_list_explicit_year(web_client: Client, login_gae_admin) -> Non
     assert resp.status_code == 200
 
     soup = bs4.BeautifulSoup(resp.data, "html.parser")
-    assert "2023" in soup.find("title").get_text()
+    assert "2023" in none_throws(soup.find("title")).get_text()
 
 
 def test_insights_list_shows_global_insights(

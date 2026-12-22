@@ -1,9 +1,18 @@
-import { expect, test } from '@playwright/test';
+import { getTeam, getTeamSocialMedia } from '~/api/tba/read';
 
+import { expect, test } from './fixtures';
 import { gotoHydrated } from './helpers';
+import team1124 from './mocks/data/team/frc1124.json' with { type: 'json' };
+import team1124SocialMedia from './mocks/data/team/frc1124/social_media.json' with { type: 'json' };
 
 test.describe('/suggest/team/social_media', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, mockTba }) => {
+    await mockTba(getTeam, { path: { team_key: 'frc1124' } }, team1124);
+    await mockTba(
+      getTeamSocialMedia,
+      { path: { team_key: 'frc1124' } },
+      team1124SocialMedia,
+    );
     await gotoHydrated(page, '/suggest/team/social_media?team_key=frc1124');
   });
 
