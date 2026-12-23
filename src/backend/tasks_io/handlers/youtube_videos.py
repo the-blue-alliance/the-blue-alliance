@@ -1,6 +1,6 @@
 import datetime
 
-from flask import abort, Blueprint, make_response, request, url_for
+from flask import abort, Blueprint, jsonify, make_response, request, url_for
 from google.appengine.api import taskqueue
 from werkzeug.wrappers import Response
 
@@ -13,14 +13,17 @@ blueprint = Blueprint("youtube_videos", __name__)
 @blueprint.route("/tasks/enqueue/youtube_video_check")
 def enqueue_youtube_video_check() -> Response:
     buckets = YouTubeVideoChecker.buckets_for_date(datetime.date.today())
-    for bucket in buckets:
+    for i, bucket in enumerate(buckets):
         taskqueue.add(
             queue_name="datafeed",
             target="py3-tasks-io",
             url=url_for("youtube_videos.youtube_video_check", bucket=bucket),
             method="GET",
+            countdown=i * 60,  # One at a time, to go easy on the instance
             # Each attempt can cost about 70 YouTube requests, so cap the retries
-            retry_options=taskqueue.TaskRetryOptions(task_retry_limit=2),
+            retry_options=taskqueue.TaskRetryOptions(
+                task_retry_limit=2, min_backoff_seconds=300
+            ),
         )
 
     if "X-Appengine-Taskname" not in request.headers:
@@ -39,5 +42,5 @@ def youtube_video_check(bucket: int) -> Response:
     result = YouTubeVideoChecker.check_bucket(bucket)
 
     if "X-Appengine-Taskname" not in request.headers:
-        return make_response(f"Bucket {bucket}: {result}")
+        return jsonify(result)
     return make_response("")

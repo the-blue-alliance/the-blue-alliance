@@ -19,8 +19,11 @@ def test_enqueue(
     with mock.patch.object(taskqueue, "add", wraps=taskqueue.add) as add_mock:
         resp = tasks_client.get("/tasks/enqueue/youtube_video_check")
     assert resp.status_code == 200
-    for call in add_mock.call_args_list:
+    for i, call in enumerate(add_mock.call_args_list):
+        assert call.kwargs["target"] == "py3-tasks-io"
+        assert call.kwargs["countdown"] == i * 60
         assert call.kwargs["retry_options"].task_retry_limit == 2
+        assert call.kwargs["retry_options"].min_backoff_seconds == 300
 
     tasks = taskqueue_stub.get_filtered_tasks(queue_names="datafeed")
     assert len(tasks) == YouTubeVideoChecker.BUCKETS_PER_DAY
@@ -30,10 +33,15 @@ def test_enqueue(
 
 
 @mock.patch.object(GoogleApiSecret, "secret_key", return_value="key")
-@mock.patch.object(YouTubeVideoChecker, "check_bucket")
+@mock.patch.object(
+    YouTubeVideoChecker,
+    "check_bucket",
+    return_value={"checked": 9, "missing": 1, "invalid": 0},
+)
 def test_check(check_mock: mock.Mock, _key: mock.Mock, tasks_client: Client) -> None:
     resp = tasks_client.get("/tasks/do/youtube_video_check/5")
     assert resp.status_code == 200
+    assert resp.json == {"checked": 9, "missing": 1, "invalid": 0}
     check_mock.assert_called_once_with(5)
 
 
@@ -58,3 +66,17 @@ def test_failed_check_returns_500_so_the_queue_retries(
 
 def test_unknown_bucket(tasks_client: Client) -> None:
     assert tasks_client.get("/tasks/do/youtube_video_check/64").status_code == 404
+
+
+@mock.patch.object(GoogleApiSecret, "secret_key", return_value="key")
+@mock.patch.object(YouTubeVideoChecker, "check_bucket")
+def test_no_output_from_task_queue(
+    _check: mock.Mock, _key: mock.Mock, tasks_client: Client
+) -> None:
+    for url in (
+        "/tasks/enqueue/youtube_video_check",
+        "/tasks/do/youtube_video_check/5",
+    ):
+        resp = tasks_client.get(url, headers={"X-Appengine-Taskname": "task"})
+        assert resp.status_code == 200
+        assert resp.data == b""

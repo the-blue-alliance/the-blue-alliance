@@ -22,8 +22,9 @@ def unavailable_youtube_videos() -> str:
         "num_confirmed": len(confirmed),
         "num_unconfirmed": len(videos) - len(confirmed),
         "num_events": len(events),
-        "events": [(key, sorted(rows, key=lambda r: r[0])) for key, rows in events][
-            :MAX_EVENTS
+        "events": [
+            (key, sorted(rows, key=lambda row: row[0]))
+            for key, rows in events[:MAX_EVENTS]
         ],
     }
     return render_template("admin/unavailable_youtube_videos.html", template_values)

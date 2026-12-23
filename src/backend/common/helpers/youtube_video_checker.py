@@ -7,7 +7,7 @@ from typing import cast, TypedDict
 
 from google.appengine.ext import ndb
 
-from backend.common.datafeeds.datafeed_youtube import YoutubeVideoDetailsDatafeed
+from backend.common.datafeeds.datafeed_youtube import YoutubeVideoIdsDatafeed
 from backend.common.models.match import Match
 from backend.common.models.unavailable_youtube_video import (
     UnavailableReason,
@@ -105,7 +105,7 @@ class YouTubeVideoChecker:
         # Projecting a repeated property gives one result per value
         return [
             (match.key.id(), match.youtube_videos[0])
-            for match in query.iter(projection=[Match.youtube_videos])
+            for match in query.iter(projection=[Match.youtube_videos], batch_size=1000)
         ]
 
     @classmethod
@@ -113,12 +113,10 @@ class YouTubeVideoChecker:
         missing: set[str] = set()
         for i in range(0, len(video_ids), cls.API_BATCH_SIZE):
             batch = video_ids[i : i + cls.API_BATCH_SIZE]
-            # Not YouTubeVideoHelper.get_video_details_batch: it returns {} for a
-            # failed request, which would look like every video being gone
-            found = YoutubeVideoDetailsDatafeed(batch).fetch_async().get_result()
+            found = YoutubeVideoIdsDatafeed(batch).fetch_async().get_result()
             if found is None:
                 raise YouTubeCheckError("YouTube API request failed")
-            missing.update(set(batch) - found.keys())
+            missing.update(set(batch) - found)
         return missing
 
     @classmethod

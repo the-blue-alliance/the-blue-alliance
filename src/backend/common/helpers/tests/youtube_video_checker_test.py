@@ -30,18 +30,17 @@ def auto_add_ndb_context(ndb_context) -> None:
 
 @pytest.fixture
 def youtube():
-    """Fake YouTube: `available` holds the live videos; `fail` breaks every request"""
-    fake = mock.Mock(available=set(), fail=False, requests=[])
+    """Fake YouTube: `available` holds the live videos; requests past `fail_after` fail"""
+    fake = mock.Mock(available=set(), fail_after=None, requests=[])
 
     def datafeed(video_ids):
         fake.requests.append(list(video_ids))
-        found = {v: {"video_id": v} for v in video_ids if v in fake.available}
-        return mock.Mock(
-            fetch_async=lambda: InstantFuture(None if fake.fail else found)
-        )
+        failed = fake.fail_after is not None and len(fake.requests) > fake.fail_after
+        found = None if failed else fake.available & set(video_ids)
+        return mock.Mock(fetch_async=lambda: InstantFuture(found))
 
     with mock.patch.object(
-        youtube_video_checker, "YoutubeVideoDetailsDatafeed", side_effect=datafeed
+        youtube_video_checker, "YoutubeVideoIdsDatafeed", side_effect=datafeed
     ):
         yield fake
 
@@ -161,7 +160,7 @@ def test_only_clears_records_in_its_own_bucket(youtube) -> None:
 
 def test_failed_request_records_nothing(youtube) -> None:
     put_match(1, ["aGone000000"])
-    youtube.fail = True
+    youtube.fail_after = 0
 
     with pytest.raises(YouTubeCheckError):
         YouTubeVideoChecker.check_bucket(A_BUCKET)
@@ -185,3 +184,60 @@ def test_requests_at_most_50_videos_at_once(youtube) -> None:
 
     YouTubeVideoChecker.check_bucket(A_BUCKET)
     assert [len(request) for request in youtube.requests] == [50, 50, 20]
+
+
+def test_record_cleared_when_video_removed_from_match(youtube) -> None:
+    match_key = put_match(1, ["aGone000000"])
+    YouTubeVideoChecker.check_bucket(A_BUCKET)
+
+    match = none_throws(Match.get_by_id(match_key))
+    match.youtube_videos = []
+    match.put()
+    YouTubeVideoChecker.check_bucket(A_BUCKET)
+    assert get_record("aGone000000") is None
+
+
+@pytest.mark.parametrize("fail_after", [1, None])
+def test_failed_check_keeps_existing_records(youtube, fail_after) -> None:
+    videos = [f"a{i:010d}" for i in range(120)]
+    put_match(1, videos)
+    youtube.available = set(videos[1:])
+    YouTubeVideoChecker.check_bucket(A_BUCKET)
+    before = none_throws(get_record(videos[0]))
+
+    # Either the second request fails, or too many videos look missing
+    youtube.requests.clear()
+    youtube.fail_after = fail_after
+    youtube.available = set(videos) if fail_after else set()
+    with pytest.raises(YouTubeCheckError):
+        YouTubeVideoChecker.check_bucket(A_BUCKET)
+    assert UnavailableYouTubeVideo.query().fetch() == [before]
+
+
+@pytest.mark.parametrize("bucket, video_id", [(0, "-Gone000000"), (63, "zGone000000")])
+def test_first_and_last_bucket_records(youtube, bucket: int, video_id: str) -> None:
+    put_match(1, [video_id])
+    YouTubeVideoChecker.check_bucket(bucket)
+    assert get_record(video_id) is not None
+
+    YouTubeVideoChecker.check_bucket(A_BUCKET)
+    assert get_record(video_id) is not None
+
+    youtube.available = {video_id}
+    YouTubeVideoChecker.check_bucket(bucket)
+    assert get_record(video_id) is None
+
+
+@pytest.mark.parametrize(
+    "value, valid",
+    [
+        ("aaaaaaaaaaa", True),
+        ("aaaaaaaaaaa?t=30", True),
+        ("aaaaaaaaaaa#t=1m30s", True),
+        ("aaaaaaaaaaa\n", False),
+        ("aaaaaaaaaaaa", False),
+        ("none", False),
+    ],
+)
+def test_video_id_format(value: str, valid: bool) -> None:
+    assert bool(YouTubeVideoChecker.VIDEO_ID_RE.match(value)) == valid
