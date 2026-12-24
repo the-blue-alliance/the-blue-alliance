@@ -97,7 +97,7 @@
     "msw": "3.0.11",
     "oxc-transform-react": "0.163.0",
     "oxlint": "1.98.0",
-    "oxlint-tailwindcss": "1.17.3",
+    "oxlint-tailwindcss": "1.17.4",
     "oxlint-tsgolint": "7.0.2009",
     "pino-pretty": "13.2.0",
     "prettier": "3.10.3",
