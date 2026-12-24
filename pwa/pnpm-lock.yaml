@@ -211,8 +211,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1
       lighthouse:
-        specifier: 13.8.0
-        version: 13.8.0(supports-color@10.2.2)
+        specifier: 13.9.0
+        version: 13.9.0(supports-color@10.2.2)
       msw:
         specifier: 3.0.11
         version: 3.0.11(@types/node@24.19.4)(supports-color@10.2.2)(typescript@7.1.2)(vite@8.4.4(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.0)(tsx@4.23.16)(yaml@2.9.1))
@@ -2306,8 +2306,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@paulirish/trace_engine@0.0.71':
-    resolution: {integrity: sha512-ZFpecFPFcPAVe730zApSMz/4HbMn74gRy/lbyyc3yaf67Hq4eEuNHzZtUmgSW+htgV+d+oClZ+ca0HuFewchBQ==}
+  '@paulirish/trace_engine@0.0.72':
+    resolution: {integrity: sha512-vXa1/bHXrQWz2/C6P79/ZQVp3X+dxLjzp1RmEjOWGi+WkiJUdjH9qgRzxs25Dct5wD2WQcmz8IqJ4M+GtEHDDQ==}
 
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
@@ -2353,8 +2353,8 @@ packages:
   '@protobufjs/utf8@1.1.2':
     resolution: {integrity: sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==}
 
-  '@puppeteer/browsers@3.3.2':
-    resolution: {integrity: sha512-1rWoNCQQycUgZX0Wtn3yQBO58zxFaQa6DXMXLHZC4lNPpS5SJ1FDEzdl5iNf6d4TXERXdAl9j7aw1h8it8VqFA==}
+  '@puppeteer/browsers@3.3.3':
+    resolution: {integrity: sha512-Spnk3z9f0kdpv2MDtrYKLBgfiOHZS8VpoSPUMRtvNSByTR6cwZqNoQkHebwKTfFiKhzYrFJs4TvEnegFjGAf2g==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
@@ -4774,11 +4774,11 @@ packages:
   devlop@1.1.0:
     resolution: {integrity: sha512-RWmIqhcFf1lRYBvNmr7qTNuyCt/7/ns2jbpp1+PalgE/rDQcBT0fioSMUpJ93irlUhC5hrg4cYqe6U+0ImW0rA==}
 
-  devtools-protocol@0.0.1734725:
-    resolution: {integrity: sha512-MR4wa1X950I/Xah+jSm5WyquFKm/7vWX1tzTCxqDlu2Oxb7sGHkZ3kMk/xKpCbJt1iwSvKTxwV6PSnJNw73Xqg==}
+  devtools-protocol@0.0.1756183:
+    resolution: {integrity: sha512-ZRO5szxXXxeeNmZUfcbfsOan1hXrnluXbFxyYUDUeXrEGn1uUEgMueLfqzOPgWHHiMj0/j67OufnzNY366ccpQ==}
 
-  devtools-protocol@0.0.1766765:
-    resolution: {integrity: sha512-WSFivu4hU2A9JoLVD3xjGxP/uEqvj4LPx8bRworwGs+ciVcpHibtTAZ8kEigvxWvJ5Uc8uRIW7pKqUZGXNO8wQ==}
+  devtools-protocol@0.0.1774225:
+    resolution: {integrity: sha512-X9D9Ybd8RllQV7V4xiCr8zFTIZ9whUGBMLY1W9BzuYyXutuega2dItwDu3ArxMz6h7yyiOVh3FIQVPEDJ32DSw==}
 
   diff@5.2.2:
     resolution: {integrity: sha512-vtcDfH3TOjP8UekytvnHH1o1P4FcUdt4eQ1Y+Abap1tk/OB2MWQvcwS2ClCd1zuIhc3JKOx6p3kod8Vfys3E+A==}
@@ -5788,8 +5788,8 @@ packages:
   lighthouse-stack-packs@1.12.3:
     resolution: {integrity: sha512-d8IsOpE83kbANgnM+Tp8+x6HcMpX9o2ITBiUERssgzAIFdZCQzs/f4k6D0DLQTE59enml9mbAOU52Wu35exWtg==}
 
-  lighthouse@13.8.0:
-    resolution: {integrity: sha512-yd9dUvJBknPUZlFesuIy0HcZnEn8Vwt4GRVIUljnRUMq5fd5a/JvlLLP2wiLVvPJ1J9Od7EKuU57BaJ0g0bWcQ==}
+  lighthouse@13.9.0:
+    resolution: {integrity: sha512-bMa67zk4q9L+ScKTtCtsIS4WyCkXgmN301fmzcnxajqSAQGhTXs6qvv3fEu2gfcHGqJxk6+NJsPdDxAJrYfiEA==}
     engines: {node: '>=22.19'}
     hasBin: true
 
@@ -6679,8 +6679,8 @@ packages:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
     engines: {node: '>=6'}
 
-  puppeteer-core@26.1.0:
-    resolution: {integrity: sha512-zDIIi8ja5hGSg4uujrrUELLe2neNDSwRIdmzRCjVMGyUJyf72cpMxYvVZUW8PG1mjQSaflcBM++4aZe4ZRIOrA==}
+  puppeteer-core@26.3.0:
+    resolution: {integrity: sha512-FUwJEAhsIpKZQ6OMI6TkoxLUqbBaxIb7wHgiZ4hmL5efv6IQY56NiIf7m3YWRvdoVn0KeTWXEGJQEnEreSo/ig==}
     engines: {node: '>=22.12.0'}
 
   qs@6.16.0:
@@ -7211,9 +7211,9 @@ packages:
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
 
-  speedline-core@1.4.3:
-    resolution: {integrity: sha512-DI7/OuAUD+GMpR6dmu8lliO2Wg5zfeh+/xsdyJZCzd8o5JgFUjCeLsBDuZjIQJdwXS3J0L/uZYrELKYqx+PXog==}
-    engines: {node: '>=8.0'}
+  speedline-core@1.5.0:
+    resolution: {integrity: sha512-9aFKBzcyKkQ5eedwGMrTWCyrTzceSK9S42MwmJzZmupJVz5IuKyQEaoZ8mciRU93klKIlsjdVXSEJtEYcNpk7A==}
+    engines: {node: '>=22'}
 
   split2@4.2.0:
     resolution: {integrity: sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==}
@@ -7427,14 +7427,14 @@ packages:
     resolution: {integrity: sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==}
     engines: {node: '>=14.0.0'}
 
-  tldts-core@7.6.6:
-    resolution: {integrity: sha512-WcgEuYSUY9eVtmGxUBFaKiTsjagUcZnyJJQMcP8db+s4jVItviIr6xScEoXHYrncORvePkWp+1r2jINTAJ/v4g==}
-
   tldts-core@7.6.8:
     resolution: {integrity: sha512-CChhaCa8RBvOIB7nSEntIWHyh9OBUr0ZrrBEDRhBf8BqCeXqzZcDQMEArtwdMRPrgWNXNMburI7RbkPnrcaKQg==}
 
-  tldts-icann@7.6.6:
-    resolution: {integrity: sha512-zzIQ9a30yY+W0//QK9gjYFRLM0GtCSUpaGvD8SqthEB/ZBSC2pDtU0Yv16VfCl+mi+k3c0WrdCdnrZEztjLdbw==}
+  tldts-core@7.6.9:
+    resolution: {integrity: sha512-Zg/E+Ea4gdr/IyTKRb6oZIR5e5DmtHZxwaYZTd1reO0zF68TgmFBbBlVmmewzmT+qpFZ9U9jKKR/eLlThcBhjQ==}
+
+  tldts-icann@7.6.9:
+    resolution: {integrity: sha512-any4QPvwbloiDsIHbnDmau0R7fUgBlgVAUFoLKLc1ogNYZmQgt1+B3HaxhS4S2nHUh2qzZU8fK2Zf39N5+l2uA==}
 
   tldts@7.6.8:
     resolution: {integrity: sha512-ThrKz/7EJkhuYCHG89H9uWdrC22NGdmCVe741AiKpOTqVak56tpcx5U6GZGVS91tpOeuyNkrmlbuV5PumPgNdg==}
@@ -8056,8 +8056,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.2:
-    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
+  ws@8.23.3:
+    resolution: {integrity: sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -8109,6 +8109,10 @@ packages:
 
   yargs-parser@22.0.0:
     resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
+    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
+
+  yargs-parser@22.0.1:
+    resolution: {integrity: sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yargs@17.7.3:
@@ -10387,7 +10391,7 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.98.0':
     optional: true
 
-  '@paulirish/trace_engine@0.0.71':
+  '@paulirish/trace_engine@0.0.72':
     dependencies:
       third-party-web: 0.30.0
 
@@ -10435,7 +10439,7 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@puppeteer/browsers@3.3.2':
+  '@puppeteer/browsers@3.3.3':
     dependencies:
       modern-tar: 0.8.7
       yargs: 18.2.1
@@ -12740,9 +12744,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  chromium-bidi@157.0.8090-0(devtools-protocol@0.0.1734725):
+  chromium-bidi@157.0.8090-0(devtools-protocol@0.0.1756183):
     dependencies:
-      devtools-protocol: 0.0.1734725
+      devtools-protocol: 0.0.1756183
       mitt: 3.0.1
       zod: 4.6.7
 
@@ -13077,9 +13081,9 @@ snapshots:
     dependencies:
       dequal: 2.0.3
 
-  devtools-protocol@0.0.1734725: {}
+  devtools-protocol@0.0.1756183: {}
 
-  devtools-protocol@0.0.1766765: {}
+  devtools-protocol@0.0.1774225: {}
 
   diff@5.2.2: {}
 
@@ -14265,25 +14269,25 @@ snapshots:
 
   lighthouse-stack-packs@1.12.3: {}
 
-  lighthouse@13.8.0(supports-color@10.2.2):
+  lighthouse@13.9.0(supports-color@10.2.2):
     dependencies:
-      '@paulirish/trace_engine': 0.0.71
+      '@paulirish/trace_engine': 0.0.72
       axe-core: 4.14.1
       chrome-launcher: 1.2.3(supports-color@10.2.2)
       configstore: 8.0.0
       csp_evaluator: 1.1.8
       debug: 4.4.3(supports-color@10.2.2)
-      devtools-protocol: 0.0.1766765
+      devtools-protocol: 0.0.1774225
       enquirer: 2.4.1
       http-link-header: 1.1.4
       intl-messageformat: 12.2.1
       js-library-detector: 6.7.0
       lighthouse-stack-packs: 1.12.3
-      puppeteer-core: 26.1.0
+      puppeteer-core: 26.3.0
       robots-parser: 3.0.1
-      speedline-core: 1.4.3
+      speedline-core: 1.5.0
       third-party-web: 0.30.0
-      tldts-icann: 7.6.6
+      tldts-icann: 7.6.9
       yargs: 18.2.1
       yargs-parser: 22.0.0
     transitivePeerDependencies:
@@ -15324,14 +15328,14 @@ snapshots:
 
   punycode@2.3.1: {}
 
-  puppeteer-core@26.1.0:
+  puppeteer-core@26.3.0:
     dependencies:
-      '@puppeteer/browsers': 3.3.2
-      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1734725)
-      devtools-protocol: 0.0.1734725
+      '@puppeteer/browsers': 3.3.3
+      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1756183)
+      devtools-protocol: 0.0.1756183
       typed-query-selector: 2.12.4
       webdriver-bidi-protocol: 1.0.2
-      ws: 8.23.2
+      ws: 8.23.3
     transitivePeerDependencies:
       - bufferutil
       - proxy-agent
@@ -16015,9 +16019,8 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  speedline-core@1.4.3:
+  speedline-core@1.5.0:
     dependencies:
-      '@types/node': 24.19.4
       image-ssim: 0.2.0
       jpeg-js: 0.4.4
 
@@ -16217,13 +16220,13 @@ snapshots:
 
   tinyrainbow@3.2.0: {}
 
-  tldts-core@7.6.6: {}
-
   tldts-core@7.6.8: {}
 
-  tldts-icann@7.6.6:
+  tldts-core@7.6.9: {}
+
+  tldts-icann@7.6.9:
     dependencies:
-      tldts-core: 7.6.6
+      tldts-core: 7.6.9
 
   tldts@7.6.8:
     dependencies:
@@ -16867,7 +16870,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.2: {}
+  ws@8.23.3: {}
 
   wsl-utils@0.3.1:
     dependencies:
@@ -16903,6 +16906,8 @@ snapshots:
 
   yargs-parser@22.0.0: {}
 
+  yargs-parser@22.0.1: {}
+
   yargs@17.7.3:
     dependencies:
       cliui: 8.0.1
@@ -16920,7 +16925,7 @@ snapshots:
       get-caller-file: 2.0.5
       string-width: 8.3.0
       y18n: 5.0.8
-      yargs-parser: 22.0.0
+      yargs-parser: 22.0.1
 
   yocto-queue@0.1.0: {}
 

@@ -93,7 +93,7 @@
     "eslint-plugin-no-relative-import-paths": "1.7.3",
     "jsdom": "31.3.0",
     "json-schema-to-ts": "3.1.1",
-    "lighthouse": "13.8.0",
+    "lighthouse": "13.9.0",
     "msw": "3.0.11",
     "oxc-transform-react": "0.163.0",
     "oxlint": "1.98.0",
