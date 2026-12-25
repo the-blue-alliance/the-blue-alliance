@@ -13,7 +13,7 @@
     "element-resize-event": "^3.0.6",
     "firebase": "^13.5.1",
     "heatmap.js": "^2.0.5",
-    "less-loader": "^13.1.2",
+    "less-loader": "^13.1.3",
     "prettier": "^3.10.3",
     "prop-types": "^15.8.1",
     "query-string": "^10.0.1",
