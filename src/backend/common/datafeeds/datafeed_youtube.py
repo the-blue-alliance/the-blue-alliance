@@ -1,6 +1,6 @@
 import abc
 import logging
-from typing import Any, cast, Dict, Generator, List, Optional, TypeVar
+from typing import Any, cast, Dict, Generator, List, Optional, Set, TypeVar
 from urllib.parse import urlencode
 
 from google.appengine.ext import ndb
@@ -25,6 +25,9 @@ from backend.common.datafeeds.parsers.youtube.youtube_stream_status_batch_parser
 from backend.common.datafeeds.parsers.youtube.youtube_video_details_parser import (
     ParsedVideoDetails,
     YoutubeVideoDetailsParser,
+)
+from backend.common.datafeeds.parsers.youtube.youtube_video_ids_parser import (
+    YoutubeVideoIdsParser,
 )
 from backend.common.models.webcast import Webcast, WebcastOnlineStatus
 from backend.common.sitevars.google_api_secret import GoogleApiSecret
@@ -95,6 +98,23 @@ class YoutubeVideoDetailsDatafeed(YoutubeApiBase[Dict[str, ParsedVideoDetails]])
 
     def parser(self) -> YoutubeVideoDetailsParser:
         return YoutubeVideoDetailsParser()
+
+
+class YoutubeVideoIdsDatafeed(YoutubeApiBase[Optional[Set[str]]]):
+    """Which of these videos exist. None if YouTube didn't give a complete answer."""
+
+    def __init__(self, video_ids: List[str]) -> None:
+        super().__init__()
+        self.video_ids = video_ids
+
+    def endpoint(self) -> str:
+        return "videos"
+
+    def url_params(self) -> Dict[str, str]:
+        return {"part": "id", "id": ",".join(self.video_ids)}
+
+    def parser(self) -> YoutubeVideoIdsParser:
+        return YoutubeVideoIdsParser()
 
 
 class YoutubeChannelListForHandleDatafeed(

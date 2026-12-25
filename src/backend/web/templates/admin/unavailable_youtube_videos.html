@@ -1,0 +1,38 @@
+{% extends "admin/base.html" %}
+
+{% block title %}Unavailable YouTube Videos{% endblock %}
+
+{% block content %}
+<h1>Unavailable YouTube Videos</h1>
+<p>Match videos that are gone from YouTube or have an invalid video ID. This is a report only: these videos are still shown on match pages.</p>
+<dl class="dl-horizontal">
+  <dt>Confirmed</dt><dd>{{ num_confirmed }}</dd>
+  <dt>Awaiting recheck</dt><dd>{{ num_unconfirmed }}</dd>
+  <dt>Events affected</dt><dd>{{ num_events }}</dd>
+</dl>
+
+{% if events %}
+{% if num_events > events|length %}<p>Showing the {{ events|length }} events with the most unavailable videos.</p>{% endif %}
+<table class="table table-striped table-condensed">
+  <thead>
+    <tr><th>Event</th><th>Videos</th><th>Matches</th></tr>
+  </thead>
+  <tbody>
+    {% for event_key, rows in events %}
+    <tr>
+      <td><a href="/event/{{ event_key }}">{{ event_key }}</a></td>
+      <td>{{ rows|length }}</td>
+      <td>
+        {% for match_key, video in rows %}
+        <a href="/match/{{ match_key }}">{{ match_key.split("_")[1] }}</a>
+        ({% if video.reason == "invalid_id" %}invalid ID: <code>{{ video.video_id or "blank" }}</code>{% else %}<code>{{ video.video_id }}</code>{% endif %}){% if not loop.last %}, {% endif %}
+        {% endfor %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<div class="alert alert-info">No confirmed unavailable videos.</div>
+{% endif %}
+{% endblock %}
