@@ -135,6 +135,22 @@ def event_list(year: Optional[Year] = None) -> Response:
     )
 
 
+def _has_partial_webcast_schedule(event: Event) -> bool:
+    if not event.webcast or not event.start_date or not event.end_date or event.past:
+        return False
+
+    dates = {webcast.get("date") for webcast in event.webcast}
+    if None in dates:  # An undated webcast covers the whole event.
+        return False
+
+    start = event.start_date.date()
+    days = (event.end_date.date() - start).days + 1
+    return any(
+        (start + timedelta(days=offset)).isoformat() not in dates
+        for offset in range(days)
+    )
+
+
 @cached_public
 def event_detail(event_key: EventKey) -> Response:
     event: Optional[Event] = event_query.EventQuery(event_key).fetch()
@@ -456,6 +472,7 @@ def event_detail(event_key: EventKey) -> Response:
         "is_regional_cmp_eligible": is_regional_cmp_pool_eligible,
         "matches": matches,
         "match_count": match_count,
+        "has_partial_webcast_schedule": _has_partial_webcast_schedule(event),
         "matches_recent": matches_recent,
         "matches_upcoming": matches_upcoming,
         "practice_matches": MatchHelper.natural_sorted_matches(
