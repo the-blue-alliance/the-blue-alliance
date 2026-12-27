@@ -49,8 +49,12 @@
       {% for youtube_video in match.youtube_videos_formatted %}
         {% include "video_partials/youtube_video_player.html" %}
       {% endfor %}
-      {% if not match.youtube_videos %}
+      {% if not match.has_video %}
+        {% if match.youtube_videos %}
+        <p>This match had a video, but it's no longer on YouTube. 🙁</p>
+        {% else %}
         <p>We don't know about any videos for this match yet. 🙁</p>
+        {% endif %}
         <p>Help others out by searching YouTube and adding videos!</p>
       {% endif %}
       <p>

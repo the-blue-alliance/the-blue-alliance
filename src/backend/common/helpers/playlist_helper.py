@@ -17,7 +17,9 @@ class PlaylistHelper(object):
         for level in allow_levels:
             matches = matches_organized[level]
             for match in matches:
-                video_ids += [video.split("?")[0] for video in match.youtube_videos]
+                video_ids += [
+                    video.split("?")[0] for video in match.available_youtube_videos
+                ]
         if video_ids:
             playlist = "https://www.youtube.com/watch_videos?video_ids={}&title={}"
             playlist = playlist.format(",".join(video_ids), title)

@@ -8,6 +8,7 @@ from typing import cast, TypedDict
 from google.appengine.ext import ndb
 
 from backend.common.datafeeds.datafeed_youtube import YoutubeVideoIdsDatafeed
+from backend.common.manipulators.match_manipulator import MatchManipulator
 from backend.common.models.match import Match
 from backend.common.models.unavailable_youtube_video import (
     UnavailableReason,
@@ -27,8 +28,9 @@ class CheckResult(TypedDict):
 
 class YouTubeVideoChecker:
     """
-    Finds match videos that are gone from YouTube. Report-only: it records them
-    as UnavailableYouTubeVideo and never changes a Match.
+    Finds match videos that are gone from YouTube, records them as
+    UnavailableYouTubeVideo, and hides them on their matches once confirmed. The
+    match keeps the ID, so a video that comes back is shown again.
 
     Videos are split into buckets by the first character of their stored value.
     Each day checks a fixed set of buckets, so there is no cursor to keep and a
@@ -141,7 +143,7 @@ class YouTubeVideoChecker:
         existing = {record.video_id: record for record in query.fetch()}
 
         now = datetime.datetime.now()
-        to_put = []
+        to_put: list[UnavailableYouTubeVideo] = []
         for video_id, reason in reasons.items():
             previous = existing.get(video_id)
             to_put.append(
@@ -154,9 +156,44 @@ class YouTubeVideoChecker:
                     last_missing_at=now,
                 )
             )
+
+        # Matches first: if this fails, the old records are still there for a retry
+        cls._update_matches(list(existing.values()), to_put)
         ndb.put_multi(to_put)
 
         # Back on YouTube, or no longer on any match
         ndb.delete_multi(
             [record.key for vid, record in existing.items() if vid not in reasons]
         )
+
+    @classmethod
+    def _update_matches(
+        cls,
+        old_records: list[UnavailableYouTubeVideo],
+        new_records: list[UnavailableYouTubeVideo],
+    ) -> None:
+        """Hide confirmed videos on their matches, and unhide the rest of these videos"""
+        checked = {record.video_id for record in old_records + new_records}
+        match_keys = {
+            match_key
+            for record in old_records + new_records
+            for match_key in record.match_keys
+        }
+        gone_by_match: dict[str, set[str]] = defaultdict(set)
+        for record in new_records:
+            if record.reason == UnavailableReason.NOT_FOUND and record.is_confirmed:
+                for match_key in record.match_keys:
+                    gone_by_match[match_key].add(record.video_id)
+
+        to_update = []
+        for match in ndb.get_multi([ndb.Key(Match, key) for key in sorted(match_keys)]):
+            if match is None:
+                continue
+            hidden = set(match.unavailable_youtube_videos)
+            new_hidden = (hidden - checked) | gone_by_match[match.key_name]
+            if new_hidden != hidden:
+                match.unavailable_youtube_videos = sorted(new_hidden)
+                to_update.append(match)
+        if to_update:
+            # auto_union=False so that the list can become empty
+            MatchManipulator.createOrUpdate(to_update, auto_union=False)

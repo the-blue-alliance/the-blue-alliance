@@ -106,6 +106,11 @@ class Match(CachedModel):
     )  # UTC time scores were shown to the audience
     # list of Youtube IDs
     youtube_videos: List[str] = ndb.StringProperty(repeated=True)
+    # IDs in youtube_videos that are gone from YouTube. Hidden, but kept so we know
+    # what was lost and can show them again if they return. Set by YouTubeVideoChecker.
+    unavailable_youtube_videos: List[str] = ndb.StringProperty(
+        repeated=True, indexed=False
+    )
     # Filetypes once hosted at videos.thebluealliance.net/<event_key>/<match_key>.<filetype>.
     # The files are gone; kept only as a record of which videos existed.
     tba_videos: List[str] = ndb.StringProperty(repeated=True)
@@ -135,6 +140,7 @@ class Match(CachedModel):
 
     _list_attrs: Set[str] = {
         "team_key_names",
+        "unavailable_youtube_videos",
     }
 
     _json_attrs: Set[str] = {
@@ -416,7 +422,17 @@ class Match(CachedModel):
 
     @property
     def has_video(self) -> bool:
-        return len(self.youtube_videos) > 0
+        return len(self.available_youtube_videos) > 0
+
+    @property
+    def available_youtube_videos(self) -> List[str]:
+        """youtube_videos without the ones that are gone from YouTube"""
+        unavailable = set(self.unavailable_youtube_videos)
+        return [
+            video
+            for video in self.youtube_videos
+            if re.split("[?&#]", video)[0] not in unavailable
+        ]
 
     @property
     def details_url(self) -> str:
@@ -452,7 +468,7 @@ class Match(CachedModel):
         """
         if self._youtube_videos is None:
             videos = []
-            for video in self.youtube_videos:
+            for video in self.available_youtube_videos:
                 if "?t=" in video:  # Treat ?t= the same as #t=
                     video = video.replace("?t=", "#t=")
                 if "#t=" in video:

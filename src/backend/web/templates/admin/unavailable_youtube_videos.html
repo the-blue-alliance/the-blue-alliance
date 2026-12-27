@@ -4,7 +4,7 @@
 
 {% block content %}
 <h1>Unavailable YouTube Videos</h1>
-<p>Match videos that are gone from YouTube or have an invalid video ID. This is a report only: these videos are still shown on match pages.</p>
+<p>Match videos that are gone from YouTube or have an invalid video ID. Videos gone from YouTube are hidden from match pages, and shown again if they come back. Invalid IDs are not hidden.</p>
 <dl class="dl-horizontal">
   <dt>Confirmed</dt><dd>{{ num_confirmed }}</dd>
   <dt>Awaiting recheck</dt><dd>{{ num_unconfirmed }}</dd>

@@ -54,9 +54,9 @@
           </ul>
           <hr>
           <h3>{{match.verbose_name}} - {{event.year}} {{event.name}}</h3>
-          {% if match.youtube_videos %}
+          {% if match.has_video %}
           <p>Videos on The Blue Alliance</p>
-          {% for youtube_video in match.youtube_videos %}
+          {% for youtube_video in match.available_youtube_videos %}
             <iframe width="240" height="180" src="https://www.youtube.com/embed/{{youtube_video}}?rel=0" frameborder="0" allowfullscreen></iframe>
           {% endfor %}
           <h4>Add another video</h4>

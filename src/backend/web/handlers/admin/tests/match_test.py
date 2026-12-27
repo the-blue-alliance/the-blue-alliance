@@ -439,3 +439,42 @@ def test_match_override_score_breakdown(
     match = Match.get_by_id("2019nyny_qm1")
     assert match is not None
     assert match.score_breakdown == breakdown
+
+
+def test_match_edit_post_keeps_unavailable_videos(
+    web_client: Client, login_gae_admin, taskqueue_stub
+) -> None:
+    store_event()
+    match = store_match(youtube_videos=["yt1"])
+    match.unavailable_youtube_videos = ["yt1"]
+    match.put()
+
+    resp = web_client.post(
+        "/admin/match/edit/2019nyny_qm1",
+        data={
+            "event_key_name": "2019nyny",
+            "set_number": "1",
+            "match_number": "1",
+            "comp_level": "qm",
+            "alliances_json": json.dumps({"red": {"teams": []}, "blue": {"teams": []}}),
+            "score_breakdown_json": "None",
+            "display_name": "None",
+            "youtube_videos": json.dumps(["yt1"]),
+        },
+    )
+    assert resp.status_code == 302
+    updated = Match.get_by_id("2019nyny_qm1")
+    assert updated is not None
+    assert updated.unavailable_youtube_videos == ["yt1"]
+
+
+def test_match_detail_labels_unavailable_videos(
+    web_client: Client, login_gae_admin
+) -> None:
+    store_event()
+    match = store_match(youtube_videos=["yt1", "yt2"])
+    match.unavailable_youtube_videos = ["yt1"]
+    match.put()
+
+    resp = web_client.get("/admin/match/2019nyny_qm1")
+    assert resp.get_data(as_text=True).count("Gone from YouTube, hidden") == 1

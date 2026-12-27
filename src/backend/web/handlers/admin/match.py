@@ -69,6 +69,7 @@ def match_edit_post(match_key):
     for alliance in alliances:
         team_key_names.extend(alliances[alliance].get("teams", None))
 
+    existing_match = Match.get_by_id(match_key)
     match = Match(
         id=match_key,
         event=Event.get_by_id(request.form.get("event_key_name")).key,
@@ -80,6 +81,9 @@ def match_edit_post(match_key):
         score_breakdown_json=score_breakdown_json,
         tba_videos=tba_videos,
         youtube_videos=youtube_videos,
+        unavailable_youtube_videos=(
+            existing_match.unavailable_youtube_videos if existing_match else []
+        ),
         no_auto_update=str(request.form.get("no_auto_update")).lower() == "true",
         display_name=display_name if display_name != "None" else None,
     )

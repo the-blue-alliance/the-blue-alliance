@@ -153,6 +153,24 @@ class TestMatchManipulator(unittest.TestCase):
         result = MatchManipulator.updateMerge(self.new_match, self.old_match)
         self.assertTrue("_video_added" in result._updated_attrs)
 
+    def test_updateMerge_replacementForUnavailableVideo(self) -> None:
+        self.old_match.youtube_videos = ["gone"]
+        self.old_match.unavailable_youtube_videos = ["gone"]
+        result = MatchManipulator.updateMerge(self.new_match, self.old_match)
+        self.assertTrue("_video_added" in result._updated_attrs)
+        # Models built from a feed don't know which videos are gone
+        self.assertEqual(result.unavailable_youtube_videos, ["gone"])
+
+    def test_updateMerge_unavailableVideoReturns(self) -> None:
+        self.old_match.youtube_videos = ["gone"]
+        self.old_match.unavailable_youtube_videos = ["gone"]
+        self.new_match.youtube_videos = ["gone"]
+        result = MatchManipulator.updateMerge(
+            self.new_match, self.old_match, auto_union=False
+        )
+        self.assertTrue(result.has_video)
+        self.assertFalse("_video_added" in none_throws(result._updated_attrs))
+
     def test_createOrUpdate_no_auto_union(self) -> None:
         MatchManipulator.createOrUpdate(self.old_match)
 
