@@ -13,7 +13,7 @@ from backend.common.models.keys import MatchKey, Year
 
 # Defined here (numpy-free) so storage/enqueue handlers and bpr share one version string.
 # Bump whenever serialized BPRPredictor state or prediction semantics change incompatibly.
-BPR_MODEL_VERSION = "bpr_v4.5"
+BPR_MODEL_VERSION = "bpr_v7"
 
 BonusRPKey = Literal["rp_1", "rp_2", "rp_3"]
 

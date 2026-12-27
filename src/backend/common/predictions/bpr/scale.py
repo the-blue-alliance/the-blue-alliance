@@ -123,6 +123,13 @@ class CenteredRun:
         return (self.m2 / (self.n - 1)) if self.n > 1 else 0.0
 
 
+def _observed_mean(red: Optional[float], blue: Optional[float]) -> float:
+    """Mean of the alliance totals with trustworthy score evidence (0 when neither has any)."""
+    if red is None or blue is None:
+        return red if red is not None else (blue if blue is not None else 0.0)
+    return 0.5 * (red + blue)
+
+
 class SeasonScale:
     """Centered online season scale, team-deconfounded baselines, and unbiased variance decomposition."""
 
@@ -277,8 +284,8 @@ class SeasonScale:
 
     def snap_initial(
         self,
-        total_r: float,
-        total_b: float,
+        total_r: Optional[float],
+        total_b: Optional[float],
         rp_r: Optional[Sequence[float]],
         rp_b: Optional[Sequence[float]],
         fp_r: Optional[float],
@@ -286,12 +293,19 @@ class SeasonScale:
         is_offseason: bool = False,
     ) -> None:
         """Snap baselines immediately on Match 1 (guarding < 1.0 pt 0-0 stubs)."""
-        m_init = 0.5 * (total_r + total_b)
+        m_init = _observed_mean(total_r, total_b)
         if m_init < 1.0:
             return
         self.tot.mean = m_init
+        # A lone valid side initializes the level, not two samples of evidence.
+        if total_r is None:
+            total_r, rp_r, fp_r = total_b, rp_b, fp_b
+        if total_b is None:
+            total_b, rp_b, fp_b = total_r, rp_r, fp_r
         if (
             self.comp
+            and total_r is not None
+            and total_b is not None
             and rp_r is not None
             and rp_b is not None
             and fp_r is not None
@@ -314,15 +328,15 @@ class SeasonScale:
 
     def check_initial_snap(
         self,
-        total_r: float,
-        total_b: float,
+        total_r: Optional[float],
+        total_b: Optional[float],
         rp_r: Optional[Sequence[float]],
         rp_b: Optional[Sequence[float]],
         fp_r: Optional[float],
         fp_b: Optional[float],
     ) -> None:
         """Snap or re-snap scale BEFORE official Match-1 inference (handles Week-0 -> Week-1 shocks)."""
-        m_off = 0.5 * (total_r + total_b)
+        m_off = _observed_mean(total_r, total_b)
         if self.n > 0 or m_off < 1.0:
             return
         if not self._snapped or self._snapped_offseason:
@@ -351,8 +365,8 @@ class SeasonScale:
 
     def _add_components(
         self,
-        total_r: float,
-        total_b: float,
+        total_r: Optional[float],
+        total_b: Optional[float],
         rp_r: Optional[Sequence[float]],
         rp_b: Optional[Sequence[float]],
         fp_r: Optional[float],
@@ -361,7 +375,7 @@ class SeasonScale:
     ) -> bool:
         sh_vals, foul_vals, rob_vals = [], [], []
         for total, rp, fp in ((total_r, rp_r, fp_r), (total_b, rp_b, fp_b)):
-            if rp is not None and fp is not None:
+            if total is not None and rp is not None and fp is not None:
                 sh_vals.append(total - sum(rp) - fp)
                 foul_vals.append(fp)
                 rob_vals.extend(rp)
@@ -374,8 +388,8 @@ class SeasonScale:
 
     def update_totals(
         self,
-        total_r: float,
-        total_b: float,
+        total_r: Optional[float],
+        total_b: Optional[float],
         rp_r: Optional[Sequence[float]],
         rp_b: Optional[Sequence[float]],
         fp_r: Optional[float],
@@ -385,9 +399,12 @@ class SeasonScale:
         is_w0: bool = False,
     ) -> None:
         """Update centered season means, variances, and team-deconfounded (Ls, Lu)."""
+        totals = [v for v in (total_r, total_b) if v is not None]
+        if not totals:
+            return
         pn = 5.0
         if is_w0:
-            if self.n > 0 or 0.5 * (total_r + total_b) < 1.0:
+            if self.n > 0 or _observed_mean(total_r, total_b) < 1.0:
                 return
             if (not self._snapped or self._snapped_offseason) and self.w0_n == 0:
                 if self._snapped_offseason:
@@ -397,8 +414,8 @@ class SeasonScale:
                 )
             if self.w0_n >= 24:
                 return
-            self.w0_n += 2
-            self.tot.add_many((total_r, total_b), pn)
+            self.w0_n += len(totals)
+            self.tot.add_many(totals, pn)
             if self.comp:
                 if self._add_components(total_r, total_b, rp_r, rp_b, fp_r, fp_b, pn):
                     self.Ls, self.Lu = self.sh.mean, self.rob.mean
@@ -410,11 +427,11 @@ class SeasonScale:
                 self.Ls = self.tot.mean
             return
 
-        if self.n == 0 and 0.5 * (total_r + total_b) < 1.0:
+        if self.n == 0 and _observed_mean(total_r, total_b) < 1.0:
             return
         self.check_initial_snap(total_r, total_b, rp_r, rp_b, fp_r, fp_b)
-        self.n += 2
-        self.tot.add_many((total_r, total_b), pn)
+        self.n += len(totals)
+        self.tot.add_many(totals, pn)
         if self.comp:
             self._add_components(total_r, total_b, rp_r, rp_b, fp_r, fp_b, pn)
 
@@ -632,8 +649,8 @@ class RobotHealth:
         fp_r: Optional[float],
         fp_b: Optional[float],
         foul_mean: float,
-        zr: float,
-        zb: float,
+        zr: Optional[float],
+        zb: Optional[float],
         cur_time: Optional[int],
         is_offseason: bool = False,
         red_dqs: Sequence[str] = (),
@@ -659,8 +676,6 @@ class RobotHealth:
             (red, rp_r, fp_b, zr, red_dqs),
             (blue, rp_b, fp_r, zb, blue_dqs),
         ):
-            z2 = min(z * z, 9.0)
-            cz = clamp(z, -2.5, 2.5)
             dq_set = set(dqs)
             for idx_t, t in enumerate(teams):
                 key = (ek, t)
@@ -668,7 +683,10 @@ class RobotHealth:
                 prev_lseq = self.ev_last_seq.get(key)
                 self.ev_count[key] = self.ev_count.get(key, 0) + 1
                 self.ev_last_seq[key] = seq_now
-                self.prev_z[key] = cz
+                if z is None:
+                    self.prev_z.pop(key, None)
+                else:
+                    self.prev_z[key] = clamp(z, -2.5, 2.5)
                 if cur_time is not None:
                     _record_latest(self.ev_last_time, key, cur_time)
                 else:
@@ -677,7 +695,8 @@ class RobotHealth:
                     if cur_time is not None:
                         _record_latest(self.team_last_time, t, cur_time)
                     self.team_events.setdefault(t, set()).add(ek)
-                    _ewma_add(self.vol_sea, t, z2, decay=0.94)
+                    if z is not None:
+                        _ewma_add(self.vol_sea, t, min(z * z, 9.0), decay=0.94)
                     is_dq = 1.0 if t in dq_set else 0.0
                     _ewma_add(self.dq_sea, t, is_dq, decay=1.0)
                     self.dq_sum += is_dq

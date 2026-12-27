@@ -83,7 +83,7 @@ class _ObsSide(NamedTuple):
     idxs: List[int]
     w_own: np.ndarray
     w_opp: np.ndarray
-    score: float
+    score: Optional[float]
     rp: Optional[List[float]]
     fp: Optional[float]
     coff: float
@@ -155,7 +155,7 @@ def _solve_agg(xx: np.ndarray, rhs: np.ndarray, prior_n: float) -> np.ndarray:
 def _canonicalize_alliance(
     teams: Sequence[TeamKey],
     rp: Optional[Sequence[float]],
-    score: float,
+    score: Optional[float],
     fp: Optional[float],
     offset: float,
 ) -> Tuple[List[int], List[TeamKey], Optional[List[float]], _CanonKey]:
@@ -167,7 +167,7 @@ def _canonicalize_alliance(
     rp_f = [rp[k] for k in order] if rp is not None else None
     key = _CanonKey(
         teams=ordered,
-        score=score,
+        score=score if score is not None else -1.0,
         has_fp=fp is not None,
         fp=fp or 0.0,
         has_rp=rp_f is not None,
@@ -797,7 +797,9 @@ class MarkovFactorGraph:
         uniq_idx = sorted({i for s in sides for i in s.idxs})
         active = [0, *(j for i in uniq_idx for j in (i, i + 1))]
         pos = {vi: k for k, vi in enumerate(active)}
-        m_rows = 2 + (sum(len(s.idxs) for s in sides) if use_comp else 0)
+        m_rows = 2 + (
+            sum(len(s.idxs) for s in sides if s.score is not None) if use_comp else 0
+        )
         H = np.zeros((m_rows, len(active)), dtype=float)
         y_vec, raw_y, c_Ls, c_Lu, c_foul, c_off = (
             np.zeros(m_rows, dtype=float) for _ in range(6)
@@ -811,6 +813,10 @@ class MarkovFactorGraph:
                 H[r_opp, pos[i]] += side.w_opp[a]
                 if not use_comp and has_u:
                     H[r_own, pos[i + 1]] += 1.0
+            if side.score is None:
+                # Keep this lineup's defensive columns in the opponent's row. The vacant
+                # shared row is removed before conditioning.
+                continue
             c_off[r_own] = side.coff
             if use_comp:
                 assert side.rp is not None and side.fp is not None
@@ -929,8 +935,8 @@ class MarkovFactorGraph:
         ek: EventKey,
         red: Sequence[TeamKey],
         blue: Sequence[TeamKey],
-        rsc_clean: float,
-        bsc_clean: float,
+        rsc_clean: Optional[float],
+        bsc_clean: Optional[float],
         rp_r: Optional[Sequence[float]],
         rp_b: Optional[Sequence[float]],
         fp_r: Optional[float],
@@ -954,7 +960,10 @@ class MarkovFactorGraph:
 
         Returns unbiased pre-IRLS `(es_pts, v_ep_s_pts2, s_diag_s_pts2, eu_pts, v_ep_u_pts2, s_diag_u_pts2)`.
         Shared-score innovation lists are empty when `comp` is true without score breakdowns.
+        A `None` score masks that alliance's rows while keeping its lineup in the opponent's row.
         """
+        if rsc_clean is None and bsc_clean is None:
+            return [], [], [], [], [], []
         r_ord, red_c, rp_r_c, key_r = _canonicalize_alliance(
             red, rp_r, rsc_clean, fp_r, obs_offset_r
         )
@@ -1004,12 +1013,11 @@ class MarkovFactorGraph:
         sr, ur = mu_work[ir], mu_work[ir + 1]
         sb, ub = mu_work[ib], mu_work[ib + 1]
         aw = self._alliance_weights(sr + ur, sb + ub, gam)
+        paired = rsc_clean is not None and bsc_clean is not None
         use_comp = (
             comp
-            and rp_r_c is not None
-            and rp_b_c is not None
-            and fp_r is not None
-            and fp_b is not None
+            and (rsc_clean is None or (rp_r_c is not None and fp_r is not None))
+            and (bsc_clean is None or (rp_b_c is not None and fp_b is not None))
         )
         sides = (
             _ObsSide(
@@ -1052,12 +1060,13 @@ class MarkovFactorGraph:
                 [float(max(HCH[r, r] + r_var, 1e-4) * sig2) for r in rows],
             )
 
+        shared_rows = (0, 1) if paired else ((0,) if rsc_clean is not None else (1,))
         es_pts, v_ep_s_pts2, s_diag_s_pts2 = (
-            ([], [], []) if (comp and not use_comp) else _innov((0, 1), rs)
+            ([], [], []) if (comp and not use_comp) else _innov(shared_rows, rs)
         )
         eu_pts, v_ep_u_pts2, s_diag_u_pts2 = _innov(range(2, len(y_vec)), ru)
 
-        if not is_offseason and nr == 3 and nb == 3:
+        if paired and not is_offseason and nr == 3 and nb == 3:
             self._update_online_physics(
                 blk,
                 is_qm,
@@ -1074,6 +1083,13 @@ class MarkovFactorGraph:
         R = self._obs_noise_matrix(
             len(y_vec), nr, nb, comp, use_comp, h, rs, ru, rho_opp, e_eff, HCH
         )
+        if not paired:
+            # Marginalize the missing alliance in both the local Kalman system and the
+            # global sufficient statistics. Never fit a zero target.
+            rows = [*shared_rows, *range(2, len(y_vec))]
+            H, HCH, R = H[rows], HCH[np.ix_(rows, rows)], R[np.ix_(rows, rows)]
+            e_loc, e_eff = e_loc[rows], e_eff[rows]
+            b_vecs = tuple(v[rows] for v in b_vecs)
         # Exact PSD-preserving low-rank Joseph-form covariance update on the active block.
         CHt = C_act @ H.T
         K_gain = np.linalg.solve(HCH + R, CHt.T).T
@@ -1113,6 +1129,9 @@ class MarkovFactorGraph:
         if eu_pts:
 
             def _restore_u(vals: List[float]) -> List[float]:
+                if not paired:
+                    order = r_ord if (rsc_clean is not None) != swapped else b_ord
+                    return [vals[i] for i in np.argsort(order)]
                 ur_c, ub_c = (
                     (vals[nr:], vals[:nr]) if swapped else (vals[:nr], vals[nr:])
                 )

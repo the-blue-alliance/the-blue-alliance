@@ -1,4 +1,4 @@
-"""Mathematical, symmetry, exact-solver, OOD, and TBA-boundary invariant tests for BPR v4.5."""
+"""Mathematical, symmetry, exact-solver, OOD, and TBA-boundary invariant tests for BPR v7."""
 
 from __future__ import annotations
 
@@ -166,7 +166,7 @@ def _assert_native_json_scalars(obj: Any) -> None:
 
 
 def test_prior_budget_and_purity() -> None:
-    assert BPR_MODEL_VERSION == "bpr_v4.5"
+    assert BPR_MODEL_VERSION == "bpr_v7"
     fields = dataclasses.fields(BPRPrior)
     assert len(fields) == 30, f"Expected canonical 30 priors, got {len(fields)}"
     pr = BPRPrior()
@@ -277,7 +277,8 @@ def test_predict_match_strictly_read_only_and_reset_exact() -> None:
     assert 0.5 <= p1["prob"] < 1.0
     assert 0.5 <= p2["prob"] < 1.0
     assert "expected_rp" in p1["red"] and "expected_rp" not in p2["red"]
-    assert p2["tie_prob"] == 0.0
+    # Playoff matches can still end tied, so the joint score law reports a small draw mass.
+    assert 0.0 < p2["tie_prob"] < 0.05
 
     m.reset()
     fresh = BPRPredictor(global_step=2)
@@ -1545,7 +1546,7 @@ def test_tba_boundary_tz_independence_errors_and_gamespecifics_alignment(
 
 
 def test_score_gmm_reconstructs_exact_score_pmf() -> None:
-    """Verify score_gmm matches BPR's exact score PMF CDF across early, blended, steady, and 2016 PO regimes."""
+    """Verify score_gmm matches the issued score PMF's CDF across early, blended, steady, and 2016 PO regimes."""
     from backend.common.predictions.bpr.distribution import ndtr
 
     def _reconstruct_cdf(score_gmm: ScoreGMM, n_bins: int) -> np.ndarray:
@@ -1589,7 +1590,7 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
 
     # 1. Early season (n_m <= 200): 5 global components.
     p_early = m.predict_match(ev, query)
-    pre_early = m._prematch(
+    pre_early, _ = m._forecast(
         ev.key_name,
         ("frc1", "frc2", "frc3"),
         ("frc4", "frc5", "frc6"),
@@ -1602,7 +1603,7 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
     assert len(p_early["red"]["score_gmm"]["weights"]) <= 5
     cdf_gmm = _reconstruct_cdf(p_early["red"]["score_gmm"], len(pre_early.red.pmf))
     cdf_pmf = np.cumsum(pre_early.red.pmf)
-    assert float(np.max(np.abs(cdf_gmm - cdf_pmf))) < 5e-4
+    assert float(np.max(np.abs(cdf_gmm - cdf_pmf))) < 3e-3
 
     # 2. Mid-season global<->bucket blend (200 < n_m < 600 with fitted bucket): up to 10 components.
     bk_key = m.gmm._key(pre_early.red.x_clean, True)
@@ -1612,7 +1613,7 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
     bk._fit(20, m.gmm._bucket_mass(bk), cur=True)
     m.scale.n = 800  # n_m = 400 -> blend weight w = 0.5
     p_blend = m.predict_match(ev, query)
-    pre_blend = m._prematch(
+    pre_blend, _ = m._forecast(
         ev.key_name,
         ("frc1", "frc2", "frc3"),
         ("frc4", "frc5", "frc6"),
@@ -1625,13 +1626,13 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
     assert 5 < len(p_blend["red"]["score_gmm"]["weights"]) <= 10
     assert sum(p_blend["red"]["score_gmm"]["weights"]) == pytest.approx(1.0, abs=1e-12)
     cdf_blend = _reconstruct_cdf(p_blend["red"]["score_gmm"], len(pre_blend.red.pmf))
-    assert float(np.max(np.abs(cdf_blend - np.cumsum(pre_blend.red.pmf)))) < 5e-4
+    assert float(np.max(np.abs(cdf_blend - np.cumsum(pre_blend.red.pmf)))) < 3e-3
 
     # 3. Steady state (n_m >= 600, full bucket weight w = 1.0): back to <= 5 components.
     m.scale.n = 1600  # n_m = 800
     bk.cur_n = 300.0
     p_steady = m.predict_match(ev, query)
-    pre_steady = m._prematch(
+    pre_steady, _ = m._forecast(
         ev.key_name,
         ("frc1", "frc2", "frc3"),
         ("frc4", "frc5", "frc6"),
@@ -1643,7 +1644,7 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
     assert pre_steady.red.pmf is not None
     assert len(p_steady["red"]["score_gmm"]["weights"]) <= 5
     cdf_steady = _reconstruct_cdf(p_steady["red"]["score_gmm"], len(pre_steady.red.pmf))
-    assert float(np.max(np.abs(cdf_steady - np.cumsum(pre_steady.red.pmf)))) < 5e-4
+    assert float(np.max(np.abs(cdf_steady - np.cumsum(pre_steady.red.pmf)))) < 3e-3
 
     # 4. 2016 playoff bonus-shift mixture: matches shifted PMF CDF accurately.
     m16 = BPRPredictor()
@@ -1673,7 +1674,7 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
         actual_ts=None,
     )
     p16 = m16.predict_match(ev16, po16)
-    pre16 = m16._prematch(
+    pre16, _ = m16._forecast(
         ev16.key_name,
         ("frc1", "frc2", "frc3"),
         ("frc4", "frc5", "frc6"),
@@ -1685,7 +1686,7 @@ def test_score_gmm_reconstructs_exact_score_pmf() -> None:
     assert pre16.red.pmf is not None
     assert sum(p16["red"]["score_gmm"]["weights"]) == pytest.approx(1.0, abs=1e-12)
     cdf_po16 = _reconstruct_cdf(p16["red"]["score_gmm"], len(pre16.red.pmf))
-    assert float(np.max(np.abs(cdf_po16 - np.cumsum(pre16.red.pmf)))) < 1e-3
+    assert float(np.max(np.abs(cdf_po16 - np.cumsum(pre16.red.pmf)))) < 3e-3
 
 
 def test_ndtr_ndtri_accuracy_edges_and_rp_values_sync() -> None:

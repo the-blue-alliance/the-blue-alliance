@@ -436,8 +436,9 @@ class _GmmShape:
                 self.shift,
             )
         else:
-            self.norm, self.x, w0, mu0, sd0, self.shift = _GMM_PRIOR_CACHE
+            self.norm, self.x, w0, mu0, sd0, shift = _GMM_PRIOR_CACHE
             self.w, self.mu, self.sd = w0.copy(), mu0.copy(), sd0.copy()
+            self.shift = shift
             self._rebuild_lut()
 
     def _rebuild_lut(self) -> None:
@@ -633,3 +634,62 @@ class CleanCondGmm:
             np.concatenate((mg, mb)),
             np.concatenate((sg, sb)),
         )
+
+
+# Interpolating this table is accurate to 3e-6 and far cheaper than `ndtr` on every score.
+_REFIT_Z = np.linspace(-9.0, 9.0, 1801)
+_REFIT_CDF = ndtr(_REFIT_Z)
+_REFIT_STEPS = 5
+_REFIT_MIN_VAR = 0.01
+
+
+def refit_gmm(
+    weights: np.ndarray, means: np.ndarray, stds: np.ndarray, pmf: np.ndarray
+) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Refit Gaussian components to an integer score PMF with a few binned EM steps.
+
+    Score 0 holds all mass below 0.5, so its posterior ratio also applies to the part of
+    each component below zero, keeping the censored-at-0 CDF close to the PMF's.
+    """
+    lo = min(0, math.floor(float((means - 8.0 * stds).min())))
+    grid = np.arange(lo, len(pmf), dtype=float)
+    edges = grid[:-1] + 0.5
+    cdf = np.zeros((len(means), len(grid) + 1), dtype=float)
+    cdf[:, -1] = 1.0
+    ratio = np.empty(len(grid), dtype=float)
+    pmf_total = float(pmf.sum())
+    for _ in range(_REFIT_STEPS):
+        cdf[:, 1:-1] = np.interp(
+            (edges[None, :] - means[:, None]) / stds[:, None], _REFIT_Z, _REFIT_CDF
+        )
+        mass = weights[:, None] * np.diff(cdf, axis=1)
+        fitted = mass.sum(axis=0)
+        fitted[-lo] = fitted[: 1 - lo].sum()
+        ratio[-lo:] = np.divide(
+            pmf, fitted[-lo:], out=np.zeros(len(pmf)), where=fitted[-lo:] > 0.0
+        )
+        ratio[:-lo] = ratio[-lo]
+        mass *= ratio
+        prev_weights = weights
+        weights = mass.sum(axis=1)
+        if float(weights.sum()) < pmf_total - 1e-6:
+            # Assign bins outside the lookup table's support to the highest log-density
+            # component so extreme tail tilts never lose mass or drop every component.
+            miss = np.flatnonzero((fitted[-lo:] <= 0.0) & (pmf > 0.0))
+            if len(miss):
+                log_p = (
+                    np.log(np.maximum(prev_weights, 1e-300))[:, None]
+                    - np.log(stds)[:, None]
+                    - 0.5 * ((miss[None, :] - means[:, None]) / stds[:, None]) ** 2
+                )
+                np.add.at(mass, (np.argmax(log_p, axis=0), miss - lo), pmf[miss])
+                weights = mass.sum(axis=1)
+        keep = weights > 1e-9
+        if not np.any(keep):
+            return prev_weights, means, stds
+        weights, mass, cdf = weights[keep], mass[keep], cdf[keep]
+        means = (mass @ grid) / weights
+        second = (mass @ grid**2) / weights - means**2
+        # Integer bins add 1/12 to a component's variance (Sheppard's correction).
+        stds = np.sqrt(np.maximum(second - 1.0 / 12.0, _REFIT_MIN_VAR))
+    return weights, means, stds
