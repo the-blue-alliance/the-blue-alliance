@@ -241,3 +241,16 @@ def test_prefilled_youtube_url_is_escaped(login_user, web_client: Client) -> Non
     field = BeautifulSoup(response.data, "html.parser").select_one("[name=youtube_url]")
     assert field is not None
     assert field["value"] == payload
+
+
+def test_form_hides_unavailable_videos(login_user, web_client: Client) -> None:
+    match = Match.get_by_id("2016necmp_f1m1")
+    assert match is not None
+    match.unavailable_youtube_videos = ["JbwUzl3W9ug"]
+    match.put()
+
+    response = web_client.get("/suggest/match/video?match_key=2016necmp_f1m1")
+    assert response.status_code == 200
+    page = response.get_data(as_text=True)
+    assert "JbwUzl3W9ug" not in page
+    assert "Add another video" not in page

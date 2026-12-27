@@ -54,7 +54,7 @@
             <table class="table table-condensed table-bordered" style="margin-bottom: 8px">
                 {% for video_id in match.youtube_videos %}
                 <tr>
-                    <td><a href="https://www.youtube.com/watch?v={{ video_id }}" target="_blank">{{ video_id }}</a></td>
+                    <td><a href="https://www.youtube.com/watch?v={{ video_id }}" target="_blank">{{ video_id }}</a>{% if video_id not in match.available_youtube_videos %} <span class="label label-warning">Gone from YouTube, hidden</span>{% endif %}</td>
                     <td style="width: 1px; white-space: nowrap">
                         <form method="POST" action="/admin/match/youtube/delete/{{ match.key_name }}" style="display:inline">
                             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>

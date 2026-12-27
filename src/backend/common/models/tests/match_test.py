@@ -1186,3 +1186,18 @@ def test_match_details_url() -> None:
         match_number=1,
     )
     assert match.details_url == "/match/2019ct_qm1"
+
+
+def test_unavailable_youtube_videos_hidden() -> None:
+    match = get_base_qual_match(
+        youtube_videos=["aGone000000?t=30", "bLive000000"],
+        unavailable_youtube_videos=["aGone000000"],
+    )
+    assert match.has_video
+    assert match.videos == [{"type": "youtube", "key": "bLive000000"}]
+
+    match = get_base_qual_match(
+        youtube_videos=["aGone000000"], unavailable_youtube_videos=["aGone000000"]
+    )
+    assert not match.has_video
+    assert match.videos == []

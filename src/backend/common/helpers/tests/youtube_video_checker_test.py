@@ -9,10 +9,12 @@ from pyre_extensions import none_throws
 from backend.common.consts.comp_level import CompLevel
 from backend.common.futures import InstantFuture
 from backend.common.helpers import youtube_video_checker
+from backend.common.helpers.tbans_helper import TBANSHelper
 from backend.common.helpers.youtube_video_checker import (
     YouTubeCheckError,
     YouTubeVideoChecker,
 )
+from backend.common.manipulators import match_manipulator
 from backend.common.models.event import Event
 from backend.common.models.match import Match
 from backend.common.models.unavailable_youtube_video import (
@@ -54,7 +56,7 @@ def put_match(number: int, videos: list[str]) -> str:
         comp_level=CompLevel.QM,
         set_number=1,
         match_number=number,
-        alliances_json="",
+        alliances_json="{}",
         youtube_videos=videos,
     ).put()
     return key_name
@@ -91,7 +93,7 @@ def test_buckets_cover_every_stored_value(youtube) -> None:
     assert sorted(seen) == sorted(values)
 
 
-def test_records_missing_video_without_changing_match(youtube) -> None:
+def test_records_missing_video_without_hiding_it_yet(youtube) -> None:
     youtube.available = {"aLive000000"}
     first = put_match(1, ["aLive000000", "aGone000000"])
     second = put_match(2, ["aGone000000?t=30"])
@@ -110,7 +112,7 @@ def test_records_missing_video_without_changing_match(youtube) -> None:
     ]
 
 
-def test_confirmed_only_after_a_later_check(youtube) -> None:
+def test_confirmed_only_after_a_later_check(youtube, taskqueue_stub) -> None:
     put_match(1, ["aGone000000"])
 
     with freeze_time("2026-12-01") as clock:
@@ -241,3 +243,55 @@ def test_first_and_last_bucket_records(youtube, bucket: int, video_id: str) -> N
 )
 def test_video_id_format(value: str, valid: bool) -> None:
     assert bool(YouTubeVideoChecker.VIDEO_ID_RE.match(value)) == valid
+
+
+def check_twice() -> None:
+    """Two passes, far enough apart to confirm"""
+    with freeze_time("2026-12-01"):
+        YouTubeVideoChecker.check_bucket(A_BUCKET)
+    with freeze_time("2026-12-09"):
+        YouTubeVideoChecker.check_bucket(A_BUCKET)
+
+
+def test_confirmed_video_hidden_then_shown_when_it_returns(
+    youtube, taskqueue_stub
+) -> None:
+    match_key = put_match(1, ["aGone000000?t=30", "bOther00000"])
+    check_twice()
+
+    match = none_throws(Match.get_by_id(match_key))
+    assert match.unavailable_youtube_videos == ["aGone000000"]
+    assert match.youtube_videos == ["aGone000000?t=30", "bOther00000"]
+    assert [video["key"] for video in match.videos] == ["bOther00000"]
+
+    youtube.available = {"aGone000000"}
+    YouTubeVideoChecker.check_bucket(A_BUCKET)
+    match = none_throws(Match.get_by_id(match_key))
+    assert match.unavailable_youtube_videos == []
+    assert len(match.videos) == 2
+
+
+def test_returning_video_sends_no_notification(youtube, taskqueue_stub) -> None:
+    put_match(1, ["aGone000000"])
+    check_twice()
+    youtube.available = {"aGone000000"}
+    with mock.patch.object(match_manipulator, "defer_safe") as defer_mock:
+        YouTubeVideoChecker.check_bucket(A_BUCKET)
+    assert TBANSHelper.match_video not in [c.args[0] for c in defer_mock.mock_calls]
+
+
+def test_other_buckets_stay_hidden(youtube, taskqueue_stub) -> None:
+    match_key = put_match(1, ["aGone000000", "bGone000000"])
+    match = none_throws(Match.get_by_id(match_key))
+    match.unavailable_youtube_videos = ["bGone000000"]
+    match.put()
+
+    check_twice()
+    match = none_throws(Match.get_by_id(match_key))
+    assert match.unavailable_youtube_videos == ["aGone000000", "bGone000000"]
+
+
+def test_invalid_id_not_hidden(youtube, taskqueue_stub) -> None:
+    match_key = put_match(1, ["a b"])
+    check_twice()
+    assert none_throws(Match.get_by_id(match_key)).unavailable_youtube_videos == []

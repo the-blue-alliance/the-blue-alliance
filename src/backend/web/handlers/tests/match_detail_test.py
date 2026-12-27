@@ -407,3 +407,63 @@ def test_schema_org_match_sports_event(web_client: Client, setup_full_match) -> 
     assert "location" in super_event
     assert super_event["location"]["@type"] == "Place"
     assert "url" in super_event
+
+
+def test_match_page_hides_unavailable_videos(web_client: Client, ndb_stub) -> None:
+    event = Event(
+        id="2011ut",
+        year=2011,
+        name="Utah Regional",
+        event_short="ut",
+        event_type_enum=0,
+    )
+    event.put()
+    match = Match(
+        id="2011ut_qm1",
+        event=event.key,
+        year=2011,
+        comp_level="qm",
+        set_number=1,
+        match_number=1,
+        alliances_json='{"red": {"teams": ["frc1", "frc2", "frc3"], "score": 1}, "blue": {"teams": ["frc4", "frc5", "frc6"], "score": 2}}',
+        team_key_names=["frc1", "frc2", "frc3", "frc4", "frc5", "frc6"],
+        youtube_videos=["aGone000000", "bLive000000"],
+        unavailable_youtube_videos=["aGone000000"],
+    )
+    match.put()
+
+    page = web_client.get("/match/2011ut_qm1").get_data(as_text=True)
+    assert "aGone000000" not in page
+    assert "bLive000000" in page
+    assert "no longer on YouTube" not in page
+
+
+def test_match_page_when_every_video_is_unavailable(
+    web_client: Client, ndb_stub
+) -> None:
+    event = Event(
+        id="2011ut",
+        year=2011,
+        name="Utah Regional",
+        event_short="ut",
+        event_type_enum=0,
+    )
+    event.put()
+    match = Match(
+        id="2011ut_qm1",
+        event=event.key,
+        year=2011,
+        comp_level="qm",
+        set_number=1,
+        match_number=1,
+        alliances_json='{"red": {"teams": ["frc1", "frc2", "frc3"], "score": 1}, "blue": {"teams": ["frc4", "frc5", "frc6"], "score": 2}}',
+        team_key_names=["frc1", "frc2", "frc3", "frc4", "frc5", "frc6"],
+        youtube_videos=["aGone000000"],
+        unavailable_youtube_videos=["aGone000000"],
+    )
+    match.put()
+
+    page = web_client.get("/match/2011ut_qm1").get_data(as_text=True)
+    assert "aGone000000" not in page
+    assert "no longer on YouTube" in page
+    assert "searching YouTube and adding videos" in page

@@ -38,10 +38,16 @@ class MatchManipulator(ManipulatorBase[Match]):
         auto_union: bool = True,
         update_manual_attrs: bool = True,
     ) -> Match:
-        # Lets postUpdateHook know if videos went from 0 to >0
-        added_video = not old_model.has_video and new_model.has_video
+        # Lets postUpdateHook know if videos went from 0 to >0. A video that came
+        # back to YouTube isn't news, so there must be a new one.
+        added_video = (
+            not old_model.has_video
+            and new_model.has_video
+            and not set(new_model.youtube_videos) <= set(old_model.youtube_videos)
+        )
 
         cls._update_attrs(new_model, old_model, auto_union, update_manual_attrs)
+        old_model._youtube_videos = None  # Clear the lazily formatted videos
 
         if added_video:
             old_model._updated_attrs.add("_video_added")
