@@ -1,6 +1,6 @@
-"""BPR: Bayesian Power Rating — Standalone Online FRC Match Predictor (v4.5).
+"""BPR: Bayesian Power Rating — Standalone Online FRC Match Predictor (v7).
 
-A two-layer online architecture with zero cross-model imports and exact Red/Blue
+A three-layer online architecture with zero cross-model imports and exact Red/Blue
 swap and within-alliance station-permutation invariance on both `predict_match()`
 and `update()`:
 
@@ -10,13 +10,18 @@ and `update()`:
   uncertainties from streaming match outcomes (zero stored match history).
 - **Layer 2 — Online Match & RP Calibration Stack** (`RobotHealth`,
   `BradleyTerryGraph`, 14D physical match offsets + 2D saturation, 6D
-  `PhysicalDispersion`, `SymMarginCDF`, 11D `OnlineBayesLink`, `CleanCondGmm`,
+  `PhysicalDispersion`, `SymMarginCDF`, 13D `OnlineBayesLink`, `CleanCondGmm`,
   `BonusModel` + `CoherentRPJoint`): online calibration/fusion heads turning core
-  ratings into calibrated win, score, and ranking-point distributions.
+  ratings into native win, score, and ranking-point distributions.
+- **Layer 3 — Robot Roles & Joint Score Law** (`RoleFilter`, `ScoreReadout`,
+  `BonusTilt`): 6D robot-role matchups tilt one joint red/blue score law anchored to
+  the native forecast, and correct the native bonus probabilities. This layer only
+  reads Layers 1 and 2, whose learning never sees its output.
 """
 
 from __future__ import annotations
 
+import functools
 import math
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Mapping, Optional, Sequence, Tuple
@@ -36,12 +41,14 @@ from backend.common.predictions.bpr.bonus import (
     CoherentRPJoint,
     FallbackBonusModel,
 )
+from backend.common.predictions.bpr.bonus_tilt import BonusProposal, BonusTilt
 from backend.common.predictions.bpr.distribution import (
     _logit,
     CleanCondGmm,
     ndtri,
     OnlineBayesLink,
     PhysicalDispersion,
+    refit_gmm,
     SymMarginCDF,
 )
 from backend.common.predictions.bpr.graph import (
@@ -49,24 +56,35 @@ from backend.common.predictions.bpr.graph import (
     MarkovFactorGraph,
     smooth_rank_weights,
 )
+from backend.common.predictions.bpr.joint import (
+    ScoreForecast,
+    ScoreGrid,
+    ScoreReadout,
+)
 from backend.common.predictions.bpr.priors import BPRPrior
+from backend.common.predictions.bpr.roles import (
+    DESIGN_DIM,
+    RatingContext,
+    RoleFilter,
+    RoleView,
+)
 from backend.common.predictions.bpr.rulebook import (
     bonus_keys_for_season,
     clamp,
     dt_to_epoch,
     finite_num,
-    foul_points,
     game_for_season,
     nested_pairs_for_season,
-    playoff_bonus_points,
-    robot_points,
     rp_values,
+    score_evidence,
+    ScoreEvidence,
     SUPPORTED_BONUS_SEASONS,
     SUPPORTED_SEASONS,
     Tier,
     tier_of,
 )
 from backend.common.predictions.bpr.scale import HyperParams, RobotHealth, SeasonScale
+from backend.common.predictions.bpr.tasks import alliance_credits, TASKS
 from backend.common.predictions.types import (
     AllianceMatchPrediction,
     BonusRPKey,
@@ -76,6 +94,7 @@ from backend.common.predictions.types import (
 
 _PO_BONUS_SHIFTS: Dict[Year, Tuple[int, int]] = {2016: (20, 25), 2017: (20, 100)}
 _BONUS_RP_KEYS: Tuple[BonusRPKey, ...] = ("rp_1", "rp_2", "rp_3")
+_WIN_RANK_TAU = 0.20
 _SAT_DECAY = 0.9975 * 0.9975
 _SAT_RIDGE = np.diag(np.array((80.0, 400.0), dtype=float))
 
@@ -157,6 +176,16 @@ class _PreMatchState:
     mix_b: Tuple[Tuple[int, float], ...]
     red: _SidePreMatch
     blue: _SidePreMatch
+
+
+@dataclass(frozen=True, slots=True)
+class _JointForecast:
+    """Layer 3's pre-match forecast, kept until the same match's update."""
+
+    grid: ScoreGrid
+    law: ScoreForecast
+    roles: Optional[RoleView]
+    bonus: Optional[BonusProposal]
 
 
 def match_winner_to_y_win(match: Match) -> float:
@@ -277,6 +306,18 @@ def _alliance_comp(mu_slice: np.ndarray, rank_tau: float) -> Tuple[float, ...]:
     )
 
 
+def _soft_rank_residual(
+    mu_slice: np.ndarray, top: float, bottom: float
+) -> Tuple[float, float]:
+    """How much the centered best/worst robot ratings change under a softer ranking."""
+    if len(mu_slice) != 6:
+        return 0.0, 0.0
+    totals = mu_slice[0::2] + mu_slice[1::2]
+    high, low = smooth_rank_weights(totals, _WIN_RANK_TAU)
+    mean = float(totals.mean())
+    return float(high @ totals) - mean - top, float(low @ totals) - mean - bottom
+
+
 def _huber_ridge_pair(
     mat_a: np.ndarray,
     vec_b: np.ndarray,
@@ -354,18 +395,24 @@ class BPRPredictor:
         self.bt = BradleyTerryGraph(pr)
         self.disp = PhysicalDispersion(prior_k=pr.effect_prior_k, dim=6)
         self.margin_cdf = SymMarginCDF()
-        # 11D zero-intercept antisymmetric exact-ADF logistic link: 8 base slots + QM dq_diff + 2D PO bracket.
+        # 13D zero-intercept antisymmetric exact-ADF logistic link: 8 base slots + QM dq_diff
+        # + 2D PO bracket + 2D soft-rank residuals.
         self.win_link = OnlineBayesLink(
-            11,
-            [0.10, 0.10, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.02, 0.08, 0.08],
+            13,
+            [0.10, 0.10] + [0.08] * 6 + [0.02] + [0.08] * 4,
             q=3e-6,
-            prior_mean=[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+            prior_mean=[1.0] + [0.0] * 12,
             exact_adf=True,
         )
         self.gmm = CleanCondGmm(kg=600.0, guard=400.0, sdscale=1.01, pool_decay=0.75)
         self.bonus = BonusModel(pr, use_synergy=True)
         self.fb_bonus = FallbackBonusModel()
         self.rp_joint = CoherentRPJoint(rho_prior=pr.copula_rho_prior)
+
+        # Layer 3. The slopes and both trust weights carry across seasons; roles do not.
+        self.readout: Optional[ScoreReadout] = None
+        self.roles: Optional[RoleFilter] = None
+        self.bonus_tilt = BonusTilt()
 
         # 14D physical match-level offset (simultaneous Huber ridge; decoupled is_finals + QM dq_own):
         # [wf_fast_ev0, wf_fast_ev1, wf_slow_ev0, wf_slow_ev1, is_po, is_finals,
@@ -387,12 +434,13 @@ class BPRPredictor:
         self.health.reset_season()
         self.graph.reset_season(season)
         self.bt.reset_season(season)
-        self.win_link.shrink_season(0.25, indices=(2, 3, 6, 7))
+        self.win_link.shrink_season(0.25, indices=(2, 3, 6, 7, 11, 12))
         self.disp.reset_season()
         self.bonus.reset_season(season)
         self.fb_bonus.reset_season()
         self.rp_joint.reset_season()
         self._reset_season_stats()
+        self._start_role_season(season)
         # Cap cross-season precision via congruent scaling across coordinates active in the finished
         # season so dormant features never erode geometrically across inactive seasons, while
         # enforcing a minimum SPD ridge floor on every coordinate.
@@ -413,6 +461,18 @@ class BPRPredictor:
                     self._phys_A[np.diag_indices_from(self._phys_A)] += pad
                 self._phys_w = np.linalg.solve(self._phys_A, self._phys_b)
         self._phys_season_seen[:] = False
+
+    def _start_role_season(self, season: Year) -> None:
+        if season not in TASKS:
+            self.roles = None
+            self.bonus_tilt.start_season(())
+            return
+        if self.readout is None:
+            self.readout = ScoreReadout(DESIGN_DIM)
+        else:
+            self.readout.next_season()
+        self.roles = RoleFilter(season)
+        self.bonus_tilt.start_season(bonus_keys_for_season(season))
 
     def end_season(self, season: Year) -> None:
         if self._season_closed:
@@ -546,15 +606,15 @@ class BPRPredictor:
 
     def _build_score_gmm(
         self,
-        m_sc: float,
-        sd_sc: float,
-        x_sc: float,
-        is_qm_gmm: bool,
-        mix: Tuple[Tuple[int, float], ...] = ((0, 1.0),),
+        side: _SidePreMatch,
+        is_qm: bool,
+        mix: Tuple[Tuple[int, float], ...],
+        refit: bool,
     ) -> ScoreGMM:
-        sd_c = max(sd_sc, 1.0)
-        w_z, mu_z, sd_z = self.gmm.components(x_sc, is_qm_gmm, self.scale.n)
-        base_means = m_sc + sd_c * mu_z
+        """Build the mixture behind the native PMF; `refit` moves it to the issued PMF."""
+        sd_c = max(side.sd, 1.0)
+        w_z, mu_z, sd_z = self.gmm.components(side.x_clean, is_qm, self.scale.n)
+        base_means = side.mu_clean + sd_c * mu_z
         base_stds = sd_c * sd_z
 
         weights_parts: List[np.ndarray] = []
@@ -570,6 +630,10 @@ class BPRPredictor:
         weights_arr = np.concatenate(weights_parts)
         means_arr = np.concatenate(means_parts)
         stds_arr = np.concatenate(stds_parts)
+        if refit and side.pmf is not None:
+            weights_arr, means_arr, stds_arr = refit_gmm(
+                weights_arr, means_arr, stds_arr, side.pmf
+            )
 
         keep = weights_arr > 1e-6
         weights_arr = weights_arr[keep]
@@ -786,7 +850,6 @@ class BPRPredictor:
         season: Year,
         need_pmf: bool = True,
         need_bonus: bool = True,
-        need_rp_pmf: bool = True,
     ) -> _PreMatchState:
         is_qm, is_finals, is_offseason = (
             comp_level == CompLevel.QM,
@@ -921,6 +984,9 @@ class BPRPredictor:
             ek, red, blue, days_map, is_offseason=is_offseason
         )
         tb_diff = red_s.t_bot - blue_s.t_bot
+        # A second temperature separates close substitutes from a clear first or last robot.
+        hi_r, lo_r = _soft_rank_residual(mu_t[: 2 * nr], red_s.t_top, red_s.t_bot)
+        hi_b, lo_b = _soft_rank_residual(mu_t[2 * nr :], blue_s.t_top, blue_s.t_bot)
         x_win = np.array(
             (
                 _logit(p_score),
@@ -934,6 +1000,8 @@ class BPRPredictor:
                 clamp(red_s.dq_own - blue_s.dq_own, -4.0, 4.0),
                 po_f * (red_s.po_seed - blue_s.po_seed),
                 po_f * (0.5 * (red_s.po_ub - blue_s.po_ub)),
+                hi_r - hi_b,
+                lo_r - lo_b,
             ),
             dtype=float,
         )
@@ -953,26 +1021,11 @@ class BPRPredictor:
                         side.mu_tot, side.sd, side.x_clean, is_qm
                     )
 
-        pt_tie = 0.0
-        if is_qm and (need_rp_pmf or (need_pmf and bkeys)):
-            pt_tie = self.rp_joint.tie_prob(p_win, red_s.pmf, blue_s.pmf, rho_opp)
-            if need_rp_pmf:
-                win_v, tie_v = rp_values(season)
-                for wp, own, other in (
-                    (p_win, red_s, blue_s),
-                    (1.0 - p_win, blue_s, red_s),
-                ):
-                    own.rp_pmf = self.rp_joint.pmf(
-                        wp,
-                        own.bonus,
-                        win_v,
-                        tie_v,
-                        nested_pairs,
-                        own.pmf,
-                        other.pmf,
-                        rho_opp,
-                        pt_override=pt_tie,
-                    )
+        pt_tie = (
+            self.rp_joint.tie_prob(p_win, red_s.pmf, blue_s.pmf, rho_opp)
+            if is_qm and need_pmf
+            else 0.0
+        )
 
         return _PreMatchState(
             p_win=p_win,
@@ -998,6 +1051,143 @@ class BPRPredictor:
             blue=blue_s,
         )
 
+    # ---- Layer 3: robot roles, joint score law, and bonus correction
+    def _joint_eligible(
+        self, red: Sequence[TeamKey], blue: Sequence[TeamKey], ev_type: EventType
+    ) -> bool:
+        """Official 3v3 matches of a season with a measured scoring partition."""
+        return (
+            self.roles is not None
+            and ev_type not in (EventType.OFFSEASON, EventType.PRESEASON)
+            and len(red) == len(blue) == 3
+            and len({*red, *blue}) == 6
+        )
+
+    def _joint_forecast(
+        self,
+        ek: EventKey,
+        red: Sequence[TeamKey],
+        blue: Sequence[TeamKey],
+        is_qm: bool,
+        pre: _PreMatchState,
+    ) -> Optional[_JointForecast]:
+        """Read-only joint score law and bonus correction on top of the native forecast.
+
+        Returns None, leaving the native forecast in place, only if the two score PMFs are
+        too far apart for any joint law to match the native win probability.
+        """
+        if not math.isfinite(pre.p_win):
+            raise ValueError(f"Non-finite win probability at event {ek}")
+        red_s, blue_s = pre.red, pre.blue
+        assert (
+            self.roles is not None
+            and self.readout is not None
+            and red_s.pmf is not None
+            and blue_s.pmf is not None
+        )
+        grid = ScoreGrid(red_s.pmf, blue_s.pmf)
+        view = self.roles.view(
+            ek,
+            red,
+            blue,
+            RatingContext(
+                p_win=pre.p_win,
+                top=np.array((red_s.t_top, blue_s.t_top)),
+                bottom=np.array((red_s.t_bot, blue_s.t_bot)),
+                strength=np.array((red_s.x_fg, blue_s.x_fg)),
+            ),
+        )
+        law = self.readout.forecast(
+            grid, pre.p_win, view.design if view is not None else None
+        )
+        if law is None:
+            return None
+        proposal = (
+            self.bonus_tilt.propose(red_s.bonus, blue_s.bonus, view.means, law)
+            if is_qm and view is not None
+            else None
+        )
+        return _JointForecast(grid=grid, law=law, roles=view, bonus=proposal)
+
+    def _observe_joint(
+        self,
+        pre: _PreMatchState,
+        ek: EventKey,
+        season: Year,
+        red: Sequence[TeamKey],
+        blue: Sequence[TeamKey],
+        is_qm: bool,
+        y_win: float,
+        scores: Tuple[int, int],
+        evidence: Tuple[ScoreEvidence, ScoreEvidence],
+        breakdowns: Tuple[Optional[Mapping[str, Any]], Optional[Mapping[str, Any]]],
+        flags: Tuple[Mapping[BonusRPKey, int], Mapping[BonusRPKey, int]],
+    ) -> None:
+        """Learn from the official result, scored against the forecast `pre` implies."""
+        joint = self._joint_forecast(ek, red, blue, is_qm, pre)
+        if joint is None:
+            return
+        assert self.roles is not None and self.readout is not None
+        if joint.bonus is not None:
+            self.bonus_tilt.observe(joint.bonus, *flags)
+        design = joint.roles.design if joint.roles is not None else None
+        self.readout.update(joint.grid, joint.law, design, *scores, y_win)
+        measured = (
+            alliance_credits(season, teams, side_evidence, bd)
+            for teams, side_evidence, bd in zip((red, blue), evidence, breakdowns)
+        )
+        self.roles.observe(
+            ek,
+            red,
+            blue,
+            [credits for credits in measured if credits is not None],
+            joint.grid.surprises(*scores),
+            joint.roles,
+            is_qm,
+        )
+
+    def _forecast(
+        self,
+        ek: EventKey,
+        red: Sequence[TeamKey],
+        blue: Sequence[TeamKey],
+        comp_level: CompLevel,
+        cur_time: Optional[int],
+        ev_type: EventType,
+        season: Year,
+    ) -> Tuple[_PreMatchState, bool]:
+        """Return the forecast to publish and whether Layer 3 replaced the native one."""
+        pre = self._prematch(ek, red, blue, comp_level, cur_time, ev_type, season)
+        is_qm = comp_level == CompLevel.QM
+        joint = (
+            self._joint_forecast(ek, red, blue, is_qm, pre)
+            if self._joint_eligible(red, blue, ev_type)
+            else None
+        )
+        if joint is not None:
+            pre.p_win, pre.pt_tie = joint.law.win, joint.law.draw
+            pre.red.pmf, pre.blue.pmf = joint.law.red, joint.law.blue
+            if joint.bonus is not None:
+                pre.red.bonus, pre.blue.bonus = self.bonus_tilt.issue(
+                    joint.bonus, pre.nested_pairs
+                )
+        if is_qm:
+            self._set_rp_pmfs(pre, season)
+        return pre, joint is not None
+
+    def _set_rp_pmfs(self, pre: _PreMatchState, season: Year) -> None:
+        """Build both ranking-point PMFs from the win, tie, and bonus marginals in `pre`."""
+        win_v, tie_v = rp_values(season)
+        for side, p_side in ((pre.red, pre.p_win), (pre.blue, 1.0 - pre.p_win)):
+            side.rp_pmf = self.rp_joint.pmf(
+                p_side,
+                side.bonus,
+                win_v,
+                tie_v,
+                pre.nested_pairs,
+                pt_override=pre.pt_tie,
+            )
+
     def predict_match(self, event: Event, match: Match) -> MatchPrediction:
         """Strictly read-only pre-match prediction directly from TBA Event & Match."""
         ek = event.key_name
@@ -1018,7 +1208,9 @@ class BPRPredictor:
             )
         # Unplayed matches lack actual_time, so fall back to scheduled time for hazard decay.
         cur_time = dt_to_epoch(match.actual_time or match.time)
-        pre = self._prematch(ek, red, blue, comp_level, cur_time, ev_type, season)
+        pre, tilted = self._forecast(
+            ek, red, blue, comp_level, cur_time, ev_type, season
+        )
 
         p_win = pre.p_win
         if not math.isfinite(p_win):
@@ -1031,24 +1223,8 @@ class BPRPredictor:
             prob = 1.0 - p_win
 
         is_qm = comp_level == CompLevel.QM
-        red_gmm = (
-            self._build_score_gmm(
-                pre.red.mu_clean, pre.red.sd, pre.red.x_clean, False, pre.mix_r
-            )
-            if pre.need_po_bon
-            else self._build_score_gmm(
-                pre.red.mu_tot, pre.red.sd, pre.red.x_clean, is_qm
-            )
-        )
-        blue_gmm = (
-            self._build_score_gmm(
-                pre.blue.mu_clean, pre.blue.sd, pre.blue.x_clean, False, pre.mix_b
-            )
-            if pre.need_po_bon
-            else self._build_score_gmm(
-                pre.blue.mu_tot, pre.blue.sd, pre.blue.x_clean, is_qm
-            )
-        )
+        red_gmm = self._build_score_gmm(pre.red, is_qm, pre.mix_r, tilted)
+        blue_gmm = self._build_score_gmm(pre.blue, is_qm, pre.mix_b, tilted)
         return MatchPrediction(
             winning_alliance=winning_alliance,
             prob=prob,
@@ -1081,10 +1257,10 @@ class BPRPredictor:
         red: Sequence[TeamKey],
         blue: Sequence[TeamKey],
         is_qm: bool,
-        actual_time: Optional[int],
+        cur_time: Optional[int],
         y_win: float,
-        rsc_clean: float,
-        bsc_clean: float,
+        rsc_clean: Optional[float],
+        bsc_clean: Optional[float],
         rp_r: Optional[Sequence[float]],
         rp_b: Optional[Sequence[float]],
         fp_r: Optional[float],
@@ -1097,7 +1273,7 @@ class BPRPredictor:
         sig = self.scale.sigma()
         h = self.scale.hyper(self.graph.gamma())
         days_map = {
-            t: self.health.days_since_last(t, ek, actual_time, EventType.OFFSEASON)
+            t: self.health.days_since_last(t, ek, cur_time, EventType.OFFSEASON)
             for t in (*red, *blue)
         }
         self.graph.update_match(
@@ -1133,7 +1309,7 @@ class BPRPredictor:
             self.scale.foul.mean,
             0.0,
             0.0,
-            actual_time,
+            cur_time,
             is_offseason=True,
         )
 
@@ -1283,24 +1459,42 @@ class BPRPredictor:
         if season != self.season:
             self.start_season(season)
 
-        # Use actual_time only so inaccurate schedule times do not skew pit turnaround learning.
-        actual_time = dt_to_epoch(match.actual_time)
+        # The same start-time clock as predict_match(); post_result_time is never a start time.
+        cur_time = dt_to_epoch(match.actual_time or match.time)
         bd = match.score_breakdown
         bd_r, bd_b = (
             (bd[AllianceColor.RED], bd[AllianceColor.BLUE])
             if bd is not None
             else (None, None)
         )
-        rp_r = robot_points(season, bd_r, len(red))
-        rp_b = robot_points(season, bd_b, len(blue))
-        fp_r, fp_b = foul_points(bd_r), foul_points(bd_b)
-        rsc_clean = max(
-            float(red_score) - playoff_bonus_points(season, bd_r, is_qm=is_qm), 0.0
+        ev_r = score_evidence(season, red_score, bd_r, len(red), is_qm)
+        ev_b = score_evidence(season, blue_score, bd_b, len(blue), is_qm)
+        rsc_clean, rp_r, fp_r = ev_r
+        bsc_clean, rp_b, fp_b = ev_b
+        flags_r = _extract_bonus_rps(season, bd_r)
+        flags_b = _extract_bonus_rps(season, bd_b)
+
+        # Layer 3 learns from the forecast as issued, so before Layers 1 and 2 learn anything.
+        # On a season's first match, that also means before the scale snaps to the new game.
+        observe_joint = functools.partial(
+            self._observe_joint,
+            ek=ek,
+            season=season,
+            red=red,
+            blue=blue,
+            is_qm=is_qm,
+            y_win=y_win,
+            scores=(red_score, blue_score),
+            evidence=(ev_r, ev_b),
+            breakdowns=(bd_r, bd_b),
+            flags=(flags_r, flags_b),
         )
-        bsc_clean = max(
-            float(blue_score) - playoff_bonus_points(season, bd_b, is_qm=is_qm),
-            0.0,
-        )
+        joint_pending = self._joint_eligible(red, blue, ev_type)
+        if joint_pending and self.scale.n == 0:
+            observe_joint(
+                self._prematch(ek, red, blue, comp_level, cur_time, ev_type, season)
+            )
+            joint_pending = False
 
         # Week-0 updates scale only; Match-1 skips 0-0 stubs; offseason stays isolated.
         if ev_type == EventType.PRESEASON:
@@ -1308,7 +1502,12 @@ class BPRPredictor:
                 rsc_clean, bsc_clean, rp_r, rp_b, fp_r, fp_b, is_w0=True
             )
             return
-        if self.scale.n == 0 and 0.5 * (rsc_clean + bsc_clean) < 1.0:
+        if (
+            self.scale.n == 0
+            and rsc_clean is not None
+            and bsc_clean is not None
+            and 0.5 * (rsc_clean + bsc_clean) < 1.0
+        ):
             return
         if ev_type == EventType.OFFSEASON:
             self._update_offseason(
@@ -1316,7 +1515,7 @@ class BPRPredictor:
                 red,
                 blue,
                 is_qm,
-                actual_time,
+                cur_time,
                 y_win,
                 rsc_clean,
                 bsc_clean,
@@ -1329,8 +1528,6 @@ class BPRPredictor:
         if self.scale.n == 0:
             self.scale.check_initial_snap(rsc_clean, bsc_clean, rp_r, rp_b, fp_r, fp_b)
 
-        flags_r = _extract_bonus_rps(season, bd_r)
-        flags_b = _extract_bonus_rps(season, bd_b)
         red_rp = _extract_qual_rp(
             season, is_qm, bd_r, y_win > 0.75, y_win == 0.5, flags_r
         )
@@ -1344,26 +1541,35 @@ class BPRPredictor:
                 self._seen_bkeys = sorted(set(self._seen_bkeys) | seen_obs)
 
         n_ge_4 = self.scale.n >= 4
-        need_pmf = is_qm and bool(self._active_bkeys(season))
+        need_pmf = joint_pending or (is_qm and bool(self._active_bkeys(season)))
         pre = self._prematch(
             ek,
             red,
             blue,
             comp_level,
-            actual_time,
+            cur_time,
             ev_type,
             season,
             need_pmf=need_pmf,
-            need_bonus=True,
-            need_rp_pmf=False,
         )
+        if joint_pending:
+            observe_joint(pre)
         red_s, blue_s = pre.red, pre.blue
         sig = pre.sig
-        err_r_pts, err_b_pts = rsc_clean - red_s.mu_clean, bsc_clean - blue_s.mu_clean
+        err_r_pts = rsc_clean - red_s.mu_clean if rsc_clean is not None else None
+        err_b_pts = bsc_clean - blue_s.mu_clean if bsc_clean is not None else None
         sd_r_c, sd_b_c = max(red_s.sd, 1.0), max(blue_s.sd, 1.0)
 
         if n_ge_4:
+            # Official outcomes remain valid labels, including a DQ or other adjustment.
             self.win_link.update(pre.x_win, y_win)
+        if (
+            n_ge_4
+            and rsc_clean is not None
+            and bsc_clean is not None
+            and err_r_pts is not None
+            and err_b_pts is not None
+        ):
             if not pre.need_po_bon:
                 self.margin_cdf.add(
                     ((rsc_clean - bsc_clean) / sig - pre.dm_clean) / math.sqrt(pre.v_d)
@@ -1444,17 +1650,18 @@ class BPRPredictor:
             self._z_pop_mean += w_z * float(np.mean([pre.z_map[t] for t in keys_z]))
             self._zu_pop_mean += w_z * float(np.mean([pre.zu_map[t] for t in keys_z]))
 
-        v_al_r, v_al_b = max(red_s.va, 1e-4), max(blue_s.va, 1e-4)
-        denom = math.sqrt(
-            max(red_s.v_ep_pmf + v_al_r, 1e-4) * max(blue_s.v_ep_pmf + v_al_b, 1e-4)
-        )
-        c_ep_rb = 0.5 * (red_s.v_ep + blue_s.v_ep - pre.v_ep_d)
-        self.scale.record_corr(
-            err_r_pts / sd_r_c,
-            err_b_pts / sd_b_c,
-            r_ep=c_ep_rb / denom,
-            s_m=math.sqrt(v_al_r * v_al_b) / denom,
-        )
+        if err_r_pts is not None and err_b_pts is not None:
+            v_al_r, v_al_b = max(red_s.va, 1e-4), max(blue_s.va, 1e-4)
+            denom = math.sqrt(
+                max(red_s.v_ep_pmf + v_al_r, 1e-4) * max(blue_s.v_ep_pmf + v_al_b, 1e-4)
+            )
+            c_ep_rb = 0.5 * (red_s.v_ep + blue_s.v_ep - pre.v_ep_d)
+            self.scale.record_corr(
+                err_r_pts / sd_r_c,
+                err_b_pts / sd_b_c,
+                r_ep=c_ep_rb / denom,
+                s_m=math.sqrt(v_al_r * v_al_b) / denom,
+            )
         self.health.update(
             ek,
             red,
@@ -1464,9 +1671,9 @@ class BPRPredictor:
             fp_r,
             fp_b,
             self.scale.foul.mean,
-            err_r_pts / max(red_s.sd_raw, 1.0),
-            err_b_pts / max(blue_s.sd_raw, 1.0),
-            actual_time,
+            err_r_pts / max(red_s.sd_raw, 1.0) if err_r_pts is not None else None,
+            err_b_pts / max(blue_s.sd_raw, 1.0) if err_b_pts is not None else None,
+            cur_time,
             is_offseason=False,
             red_dqs=red_dqs,
             blue_dqs=blue_dqs,

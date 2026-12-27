@@ -3,7 +3,7 @@
 **BPR (Bayesian Power Rating)** is an online match prediction model for The Blue Alliance. Given the six teams on the field before a match starts, BPR predicts:
 
 - **Who will win** (with a calibrated win probability, plus the chance of a tie),
-- **How many points each alliance will score** (an expected score, spread/variance, and the full Gaussian mixture score distribution), and
+- **How many points each alliance will score** (an expected score, spread/variance, and a Gaussian mixture of the score distribution), and
 - **How many Ranking Points (RPs) each alliance will earn** (win/tie RP plus each game-specific bonus RP).
 
 BPR is **strictly online** and **standalone**: it learns match by match as a season unfolds using only historical and live TBA match data, with no external rating services and no access to future match results.
@@ -13,8 +13,8 @@ BPR is **strictly online** and **standalone**: it learns match by match as a sea
 BPR is structured around the FRC game rules and a compact set of fixed priors:
 
 - **Rulebook-first structure:** Game-specific structure comes directly from the published FRC Game Manual (scoring structure, foul transfers, and RP rules), while game-dependent quantities (scoring scale, defense strength, score spread, and RP correlations) are learned online from match results.
-- **Minimal tuning knobs:** The Layer-1 core rating engine and primary calibration interfaces are governed by **30 frozen physical priors** in `BPRPrior` (such as year-to-year persistence, between-event drift, pit-turnaround recovery, and win-to-bonus correlation), alongside fixed module-level regularization defaults in the Layer-2 calibration heads.
-- **Tuned once, then frozen:** Those priors were tuned on the `2016–2024` training seasons (8 distinct FRC games, excluding 2021) and frozen prior to out-of-sample evaluation on `2025 REEFSCAPE` and `2026 REBUILT` (see Section 2), with no per-season retuning.
+- **Minimal tuning knobs:** The Layer-1 core rating engine and primary calibration interfaces are governed by **30 frozen physical priors** in `BPRPrior` (such as year-to-year persistence, between-event drift, pit-turnaround recovery, and win-to-bonus correlation), alongside fixed module-level regularization defaults in the Layer-2 calibration heads and the Layer-3 role model.
+- **Tuned, then frozen:** Those priors were tuned on the `2016–2024` training seasons (8 distinct FRC games, excluding 2021), and each model version was frozen prior to out-of-sample evaluation on `2025 REEFSCAPE` and `2026 REBUILT` (see Section 2), with no per-season retuning.
 
 ---
 
@@ -124,7 +124,7 @@ As later events connect previously separate regions (through cross-regional trav
 
 ### Step 3: Match Realism, Score Curves & Win Probability
 
-Raw team ratings alone miss several important match-day dynamics. BPR's second layer models these physical effects online:
+Raw team ratings alone miss several important match-day dynamics. BPR's second layer models these physical effects online. Its output is the **native forecast**, which Step 5 then refines:
 
 - **Event warmup:** Robots tend to score lower in their first 2–3 matches of an event as teams tune and stabilize their robots, then climb along an exponential warmup curve. BPR tracks separate curves for a team's first event of the season vs. later events.
 - **Robot health & pit turnaround (`RobotHealth`):** If a robot that has previously scored individual points posts zero (`u = 0`), BPR raises a short-term **breakdown hazard** scaled by how reliably that robot normally scores `u > 0`. That hazard decays exponentially with pit turnaround time (half-life ~30 minutes), reflecting the chance the pit crew fixes the robot before its next match. (In climb-only games like 2026 where many healthy robots never climb, BPR automatically suppresses chronic non-climber penalties and only flags sudden drops by established climbers.) BPR also carries forward each robot's clipped previous-match score residual within the same event.
@@ -133,11 +133,8 @@ Raw team ratings alone miss several important match-day dynamics. BPR's second l
   - Teams with elevated qualification disqualification (DQ) rates carry a shrunk DQ adjustment into expected scores and win probability.
   - Strong opponents suppress shared scoring slightly via defense (learned separately for qualification vs. playoff play).
   - In playoffs, a fixed 3-robot alliance plays together repeatedly; BPR learns a small alliance-specific **synergy** adjustment and tracks qualification-seed and upper-bracket context.
-- **Full score distributions, not just one number (`CleanCondGmm`):** FRC alliance scores are not strictly Gaussian; they can be slightly skewed or have wider spreads for high-scoring, volatile, or playoff matches. BPR estimates match-specific variance (`PhysicalDispersion`) and fits a 5-component conditional Gaussian mixture per score/playoff regime to historical score residuals (blended smoothly with the global mixture as a season warms up), turning each alliance's prediction into a smooth **discrete probability distribution over integer scores** (0, 1, 2, ..., with any continuous mass below 0 floored at 0). From this distribution, TBA reports:
-  - `score`: the exact mean (expected value) of the integer-discretized zero-floored score PMF,
-  - `score_var`: the exact variance of that discrete score PMF, and
-  - `score_gmm`: the active continuous point-space Gaussian mixture components (`weights`, `means`, `stds` in points; length varies when blending global and regime mixtures or playoff bonus shifts, with mass below 0 floored at 0 when forming the discrete PMF), allowing downstream charts and API consumers to plot the skewed/heavy-tailed score curve or reconstruct the discrete CDF directly.
-- **Win probability fusion:** BPR combines the score-margin win probability with a separate **head-to-head Bradley–Terry win model** (which estimates win strength directly from win/loss/tie outcomes rather than score margins) using an online Bayesian logistic model that is mathematically guaranteed to be **strictly Red/Blue symmetric** (swapping Red and Blue always produces exact mirror-image predictions). Reported `prob` follows the tie-split convention $\text{prob} = P(\text{win}) + 0.5 \cdot P(\text{tie})$ for the favored `winning_alliance` (consistent with tie outcome $y = 0.5$ in Win Brier).
+- **Full score distributions, not just one number (`CleanCondGmm`):** FRC alliance scores are not strictly Gaussian; they can be slightly skewed or have wider spreads for high-scoring, volatile, or playoff matches. BPR estimates match-specific variance (`PhysicalDispersion`) and fits a 5-component conditional Gaussian mixture per score/playoff regime to historical score residuals (blended smoothly with the global mixture as a season warms up), turning each alliance's prediction into a smooth **discrete probability distribution over integer scores** (0, 1, 2, ..., with any continuous mass below 0 floored at 0).
+- **Win probability fusion:** BPR combines the score-margin win probability with a separate **head-to-head Bradley–Terry win model** (which estimates win strength directly from win/loss/tie outcomes rather than score margins) using an online Bayesian logistic model that is mathematically guaranteed to be **strictly Red/Blue symmetric** (swapping Red and Blue always produces exact mirror-image predictions). It also looks at how far each alliance's best and weakest robots stand out, using two **soft ranks** so that near-equal robots share credit instead of swapping places on a tiny rating change. Reported `prob` follows the tie-split convention $\text{prob} = P(\text{win}) + 0.5 \cdot P(\text{tie})$ for the favored `winning_alliance` (consistent with tie outcome $y = 0.5$ in Win Brier).
 
 ### Step 4: Bonus Ranking Points & Correlated RP Outcomes
 
@@ -145,6 +142,22 @@ In FRC qualification matches, teams are ranked by **Ranking Points (RPs)**: win/
 
 1. **Rule-aware bonus channels (`BonusModel`):** Rather than treating a bonus RP as an opaque yes/no coin flip, BPR models the *underlying game mechanics* from the score breakdown, such as expected Fuel/Notes/Coral counts (`ResidualSumChannel`), per-robot climb/tower capability levels (`DriftingRobotChannel`, respecting exact caps like 2026's 2-robot Auto Tower limit and 2023's 1-robot Auto Charge Station limit), and Coopertition probabilities (estimating whether *both* alliances will cooperate to lower a threshold). For future seasons whose game-specific rules are not yet encoded, `FallbackBonusModel` learns bonus probabilities online directly from team skill and event tier.
 2. **Coherent win + bonus correlation (`CoherentRPJoint`):** Winning a match and earning bonus RPs are **not independent**: an alliance with a high Fuel count is more likely to win the match *and* earn both Fuel RPs. BPR learns the statistical correlation ($\rho$) between winning and each bonus RP, the correlation ($\psi$) among bonus RPs, and exact nesting rules (for example, in 2026, earning Supercharged guarantees Energized, so $P(\text{Supercharged}) \le P(\text{Energized})$).
+
+### Step 5: Robot Roles & the Joint Score Law
+
+Steps 1–4 rate how *much* each robot contributes. They do not ask what *kind* of points it contributes, and they forecast the winner and the two scores separately. The third layer does both. It reads the native forecast but never feeds back into it: Layers 1 and 2 learn exactly as if Layer 3 did not exist.
+
+1. **Robot roles (`RoleFilter`):** For each season from 2016 to 2026 (there was no 2021 season), `tasks.py` lists official breakdown fields that split an alliance's shared points into autonomous actions, one main task, and two alternate tasks. BPR tracks six numbers per robot (shared total, those four splits, and individually credited points) with an event-block Kalman filter that keeps the covariance between teammates and allows for sudden jumps, such as a broken or newly working mechanism. The season's units are frozen after the first 64 fully measured qualification alliances (32 matches). Before that, the role model makes no forecast.
+2. **One joint score law (`ScoreGrid`, `ScoreReadout`):** BPR builds a single joint distribution over (red score, blue score) from the two native score curves, tilted so that it reproduces the native win probability. Then 47 antisymmetric matchup features (strengths against weaknesses, weakest links, recent form, and defensive pressure) shift it further, by an amount learned online. The win probability, tie probability, and both score curves are read from this one law, so they always agree with each other. Playoff matches therefore report a small nonzero `tie_prob` as well.
+3. **Bonus correction (`BonusTilt`):** Each bonus RP gets a small logit correction based on how the three robots complement each other and on the joint score law. One trust weight, learned across bonuses and seasons, scales the correction toward zero when it is not helping. Nested bonuses stay ordered.
+
+From the final score curves, TBA reports:
+
+- `score`: the exact mean (expected value) of the discrete score PMF,
+- `score_var`: the exact variance of that PMF, and
+- `score_gmm`: a continuous Gaussian mixture (`weights`, `means`, `stds` in points) for charts and API consumers. Mass below 0 belongs at 0. When Layer 3 is active the PMF is no longer an exact Gaussian mixture, so the native components are refit to it with a few EM steps. Across the golden test matches, the refit CDF stays within `0.003` of the PMF's.
+
+Layer 3 needs an official 3v3 match from a season listed in `tasks.py`. Everything else (offseason and preseason events, 2015 and earlier, and **2027 and later until its scoring fields are added to `tasks.py` (`TASKS`, `AUTO_ACTIONS`, `_MOVEMENT`, and `_alternate_tasks`)**) uses the native forecast from Steps 1–4 unchanged.
 
 ---
 
@@ -169,8 +182,8 @@ To ensure honest out-of-sample evaluation on unseen FRC games, seasons were sepa
 | :--- | :---: | ---: | ---: | :--- |
 | **Warmup** | `2002–2015` | *(unscored)* | — | Warms multi-year team program priors before modern 2016+ breakdowns begin. Never scored. |
 | **Train** | `2016–2024` | `116,239` | `1,279` | Used during model design and tuning across 8 distinct FRC games (2021 had no official matches). |
-| **Validation** | `2025 REEFSCAPE` | `17,846` | `203` | Held-out unseen game (introducing 3 bonus RPs and 3-pt win RPs) used only for out-of-sample validation after freezing model changes. |
-| **Sealed Test** | `2026 REBUILT` | `18,372` | `213` | Single-use confirmatory holdout kept sealed until final evaluation on an unseen FRC game. |
+| **Validation** | `2025 REEFSCAPE` | `17,846` | `203` | Held-out game (introducing 3 bonus RPs and 3-pt win RPs) used only for out-of-sample validation after freezing model changes. Reused across model versions, so it is not a fresh holdout for v7. |
+| **Sealed Test** | `2026 REBUILT` | `18,372` | `213` | Confirmatory holdout. Every opening is logged. v7 was scored once, in a run registered before the data was opened, with no model changes afterward. An earlier BPR version had already been scored on it. |
 
 ### Evaluation Metrics
 
@@ -187,36 +200,37 @@ To ensure honest out-of-sample evaluation on unseen FRC games, seasons were sepa
 
 | Model | Win Acc | Win Brier | Win Log Loss | Score MAE | PIT TV | CovErr | RP MAE | Bonus Brier |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **BPR** | **`75.41%`** | **`0.16022`** | **`0.48959`** | **`23.47`** | `0.0063` | `0.0009` | **`0.716`** | **`0.10569`** |
+| **BPR** | **`75.54%`** | **`0.15962`** | **`0.48808`** | **`23.35`** | `0.0070` | `0.0011` | **`0.712`** | **`0.10520`** |
 | match13 xP | `74.96%` | `0.16468` | `0.50236` | `25.67` | — | — | `0.831` | `0.11670` |
 | Statbotics EPA | `70.39%` | `0.19486` | `0.58760` | `35.58` | — | — | `0.945` | `0.12611` |
 | Legacy TBA OPR | `69.07%` | `0.19826` | `0.59666` | `28.85` | — | — | `1.000` | — |
 
-> Compared to Legacy TBA OPR across `2016–2024`, BPR cuts Win Brier by **`0.0380`** (`−380 bps`: `0.19826 → 0.16022`), improves Win Accuracy by **`+6.34` percentage points**, and cuts Score MAE by **`5.38` points**, while achieving near-nominal score interval coverage (`50.1% / 80.1% / 89.9% / 94.9%` vs. nominal `50 / 80 / 90 / 95%`).
+> Compared to Legacy TBA OPR across `2016–2024`, BPR cuts Win Brier by **`0.0386`** (`−386 bps`: `0.19826 → 0.15962`), improves Win Accuracy by **`+6.47` percentage points**, and cuts Score MAE by **`5.50` points**, while achieving near-nominal score interval coverage (`50.2% / 80.0% / 89.9% / 94.9%` vs. nominal `50 / 80 / 90 / 95%`).
 
 #### 2. Validation Split: `2025 REEFSCAPE` (`17,846` matches / `203` events)
 
 | Model | Win Acc | Win Brier | Win Log Loss | Score MAE | PIT TV | CovErr | RP MAE | Bonus Brier |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **BPR** | **`79.28%`** | **`0.13763`** | **`0.42589`** | **`17.73`** | `0.0086` | `0.0016` | **`1.017`** | **`0.13575`** |
+| **BPR** | **`79.87%`** | **`0.13515`** | **`0.41944`** | **`17.57`** | `0.0120` | `0.0009` | **`1.001`** | **`0.13435`** |
 | match13 xP | `78.91%` | `0.14303` | `0.44161` | `19.50` | — | — | `1.132` | `0.14110` |
 | Statbotics EPA | `77.82%` | `0.1495` | `0.4596` | `21.84` | — | — | `1.235` | — |
 | Legacy TBA OPR | `73.32%` | `0.1745` | `0.5253` | `22.85` | — | — | `1.420` | — |
 
-> On unseen `2025 REEFSCAPE`, BPR achieved `50.3% / 80.3% / 90.1% / 95.0%` actual score interval coverage (`CovErr = 0.0016`) and improved over Legacy TBA OPR by **`+5.96` percentage points** in Win Accuracy, **`−0.0369`** in Win Brier (`−369 bps`), **`−5.12`** in Score MAE, and **`−0.403`** in RP MAE.
+> On `2025 REEFSCAPE`, BPR achieved `50.1% / 80.1% / 89.9% / 94.9%` actual score interval coverage (`CovErr = 0.0009`) and improved over Legacy TBA OPR by **`+6.55` percentage points** in Win Accuracy, **`−0.0393`** in Win Brier (`−393 bps`), **`−5.28`** in Score MAE, and **`−0.419`** in RP MAE.
 
 #### 3. Sealed Test Split: `2026 REBUILT` (`18,372` matches / `213` events)
 
 | Model | Win Acc | Win Brier | Win Log Loss | Score MAE | PIT TV | CovErr | RP MAE | Bonus Brier |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **BPR** | **`81.48%`** | **`0.12809`** | **`0.40013`** | **`46.44`** | `0.0120` | `0.0025` | **`0.764`** | **`0.05542`** |
+| **BPR** | **`81.63%`** | **`0.12765`** | **`0.39915`** | **`46.16`** | `0.0118` | `0.0022` | **`0.759`** | **`0.05515`** |
 | match13 xP | `80.32%` | `0.13600` | `0.42261` | `51.85` | — | — | `1.000` | `0.05804` |
 
-> On the sealed `2026 REBUILT` season (a high-scoring game with new Fuel & Tower mechanics), BPR achieved `81.48%` Win Accuracy, `0.12809` Win Brier, `0.0120` `PIT TV`, and `0.0025` `CovErr` while running at `~116–146 matches/sec` model-only throughput (~2.5 minutes per full season).
+> On the sealed `2026 REBUILT` season (a high-scoring game with new Fuel & Tower mechanics), BPR achieved `81.63%` Win Accuracy, `0.12765` Win Brier, `0.0118` `PIT TV`, and `0.0022` `CovErr`.
 
 ### Trade-Offs & Caveats
 
 - **Smooth score distributions vs. coarse scoring quanta (`2016–2017`):** In `2017 STEAMWORKS`, scores moved in large discrete jumps (rotors worth 40–100 points, climb worth 50 points). BPR intentionally uses a **smooth** continuous-mixture probability curve rather than modeling every game's exact point multiples. That slightly reduces exact-integer score likelihood on `2016–2017` in exchange for simpler code, cleaner percentile curves, and virtually no accuracy difference on modern `2019–2026` games.
+- **Speed and memory:** Layer 3 makes BPR slower and larger. Predicting and updating all 16,957 official 2024 matches takes about 5 minutes on one core of a developer workstation (`57` matches/sec), against 3.3 minutes for v4.5. The process ends that season using about `260 MB`, against `140 MB`.
 - **First-event uncertainty:** On Match 1 of a team's first event of the season, BPR relies on multi-year program history; it cannot know from match scores alone whether a team rebuilt its robot overnight or brought a new rookie design until the robot hits the field.
 
 ---
@@ -231,6 +245,10 @@ To ensure honest out-of-sample evaluation on unseen FRC games, seasons were sepa
 | `distribution.py` | `PhysicalDispersion`, `SymMarginCDF`, `OnlineBayesLink`, and `CleanCondGmm` smooth score PMFs. |
 | `rulebook.py` | Self-contained 2016–2026 FRC rulebook tables and TBA score breakdown extractors. |
 | `bonus.py` | Rule-aware bonus RP channels (`BonusModel`, `FallbackBonusModel`) and 2-factor Gaussian RP copula (`CoherentRPJoint`). |
+| `tasks.py` | Per-season breakdown fields behind each robot role (`TASKS`, `AUTO_ACTIONS`), read only after a match is played. |
+| `roles.py` | `RoleFilter`, the 6-part robot-role posterior and its 47 matchup features. |
+| `joint.py` | `ScoreGrid` and `ScoreReadout`, the joint red/blue score law behind the final win, tie, and score forecasts. |
+| `bonus_tilt.py` | `BonusTilt`, the role-aware correction to each bonus RP probability. |
 | `predictor.py` | `BPRPredictor` orchestrator exposing `start_season()`, `end_season()`, read-only `predict_match(event, match)`, and causal `update(event, match)`. |
 
 ```python

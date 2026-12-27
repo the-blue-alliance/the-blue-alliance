@@ -276,7 +276,7 @@ def test_shadow_event_summary_strict_json_and_dirty_check() -> None:
         ranking_prediction_stats=None,
     )
     path, payload_bytes = store.save_shadow_event(2026, "2026stor", ev_pred)
-    assert path == "predictions/bpr_v4.5/shadow/2026/events/2026stor.json"
+    assert path == "predictions/bpr_v7/shadow/2026/events/2026stor.json"
     assert payload_bytes > 0
     loaded_ev = store.load_shadow_event(2026, "2026stor")
     assert loaded_ev is not None
@@ -297,7 +297,7 @@ def test_shadow_event_summary_strict_json_and_dirty_check() -> None:
     ).isoformat() + "Z"
     summary = _sample_summary(2026, generated_utc=future_ts)
     s_path = store.save_shadow_summary(2026, summary)
-    assert s_path == "predictions/bpr_v4.5/shadow/2026/summary.json"
+    assert s_path == "predictions/bpr_v7/shadow/2026/summary.json"
     assert store.load_shadow_summary(2026) == summary
 
     # With a recent summary.json and no newer Match.updated, dirty check returns False.

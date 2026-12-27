@@ -400,6 +400,17 @@ def _mutual_coop(bd: Mapping[str, Any], obd: Mapping[str, Any]) -> Optional[bool
     )
 
 
+def reef_coop(bd: Mapping[str, Any]) -> Optional[bool]:
+    """2025 REEFSCAPE Coopertition criterion; a missing flag is unknown, not a failed criterion."""
+    flag = bd.get("coopertitionCriteriaMet")
+    if isinstance(flag, bool) or (isinstance(flag, int) and flag in (0, 1)):
+        return bool(flag)
+    count = finite_num(bd.get("wallAlgaeCount"))
+    if count is None or count < 0 or not count.is_integer():
+        return None
+    return count >= 2
+
+
 def _points_2019_sandstorm(b: Mapping[str, Any], n: int) -> Optional[float]:
     line, lvl = b.get(f"habLineRobot{n}"), b.get(f"preMatchLevelRobot{n}")
     if line is None or lvl is None:
@@ -486,6 +497,11 @@ def _rocket_max(bd: Mapping[str, Any]) -> Optional[int]:
 def _robot_state(
     season: int, bd: Mapping[str, Any], tmpl: str, table: Mapping[str, int], n: int
 ) -> Optional[int]:
+    if season == 2019:
+        # A robot that never left its starting HAB level earns no climb credit.
+        line = bd.get(f"habLineRobot{n}")
+        if line is None or line == "None":
+            return None if line is None else 0
     if season == 2023:
         return _charge_state_2023(bd, n)
     if season == 2026:
@@ -539,18 +555,22 @@ def robot_points(
     )
 
     def _station(n: int) -> Optional[float]:
+        if season == 2019:
+            # A robot still on its starting level earns neither departure nor climb points.
+            tmpl, table, levels = ROBOT_DEFS[2019]["hab"]
+            state = _robot_state(2019, b, tmpl, table, n)
+            departure = _points_2019_sandstorm(b, n)
+            if state is None or departure is None:
+                return None
+            return departure + levels[state]
         pts = 0.0
         for tmpl, table in specs:
             v = b.get(tmpl.format(n=n))
             if v is None:
                 return None
             pts += float(table.get(str(v), 0))
-        if season in (2019, 2023):
-            extra = (
-                _points_2019_sandstorm(b, n)
-                if season == 2019
-                else _charge_2023(b, n, include_park=True, auto_div=auto_div_2023)
-            )
+        if season == 2023:
+            extra = _charge_2023(b, n, include_park=True, auto_div=auto_div_2023)
             if extra is None:
                 return None
             pts += extra
@@ -584,6 +604,66 @@ def playoff_bonus_points(
         (v for k in keys if (v := finite_num(alliance_breakdown.get(k))) is not None),
         0.0,
     )
+
+
+class ScoreEvidence(NamedTuple):
+    """One alliance's physical score components, or all None when they cannot be trusted."""
+
+    total: Optional[
+        float
+    ]  # Includes fouls; excludes adjustments and playoff-only bonuses
+    robot: Optional[List[float]]
+    foul: Optional[float]
+
+
+_NO_EVIDENCE = ScoreEvidence(None, None, None)
+
+
+def score_evidence(
+    season: Year,
+    score: float,
+    bd: Optional[Mapping[str, Any]],
+    n_robots: int,
+    is_qm: bool,
+) -> ScoreEvidence:
+    """Return the physical total, per-robot credits, and fouls behind an official score.
+
+    Reconciles `adjustPoints` before subtracting playoff-only bonuses. If the published
+    components cannot substantiate a correction, this side is masked rather than teaching
+    the model zero production or a negative shared score. Official results never change.
+    """
+    foul = foul_points(bd)
+    total = float(score)
+    if season not in SUPPORTED_SEASONS:
+        return ScoreEvidence(total, None, foul)
+    robot = robot_points(season, bd, n_robots)
+    if bd and bd.get("adjustPoints"):
+        adj = finite_num(bd["adjustPoints"])
+        auto, tele = finite_num(bd.get("autoPoints")), finite_num(
+            bd.get("teleopPoints")
+        )
+        # CHARGED UP reports links outside the auto/teleop subtotals.
+        links = finite_num(bd.get("linkPoints")) if season == 2023 else 0.0
+        if (
+            adj is None
+            or auto is None
+            or tele is None
+            or foul is None
+            or links is None
+            or min(auto, tele, foul, links) < 0.0
+            or finite_num(bd.get("totalPoints", score)) != score
+            or auto + tele + links + foul + adj != score
+        ):
+            return _NO_EVIDENCE
+        total -= adj
+    total -= playoff_bonus_points(season, bd, is_qm)
+    if (
+        not math.isfinite(total)
+        or total < 0.0
+        or (foul is not None and total < foul + sum(robot or ()))
+    ):
+        return _NO_EVIDENCE
+    return ScoreEvidence(total, robot, foul)
 
 
 def sum_obs(season: Year, bd: Optional[Mapping[str, Any]]) -> Dict[str, float]:
@@ -636,6 +716,8 @@ def bin_obs(
     out: Dict[str, int] = {}
     for name, key, pred, numeric in _BIN_SPECS.get(season, ()):
         raw = finite_num(bd.get(key)) if numeric else bd.get(key)
+        if season == 2025 and name == "coop":
+            raw = reef_coop(bd)
         if raw is not None:
             out[name] = int(pred(raw))
     return out
@@ -713,11 +795,13 @@ def rule_met(
         )
         if leaves is not None and (ac := finite_num(g("autoCoralCount"))) is not None:
             out["rp_1"] = int(leaves == 3 and ac >= 1.0)
-        lv, coop = _reef_levels(bd), _mutual_coop(bd, obd_map)
-        if lv is not None and coop is not None:
-            out["rp_2"] = int(
-                sum(1 for c in lv if c >= thr["coral"]) >= (3 if coop else 4)
-            )
+        lv = _reef_levels(bd)
+        if lv is not None:
+            n_levels = sum(1 for c in lv if c >= thr["coral"])
+            coop_flags = (reef_coop(bd), reef_coop(obd_map))
+            # Only exactly three qualifying levels depend on mutual cooperation.
+            if n_levels != 3 or False in coop_flags or None not in coop_flags:
+                out["rp_2"] = int(n_levels == 4 or (n_levels == 3 and all(coop_flags)))
     elif season == 2026 and (fuel := _fuel_2026(bd)) is not None:
         out["rp_1"] = int(fuel >= thr["energized"])
         out["rp_2"] = int(fuel >= thr["supercharged"])

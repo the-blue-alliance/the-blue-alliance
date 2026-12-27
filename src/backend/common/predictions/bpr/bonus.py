@@ -1,4 +1,4 @@
-"""Team-deconfounded bonus channels, Spike-and-Slab hardware mixture, & fast RP copula (`bpr` v4.5).
+"""Team-deconfounded bonus channels, Spike-and-Slab hardware mixture, & fast RP copula (`bpr`).
 
 Architecture:
 1. `_EventKalmanFilter` & `ResidualSumChannel`: conjugate Gaussian centered-count channel with
@@ -54,6 +54,7 @@ from backend.common.predictions.bpr.rulebook import (
     CHARGE_EG_PTS_2023,
     clamp,
     finite_num,
+    reef_coop,
     ROBOT_DEFS,
     robot_obs,
     rule_met,
@@ -1776,16 +1777,22 @@ class BonusModel:
             }
             for tms, so in ((red, s_r), (blue, s_b))
         ]
-        if coop_spec is not None and coop_spec[1] in bd_r and coop_spec[1] in bd_b:
+        if coop_spec is not None and bd_r and bd_b:
             kind, field, tag, bfield, skeys = coop_spec
-            if (
-                pair := self._coop_pair(kind, red, blue, xr, xb, ek, dm, zm)
-            ) is not None:
+            coop_r, coop_b = (
+                reef_coop(bd) if s_yr == 2025 else bd.get(field) for bd in (bd_r, bd_b)
+            )
+            pair = (
+                self._coop_pair(kind, red, blue, xr, xb, ek, dm, zm)
+                if coop_r is not None and coop_b is not None
+                else None
+            )
+            if pair is not None:
                 p_r, p_b, yr_b, yb_b = (
                     clamp(pair[0], 0.02, 0.98),
                     clamp(pair[1], 0.02, 0.98),
-                    bool(bd_r.get(field)),
-                    bool(bd_b.get(field)),
+                    bool(coop_r),
+                    bool(coop_b),
                 )
                 pc = clamp(
                     _bivar_orthant(ndtri(p_r), ndtri(p_b), self._coop_rho(tag)),
