@@ -55,7 +55,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-react": "^7.37.4",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jest-cli": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "jest-puppeteer": "^11.0.0",
