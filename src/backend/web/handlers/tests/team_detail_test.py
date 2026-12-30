@@ -2,6 +2,7 @@ import json
 from datetime import datetime
 from typing import Generator
 
+import pytest
 from bs4 import BeautifulSoup
 from freezegun import freeze_time
 from google.appengine.ext import ndb
@@ -14,6 +15,7 @@ from backend.common.consts.event_type import EventType
 from backend.common.consts.media_type import MediaType
 from backend.common.consts.webcast_status import WebcastStatus
 from backend.common.consts.webcast_type import WebcastType
+from backend.common.manipulators.district_manipulator import DistrictManipulator
 from backend.common.memcache_models.webcast_online_status_memcache import (
     WebcastOnlineStatusMemcache,
 )
@@ -64,6 +66,41 @@ def test_page_title(web_client: Client, ndb_stub) -> None:
         helpers.get_page_title(resp.data)
         == "The 254 Team - Team 254 (2020) - The Blue Alliance"
     )
+
+
+@pytest.mark.parametrize("has_event_results", [False, True])
+def test_district_ranking_visibility(
+    web_client: Client, setup_full_team, taskqueue_stub, has_event_results: bool
+) -> None:
+    district = District.get_by_id("2019tx")
+    assert district is not None
+    district.rankings = [
+        {
+            "team_key": "frc148",
+            "rank": 1,
+            "point_total": 10,
+            "rookie_bonus": 10,
+            "event_points": (
+                [
+                    {
+                        "event_key": "2019txdls",
+                        "qual_points": 0,
+                        "elim_points": 0,
+                        "alliance_points": 0,
+                        "award_points": 0,
+                        "total": 0,
+                    }
+                ]
+                if has_event_results
+                else []
+            ),
+        }
+    ]
+    DistrictManipulator.createOrUpdate(district)
+
+    resp = web_client.get("/team/148/2019")
+    assert resp.status_code == 200
+    assert (b"Team 148 ranked" in resp.data) == has_event_results
 
 
 def test_team_info(web_client: Client, setup_full_team) -> None:
