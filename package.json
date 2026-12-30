@@ -66,7 +66,7 @@
     "process": "^0.11.10",
     "puppeteer": "^26.3.0",
     "style-loader": "^4.0.0",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.0",
     "typescript": "^7.1.2",
     "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3"
