@@ -402,7 +402,7 @@ class TeamRenderer:
         last_competed = None
         if len(participation_years) > 0:
             last_competed = max(participation_years)
-        current_year = datetime.date.today().year
+        current_year = SeasonHelper.get_current_season()
 
         return sorted(participation_years), last_competed, current_year
 

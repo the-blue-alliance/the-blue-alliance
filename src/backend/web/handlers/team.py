@@ -1,4 +1,3 @@
-import datetime
 from datetime import timedelta
 
 from flask import abort, Response
@@ -74,7 +73,7 @@ def team_canonical(team_number: TeamNumber) -> Response:
     if not team:
         abort(404)
 
-    current_year = datetime.datetime.now().year
+    current_year = SeasonHelper.get_current_season()
     events_future = TeamYearEventsQuery(
         team_key=team.key_name, year=current_year
     ).fetch_async()
