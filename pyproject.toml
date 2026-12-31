@@ -55,7 +55,7 @@ lint = [
 typecheck = [
     { include-group = "webpack" },
     "pyrefly==1.5.3",
-    "types-jsonschema==4.26.0.20261223",
+    "types-jsonschema==4.26.0.20261224",
     "types-openpyxl==3.1.5.20261223",
     "types-python-dateutil==2.9.0.20261223",
     "types-pytz==2026.6.0.20261223",
