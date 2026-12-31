@@ -223,8 +223,8 @@ importers:
         specifier: 1.99.0
         version: 1.99.0(oxlint-tsgolint@7.1.2000)
       oxlint-tailwindcss:
-        specifier: 1.17.4
-        version: 1.17.4
+        specifier: 1.18.0
+        version: 1.18.0
       oxlint-tsgolint:
         specifier: 7.1.2000
         version: 7.1.2000
@@ -6337,8 +6337,8 @@ packages:
       rolldown:
         optional: true
 
-  oxlint-tailwindcss@1.17.4:
-    resolution: {integrity: sha512-yicwJObqyNH9LwX2v91yg82gbhHC9VbZHlxBZ8nTaGz1ZqcmtPMfJqoxvAJ109YZcvPJN7ae1uXuhySK2BMyuQ==}
+  oxlint-tailwindcss@1.18.0:
+    resolution: {integrity: sha512-LfTCLaSQAs2YB2NYikv+X15JNLy6+ZlouLKy4PfDaMXdni2zcDQI5MIfXPJXHL92JXQJOWkg5kjvLwdKqkICgA==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxlint-tsgolint@7.1.2000:
@@ -15031,7 +15031,7 @@ snapshots:
       oxc-parser: 0.152.0
       rolldown: 1.6.0
 
-  oxlint-tailwindcss@1.17.4:
+  oxlint-tailwindcss@1.18.0:
     dependencies:
       '@tailwindcss/node': 4.3.5
       tailwindcss: 4.3.5
