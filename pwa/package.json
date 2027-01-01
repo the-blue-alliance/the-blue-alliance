@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@base-ui/react": "1.10.0",
-    "@fontsource-variable/roboto": "5.3.1",
+    "@fontsource-variable/roboto": "6.0.0",
     "@scalar/api-reference-react": "0.9.107",
     "@scalar/react-renderer": "0.4.9",
     "@sentry/tanstackstart-react": "11.29.0",
