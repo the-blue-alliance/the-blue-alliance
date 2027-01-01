@@ -133,6 +133,7 @@ from backend.web.handlers.admin.users import (
     user_lookup_post,
     user_permissions_list,
 )
+from backend.web.handlers.admin.youtube_videos import unavailable_youtube_videos
 from backend.web.profiled_render import render_template
 
 """
@@ -524,3 +525,6 @@ admin_routes.add_url_rule("/user/lookup", methods=["POST"], view_func=user_looku
 admin_routes.add_url_rule("/users", view_func=user_list, defaults={"page_num": 0})
 admin_routes.add_url_rule("/users/<int:page_num>", view_func=user_list)
 admin_routes.add_url_rule("/users/permissions", view_func=user_permissions_list)
+admin_routes.add_url_rule(
+    "/youtube_videos/unavailable", view_func=unavailable_youtube_videos
+)

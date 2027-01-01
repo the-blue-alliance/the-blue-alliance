@@ -175,6 +175,11 @@ cron:
     schedule: every day 08:00
     timezone: America/Los_Angeles
 
+  - description: Check an eighth of all match videos for ones gone from YouTube
+    url: /tasks/enqueue/youtube_video_check
+    schedule: every day 04:00
+    timezone: America/Los_Angeles
+
   # - description: BlueZone Update
   #   url: /tasks/do/bluezone_update
   #   schedule: every 1 minutes
