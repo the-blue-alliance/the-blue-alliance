@@ -221,7 +221,7 @@ export function MatchRow({
             to={maybeVideoURL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mx-2"
+            className="flex size-full items-center justify-center"
             aria-label={`Watch ${matchTitleShort(match, playoffType)}`}
           >
             <PlayCircleIcon />
@@ -233,20 +233,23 @@ export function MatchRow({
 
       {/* Match Name */}
       <div
-        className="row-span-2 flex items-center justify-center p-1.5
+        className="relative row-span-2 flex items-center justify-center p-1.5
           @min-[34rem]:col-span-2 @min-[34rem]:row-span-1"
       >
-        <span className="relative">
+        <span className="flex items-center">
           {hasFavorite && (
-            <span className="absolute top-1/2 right-full mr-1 -translate-y-1/2">
-              <BiStarFill aria-hidden className="size-3 text-yellow-500" />
-              <span className="sr-only">Includes a favorite team</span>
+            <span className="relative w-0">
+              <span className="absolute right-0 mr-1 -translate-y-1/2">
+                <BiStarFill aria-hidden className="size-3 text-yellow-500" />
+                <span className="sr-only">Includes a favorite team</span>
+              </span>
             </span>
           )}
           <MatchLink
             matchOrKey={match}
             event={event}
-            className="text-center text-sm text-foreground"
+            className="text-center text-sm text-foreground after:absolute
+              after:inset-0"
           >
             {matchTitleShort(match, playoffType)}
           </MatchLink>
