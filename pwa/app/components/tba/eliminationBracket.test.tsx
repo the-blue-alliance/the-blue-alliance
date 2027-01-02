@@ -172,6 +172,20 @@ describe('EliminationBracket', () => {
     ).toBeNull();
   });
 
+  test('names the match link after its match', () => {
+    render(
+      <EliminationBracket
+        alliances={alliances}
+        matches={[match1RedWin]}
+        event={event}
+      />,
+    );
+
+    expect(
+      screen.getByRole('link', { name: 'View Match 1' }).getAttribute('href'),
+    ).toBe('/match/2026test_sf1m1');
+  });
+
   test('marks the series winner row as the winner', () => {
     render(
       <EliminationBracket

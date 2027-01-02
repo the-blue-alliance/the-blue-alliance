@@ -51,6 +51,7 @@ import { getDivisionShortform } from '~/lib/eventUtils';
 import {
   allianceRobots,
   findAllianceNumber,
+  matchTitleShort,
   sortMatchComparator,
 } from '~/lib/matchUtils';
 
@@ -183,6 +184,7 @@ const _BracketMatch = forwardRef<
                 matchOrKey={match}
                 event={event}
                 className="flex items-center justify-center"
+                aria-label={`View ${matchTitleShort(match, event.playoff_type)}`}
               >
                 <PlayCircleIcon className="inline size-4" />
               </MatchLink>

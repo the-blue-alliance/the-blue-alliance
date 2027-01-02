@@ -222,6 +222,7 @@ export function MatchRow({
             target="_blank"
             rel="noopener noreferrer"
             className="mx-2"
+            aria-label={`Watch ${matchTitleShort(match, playoffType)}`}
           >
             <PlayCircleIcon />
           </Link>
