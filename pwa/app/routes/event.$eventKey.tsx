@@ -304,6 +304,18 @@ const EVENT_TAB_VALUES = [
   'scouting',
   'practice',
 ] as const;
+const EVENT_TAB_LABELS: Record<(typeof EVENT_TAB_VALUES)[number], string> = {
+  results: 'Results',
+  rankings: 'Rankings',
+  awards: 'Awards',
+  teams: 'Teams',
+  insights: 'Insights',
+  'district-points': 'District Points',
+  'champs-qual-points': 'Champs Qual Points',
+  media: 'Media',
+  scouting: 'Scouting',
+  practice: 'Practice',
+};
 // Hash names the Jinja event page has used for years, so old links still work
 const LEGACY_EVENT_TAB_HASHES = {
   'event-insights': 'insights',
@@ -714,7 +726,7 @@ function EventPage() {
             <AnimatedTabsTrigger value="results">
               <InlineIcon>
                 <ResultsIcon />
-                Results
+                {EVENT_TAB_LABELS.results}
               </InlineIcon>
             </AnimatedTabsTrigger>
           )}
@@ -725,7 +737,7 @@ function EventPage() {
               <AnimatedTabsTrigger value="rankings">
                 <InlineIcon>
                   <RankingsIcon />
-                  Rankings
+                  {EVENT_TAB_LABELS.rankings}
                 </InlineIcon>
               </AnimatedTabsTrigger>
             )}
@@ -735,7 +747,7 @@ function EventPage() {
             <AnimatedTabsTrigger value="awards">
               <InlineIcon>
                 <AwardsIcon />
-                Awards
+                {EVENT_TAB_LABELS.awards}
               </InlineIcon>
             </AnimatedTabsTrigger>
           )}
@@ -746,7 +758,7 @@ function EventPage() {
           >
             <InlineIcon>
               <TeamsIcon />
-              Teams
+              {EVENT_TAB_LABELS.teams}
               <Badge className="mx-2 h-[1.5em] align-text-top" variant="inline">
                 {teamsQuery.isPending ? (
                   <LoadingSkeleton
@@ -769,7 +781,7 @@ function EventPage() {
               >
                 <InlineIcon>
                   <InsightsIcon />
-                  Insights
+                  {EVENT_TAB_LABELS.insights}
                 </InlineIcon>
               </AnimatedTabsTrigger>
             )}
@@ -780,7 +792,7 @@ function EventPage() {
               <AnimatedTabsTrigger value="district-points">
                 <InlineIcon>
                   <DistrictPointsIcon />
-                  District Points
+                  {EVENT_TAB_LABELS['district-points']}
                 </InlineIcon>
               </AnimatedTabsTrigger>
             )}
@@ -789,14 +801,14 @@ function EventPage() {
               <AnimatedTabsTrigger value="champs-qual-points">
                 <InlineIcon>
                   <ChampsQualPointsIcon />
-                  Champs Qual Points
+                  {EVENT_TAB_LABELS['champs-qual-points']}
                 </InlineIcon>
               </AnimatedTabsTrigger>
             )}
           <AnimatedTabsTrigger value="media">
             <InlineIcon>
               <MediaIcon />
-              Media
+              {EVENT_TAB_LABELS.media}
               <Badge className="mx-2 h-[1.5em] align-text-top" variant="inline">
                 {eventMediaQuery.isPending ? (
                   <LoadingSkeleton
@@ -818,14 +830,14 @@ function EventPage() {
           >
             <InlineIcon>
               <ScoutingIcon />
-              Scouting
+              {EVENT_TAB_LABELS.scouting}
             </InlineIcon>
           </AnimatedTabsTrigger>
           {shouldShowPracticeTab && (
             <AnimatedTabsTrigger value="practice">
               <InlineIcon>
                 <PracticeIcon />
-                Practice
+                {EVENT_TAB_LABELS.practice}
               </InlineIcon>
             </AnimatedTabsTrigger>
           )}
@@ -837,7 +849,11 @@ function EventPage() {
             sortedMatches={sortedMatches}
             alliances={alliances}
             nexusStatusByKey={nexusStatusByKey}
-            isActive={tabs.value === 'results'}
+            otherTabLabel={
+              tabs.value === 'results'
+                ? undefined
+                : EVENT_TAB_LABELS[tabs.value]
+            }
           />
         </TabsContent>
 
@@ -1010,13 +1026,14 @@ function ResultsTab({
   sortedMatches,
   alliances,
   nexusStatusByKey,
-  isActive,
+  otherTabLabel,
 }: {
   event: Event;
   sortedMatches: Match[];
   alliances: EliminationAlliance[];
   nexusStatusByKey?: Record<string, NexusMatchStatus>;
-  isActive: boolean;
+  /** Label of the open tab when it isn't this one (this tab stays mounted) */
+  otherTabLabel?: string;
 }) {
   const [inView, setInView] = useState<Set<string>>(new Set());
 
@@ -1154,7 +1171,7 @@ function ResultsTab({
           tocItems={tocItems}
           inView={inView}
           mobileOnly
-          disabled={!isActive}
+          inactiveLabel={otherTabLabel}
         />
       )}
 
