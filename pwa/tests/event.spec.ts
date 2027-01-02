@@ -296,6 +296,16 @@ test.describe('/event/2024mil', () => {
     ).toBeVisible();
   });
 
+  test('separates the playoff matches from the alliances table', async ({
+    page,
+  }) => {
+    const alliances = await page.locator('#alliances').boundingBox();
+    const playoffs = await page.locator('#playoff-matches').boundingBox();
+    if (!alliances || !playoffs) throw new Error('Results are not visible');
+
+    expect(playoffs.y - (alliances.y + alliances.height)).toBe(16);
+  });
+
   ['Upper Bracket', 'Lower Bracket'].forEach((name) => {
     test(`shows the ${name} heading without scrolling sideways mobile`, async ({
       page,

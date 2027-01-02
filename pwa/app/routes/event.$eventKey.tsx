@@ -1200,7 +1200,8 @@ function ResultsTab({
           </>
         ) : (
           <div
-            className={`min-w-0 basis-full ${hasQuals ? 'lg:basis-1/2' : ''}`}
+            className={`min-w-0 basis-full space-y-4
+              ${hasQuals ? 'lg:basis-1/2' : ''}`}
           >
             {alliancesSection}
             {playoffMatchesSection}
