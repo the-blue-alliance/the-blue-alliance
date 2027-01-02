@@ -521,7 +521,12 @@ export default function DoubleElim4TeamBracket({
           <div className="relative z-1 w-fit space-y-4">
             {/* Upper Bracket */}
             <div className="space-y-4">
-              <h2 className="text-center text-xl font-medium">Upper Bracket</h2>
+              <h2
+                className="text-center text-xl font-medium max-xl:sticky
+                  max-xl:left-4 max-xl:w-fit"
+              >
+                Upper Bracket
+              </h2>
               <div className="flex items-start gap-8">
                 {/* Round 1 */}
                 <div className="flex flex-col items-center">
@@ -614,7 +619,12 @@ export default function DoubleElim4TeamBracket({
 
             {/* Lower Bracket */}
             <div className="w-fit space-y-4">
-              <h2 className="text-center text-xl font-medium">Lower Bracket</h2>
+              <h2
+                className="text-center text-xl font-medium max-xl:sticky
+                  max-xl:left-4 max-xl:w-fit"
+              >
+                Lower Bracket
+              </h2>
               <div className="flex items-start gap-8">
                 {/* Round 2 - Lower */}
                 <div className="flex flex-col items-center">
