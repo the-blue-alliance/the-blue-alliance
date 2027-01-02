@@ -1,7 +1,8 @@
 import json
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 from google.appengine.ext import ndb
+from pyre_extensions import none_throws
 from werkzeug.test import Client
 
 from backend.api.trusted_api_auth_helper import TrustedApiAuthHelper
@@ -18,12 +19,13 @@ AUTH_SECRET = "321tEsTsEcReT"
 REQUEST_PATH = "/api/trusted/v1/event/2014casj/team_list/update"
 
 
-def setup_event() -> None:
+def setup_event(remap_teams: Optional[Dict[str, str]] = None) -> None:
     Event(
         id="2014casj",
         year=2014,
         event_short="casj",
         event_type_enum=EventType.OFFSEASON,
+        remap_teams=remap_teams,
     ).put()
 
 
@@ -170,6 +172,31 @@ def test_unknown_teams_skipped(ndb_stub, api_client: Client, taskqueue_stub) -> 
         ndb.Key(EventTeam, "2014casj_frc254"),
         ndb.Key(EventTeam, "2014casj_frc971"),
     ]
+
+
+def test_remapped_teams_linked(ndb_stub, api_client: Client, taskqueue_stub) -> None:
+    setup_event(remap_teams={"frc9988": "frc10988B"})
+    setup_teams()
+    Team(id="frc9988", team_number=9988).put()
+    setup_auth(access_types=[AuthType.EVENT_TEAMS])
+
+    request_body = json.dumps(["frc254", "frc9988"])
+
+    response = api_client.post(
+        REQUEST_PATH,
+        headers=get_auth_headers(REQUEST_PATH, request_body),
+        data=request_body,
+    )
+    assert response.status_code == 200, response.data
+
+    demo_team = none_throws(EventTeam.get_by_id("2014casj_frc9988"))
+    assert demo_team.remapped_to == "frc10988B"
+    assert demo_team.remapped_team == "frc10988"
+    assert demo_team.competing_team_key == "frc10988B"
+
+    team = none_throws(EventTeam.get_by_id("2014casj_frc254"))
+    assert team.remapped_to is None
+    assert team.remapped_team is None
 
 
 def test_bad_team_key(ndb_stub, api_client: Client) -> None:

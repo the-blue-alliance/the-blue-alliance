@@ -82,6 +82,10 @@ def update_teams(event_key: EventKey) -> Response:
                 )
             )
 
+    event: Event = none_throws(Event.get_by_id(event_key))
+    if event.remap_teams:
+        EventRemapTeamsHelper.remapteams_eventteams(event_teams, event.remap_teams)
+
     # Delete old EventTeams
     old_eventteam_keys: List[ndb.Key] = old_eventteam_keys_future.get_result()
     to_delete = set(old_eventteam_keys).difference(set([et.key for et in event_teams]))
