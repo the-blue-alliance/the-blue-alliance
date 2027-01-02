@@ -292,6 +292,24 @@ describe('MatchRow', () => {
     );
   });
 
+  test('names the play button after its match', () => {
+    render(
+      <MatchRow
+        match={makeMatch({
+          comp_level: CompLevel.QM,
+          match_number: 12,
+          videos: [{ type: 'youtube', key: 'abc123' }],
+        })}
+        event={event}
+        year={2026}
+      />,
+    );
+
+    expect(
+      screen.getByRole('link', { name: 'Watch Quals 12' }).getAttribute('href'),
+    ).toBe('https://www.youtube.com/watch?v=abc123');
+  });
+
   test('shows the Nexus status in place of the play button when there is no video', () => {
     render(
       <MatchRow
