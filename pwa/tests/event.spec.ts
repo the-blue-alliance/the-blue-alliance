@@ -338,17 +338,15 @@ test.describe('/event/2024mil', () => {
     await expect(page.getByRole('dialog')).toBeVisible();
   });
 
-  test('disables the results table of contents on the Rankings tab mobile', async ({
+  test('names the open tab in the section bar on the Rankings tab mobile', async ({
     page,
   }) => {
     await page.getByRole('tab', { name: 'Rankings' }).click();
 
-    await expect(
-      page.getByRole('button', { name: 'Qualification Matches', exact: true }),
-    ).toBeDisabled();
+    await expect(page.locator('[data-toc-bar]')).toHaveText('Rankings');
   });
 
-  test('enables the results table of contents again after returning to Results mobile', async ({
+  test('offers the results table of contents again after returning to Results mobile', async ({
     page,
   }) => {
     await page.getByRole('tab', { name: 'Rankings' }).click();

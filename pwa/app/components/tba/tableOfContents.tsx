@@ -141,13 +141,14 @@ export function TableOfContents({
   tocItems,
   inView,
   mobileOnly = false,
-  disabled = false,
+  inactiveLabel,
 }: {
   children?: React.ReactNode;
   tocItems: TocNode[];
   inView: Set<string>;
   mobileOnly?: boolean;
-  disabled?: boolean;
+  /** Shown instead of the section menu while the sections are hidden */
+  inactiveLabel?: string;
 }) {
   const [mobilePopoverOpen, setMobilePopoverOpen] = useState<boolean>(false);
   const router = useRouter();
@@ -203,39 +204,44 @@ export function TableOfContents({
             transition-colors lg:hidden"
         >
           <div className="flex items-center gap-1">
-            <Popover
-              open={mobilePopoverOpen && !disabled}
-              onOpenChange={setMobilePopoverOpen}
-            >
-              <PopoverTrigger
-                disabled={disabled}
-                render={
-                  <Button
-                    variant="ghost"
-                    className="h-8 gap-1.5 px-2 text-foreground"
+            {inactiveLabel !== undefined ? (
+              <span className="px-2 text-sm font-medium text-foreground">
+                {inactiveLabel}
+              </span>
+            ) : (
+              <Popover
+                open={mobilePopoverOpen}
+                onOpenChange={setMobilePopoverOpen}
+              >
+                <PopoverTrigger
+                  render={
+                    <Button
+                      variant="ghost"
+                      className="h-8 gap-1.5 px-2 text-foreground"
+                    />
+                  }
+                >
+                  <TOCTriggerContent
+                    // Falls back to the first section so the label matches the
+                    // placeholder instead of going blank until the observer fires.
+                    label={activeItem?.label ?? firstLeafLabel(tocItems)}
                   />
-                }
-              >
-                <TOCTriggerContent
-                  // Falls back to the first section so the label matches the
-                  // placeholder instead of going blank until the observer fires.
-                  label={activeItem?.label ?? firstLeafLabel(tocItems)}
-                />
-              </PopoverTrigger>
-              <PopoverContent
-                side="top"
-                align="start"
-                sideOffset={0}
-                className="max-h-[70vh] w-60 overflow-y-auto overscroll-contain
-                  lg:hidden"
-              >
-                <TOCContent
-                  tocItems={tocItems}
-                  activeItem={activeItem}
-                  onItemClick={() => setMobilePopoverOpen(false)}
-                />
-              </PopoverContent>
-            </Popover>
+                </PopoverTrigger>
+                <PopoverContent
+                  side="top"
+                  align="start"
+                  sideOffset={0}
+                  className="max-h-[70vh] w-60 overflow-y-auto
+                    overscroll-contain lg:hidden"
+                >
+                  <TOCContent
+                    tocItems={tocItems}
+                    activeItem={activeItem}
+                    onItemClick={() => setMobilePopoverOpen(false)}
+                  />
+                </PopoverContent>
+              </Popover>
+            )}
           </div>
           {children}
         </div>
