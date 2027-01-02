@@ -416,6 +416,32 @@ describe('EventTeamsTab', () => {
     ).toEqual(['2024casj_qm1', '2024casj_qm3']);
   });
 
+  test('shows a resized robot photo in the team list', () => {
+    renderTeams({
+      media: [{ ...photo, direct_url: 'https://i.imgur.com/aB3d9Xk.jpg' }],
+    });
+
+    expect(
+      screen.getByRole('img', { name: 'Team 254 robot' }).getAttribute('src'),
+    ).toBe('https://i.imgur.com/aB3d9Xkm.jpg');
+  });
+
+  test('opens the full-size robot photo from its thumbnail', async () => {
+    renderTeams({
+      media: [{ ...photo, direct_url: 'https://i.imgur.com/aB3d9Xk.jpg' }],
+    });
+    fireEvent.click(
+      screen.getByRole('button', { name: 'View robot photo for team 254' }),
+    );
+    const dialog = await screen.findByRole('dialog');
+
+    expect(
+      within(dialog)
+        .getByRole('img', { name: 'Team 254 robot' })
+        .getAttribute('src'),
+    ).toBe('https://i.imgur.com/aB3d9Xk.jpg');
+  });
+
   test('opens the selected robot photo', async () => {
     renderTeams({ media: [photo] });
     fireEvent.click(
