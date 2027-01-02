@@ -892,6 +892,18 @@ test.describe('event teams directory', () => {
     await page.getByRole('searchbox', { name: 'Search teams' }).waitFor();
   });
 
+  test('fits the scouting exports on a 320px screen mobile', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await page.getByRole('tab', { name: 'Scouting' }).click();
+    await page.getByRole('button', { name: 'Download' }).first().waitFor();
+
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+    ).toBe(320);
+  });
+
   ['', ' mobile'].forEach((viewport) => {
     test(`filters teams by name${viewport}`, async ({ page }) => {
       await page
