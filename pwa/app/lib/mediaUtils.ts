@@ -156,11 +156,20 @@ export function getImageMedia(media: Media[]): Media[] {
     });
 }
 
+function findPreferredRobotPic(media: Media[]): Media | undefined {
+  return media.find((m) => IMAGE_MEDIA_TYPES.has(m.type) && m.preferred);
+}
+
 export function getTeamPreferredRobotPicMedium(
   media: Media[],
 ): string | undefined {
-  const preferred = media.find(
-    (m) => IMAGE_MEDIA_TYPES.has(m.type) && m.preferred,
-  );
+  const preferred = findPreferredRobotPic(media);
   return preferred ? getMediaImageUrl(preferred) : undefined;
+}
+
+export function getTeamPreferredRobotPicThumb(
+  media: Media[],
+): string | undefined {
+  const preferred = findPreferredRobotPic(media);
+  return preferred ? getRobotPicUrl(preferred) : undefined;
 }

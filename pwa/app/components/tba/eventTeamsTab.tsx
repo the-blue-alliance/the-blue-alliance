@@ -46,7 +46,10 @@ import {
 } from '~/components/ui/dialog';
 import { Input } from '~/components/ui/input';
 import { getRemappedRobots } from '~/lib/eventUtils';
-import { getTeamPreferredRobotPicMedium } from '~/lib/mediaUtils';
+import {
+  getTeamPreferredRobotPicMedium,
+  getTeamPreferredRobotPicThumb,
+} from '~/lib/mediaUtils';
 import { staleTimeForYear } from '~/lib/queryClient';
 import { sortTeamsComparator } from '~/lib/teamUtils';
 import { STATE_TO_ABBREVIATION, splitIntoNChunks } from '~/lib/utils';
@@ -241,6 +244,9 @@ export default function EventTeamsTab({
             photo: getTeamPreferredRobotPicMedium(
               byTeam.get(sourceTeamKey) ?? [],
             ),
+            photoThumb: getTeamPreferredRobotPicThumb(
+              byTeam.get(sourceTeamKey) ?? [],
+            ),
             searchable: [
               robotNumber,
               team.nickname,
@@ -388,6 +394,7 @@ export default function EventTeamsTab({
                   teamMatches,
                   avatar,
                   photo,
+                  photoThumb,
                 }) => (
                   <li
                     key={robotKey}
@@ -495,7 +502,7 @@ export default function EventTeamsTab({
                             focus-visible:outline-ring"
                         >
                           <img
-                            src={photo}
+                            src={photoThumb}
                             alt={`Team ${robotNumber} robot`}
                             loading="lazy"
                             className="size-12 rounded-md object-cover"
