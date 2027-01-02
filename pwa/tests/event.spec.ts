@@ -296,6 +296,23 @@ test.describe('/event/2024mil', () => {
     ).toBeVisible();
   });
 
+  ['Upper Bracket', 'Lower Bracket'].forEach((name) => {
+    test(`shows the ${name} heading without scrolling sideways mobile`, async ({
+      page,
+    }) => {
+      const heading = page.getByRole('heading', { name, exact: true });
+      // Playwright's own scrolling would also move the bracket sideways
+      await heading.evaluate((element) => {
+        window.scrollTo(
+          0,
+          element.getBoundingClientRect().top + window.scrollY - 300,
+        );
+      });
+
+      await expect(heading).toBeInViewport({ ratio: 1 });
+    });
+  });
+
   test('opens a team page from the corner of its match cell mobile', async ({
     page,
   }) => {
