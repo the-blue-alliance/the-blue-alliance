@@ -549,6 +549,36 @@ test('shows the closest team when hovering overlapping insights chart dots', asy
   await expect(page.locator('.recharts-tooltip-wrapper')).toContainText('4206');
 });
 
+// Resolves with the farthest the indicator gets from the tab in the frames
+// after the tab is selected: 0 when it jumps there, more when it slides.
+function recordIndicatorSlide(page: Page, tabName: string) {
+  return page.getByRole('tab', { name: tabName }).evaluate(
+    (tab) =>
+      new Promise<number>((resolve) => {
+        const offsets: number[] = [];
+        const sample = () => {
+          const indicator = tab.querySelector('span.absolute');
+          if (indicator) {
+            offsets.push(
+              Math.abs(
+                Math.round(
+                  indicator.getBoundingClientRect().left -
+                    tab.getBoundingClientRect().left,
+                ),
+              ),
+            );
+          }
+          if (offsets.length < 10) {
+            requestAnimationFrame(sample);
+          } else {
+            resolve(Math.max(...offsets));
+          }
+        };
+        requestAnimationFrame(sample);
+      }),
+  );
+}
+
 test('defers the animated tab indicator until a tab changes', async ({
   page,
   mockTba,
@@ -582,6 +612,45 @@ test('loads the animated tab indicator when a tab changes', async ({
   await page.getByRole('tab', { name: 'Rankings' }).click();
 
   expect((await indicatorRequest).url()).toContain('animatedTabIndicator');
+});
+
+test('moves the tab indicator without sliding when a tab is picked by keyboard', async ({
+  page,
+  mockTba,
+}) => {
+  await stubMilMatches(mockTba);
+  await stubMilRankings(mockTba);
+  await gotoHydrated(page, '/event/2024mil');
+  const results = page.getByRole('tab', { name: 'Results' });
+  await results.click();
+  // Motion sets an inline style once the lazy indicator is ready to slide
+  await expect(results.locator('span.absolute')).toHaveAttribute('style', /./);
+  await page.keyboard.press('ArrowRight');
+  const slide = recordIndicatorSlide(page, 'Rankings');
+  await page.keyboard.press('Enter');
+
+  expect(await slide).toBe(0);
+});
+
+test('opens the divisions menu from the edge of its button', async ({
+  page,
+  mockTba,
+}) => {
+  await mockTba(getEvent, { path: { event_key: '2026necmp1' } }, necmp12026);
+  await mockTba(getEvent, { path: { event_key: '2026necmp' } }, necmp2026);
+  await gotoHydrated(page, '/event/2026necmp1');
+  await page.getByRole('button', { name: 'Other Divisions' }).click();
+
+  const shift = await page.getByRole('menu').evaluate((menu) => {
+    const [animation] = menu.getAnimations();
+    animation.pause();
+    animation.currentTime = 0;
+    const start = menu.getBoundingClientRect().left;
+    animation.finish();
+    return start - menu.getBoundingClientRect().left;
+  });
+
+  expect(shift).toBeCloseTo(0, 1);
 });
 
 test('shows the District Points tab while its data loads', async ({

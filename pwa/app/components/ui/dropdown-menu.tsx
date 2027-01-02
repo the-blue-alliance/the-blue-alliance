@@ -65,8 +65,8 @@ function DropdownMenuContent({
       >
         <DropdownMenuPrimitive.Popup
           className={cn(
-            `z-50 min-w-[8rem] overflow-hidden rounded-md border bg-popover p-1
-            text-popover-foreground shadow-md
+            `z-50 min-w-[8rem] origin-(--transform-origin) overflow-hidden
+            rounded-md border bg-popover p-1 text-popover-foreground shadow-md
             motion-safe:data-[side=bottom]:slide-in-from-top-2
             motion-safe:data-[side=left]:slide-in-from-right-2
             motion-safe:data-[side=right]:slide-in-from-left-2
