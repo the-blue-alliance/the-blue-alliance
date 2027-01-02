@@ -131,24 +131,31 @@ function TeamCell({
   surrogate,
   focus,
   favorite,
+  className,
   ...props
 }: TeamCellProps) {
+  // The link's ::after covers the whole cell so the number is easy to tap.
   return (
-    <div {...props}>
-      <span className="relative">
+    <div {...props} className={cn('relative', className)}>
+      <span className="flex">
         <TeamLinkWithTooltip
           teamKey={teamKey}
           year={year}
           disqualified={dq ?? false}
           surrogate={surrogate ?? false}
-          className={cn(teamCellVariants({ dq, surrogate, focus }))}
+          className={cn(
+            'after:absolute after:inset-0',
+            teamCellVariants({ dq, surrogate, focus }),
+          )}
         />
         {favorite && (
-          <span
-            className="absolute -top-0.5 -right-1.5 size-1.5 rounded-full
-              bg-yellow-500"
-          >
-            <span className="sr-only">Favorite team</span>
+          <span className="relative w-0">
+            <span
+              className="absolute -top-0.5 left-0 size-1.5 rounded-full
+                bg-yellow-500"
+            >
+              <span className="sr-only">Favorite team</span>
+            </span>
           </span>
         )}
       </span>

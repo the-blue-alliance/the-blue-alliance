@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 
 import {
   getEvent,
@@ -248,6 +248,18 @@ test('shows the event name while awards are still loading', async ({
   await expect(page.locator('h1')).toBeVisible();
 });
 
+// Clicks up and to the left of an element's visible text. A mouse click,
+// because Chrome snaps nearby touches to the closest link.
+async function clickBeside(
+  page: Page,
+  target: Locator,
+  offset: { left: number; top: number },
+) {
+  const box = await target.boundingBox();
+  if (!box) throw new Error('Tap target is not visible');
+  await page.mouse.click(box.x - offset.left, box.y - offset.top);
+}
+
 test.describe('/event/2024mil', () => {
   test.beforeEach(async ({ page, mockTba }) => {
     await stubMilMatches(mockTba);
@@ -282,6 +294,31 @@ test.describe('/event/2024mil', () => {
     await expect(
       page.getByRole('link', { name: 'Quals 1', exact: true }),
     ).toBeVisible();
+  });
+
+  test('opens a team page from the corner of its match cell mobile', async ({
+    page,
+  }) => {
+    const team = page
+      .locator('#playoff-matches')
+      .getByRole('link', { name: '604', exact: true })
+      .first();
+    await team.scrollIntoViewIfNeeded();
+    await clickBeside(page, team, { left: 8, top: 3 });
+
+    await expect(page).toHaveURL(/\/team\/604/);
+  });
+
+  test('opens the match dialog from beside the match name mobile', async ({
+    page,
+  }) => {
+    const match = page
+      .locator('#playoff-matches')
+      .getByRole('link', { name: 'Match 1', exact: true });
+    await match.scrollIntoViewIfNeeded();
+    await clickBeside(page, match, { left: 12, top: 10 });
+
+    await expect(page.getByRole('dialog')).toBeVisible();
   });
 
   test('disables the results table of contents on the Rankings tab mobile', async ({
