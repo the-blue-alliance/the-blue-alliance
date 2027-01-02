@@ -1,6 +1,7 @@
 import json
 from datetime import datetime
 
+import pytest
 from bs4 import BeautifulSoup
 from freezegun import freeze_time
 from google.appengine.ext import ndb
@@ -221,6 +222,45 @@ def test_render_event_offline_webcast_has_scheduled_start_tooltip(
 
 
 @freeze_time("2020-03-02")
+@pytest.mark.parametrize(
+    "dates, expected_links",
+    [
+        (["2020-03-02", "2020-03-02"], 1),
+        (["2020-03-02", "2020-03-03"], 0),
+        (["2020-03-02", None], 0),
+    ],
+)
+def test_render_event_webcast_coverage(
+    ndb_stub, web_client: Client, dates: list[str | None], expected_links: int
+) -> None:
+    Event(
+        id="2020nyny",
+        event_short="nyny",
+        year=2020,
+        name="Test Event",
+        event_type_enum=EventType.OFFSEASON,
+        start_date=datetime(2020, 3, 2),
+        end_date=datetime(2020, 3, 3),
+        webcast_json=json.dumps(
+            [
+                {
+                    "type": "twitch",
+                    "channel": f"first{i}",
+                    **({"date": day} if day else {}),
+                }
+                for i, day in enumerate(dates)
+            ]
+        ),
+    ).put()
+
+    resp = web_client.get("/event/2020nyny")
+    assert resp.status_code == 200
+    soup = BeautifulSoup(resp.data, "html.parser")
+    links = soup.find_all("a", href="/suggest/event/webcast?event_key=2020nyny")
+    assert len(links) == expected_links
+
+
+@freeze_time("2020-03-02")
 def test_render_event_in_progress_without_webcast_today(
     ndb_stub, web_client: Client
 ) -> None:
@@ -264,6 +304,7 @@ def test_render_event_in_progress_without_webcast_today(
     )
     assert "".join(webcast_button.stripped_strings) == "Add webcast"
     assert webcast_button["href"] == "/suggest/event/webcast?event_key=2020nyny"
+    assert len(soup.find_all("a", href=webcast_button["href"])) == 1
 
 
 def test_render_full_regional_round_robin(web_client: Client, setup_full_event) -> None:

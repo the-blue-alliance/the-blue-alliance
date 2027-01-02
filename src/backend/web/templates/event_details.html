@@ -90,6 +90,9 @@
             <br><span class="glyphicon glyphicon-facetime-video"></span> <a href="{{event.gameday_url}}" target="_blank" rel="noopener noreferrer">Watch webcast{% if webcast.date %} ({{ webcast.date|format_date_string }}){% endif %}</a>
           {% endfor %}
         {% endif %}
+        {% if has_partial_webcast_schedule and not (match_count > 0 and event.now and not event.current_webcasts) %}
+          <br><span class="glyphicon glyphicon-plus"></span> <a href="/suggest/event/webcast?event_key={{event.key_name}}" target="_blank" rel="noopener noreferrer">Add webcast</a>
+        {% endif %}
         {% if event.facebook_eid %}<br><span class="glyphicon glyphicon-thumbs-up"></span> <a href="{{ event.facebook_event_url }}" title="Facebook Event" target="_blank" rel="noopener noreferrer">RSVP on Facebook</a><br>{% endif %}
       </p>
     </div>
